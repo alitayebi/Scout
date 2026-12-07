@@ -234,6 +234,86 @@ await sleep(500);
 const usedPatch = await evalJs('window.__gist.calls.some(c => c.m === "PATCH")');
 usedPatch === true ? ok('آپلود بعدی از PATCH استفاده کرد') : fail('no PATCH call');
 
+// ۱۶) همگام‌سازی خودکار: با ثبت قضاوت، بدون دکمه آپلود می‌شود
+await evalJs(`
+  window.__gist.rev = window.__gist.rev || 1;
+  window.__gist.fail = false;
+  const oldFetch = window.fetch;
+  window.fetch = function (url, opts) {
+    const u = String(url); const m = (opts && opts.method) || 'GET';
+    const body = opts && opts.body ? JSON.parse(opts.body) : null;
+    const headers = (opts && opts.headers) || {};
+    window.__gist.calls.push({ u, m, hasAuth: !!headers.Authorization, inm: headers['If-None-Match'] || null });
+    const H = (etag) => ({ get: (k) => (k === 'ETag' ? etag : null) });
+    if (window.__gist.fail) return Promise.resolve({ ok: false, status: 500, headers: H(null), json: () => Promise.resolve({ message: 'server error' }) });
+    if (m === 'POST') {
+      window.__gist.id = 'gist-abc123'; window.__gist.store = body.files; window.__gist.rev++;
+      return Promise.resolve({ ok: true, status: 201, headers: H('W/"' + window.__gist.rev + '"'), json: () => Promise.resolve({ id: 'gist-abc123', files: {} }) });
+    }
+    if (m === 'PATCH') {
+      window.__gist.store = body.files; window.__gist.rev++;
+      return Promise.resolve({ ok: true, status: 200, headers: H('W/"' + window.__gist.rev + '"'), json: () => Promise.resolve({ id: window.__gist.id }) });
+    }
+    if (u.indexOf('/gists') >= 0 && m === 'GET') {
+      if (u.indexOf('per_page') >= 0) {
+        if (!window.__gist.id) return Promise.resolve({ ok: true, status: 200, headers: H(null), json: () => Promise.resolve([]) });
+        return Promise.resolve({ ok: true, status: 200, headers: H(null), json: () => Promise.resolve([{ id: window.__gist.id, description: 'scout-reviews (اسکات مکان‌ها)', files: { 'scout-reviews.json': {} } }]) });
+      }
+      if (!window.__gist.id) return Promise.resolve({ ok: true, status: 200, headers: H(null), json: () => Promise.resolve([]) });
+      const etag = 'W/"' + window.__gist.rev + '"';
+      if (headers['If-None-Match'] === etag) return Promise.resolve({ ok: true, status: 304, headers: H(etag), json: () => Promise.resolve({}) });
+      const f = {};
+      for (const k in window.__gist.store) f[k] = { content: window.__gist.store[k].content };
+      return Promise.resolve({ ok: true, status: 200, headers: H(etag), json: () => Promise.resolve({ id: window.__gist.id, files: f }) });
+    }
+    return Promise.resolve({ ok: false, status: 404, headers: H(null), json: () => Promise.resolve({ message: 'not found' }) });
+  };
+`);
+await evalJs('var a=document.getElementById("setAuthor"); a.value="علی"; a.dispatchEvent(new Event("change"));');
+await evalJs('window.__gist.calls = []; document.getElementById("btnGood").click();');
+await sleep(6200);
+const autoPushed = await evalJs('window.__gist.calls.some(c => c.m === "PATCH")');
+const dirtyAfter = await evalJs('window.__sync.state.dirty');
+autoPushed && dirtyAfter === false ? ok('قضاوت بدون دکمه به‌صورت خودکار آپلود شد') : fail(`autoPush=${autoPushed} dirty=${dirtyAfter}`);
+const chipTxt = await evalJs('document.getElementById("syncChip").textContent');
+chipTxt && chipTxt.includes('همگام') ? ok('وضعیت همگام‌سازی: ' + chipTxt) : fail('chip = ' + chipTxt);
+
+// ۱۷) دریافت خودکار + تشخیص تعارض (جایگزینی ویرایش همگام‌نشده)
+await evalJs(`
+  window.__sync.reviews['conf-1'] = { v: 'good', n: 'محلی', t: Date.now(), by: 'علی' };
+  window.__gist.store = { 'scout-reviews.json': { content: JSON.stringify({ reviews: { 'conf-1': { v: 'bad', n: 'از ابر', t: Date.now() + 5000, by: 'رضا' } } }) } };
+  window.__sync.tick();
+`);
+await sleep(600);
+const mg = await evalJs('({ over: window.__sync.lastMerge().overwritten.length, who: window.__sync.lastMerge().overwritten[0] && window.__sync.lastMerge().overwritten[0].remoteBy, v: window.__sync.reviews["conf-1"].v })');
+mg && mg.over === 1 && mg.who === 'رضا' && mg.v === 'bad' ? ok('تعارض تشخیص داده شد و نسخه‌ی جدیدتر (رضا) برنده شد') : fail('merge = ' + JSON.stringify(mg));
+
+// ۱۸) مسیر سریع ETag (304) و تلاش مجدد پس از خطا
+await evalJs('window.__gist.calls = []; window.__sync.tick();');
+await sleep(600);
+const etagUsed = await evalJs('window.__gist.calls.some(c => c.inm)');
+etagUsed === true ? ok('درخواست شرطی با ETag ارسال شد (مسیر سریع)') : fail('no If-None-Match');
+await evalJs('window.__gist.fail = true; window.__sync.state.dirty = true; window.__sync.tick();');
+await sleep(400);
+const failState = await evalJs('({ n: window.__sync.state.failCount, e: !!window.__sync.state.lastError })');
+failState && failState.n >= 1 && failState.e ? ok('خطا بی‌صدا ثبت و تلاش مجدد زمان‌بندی شد') : fail('fail state = ' + JSON.stringify(failState));
+const errChip = await evalJs('document.getElementById("syncChip").textContent');
+errChip && errChip.includes('خطا') ? ok('وضعیت خطا در چیپ نمایش داده شد: ' + errChip) : fail('chip = ' + errChip);
+await evalJs('window.__gist.fail = false; window.__sync.state.dirty = true; window.__sync.tick();');
+await sleep(600);
+const rec = await evalJs('({ n: window.__sync.state.failCount, e: window.__sync.state.lastError })');
+rec && rec.n === 0 && rec.e === null ? ok('پس از رفع مشکل، همگام‌سازی به حالت عادی برگشت') : fail('recovered = ' + JSON.stringify(rec));
+
+// ۱۹) همگام‌سازی فوری بین تب‌ها (storage event)
+await evalJs(`
+  const all = Object.assign({}, window.__sync.reviews, { 'tab-1': { v: 'good', n: 'از تب دیگر', t: Date.now() } });
+  window.dispatchEvent(new StorageEvent('storage', { key: 'scout.reviews.v1', newValue: JSON.stringify(all) }));
+`);
+await sleep(300);
+const tabSynced = await evalJs('!!window.__sync.reviews["tab-1"]');
+tabSynced === true ? ok('تغییر تب دیگر بلافاصله اعمال شد') : fail('tab sync failed');
+await evalJs('window.__sync.stop()');
+
 console.log('\nپایان تست');
 ws.close();
 process.exit(process.exitCode || 0);

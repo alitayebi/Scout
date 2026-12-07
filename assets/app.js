@@ -32,6 +32,9 @@
     zoom: uiState.zoom || 17,
     sort: uiState.sort || 'pop',
     statusFilter: uiState.statusFilter || 'all',
+    autoSync: uiState.autoSync !== false,
+    author: uiState.author || '',
+    syncInterval: uiState.syncInterval || 30,
   };
 
   let saveTimer = null;
@@ -45,6 +48,9 @@
         uiState.zoom = settings.zoom;
         uiState.sort = settings.sort;
         uiState.statusFilter = settings.statusFilter;
+        uiState.autoSync = settings.autoSync;
+        uiState.author = settings.author;
+        uiState.syncInterval = settings.syncInterval;
         uiState.lastCity = D.cities[state.cityIdx] ? D.cities[state.cityIdx].b : null;
         uiState.lastKey = currentPoint() ? currentPoint().k : null;
         localStorage.setItem(LS_UI, JSON.stringify(uiState));
@@ -580,12 +586,15 @@
     state.undoStack.push({ key: p.k, prev: prevR, cityIdx: state.cityIdx, pos: state.pos });
     if (state.undoStack.length > 60) state.undoStack.shift();
 
-    reviews[p.k] = Object.assign({}, reviews[p.k] || {}, { v: v, t: Date.now() });
+    const entry = { v: v, t: Date.now() };
+    if (settings.author) entry.by = settings.author;
+    reviews[p.k] = Object.assign({}, reviews[p.k] || {}, entry);
     updateStats();
     updateCityRow(state.cityIdx);
     renderStripActive();
     renderPoint();
     saveAll(true);
+    markDirty();
 
     if (settings.autoAdvance) {
       setTimeout(() => next(), 140);
@@ -609,6 +618,7 @@
     updateCityRow(u.cityIdx);
     showToast('قضاوت قبلی برگشت');
     saveAll(true);
+    markDirty();
   }
 
   function saveNote() {
@@ -617,10 +627,12 @@
     const txt = $('noteInput').value.trim();
     const r = reviews[p.k] || (reviews[p.k] = { v: null, t: Date.now() });
     if (txt) r.n = txt; else delete r.n;
+    if (settings.author) r.by = settings.author;
     r.t = Date.now();
     if (!r.v && !r.n) delete reviews[p.k];
     renderStripActive();
     saveAll(true);
+    markDirty();
   }
 
   /* ---------------- رندر ---------------- */
@@ -905,6 +917,7 @@
           if (imp[k] && typeof imp[k] === 'object') { reviews[k] = imp[k]; n++; }
         }
         saveAll(false);
+        markDirty();
         afterCityChange(state.pos);
         renderCityList();
         updateStats();
@@ -923,15 +936,18 @@
   function ghToken() { return String(uiState.ghToken || '').trim(); }
   function gistId() { return uiState.gistId || null; }
 
+  function authHeaders(extra) {
+    return Object.assign({
+      'Accept': 'application/vnd.github+json',
+      'Authorization': 'Bearer ' + ghToken(),
+      'X-GitHub-Api-Version': '2022-11-28',
+    }, extra || {});
+  }
+
   async function gistApi(method, url, body) {
     const res = await fetch(url, {
       method,
-      headers: {
-        'Accept': 'application/vnd.github+json',
-        'Authorization': 'Bearer ' + ghToken(),
-        'X-GitHub-Api-Version': '2022-11-28',
-        ...(body ? { 'Content-Type': 'application/json' } : {}),
-      },
+      headers: authHeaders(body ? { 'Content-Type': 'application/json' } : null),
       body: body ? JSON.stringify(body) : undefined,
     });
     if (!res.ok) {
@@ -943,20 +959,40 @@
   }
 
   function exportReviewsObject() {
-    return { app: 'scout', version: 1, exportedAt: new Date().toISOString(), reviews };
+    return {
+      app: 'scout',
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      author: settings.author || undefined,
+      reviews,
+    };
   }
 
-  // ادغام: برای هر مکان، جدیدترین بازبینی (بر اساس زمان t) برنده است
+  // ادغام: برای هر مکان، جدیدترین بازبینی (t) برنده است؛ تعارض‌ها گزارش می‌شوند
+  let lastMerge = { added: 0, updated: 0, overwritten: [], authors: [] };
   function mergeReviews(incoming) {
-    let added = 0, updated = 0;
+    const res = { added: 0, updated: 0, overwritten: [], authors: [] };
+    const base = uiState.lastSync || 0;
     for (const k in incoming) {
       const r = incoming[k];
       if (!r || typeof r !== 'object') continue;
       const cur = reviews[k];
-      if (!cur) { reviews[k] = r; added++; }
-      else if ((r.t || 0) > (cur.t || 0)) { reviews[k] = r; updated++; }
+      if (!cur) {
+        reviews[k] = r;
+        res.added++;
+        if (r.by) res.authors.push(r.by);
+      } else if ((r.t || 0) > (cur.t || 0)) {
+        // ویرایش همگام‌نشده‌ی محلی که توسط دیگری جایگزین شد → تعارض
+        if ((cur.t || 0) > base && (cur.by || '') !== (r.by || '')) {
+          res.overwritten.push({ key: k, localBy: cur.by || '', remoteBy: r.by || '' });
+        }
+        reviews[k] = r;
+        res.updated++;
+        if (r.by) res.authors.push(r.by);
+      }
     }
-    return { added, updated };
+    lastMerge = res;
+    return res;
   }
 
   async function findGist() {
@@ -970,49 +1006,186 @@
     return false;
   }
 
-  function updateSyncStatus(cls, text) {
-    const el = $('syncStatus');
-    if (!el) return;
-    if (text != null) {
-      el.className = 'sync-status ' + (cls || '');
-      el.textContent = text;
-      return;
+  async function ensureGist() {
+    let id = gistId();
+    if (!id) {
+      const found = await findGist();
+      if (found) { id = found.id; uiState.gistId = id; }
     }
-    el.className = 'sync-status';
-    el.textContent = uiState.lastSync
-      ? 'آخرین همگام‌سازی: ' + new Date(uiState.lastSync).toLocaleString('fa-IR')
-      : 'هنوز همگام نشده';
+    return id;
   }
 
+  // push: همیشه pull-merge-push تا تغییرات دیگران بازنویسی نشود
+  async function pushReviews() {
+    const payload = { content: JSON.stringify(exportReviewsObject()) };
+    const id = await ensureGist();
+    if (id) {
+      await gistApi('PATCH', 'https://api.github.com/gists/' + id, { files: { [GIST_FILE]: payload } });
+    } else {
+      const g = await gistApi('POST', 'https://api.github.com/gists', {
+        description: GIST_DESC,
+        public: false,
+        files: { [GIST_FILE]: payload },
+      });
+      uiState.gistId = g.id;
+    }
+  }
+
+  // pull: دریافت شرطی با ETag و ادغام (useEtag برای پولینگ خودکار)
+  async function pullAndMerge(useEtag) {
+    const id = await ensureGist();
+    if (!id) return false;
+    const res = await fetch('https://api.github.com/gists/' + id, {
+      headers: authHeaders(useEtag && autoSync.etag ? { 'If-None-Match': autoSync.etag } : null),
+    });
+    if (res.status === 304) return false;
+    if (!res.ok) throw new Error('خطای ' + res.status);
+    if (res.headers && res.headers.get) autoSync.etag = res.headers.get('ETag') || autoSync.etag;
+    const g = await res.json();
+    const f = g.files && g.files[GIST_FILE];
+    if (!f) return false;
+    let content = f.content;
+    if (f.truncated && f.raw_url) {
+      const rr = await fetch(f.raw_url, { headers: authHeaders() });
+      content = await rr.text();
+    }
+    const data = JSON.parse(content);
+    const m = mergeReviews(data.reviews || {});
+    if (m.added || m.updated) {
+      saveAll(false);
+      afterCityChange(state.pos);
+      renderCityList();
+      updateStats();
+      notifyMerge(m);
+    }
+    return true;
+  }
+
+  function notifyMerge(m) {
+    const names = [];
+    for (const n of m.authors) if (n && names.indexOf(n) < 0) names.push(n);
+    const who = names.length ? ' از «' + names.slice(0, 2).join('، ') + '»' : '';
+    if (m.added || m.updated) {
+      showToast(`☁️ به‌روزرسانی${who}: ${faNum(m.added + m.updated)} مورد`);
+    }
+    for (const o of m.overwritten.slice(0, 3)) {
+      const pt = D.points.find((p) => p.k === o.key);
+      showToast(`⚠️ ویرایش شما در «${esc(pt ? (pt.n || pt.a || '') : '')}» توسط «${esc(o.remoteBy || 'همکار')}» جایگزین شد`, null, null, true);
+    }
+  }
+
+  /* ---- موتور همگام‌سازی خودکار ---- */
+  const autoSync = {
+    dirty: false, syncing: false, etag: null,
+    debounce: null, timer: null, retryTimer: null,
+    failCount: 0, lastError: null,
+  };
+
+  function renderSyncStatus() {
+    let text, cls = '';
+    if (!ghToken()) text = '☁️ خاموش (بدون توکن)';
+    else if (!settings.autoSync) text = '☁️ حالت دستی';
+    else if (autoSync.syncing) text = '☁️ در حال همگام‌سازی…';
+    else if (autoSync.lastError) { text = '⚠ خطا — تلاش مجدد'; cls = 'err'; }
+    else if (autoSync.dirty) text = '☁️ در انتظار ارسال…';
+    else if (uiState.lastSync) {
+      try { text = '☁️ همگام • ' + new Date(uiState.lastSync).toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }); }
+      catch (e) { text = '☁️ همگام'; }
+      cls = 'ok';
+    } else text = '☁️ آماده';
+
+    const chip = $('syncChip');
+    if (chip) { chip.textContent = text; chip.className = 'sync-chip ' + cls; }
+    const st = $('syncStatus');
+    if (st) { st.textContent = text; st.className = 'sync-status ' + cls; }
+    const info = $('syncInfo');
+    if (info) {
+      info.textContent = (uiState.gistId ? 'Gist: ' + uiState.gistId + ' • ' : 'Gist: ساخته نشده • ') +
+        (uiState.lastSync ? 'آخرین همگام‌سازی: ' + new Date(uiState.lastSync).toLocaleString('fa-IR') : 'هرگز همگام نشده');
+    }
+  }
+
+  function markDirty() {
+    autoSync.dirty = true;
+    if (!settings.autoSync || !ghToken()) { renderSyncStatus(); return; }
+    clearTimeout(autoSync.debounce);
+    autoSync.debounce = setTimeout(() => { syncTick(); }, 5000);
+    renderSyncStatus();
+  }
+
+  function backoffMs() {
+    return [5000, 15000, 60000][Math.min(Math.max(autoSync.failCount - 1, 0), 2)];
+  }
+
+  async function syncTick() {
+    if (autoSync.syncing || !ghToken() || !settings.autoSync) { renderSyncStatus(); return; }
+    autoSync.syncing = true;
+    renderSyncStatus();
+    try {
+      await pullAndMerge(true);
+      if (autoSync.dirty || !gistId()) await pushReviews();
+      autoSync.dirty = false;
+      autoSync.failCount = 0;
+      autoSync.lastError = null;
+      uiState.lastSync = Date.now();
+      saveAll(false);
+    } catch (e) {
+      autoSync.failCount++;
+      autoSync.lastError = e.message;
+      clearTimeout(autoSync.retryTimer);
+      autoSync.retryTimer = setTimeout(() => { syncTick(); }, backoffMs());
+    } finally {
+      autoSync.syncing = false;
+      renderSyncStatus();
+    }
+  }
+
+  function startAutoSync() {
+    clearInterval(autoSync.timer);
+    autoSync.timer = null;
+    if (settings.autoSync && ghToken()) {
+      autoSync.timer = setInterval(() => { syncTick(); }, (settings.syncInterval || 30) * 1000);
+    }
+    renderSyncStatus();
+  }
+
+  // همگام‌سازی هنگام برگشتن به تب یا وصل شدن اینترنت
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') syncTick();
+  });
+  window.addEventListener('online', () => syncTick());
+
+  // همگام‌سازی فوری بین تب‌های همین دستگاه (storage event)
+  window.addEventListener('storage', (e) => {
+    if (e.key === LS_REVIEWS && e.newValue) {
+      try {
+        const fresh = JSON.parse(e.newValue);
+        for (const k in reviews) delete reviews[k];
+        Object.assign(reviews, fresh);
+        afterCityChange(state.pos);
+        renderCityList();
+        updateStats();
+        showToast('☁️ از تب دیگر به‌روزرسانی شد');
+      } catch (err) { /* */ }
+    }
+  });
+
+  /* ---- دکمه‌های دستی ---- */
   async function syncUpload() {
     if (!requireToken()) return;
     try {
-      updateSyncStatus('', 'در حال ذخیره…');
-      const payload = { content: JSON.stringify(exportReviewsObject()) };
-      let id = gistId();
-      if (!id) {
-        const found = await findGist();
-        if (found) {
-          id = found.id;
-          uiState.gistId = id;
-        }
-      }
-      if (id) {
-        await gistApi('PATCH', 'https://api.github.com/gists/' + id, { files: { [GIST_FILE]: payload } });
-      } else {
-        const g = await gistApi('POST', 'https://api.github.com/gists', {
-          description: GIST_DESC,
-          public: false,
-          files: { [GIST_FILE]: payload },
-        });
-        uiState.gistId = g.id;
-      }
+      await pullAndMerge(false); // جلوگیری از بازنویسی تغییرات دیگران
+      await pushReviews();
+      autoSync.dirty = false;
+      autoSync.failCount = 0;
+      autoSync.lastError = null;
       uiState.lastSync = Date.now();
       saveAll(false);
-      updateSyncStatus('ok', '✔ در ابر ذخیره شد');
+      renderSyncStatus();
       showToast('☁️ بازبینی‌ها در ابر ذخیره شد');
     } catch (e) {
-      updateSyncStatus('err', '✖ خطا: ' + e.message);
+      autoSync.lastError = e.message;
+      renderSyncStatus();
       showToast('خطا در ذخیره‌ی ابری: ' + e.message, null, null, true);
     }
   }
@@ -1020,39 +1193,32 @@
   async function syncDownload() {
     if (!requireToken()) return;
     try {
-      updateSyncStatus('', 'در حال دریافت…');
-      let id = gistId();
-      if (!id) {
-        const found = await findGist();
-        if (found) { id = found.id; uiState.gistId = id; }
-      }
-      if (!id) {
-        updateSyncStatus('err', '✖ ذخیره‌ی ابری پیدا نشد');
-        showToast('ذخیره‌ی ابری پیدا نشد — اول از دستگاه دیگر «ذخیره در ابر» را بزنید', null, null, true);
-        return;
-      }
-      const g = await gistApi('GET', 'https://api.github.com/gists/' + id);
-      const f = g.files && g.files[GIST_FILE];
-      if (!f) throw new Error('فایل بازبینی در Gist نیست');
-      let content = f.content;
-      if (f.truncated && f.raw_url) {
-        const r = await fetch(f.raw_url, { headers: { 'Authorization': 'Bearer ' + ghToken() } });
-        content = await r.text();
-      }
-      const data = JSON.parse(content);
-      const res = mergeReviews(data.reviews || {});
+      const changed = await pullAndMerge(false);
+      autoSync.lastError = null;
       uiState.lastSync = Date.now();
       saveAll(false);
-      afterCityChange(state.pos);
-      renderCityList();
-      updateStats();
-      updateSyncStatus('ok', '✔ دریافت و ادغام شد');
-      showToast(`☁️ دریافت شد: ${faNum(res.added)} جدید، ${faNum(res.updated)} به‌روزرسانی`);
+      renderSyncStatus();
+      if (!changed && lastMerge.added + lastMerge.updated === 0) {
+        showToast('همه‌چیز به‌روز است');
+      } else {
+        showToast(`☁️ دریافت شد: ${faNum(lastMerge.added)} جدید، ${faNum(lastMerge.updated)} به‌روزرسانی`);
+      }
     } catch (e) {
-      updateSyncStatus('err', '✖ خطا: ' + e.message);
+      autoSync.lastError = e.message;
+      renderSyncStatus();
       showToast('خطا در دریافت ابری: ' + e.message, null, null, true);
     }
   }
+
+  // برای تست خودکار همگام‌سازی
+  window.__sync = {
+    tick: syncTick,
+    markDirty,
+    state: autoSync,
+    lastMerge: () => lastMerge,
+    reviews,
+    stop: () => { clearInterval(autoSync.timer); clearTimeout(autoSync.debounce); clearTimeout(autoSync.retryTimer); },
+  };
 
   /* ---------------- مودال‌ها ---------------- */
   function openModal(id) { $(id).classList.remove('hidden'); }
@@ -1123,7 +1289,23 @@
   $('setGhToken').addEventListener('change', (e) => {
     uiState.ghToken = e.target.value.trim();
     saveAll(false);
-    showToast(uiState.ghToken ? 'توکن ذخیره شد' : 'توکن پاک شد');
+    startAutoSync();
+    showToast(uiState.ghToken ? 'توکن ذخیره شد — همگام‌سازی خودکار فعال شد' : 'توکن پاک شد');
+  });
+  $('setAutoSync').addEventListener('change', (e) => {
+    settings.autoSync = e.target.checked;
+    saveAll(false);
+    startAutoSync();
+    if (settings.autoSync && ghToken()) syncTick();
+  });
+  $('setAuthor').addEventListener('change', (e) => {
+    settings.author = e.target.value.trim();
+    saveAll(false);
+  });
+  $('setSyncInterval').addEventListener('change', (e) => {
+    settings.syncInterval = Number(e.target.value) || 30;
+    saveAll(false);
+    startAutoSync();
   });
 
   $('btnHelp').addEventListener('click', () => openModal('helpModal'));
@@ -1148,6 +1330,7 @@
     if (!confirm('همه بازبینی‌های این شهر پاک شود؟')) return;
     for (const i of cityPointIdx[state.cityIdx]) delete reviews[D.points[i].k];
     saveAll(false);
+    markDirty();
     afterCityChange(0);
     renderCityList();
     updateStats();
@@ -1158,6 +1341,7 @@
     if (!confirm('همه بازبینی‌های همه شهرها پاک شود؟ این کار برگشت‌پذیر نیست.')) return;
     for (const k in reviews) delete reviews[k];
     saveAll(false);
+    markDirty();
     afterCityChange(0);
     renderCityList();
     updateStats();
@@ -1316,7 +1500,15 @@
 
     // وضعیت همگام‌سازی ابری
     if ($('setGhToken')) $('setGhToken').value = uiState.ghToken || '';
-    updateSyncStatus();
+    if ($('setAuthor')) $('setAuthor').value = settings.author || '';
+    if ($('setAutoSync')) $('setAutoSync').checked = settings.autoSync;
+    if ($('setSyncInterval')) $('setSyncInterval').value = String(settings.syncInterval);
+    renderSyncStatus();
+    startAutoSync();
+    if (settings.autoSync && ghToken()) {
+      // همگام‌سازی اولیه: دریافت تغییرات همکاران هنگام باز شدن صفحه
+      setTimeout(() => { syncTick(); }, 2500);
+    }
 
     const p = currentPoint();
     if (p) setViewTo(p.y, p.x, Number(settings.zoom));

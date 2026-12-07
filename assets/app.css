@@ -752,7 +752,23 @@ kbd {
 .sync-status { font-size: 11.5px; color: var(--muted); margin-inline-start: auto; }
 .sync-status.ok { color: var(--good); }
 .sync-status.err { color: var(--bad); }
+.sync-info { font-size: 11px; color: var(--muted); margin: 6px 0 0; direction: ltr; text-align: left; }
 .hint-text { font-size: 11.5px; color: var(--muted); line-height: 1.9; margin: 6px 0 0; }
+
+.sync-chip {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #9fb2d0;
+  background: rgba(255, 255, 255, .07);
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 999px;
+  padding: 4px 11px;
+  white-space: nowrap;
+}
+.sync-chip.ok { color: #6ee7a0; background: rgba(34, 197, 94, .12); }
+.sync-chip.err { color: #fca5a5; background: rgba(239, 68, 68, .15); }
 .danger-zone {
   margin-top: 10px;
   padding-top: 12px;
