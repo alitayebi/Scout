@@ -1,0 +1,109 @@
+{
+ "type": "FeatureCollection",
+ "name": "Barkhar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.880Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8107866,
+     32.9077317
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، کمشجه، مخابرات",
+    "address_city": null,
+    "county": "Barkhar",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57101272",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57101272",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، کمشجه، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 51.8107866,
+      "y": 32.90773165
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.8107866,\"y\":32.90773165}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":51.8107866,\"y\":32.90773165}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

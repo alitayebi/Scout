@@ -1,0 +1,699 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sonqor",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.802Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6988601,
+     34.7603113
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمانشاه، شهرستان سنقر، جاده فارسینج صحنه، سنقر - آجین - اسدآباد",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8b16cc31ebe71324d02124a119bc501b",
+    "poi_id": "poi_6175155",
+    "neshan_url": "https://neshan.org/maps/places/8b16cc31ebe71324d02124a119bc501b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6175155",
+     "title": "مخابرات",
+     "subtitle": "استان کرمانشاه، شهرستان سنقر، جاده فارسینج صحنه، سنقر - آجین - اسدآباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.698860147981954,
+      "y": 34.76031126486513
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8b16cc31ebe71324d02124a119bc501b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8b16cc31ebe71324d02124a119bc501b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.698860147981954,\"y\":34.76031126486513}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.698860147981954,\"y\":34.76031126486513},\"crowdId\":\"8b16cc31ebe71324d02124a119bc501b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8b16cc31ebe71324d02124a119bc501b\",\"zoom\":18.0,\"location\":{\"x\":47.698860147981954,\"y\":34.76031126486513}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7195816,
+     34.892032
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمانشاه، شهرستان سنقر، جاده سنقر - همدان، جاده باوله",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "68b4d86891b267ff9f19b3537cc6229b",
+    "poi_id": "poi_6884689",
+    "neshan_url": "https://neshan.org/maps/places/68b4d86891b267ff9f19b3537cc6229b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6884689",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمانشاه، شهرستان سنقر، جاده سنقر - همدان، جاده باوله",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.719581578571635,
+      "y": 34.89203204056025
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "68b4d86891b267ff9f19b3537cc6229b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"68b4d86891b267ff9f19b3537cc6229b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.719581578571635,\"y\":34.89203204056025}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":47.719581578571635,\"y\":34.89203204056025},\"crowdId\":\"68b4d86891b267ff9f19b3537cc6229b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"68b4d86891b267ff9f19b3537cc6229b\",\"zoom\":18.0,\"location\":{\"x\":47.719581578571635,\"y\":34.89203204056025}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6095003,
+     34.7822518
+    ]
+   },
+   "properties": {
+    "name": "امور اداری مخابرات شهرستان سنقر",
+    "address": "استان کرمانشاه، سنقر، آیت اله غفاری، معلم",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "28a65729f841242d44825866084bac38",
+    "poi_id": "poi_8065696",
+    "neshan_url": "https://neshan.org/maps/places/28a65729f841242d44825866084bac38",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8065696",
+     "title": "امور اداری مخابرات شهرستان سنقر",
+     "subtitle": "استان کرمانشاه، سنقر، آیت اله غفاری، معلم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.60950033095294,
+      "y": 34.78225179666555
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "28a65729f841242d44825866084bac38",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امور اداری مخابرات شهرستان سنقر\",\"crowdId\":\"28a65729f841242d44825866084bac38\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.60950033095294,\"y\":34.78225179666555}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امور اداری مخابرات شهرستان سنقر\",\"location\":{\"x\":47.60950033095294,\"y\":34.78225179666555},\"crowdId\":\"28a65729f841242d44825866084bac38\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امور اداری مخابرات شهرستان سنقر\",\"crowdId\":\"28a65729f841242d44825866084bac38\",\"zoom\":18.0,\"location\":{\"x\":47.60950033095294,\"y\":34.78225179666555}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.503066,
+     34.7952021
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شورآباد",
+    "address": "استان کرمانشاه، شهرستان سنقر، بخش کلیائی",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "60676c48e55b334dc356884a8ea5a5e0",
+    "poi_id": "poi_8213039",
+    "neshan_url": "https://neshan.org/maps/places/60676c48e55b334dc356884a8ea5a5e0",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8213039",
+     "title": "مرکز مخابرات شورآباد",
+     "subtitle": "استان کرمانشاه، شهرستان سنقر، بخش کلیائی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.50306597796941,
+      "y": 34.79520211784166
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60676c48e55b334dc356884a8ea5a5e0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شورآباد\",\"crowdId\":\"60676c48e55b334dc356884a8ea5a5e0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.50306597796941,\"y\":34.79520211784166}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شورآباد\",\"location\":{\"x\":47.50306597796941,\"y\":34.79520211784166},\"crowdId\":\"60676c48e55b334dc356884a8ea5a5e0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شورآباد\",\"crowdId\":\"60676c48e55b334dc356884a8ea5a5e0\",\"zoom\":18.0,\"location\":{\"x\":47.50306597796941,\"y\":34.79520211784166}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5977368,
+     34.7796341
+    ]
+   },
+   "properties": {
+    "name": "مرکزتلفن امام مخابرات سنقر",
+    "address": "استان کرمانشاه، سنقر، مدرس، شهید جلال خادمی (محله پیره سوند)",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/4a9/367507_884017_Thumbnail.jpeg"
+    ],
+    "hash_id": "4a99964261b27fad29d0359b4f315601",
+    "poi_id": "poi_6149983",
+    "neshan_url": "https://neshan.org/maps/places/4a99964261b27fad29d0359b4f315601",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6149983",
+     "title": "مرکزتلفن امام مخابرات سنقر",
+     "subtitle": "استان کرمانشاه، سنقر، مدرس، شهید جلال خادمی (محله پیره سوند)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.5977367949454,
+      "y": 34.77963408327634
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4a99964261b27fad29d0359b4f315601",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/4a9/367507_884017_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکزتلفن امام مخابرات سنقر\",\"crowdId\":\"4a99964261b27fad29d0359b4f315601\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.5977367949454,\"y\":34.77963408327634}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکزتلفن امام مخابرات سنقر\",\"location\":{\"x\":47.5977367949454,\"y\":34.77963408327634},\"crowdId\":\"4a99964261b27fad29d0359b4f315601\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکزتلفن امام مخابرات سنقر\",\"crowdId\":\"4a99964261b27fad29d0359b4f315601\",\"zoom\":18.0,\"location\":{\"x\":47.5977367949454,\"y\":34.77963408327634}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6542846,
+     34.8356411
+    ]
+   },
+   "properties": {
+    "name": "پست بانک و مرکز مخابرات",
+    "address": "استان کرمانشاه، شهرستان سنقر، جاده سنقر - همدان",
+    "address_city": null,
+    "county": "Sonqor",
+    "province": "کرمانشاه",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "08348842222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1f51a91ba1899a2860c22fab48a72957",
+    "poi_id": "poi_356082",
+    "neshan_url": "https://neshan.org/maps/places/1f51a91ba1899a2860c22fab48a72957",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_356082",
+     "title": "پست بانک و مرکز مخابرات",
+     "subtitle": "استان کرمانشاه، شهرستان سنقر، جاده سنقر - همدان",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 47.6542846,
+      "y": 34.83564109999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "1f51a91ba1899a2860c22fab48a72957",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"1f51a91ba1899a2860c22fab48a72957\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.6542846,\"y\":34.83564109999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08348842222\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"location\":{\"x\":47.6542846,\"y\":34.83564109999999},\"crowdId\":\"1f51a91ba1899a2860c22fab48a72957\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"1f51a91ba1899a2860c22fab48a72957\",\"zoom\":18.0,\"location\":{\"x\":47.6542846,\"y\":34.83564109999999}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

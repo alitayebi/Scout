@@ -1,0 +1,312 @@
+{
+ "type": "FeatureCollection",
+ "name": "Poldasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.842Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0640024,
+     39.0102534
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نازک علیا",
+    "address": "آذربایجان غربی، نازک علیا",
+    "address_city": null,
+    "county": "Poldasht",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b744af1939cef87c241d4c39a5b4d24d",
+    "poi_id": "poi_5637988",
+    "neshan_url": "https://neshan.org/maps/places/b744af1939cef87c241d4c39a5b4d24d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.688Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5637988",
+     "title": "مخابرات نازک علیا",
+     "subtitle": "آذربایجان غربی، نازک علیا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.06400241634207,
+      "y": 39.01025336725058
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b744af1939cef87c241d4c39a5b4d24d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نازک علیا\",\"crowdId\":\"b744af1939cef87c241d4c39a5b4d24d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.06400241634207,\"y\":39.01025336725058}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نازک علیا\",\"crowdId\":\"b744af1939cef87c241d4c39a5b4d24d\",\"zoom\":18.0,\"location\":{\"x\":45.06400241634207,\"y\":39.01025336725058}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0723787,
+     39.3506676
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهرستان پلدشت",
+    "address": "آذربایجان غربی، پلدشت، امام خمینی، سرباز",
+    "address_city": null,
+    "county": "Poldasht",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "69dd238b335685ab0131dfe66aa86642",
+    "poi_id": "poi_6840675",
+    "neshan_url": "https://neshan.org/maps/places/69dd238b335685ab0131dfe66aa86642",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.688Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6840675",
+     "title": "مرکز مخابرات شهرستان پلدشت",
+     "subtitle": "آذربایجان غربی، پلدشت، امام خمینی، سرباز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.072378706067454,
+      "y": 39.35066756802732
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "69dd238b335685ab0131dfe66aa86642",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهرستان پلدشت\",\"crowdId\":\"69dd238b335685ab0131dfe66aa86642\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.072378706067454,\"y\":39.35066756802732}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان پلدشت\",\"crowdId\":\"69dd238b335685ab0131dfe66aa86642\",\"zoom\":18.0,\"location\":{\"x\":45.072378706067454,\"y\":39.35066756802732}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0728904,
+     39.3505661
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان غربی، پلدشت، امام خمینی، سرباز، مخابرات",
+    "address_city": null,
+    "county": "Poldasht",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56889464_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56889464_0",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان غربی، پلدشت، امام خمینی، سرباز، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 45.07289044153841,
+      "y": 39.35056610453316
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.07289044153841,\"y\":39.35056610453316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":45.07289044153841,\"y\":39.35056610453316,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.07289044153841,\"y\":39.35056610453316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

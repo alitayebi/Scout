@@ -1,0 +1,328 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shadegan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.839Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7238,
+     30.6561
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مجتهدزاده",
+    "address": "خوزستان، شهرستان شادگان، جاده شادگان",
+    "address_city": null,
+    "county": "Shadegan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "472ddf5ad432ae25c466500fe7a00acb",
+    "poi_id": "poi_362414",
+    "neshan_url": "https://neshan.org/maps/places/472ddf5ad432ae25c466500fe7a00acb",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_362414",
+     "title": "مرکز مخابرات مجتهدزاده",
+     "subtitle": "خوزستان، شهرستان شادگان، جاده شادگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.72379999321759,
+      "y": 30.656099996140192
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "472ddf5ad432ae25c466500fe7a00acb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مجتهدزاده\",\"crowdId\":\"472ddf5ad432ae25c466500fe7a00acb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.72379999321759,\"y\":30.656099996140192}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مجتهدزاده\",\"crowdId\":\"472ddf5ad432ae25c466500fe7a00acb\",\"zoom\":18.0,\"location\":{\"x\":48.72379999321759,\"y\":30.656099996140192}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.663478,
+     30.6513933
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شادگان",
+    "address": "خوزستان، شادگان، امام خمینی، شهید موسوی نیا",
+    "address_city": null,
+    "county": "Shadegan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986153720000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "feacc9ee60b9072ae4969209bb0b899e",
+    "poi_id": "poi_1504545",
+    "neshan_url": "https://neshan.org/maps/places/feacc9ee60b9072ae4969209bb0b899e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1504545",
+     "title": "اداره مخابرات شادگان",
+     "subtitle": "خوزستان، شادگان، امام خمینی، شهید موسوی نیا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.663478000000005,
+      "y": 30.65139329999998
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "feacc9ee60b9072ae4969209bb0b899e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شادگان\",\"crowdId\":\"feacc9ee60b9072ae4969209bb0b899e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.663478000000005,\"y\":30.65139329999998}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+986153720000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شادگان\",\"crowdId\":\"feacc9ee60b9072ae4969209bb0b899e\",\"zoom\":18.0,\"location\":{\"x\":48.663478000000005,\"y\":30.65139329999998}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6385728,
+     30.6836606
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بدرانی ",
+    "address": "خوزستان، شهرستان شادگان، بلوار معماری",
+    "address_city": null,
+    "county": "Shadegan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "cc11b9fe53bb1beabec93c6196eaa9e5",
+    "poi_id": "poi_1181006",
+    "neshan_url": "https://neshan.org/maps/places/cc11b9fe53bb1beabec93c6196eaa9e5",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1181006",
+     "title": "مرکز مخابرات بدرانی ",
+     "subtitle": "خوزستان، شهرستان شادگان، بلوار معماری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.638572767376914,
+      "y": 30.68366056158972
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cc11b9fe53bb1beabec93c6196eaa9e5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بدرانی \",\"crowdId\":\"cc11b9fe53bb1beabec93c6196eaa9e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.638572767376914,\"y\":30.68366056158972}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بدرانی \",\"crowdId\":\"cc11b9fe53bb1beabec93c6196eaa9e5\",\"zoom\":18.0,\"location\":{\"x\":48.638572767376914,\"y\":30.68366056158972}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

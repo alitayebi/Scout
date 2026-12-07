@@ -1,0 +1,232 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rabor",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.851Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0062827,
+     29.3144424
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، شهرستان رابر، بخش هنزا",
+    "address_city": null,
+    "county": "Rabor",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "54eeffddb492d4a512a5bf0d1a2688af",
+    "poi_id": "poi_7131808",
+    "neshan_url": "https://neshan.org/maps/places/54eeffddb492d4a512a5bf0d1a2688af",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7131808",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، شهرستان رابر، بخش هنزا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.00628265143825,
+      "y": 29.31444240955666
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "54eeffddb492d4a512a5bf0d1a2688af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"54eeffddb492d4a512a5bf0d1a2688af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.00628265143825,\"y\":29.31444240955666}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":57.00628265143825,\"y\":29.31444240955666},\"crowdId\":\"54eeffddb492d4a512a5bf0d1a2688af\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"54eeffddb492d4a512a5bf0d1a2688af\",\"zoom\":18.0,\"location\":{\"x\":57.00628265143825,\"y\":29.31444240955666}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.1202615,
+     29.3954928
+    ]
+   },
+   "properties": {
+    "name": "جاده دکل مخابراتی",
+    "address": "استان کرمان، شهرستان رابر، بخش هنزا",
+    "address_city": null,
+    "county": "Rabor",
+    "province": "کرمان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56725207_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56725207_0",
+     "title": "جاده دکل مخابراتی",
+     "subtitle": "استان کرمان، شهرستان رابر، بخش هنزا",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 57.120261484353975,
+      "y": 29.395492841149345
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"جاده دکل مخابراتی\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":57.120261484353975,\"y\":29.395492841149345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"جاده دکل مخابراتی\",\"location\":{\"x\":57.120261484353975,\"y\":29.395492841149345,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"جاده دکل مخابراتی\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":57.120261484353975,\"y\":29.395492841149345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

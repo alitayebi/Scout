@@ -1,0 +1,704 @@
+{
+ "type": "FeatureCollection",
+ "name": "Fariman",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.799Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8518485,
+     35.7094511
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان رضوی، فریمان، امام خمینی، فریمان",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "تقاطع",
+    "category_id": "intersection",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57211526",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57211526",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان رضوی، فریمان، امام خمینی، فریمان",
+     "category": "municipal",
+     "type": "intersection",
+     "location": {
+      "x": 59.8518485,
+      "y": 35.7094511
+     },
+     "zoom": 16,
+     "iconUri": "64/municipal_intersection.png",
+     "typeTitle": "تقاطع",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_intersection.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.0,\"title\":\"چهارراه مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":59.8518485,\"y\":35.7094511}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"zoom\":16.0,\"location\":{\"x\":59.8518485,\"y\":35.7094511}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0928062,
+     35.6559569
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سفید سنگ",
+    "address": "خراسان رضوی، سفید سنگ، امام خمینی، بلوار معلم، معلم 1",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "41ce39260268f749e54c717073887e3e",
+    "poi_id": "poi_1693910",
+    "neshan_url": "https://neshan.org/maps/places/41ce39260268f749e54c717073887e3e",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1693910",
+     "title": "مخابرات سفید سنگ",
+     "subtitle": "خراسان رضوی، سفید سنگ، امام خمینی، بلوار معلم، معلم 1",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.09280617492297,
+      "y": 35.65595689166594
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "41ce39260268f749e54c717073887e3e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سفید سنگ\",\"crowdId\":\"41ce39260268f749e54c717073887e3e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.09280617492297,\"y\":35.65595689166594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سفید سنگ\",\"location\":{\"x\":60.09280617492297,\"y\":35.65595689166594,\"valid\":true},\"crowdId\":\"41ce39260268f749e54c717073887e3e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سفید سنگ\",\"crowdId\":\"41ce39260268f749e54c717073887e3e\",\"zoom\":18.0,\"location\":{\"x\":60.09280617492297,\"y\":35.65595689166594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8518485,
+     35.7094511
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1256e5bc5e71b2908e37ed40dd01e203",
+    "poi_id": "poi_5856884",
+    "neshan_url": "https://neshan.org/maps/places/1256e5bc5e71b2908e37ed40dd01e203",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5856884",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 59.85184849166856,
+      "y": 35.70945109567383
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "1256e5bc5e71b2908e37ed40dd01e203",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"1256e5bc5e71b2908e37ed40dd01e203\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.85184849166856,\"y\":35.70945109567383,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":59.85184849166856,\"y\":35.70945109567383,\"valid\":true},\"crowdId\":\"1256e5bc5e71b2908e37ed40dd01e203\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"1256e5bc5e71b2908e37ed40dd01e203\",\"zoom\":18.0,\"location\":{\"x\":59.85184849166856,\"y\":35.70945109567383,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8518587,
+     35.709416
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی، امام خمینی 20",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e2e25ea5bf8c2568baceccf5283275d4",
+    "poi_id": "poi_1381160",
+    "neshan_url": "https://neshan.org/maps/places/e2e25ea5bf8c2568baceccf5283275d4",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1381160",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی، امام خمینی 20",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 59.85185873341652,
+      "y": 35.709415979284024
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "e2e25ea5bf8c2568baceccf5283275d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"e2e25ea5bf8c2568baceccf5283275d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.85185873341652,\"y\":35.709415979284024,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":59.85185873341652,\"y\":35.709415979284024,\"valid\":true},\"crowdId\":\"e2e25ea5bf8c2568baceccf5283275d4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"e2e25ea5bf8c2568baceccf5283275d4\",\"zoom\":18.0,\"location\":{\"x\":59.85185873341652,\"y\":35.709415979284024,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8517856,
+     35.7096999
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985134620135",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4384c13242207695298e793905e7a019",
+    "poi_id": "poi_584999",
+    "neshan_url": "https://neshan.org/maps/places/4384c13242207695298e793905e7a019",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_584999",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، فریمان، بلوار امام رضا شرقی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.85178559443254,
+      "y": 35.70969992779693
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4384c13242207695298e793905e7a019",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"4384c13242207695298e793905e7a019\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.85178559443254,\"y\":35.70969992779693,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985134620135\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":59.85178559443254,\"y\":35.70969992779693,\"valid\":true},\"crowdId\":\"4384c13242207695298e793905e7a019\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"4384c13242207695298e793905e7a019\",\"zoom\":18.0,\"location\":{\"x\":59.85178559443254,\"y\":35.70969992779693,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.9503088,
+     35.6001307
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات و پست بانک",
+    "address": "خراسان رضوی، قلندراباد، خلیج فارس، امام خمینی 24، امام خمینی 22",
+    "address_city": null,
+    "county": "Fariman",
+    "province": "خراسان رضوی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "05134603333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e04/2506397_11233212_Thumbnail.jpeg"
+    ],
+    "hash_id": "e04fbf7d252d224bfe58716ce24ebe9c",
+    "poi_id": "poi_423317",
+    "neshan_url": "https://neshan.org/maps/places/e04fbf7d252d224bfe58716ce24ebe9c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_423317",
+     "title": "مرکز مخابرات و پست بانک",
+     "subtitle": "خراسان رضوی، قلندراباد، خلیج فارس، امام خمینی 24، امام خمینی 22",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 59.95030879999999,
+      "y": 35.600130699999994
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "e04fbf7d252d224bfe58716ce24ebe9c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e04/2506397_11233212_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات و پست بانک\",\"crowdId\":\"e04fbf7d252d224bfe58716ce24ebe9c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.95030879999999,\"y\":35.600130699999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134603333\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست بانک\",\"location\":{\"x\":59.95030879999999,\"y\":35.600130699999994,\"valid\":true},\"crowdId\":\"e04fbf7d252d224bfe58716ce24ebe9c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست بانک\",\"crowdId\":\"e04fbf7d252d224bfe58716ce24ebe9c\",\"zoom\":18.0,\"location\":{\"x\":59.95030879999999,\"y\":35.600130699999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

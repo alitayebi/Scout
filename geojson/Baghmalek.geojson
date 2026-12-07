@@ -1,0 +1,209 @@
+{
+ "type": "FeatureCollection",
+ "name": "Baghmalek",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.858Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.0772443,
+     31.3662927
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، صیدون، امام رضا، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Baghmalek",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "14b6848cf85f9b9ec268798c03de27d0",
+    "poi_id": "poi_1181944",
+    "neshan_url": "https://neshan.org/maps/places/14b6848cf85f9b9ec268798c03de27d0",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1181944",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، صیدون، امام رضا، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.077244265188035,
+      "y": 31.36629269320682
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "14b6848cf85f9b9ec268798c03de27d0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"14b6848cf85f9b9ec268798c03de27d0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.077244265188035,\"y\":31.36629269320682}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"14b6848cf85f9b9ec268798c03de27d0\",\"zoom\":18.0,\"location\":{\"x\":50.077244265188035,\"y\":31.36629269320682}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.8856969,
+     31.5227412
+    ]
+   },
+   "properties": {
+    "name": "مخابرات باغملک",
+    "address": "خوزستان، باغملک، بلوار امام، شهرداری",
+    "address_city": null,
+    "county": "Baghmalek",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bf7e7e3267f2bdeb1e4bf69a82277d02",
+    "poi_id": "poi_820365",
+    "neshan_url": "https://neshan.org/maps/places/bf7e7e3267f2bdeb1e4bf69a82277d02",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_820365",
+     "title": "مخابرات باغملک",
+     "subtitle": "خوزستان، باغملک، بلوار امام، شهرداری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.88569694292115,
+      "y": 31.522741199861066
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf7e7e3267f2bdeb1e4bf69a82277d02",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات باغملک\",\"crowdId\":\"bf7e7e3267f2bdeb1e4bf69a82277d02\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.88569694292115,\"y\":31.522741199861066}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات باغملک\",\"crowdId\":\"bf7e7e3267f2bdeb1e4bf69a82277d02\",\"zoom\":18.0,\"location\":{\"x\":49.88569694292115,\"y\":31.522741199861066}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

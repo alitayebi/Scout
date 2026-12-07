@@ -1,0 +1,1052 @@
+{
+ "type": "FeatureCollection",
+ "name": "Torbat-e-Heydarieh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.780Z",
+  "feature_count": 10
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8626905,
+     35.7233302
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت حیدریه، بخش کدکن",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "333f3a1034c1e848415e4db5dd5e7e61",
+    "poi_id": "poi_6227761",
+    "neshan_url": "https://neshan.org/maps/places/333f3a1034c1e848415e4db5dd5e7e61",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6227761",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت حیدریه، بخش کدکن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.86269048613629,
+      "y": 35.72333023205014
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "333f3a1034c1e848415e4db5dd5e7e61",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"333f3a1034c1e848415e4db5dd5e7e61\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.86269048613629,\"y\":35.72333023205014}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"333f3a1034c1e848415e4db5dd5e7e61\",\"zoom\":18.0,\"location\":{\"x\":58.86269048613629,\"y\":35.72333023205014}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1320033,
+     35.7235715
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ، خیابان مخابرات",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56523195",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56523195",
+     "title": "خیابان مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 59.13200333454057,
+      "y": 35.72357146978142
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":59.13200333454057,\"y\":35.72357146978142}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":59.13200333454057,\"y\":35.72357146978142}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1904629,
+     35.6382711
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985153253455",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "070d7b60c6f36c75d20a883fd7b7f2ae",
+    "poi_id": "poi_6698191",
+    "neshan_url": "https://neshan.org/maps/places/070d7b60c6f36c75d20a883fd7b7f2ae",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6698191",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.19046294219807,
+      "y": 35.63827105837593
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "070d7b60c6f36c75d20a883fd7b7f2ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"070d7b60c6f36c75d20a883fd7b7f2ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.19046294219807,\"y\":35.63827105837593}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+985153253455\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"070d7b60c6f36c75d20a883fd7b7f2ae\",\"zoom\":18.0,\"location\":{\"x\":59.19046294219807,\"y\":35.63827105837593}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2651338,
+     35.6559332
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سرهنگ",
+    "address": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ، تربت حیدریه - مشهد",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1953b50aff535a829a0d26ec159b1472",
+    "poi_id": "poi_8390959",
+    "neshan_url": "https://neshan.org/maps/places/1953b50aff535a829a0d26ec159b1472",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8390959",
+     "title": "مرکز مخابرات سرهنگ",
+     "subtitle": "خراسان رضوی، شهرستان تربت حیدریه، بخش جلگه رخ، تربت حیدریه - مشهد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.26513376948871,
+      "y": 35.65593320774795
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1953b50aff535a829a0d26ec159b1472",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سرهنگ\",\"crowdId\":\"1953b50aff535a829a0d26ec159b1472\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.26513376948871,\"y\":35.65593320774795}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سرهنگ\",\"crowdId\":\"1953b50aff535a829a0d26ec159b1472\",\"zoom\":18.0,\"location\":{\"x\":59.26513376948871,\"y\":35.65593320774795}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8050455,
+     35.4203272
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات روستای حصار",
+    "address": "خراسان رضوی، شهرستان تربت حیدریه، بخش بایگ، جاده بایگ-ریوش",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bbb12d7fd6f696b01d6666b53381c981",
+    "poi_id": "poi_7952099",
+    "neshan_url": "https://neshan.org/maps/places/bbb12d7fd6f696b01d6666b53381c981",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7952099",
+     "title": "اداره مخابرات روستای حصار",
+     "subtitle": "خراسان رضوی، شهرستان تربت حیدریه، بخش بایگ، جاده بایگ-ریوش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.80504553058418,
+      "y": 35.42032717192311
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bbb12d7fd6f696b01d6666b53381c981",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات روستای حصار\",\"crowdId\":\"bbb12d7fd6f696b01d6666b53381c981\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.80504553058418,\"y\":35.42032717192311}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات روستای حصار\",\"crowdId\":\"bbb12d7fd6f696b01d6666b53381c981\",\"zoom\":18.0,\"location\":{\"x\":58.80504553058418,\"y\":35.42032717192311}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1951668,
+     35.545512
+    ]
+   },
+   "properties": {
+    "name": "مخابرات رباط سنگ ",
+    "address": "خراسان رضوی، رباطسنگ",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a95089d1726b9a61a1f14dbf18e64534",
+    "poi_id": "poi_7553090",
+    "neshan_url": "https://neshan.org/maps/places/a95089d1726b9a61a1f14dbf18e64534",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7553090",
+     "title": "مخابرات رباط سنگ ",
+     "subtitle": "خراسان رضوی، رباطسنگ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.19516681255892,
+      "y": 35.54551195888239
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a95089d1726b9a61a1f14dbf18e64534",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات رباط سنگ \",\"crowdId\":\"a95089d1726b9a61a1f14dbf18e64534\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.19516681255892,\"y\":35.54551195888239}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات رباط سنگ \",\"crowdId\":\"a95089d1726b9a61a1f14dbf18e64534\",\"zoom\":18.0,\"location\":{\"x\":59.19516681255892,\"y\":35.54551195888239}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.218519,
+     35.336765
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر",
+    "address": "خراسان رضوی، تربت حیدریه، بلوار انقلاب اسلامی، بلوار نهم دی، میدان امام حسین",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d1a9236160946454effd36085b9b3a97",
+    "poi_id": "poi_5857532",
+    "neshan_url": "https://neshan.org/maps/places/d1a9236160946454effd36085b9b3a97",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5857532",
+     "title": "مرکز مخابرات ولیعصر",
+     "subtitle": "خراسان رضوی، تربت حیدریه، بلوار انقلاب اسلامی، بلوار نهم دی، میدان امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.21851903740899,
+      "y": 35.33676503497773
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d1a9236160946454effd36085b9b3a97",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"d1a9236160946454effd36085b9b3a97\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.21851903740899,\"y\":35.33676503497773}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"d1a9236160946454effd36085b9b3a97\",\"zoom\":18.0,\"location\":{\"x\":59.21851903740899,\"y\":35.33676503497773}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2201032,
+     35.2789009
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، تربت حیدریه، شهید سلیمانی، سلیمانی 15",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+98512021",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "867fc4cdb6d71ca963d618d63a6435ca",
+    "poi_id": "poi_7256173",
+    "neshan_url": "https://neshan.org/maps/places/867fc4cdb6d71ca963d618d63a6435ca",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7256173",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، تربت حیدریه، شهید سلیمانی، سلیمانی 15",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.2201031624017,
+      "y": 35.2789009436854
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "867fc4cdb6d71ca963d618d63a6435ca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"867fc4cdb6d71ca963d618d63a6435ca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.2201031624017,\"y\":35.2789009436854}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+98512021\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"867fc4cdb6d71ca963d618d63a6435ca\",\"zoom\":18.0,\"location\":{\"x\":59.2201031624017,\"y\":35.2789009436854}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2200711,
+     35.2782516
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان تربت حیدریه",
+    "address": "خراسان رضوی، تربت حیدریه، شهید سلیمانی",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "fbe10331f25c89e63209b11046151325",
+    "poi_id": "poi_1893930",
+    "neshan_url": "https://neshan.org/maps/places/fbe10331f25c89e63209b11046151325",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1893930",
+     "title": "مدیریت مخابرات شهرستان تربت حیدریه",
+     "subtitle": "خراسان رضوی، تربت حیدریه، شهید سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.22007106043379,
+      "y": 35.278251572432275
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fbe10331f25c89e63209b11046151325",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان تربت حیدریه\",\"crowdId\":\"fbe10331f25c89e63209b11046151325\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.22007106043379,\"y\":35.278251572432275}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان تربت حیدریه\",\"crowdId\":\"fbe10331f25c89e63209b11046151325\",\"zoom\":18.0,\"location\":{\"x\":59.22007106043379,\"y\":35.278251572432275}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2202167,
+     35.2788609
+    ]
+   },
+   "properties": {
+    "name": "دفتر فروش اینترنت مخابرات کمالی 2020",
+    "address": "خراسان رضوی، تربت حیدریه، شهید سلیمانی",
+    "address_city": null,
+    "county": "Torbat-e-Heydarieh",
+    "province": "خراسان رضوی",
+    "category": "کافی‌نت",
+    "category_id": "internet_cafe",
+    "category_group": "place",
+    "phone": "05152222020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e43/2593314_11680765_Thumbnail.jpeg"
+    ],
+    "hash_id": "e4329eaf5b4684242e2a0d164cd56fd3",
+    "poi_id": "poi_7885721",
+    "neshan_url": "https://neshan.org/maps/places/e4329eaf5b4684242e2a0d164cd56fd3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7885721",
+     "title": "دفتر فروش اینترنت مخابرات کمالی 2020",
+     "subtitle": "خراسان رضوی، تربت حیدریه، شهید سلیمانی",
+     "category": "place",
+     "type": "internet_cafe",
+     "location": {
+      "x": 59.22021667152023,
+      "y": 35.27886087569601
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "کافی‌نت",
+     "crowdId": "e4329eaf5b4684242e2a0d164cd56fd3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e43/2593314_11680765_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دفتر فروش اینترنت مخابرات کمالی 2020\",\"crowdId\":\"e4329eaf5b4684242e2a0d164cd56fd3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.22021667152023,\"y\":35.27886087569601,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05152222020\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر فروش اینترنت مخابرات کمالی 2020\",\"location\":{\"x\":59.22021667152023,\"y\":35.27886087569601,\"valid\":true},\"crowdId\":\"e4329eaf5b4684242e2a0d164cd56fd3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر فروش اینترنت مخابرات کمالی 2020\",\"crowdId\":\"e4329eaf5b4684242e2a0d164cd56fd3\",\"zoom\":20.0,\"location\":{\"x\":59.22021667152023,\"y\":35.27886087569601,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

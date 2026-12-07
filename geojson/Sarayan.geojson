@@ -1,0 +1,227 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sarayan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.851Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4820785,
+     34.0200393
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان جنوبی، شهرستان سرایان، بخش آیسک، جاده سرند - مصعبی، امام رضا",
+    "address_city": null,
+    "county": "Sarayan",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "727e52aac5659517c1ef94c15097d6df",
+    "poi_id": "poi_6133271",
+    "neshan_url": "https://neshan.org/maps/places/727e52aac5659517c1ef94c15097d6df",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6133271",
+     "title": "مخابرات",
+     "subtitle": "خراسان جنوبی، شهرستان سرایان، بخش آیسک، جاده سرند - مصعبی، امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.48207853240451,
+      "y": 34.02003930317067
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "727e52aac5659517c1ef94c15097d6df",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"727e52aac5659517c1ef94c15097d6df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.48207853240451,\"y\":34.02003930317067}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"727e52aac5659517c1ef94c15097d6df\",\"zoom\":18.0,\"location\":{\"x\":58.48207853240451,\"y\":34.02003930317067}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3978948,
+     33.6658781
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سه قلعه",
+    "address": "خراسان جنوبی، سه قلعه، جاده کمربندی سه قلعه، پیام",
+    "address_city": null,
+    "county": "Sarayan",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05632893201",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "68238e18fd6c20abd9dae868873a827a",
+    "poi_id": "poi_1125835",
+    "neshan_url": "https://neshan.org/maps/places/68238e18fd6c20abd9dae868873a827a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1125835",
+     "title": "مخابرات سه قلعه",
+     "subtitle": "خراسان جنوبی، سه قلعه، جاده کمربندی سه قلعه، پیام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.397894750320255,
+      "y": 33.66587814179379
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "68238e18fd6c20abd9dae868873a827a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سه قلعه\",\"crowdId\":\"68238e18fd6c20abd9dae868873a827a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.397894750320255,\"y\":33.66587814179379}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"05632893201\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سه قلعه\",\"crowdId\":\"68238e18fd6c20abd9dae868873a827a\",\"zoom\":18.0,\"location\":{\"x\":58.397894750320255,\"y\":33.66587814179379}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

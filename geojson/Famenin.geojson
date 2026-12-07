@@ -1,0 +1,375 @@
+{
+ "type": "FeatureCollection",
+ "name": "Famenin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.849Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9690666,
+     35.1180821
+    ]
+   },
+   "properties": {
+    "name": "مخابرات فامنین",
+    "address": "استان همدان، فامنین، امام خمینی، شریعتی",
+    "address_city": null,
+    "county": "Famenin",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "a3d6d8bd8ac7c5d1a7a92ef3f662c00e",
+    "poi_id": "poi_1481030",
+    "neshan_url": "https://neshan.org/maps/places/a3d6d8bd8ac7c5d1a7a92ef3f662c00e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1481030",
+     "title": "مخابرات فامنین",
+     "subtitle": "استان همدان، فامنین، امام خمینی، شریعتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.96906664740973,
+      "y": 35.11808213274235
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a3d6d8bd8ac7c5d1a7a92ef3f662c00e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات فامنین\",\"crowdId\":\"a3d6d8bd8ac7c5d1a7a92ef3f662c00e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.96906664740973,\"y\":35.11808213274235,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات فامنین\",\"location\":{\"x\":48.96906664740973,\"y\":35.11808213274235,\"valid\":true},\"crowdId\":\"a3d6d8bd8ac7c5d1a7a92ef3f662c00e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات فامنین\",\"crowdId\":\"a3d6d8bd8ac7c5d1a7a92ef3f662c00e\",\"zoom\":18.0,\"location\":{\"x\":48.96906664740973,\"y\":35.11808213274235,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.072595,
+     35.1488146
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اصله",
+    "address": "استان همدان، شهرستان فامنین، جاده کاج - اصله، امام",
+    "address_city": null,
+    "county": "Famenin",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5e6a25896f5925190594ce37028655f5",
+    "poi_id": "poi_7534154",
+    "neshan_url": "https://neshan.org/maps/places/5e6a25896f5925190594ce37028655f5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7534154",
+     "title": "مخابرات اصله",
+     "subtitle": "استان همدان، شهرستان فامنین، جاده کاج - اصله، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.0725950393795,
+      "y": 35.14881460244887
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5e6a25896f5925190594ce37028655f5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اصله\",\"crowdId\":\"5e6a25896f5925190594ce37028655f5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.0725950393795,\"y\":35.14881460244887,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اصله\",\"location\":{\"x\":49.0725950393795,\"y\":35.14881460244887,\"valid\":true},\"crowdId\":\"5e6a25896f5925190594ce37028655f5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اصله\",\"crowdId\":\"5e6a25896f5925190594ce37028655f5\",\"zoom\":18.0,\"location\":{\"x\":49.0725950393795,\"y\":35.14881460244887,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9703151,
+     35.1324674
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان ماماهان",
+    "address": "استان همدان، شهرستان فامنین، بزرگراه فامنین-همدان، دانشگاه، شهید قربانی، بیمارستان",
+    "address_city": null,
+    "county": "Famenin",
+    "province": "همدان",
+    "category": "بنای یادبود",
+    "category_id": "monument",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "140bc16584aee127def9ba671c4024b3",
+    "poi_id": "poi_5639239",
+    "neshan_url": "https://neshan.org/maps/places/140bc16584aee127def9ba671c4024b3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5639239",
+     "title": "مخابرات شهرستان ماماهان",
+     "subtitle": "استان همدان، شهرستان فامنین، بزرگراه فامنین-همدان، دانشگاه، شهید قربانی، بیمارستان",
+     "category": "place",
+     "type": "monument",
+     "location": {
+      "x": 48.9703151259238,
+      "y": 35.13246741928507
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "بنای یادبود",
+     "crowdId": "140bc16584aee127def9ba671c4024b3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان ماماهان\",\"crowdId\":\"140bc16584aee127def9ba671c4024b3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9703151259238,\"y\":35.13246741928507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان ماماهان\",\"location\":{\"x\":48.9703151259238,\"y\":35.13246741928507,\"valid\":true},\"crowdId\":\"140bc16584aee127def9ba671c4024b3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان ماماهان\",\"crowdId\":\"140bc16584aee127def9ba671c4024b3\",\"zoom\":19.0,\"location\":{\"x\":48.9703151259238,\"y\":35.13246741928507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

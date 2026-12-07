@@ -1,0 +1,680 @@
+{
+ "type": "FeatureCollection",
+ "name": "Taft",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.800Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2271439,
+     31.7675584
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات تفت",
+    "address": "استان یزد، تفت، بلوار شهید بهشتی",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "98b194269b1165af32f40aa991a1c654",
+    "poi_id": "poi_5858098",
+    "neshan_url": "https://neshan.org/maps/places/98b194269b1165af32f40aa991a1c654",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5858098",
+     "title": "اداره مخابرات تفت",
+     "subtitle": "استان یزد، تفت، بلوار شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.22714385154504,
+      "y": 31.767558361447186
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "98b194269b1165af32f40aa991a1c654",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات تفت\",\"crowdId\":\"98b194269b1165af32f40aa991a1c654\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.22714385154504,\"y\":31.767558361447186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات تفت\",\"location\":{\"x\":54.22714385154504,\"y\":31.767558361447186,\"valid\":true},\"crowdId\":\"98b194269b1165af32f40aa991a1c654\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات تفت\",\"crowdId\":\"98b194269b1165af32f40aa991a1c654\",\"zoom\":18.0,\"location\":{\"x\":54.22714385154504,\"y\":31.767558361447186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2200792,
+     31.7587564
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قدیم تفت",
+    "address": "استان یزد، تفت، ساحلی جنوبی، بلوار یحیی زاده، امداد (شهرک قدس)",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "18ea4a96a442342bc4ab7b292f471158",
+    "poi_id": "poi_6901787",
+    "neshan_url": "https://neshan.org/maps/places/18ea4a96a442342bc4ab7b292f471158",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6901787",
+     "title": "مرکز مخابرات قدیم تفت",
+     "subtitle": "استان یزد، تفت، ساحلی جنوبی، بلوار یحیی زاده، امداد (شهرک قدس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.220079223663454,
+      "y": 31.758756431337005
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "18ea4a96a442342bc4ab7b292f471158",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قدیم تفت\",\"crowdId\":\"18ea4a96a442342bc4ab7b292f471158\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.220079223663454,\"y\":31.758756431337005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات قدیم تفت\",\"location\":{\"x\":54.220079223663454,\"y\":31.758756431337005,\"valid\":true},\"crowdId\":\"18ea4a96a442342bc4ab7b292f471158\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قدیم تفت\",\"crowdId\":\"18ea4a96a442342bc4ab7b292f471158\",\"zoom\":18.0,\"location\":{\"x\":54.220079223663454,\"y\":31.758756431337005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.1339551,
+     31.4838401
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن و مخابرات نیر",
+    "address": "استان یزد، نیر، امام خمینی، 1 (محله کشت خان اصلی نیر)",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a4dcf232905b3402819ec4e0220a1750",
+    "poi_id": "poi_7883779",
+    "neshan_url": "https://neshan.org/maps/places/a4dcf232905b3402819ec4e0220a1750",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7883779",
+     "title": "مرکز تلفن و مخابرات نیر",
+     "subtitle": "استان یزد، نیر، امام خمینی، 1 (محله کشت خان اصلی نیر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.13395509289197,
+      "y": 31.483840052056323
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a4dcf232905b3402819ec4e0220a1750",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن و مخابرات نیر\",\"crowdId\":\"a4dcf232905b3402819ec4e0220a1750\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.13395509289197,\"y\":31.483840052056323,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن و مخابرات نیر\",\"location\":{\"x\":54.13395509289197,\"y\":31.483840052056323,\"valid\":true},\"crowdId\":\"a4dcf232905b3402819ec4e0220a1750\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن و مخابرات نیر\",\"crowdId\":\"a4dcf232905b3402819ec4e0220a1750\",\"zoom\":18.0,\"location\":{\"x\":54.13395509289197,\"y\":31.483840052056323,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.1266998,
+     31.6096887
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات ده بالا",
+    "address": "استان یزد، شهرستان تفت، جاده ده بالا، جاده جان برازان (محله گود نهار)",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ac8b73afb34622ac253e55f33517add8",
+    "poi_id": "poi_7141585",
+    "neshan_url": "https://neshan.org/maps/places/ac8b73afb34622ac253e55f33517add8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7141585",
+     "title": "مهمانسرای مخابرات ده بالا",
+     "subtitle": "استان یزد، شهرستان تفت، جاده ده بالا، جاده جان برازان (محله گود نهار)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 54.12669975532715,
+      "y": 31.609688690883733
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "ac8b73afb34622ac253e55f33517add8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات ده بالا\",\"crowdId\":\"ac8b73afb34622ac253e55f33517add8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.12669975532715,\"y\":31.609688690883733,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات ده بالا\",\"location\":{\"x\":54.12669975532715,\"y\":31.609688690883733,\"valid\":true},\"crowdId\":\"ac8b73afb34622ac253e55f33517add8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات ده بالا\",\"crowdId\":\"ac8b73afb34622ac253e55f33517add8\",\"zoom\":19.0,\"location\":{\"x\":54.12669975532715,\"y\":31.609688690883733,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0827068,
+     31.3113847
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بخ",
+    "address": "استان یزد، شهرستان تفت، بخش گاریزات، بلوار جمهوری اسلامی",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7ea01b1b691659e391394581c04154a4",
+    "poi_id": "poi_5961614",
+    "neshan_url": "https://neshan.org/maps/places/7ea01b1b691659e391394581c04154a4",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5961614",
+     "title": "مخابرات بخ",
+     "subtitle": "استان یزد، شهرستان تفت، بخش گاریزات، بلوار جمهوری اسلامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.08270682151184,
+      "y": 31.311384739184827
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7ea01b1b691659e391394581c04154a4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بخ\",\"crowdId\":\"7ea01b1b691659e391394581c04154a4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.08270682151184,\"y\":31.311384739184827}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بخ\",\"location\":{\"x\":54.08270682151184,\"y\":31.311384739184827},\"crowdId\":\"7ea01b1b691659e391394581c04154a4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بخ\",\"crowdId\":\"7ea01b1b691659e391394581c04154a4\",\"zoom\":18.0,\"location\":{\"x\":54.08270682151184,\"y\":31.311384739184827}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9176446,
+     31.5418923
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بیداخوید",
+    "address": "استان یزد، شهرستان تفت، بخش نیر",
+    "address_city": null,
+    "county": "Taft",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0c64c5e245d4d2a9c7b294fb693f3098",
+    "poi_id": "poi_431474",
+    "neshan_url": "https://neshan.org/maps/places/0c64c5e245d4d2a9c7b294fb693f3098",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_431474",
+     "title": "مخابرات بیداخوید",
+     "subtitle": "استان یزد، شهرستان تفت، بخش نیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.91764458465015,
+      "y": 31.541892313228654
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0c64c5e245d4d2a9c7b294fb693f3098",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بیداخوید\",\"crowdId\":\"0c64c5e245d4d2a9c7b294fb693f3098\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.91764458465015,\"y\":31.541892313228654}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بیداخوید\",\"location\":{\"x\":53.91764458465015,\"y\":31.541892313228654},\"crowdId\":\"0c64c5e245d4d2a9c7b294fb693f3098\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بیداخوید\",\"crowdId\":\"0c64c5e245d4d2a9c7b294fb693f3098\",\"zoom\":18.0,\"location\":{\"x\":53.91764458465015,\"y\":31.541892313228654}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

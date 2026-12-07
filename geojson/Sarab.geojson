@@ -1,0 +1,1788 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sarab",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.767Z",
+  "feature_count": 17
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1353923,
+     37.8674394
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات و پست بانک",
+    "address": "اذربایجان شرقی، شهرستان سراب، بخش مهربان، جاده ایوق",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/eb7/899508_3250580_Thumbnail.jpeg"
+    ],
+    "hash_id": "eb76ba1c3ac3e46ab9582562f8603ccd",
+    "poi_id": "poi_1224675",
+    "neshan_url": "https://neshan.org/maps/places/eb76ba1c3ac3e46ab9582562f8603ccd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1224675",
+     "title": "مرکز مخابرات و پست بانک",
+     "subtitle": "اذربایجان شرقی، شهرستان سراب، بخش مهربان، جاده ایوق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.135392285249765,
+      "y": 37.867439443823145
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eb76ba1c3ac3e46ab9582562f8603ccd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eb7/899508_3250580_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات و پست بانک\",\"crowdId\":\"eb76ba1c3ac3e46ab9582562f8603ccd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.135392285249765,\"y\":37.867439443823145,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست بانک\",\"location\":{\"x\":47.135392285249765,\"y\":37.867439443823145,\"valid\":true},\"crowdId\":\"eb76ba1c3ac3e46ab9582562f8603ccd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست بانک\",\"crowdId\":\"eb76ba1c3ac3e46ab9582562f8603ccd\",\"zoom\":18.0,\"location\":{\"x\":47.135392285249765,\"y\":37.867439443823145,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1353173,
+     38.084424
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، مهربان، ولیعصر، امام",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/067/175103_406790_Thumbnail.jpeg"
+    ],
+    "hash_id": "0672ae990d7f2c9d76e734430039a014",
+    "poi_id": "poi_5813930",
+    "neshan_url": "https://neshan.org/maps/places/0672ae990d7f2c9d76e734430039a014",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5813930",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، مهربان، ولیعصر، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.13531729463841,
+      "y": 38.084424045001946
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0672ae990d7f2c9d76e734430039a014",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/067/175103_406790_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0672ae990d7f2c9d76e734430039a014\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.13531729463841,\"y\":38.084424045001946,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.13531729463841,\"y\":38.084424045001946,\"valid\":true},\"crowdId\":\"0672ae990d7f2c9d76e734430039a014\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0672ae990d7f2c9d76e734430039a014\",\"zoom\":18.0,\"location\":{\"x\":47.13531729463841,\"y\":38.084424045001946,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1362856,
+     38.0848822
+    ]
+   },
+   "properties": {
+    "name": "اداره برق مهربان",
+    "address": "اذربایجان شرقی، مهربان، ولی عصر",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04143122061",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/472/159204_362260_Thumbnail.jpeg"
+    ],
+    "hash_id": "9da0e87f56a3349387ed61e6163338af",
+    "poi_id": "poi_1538710",
+    "neshan_url": "https://neshan.org/maps/places/9da0e87f56a3349387ed61e6163338af",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1538710",
+     "title": "اداره برق مهربان",
+     "subtitle": "اذربایجان شرقی، مهربان، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.13628557209279,
+      "y": 38.084882168335895
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9da0e87f56a3349387ed61e6163338af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/472/159204_362260_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره برق مهربان\",\"crowdId\":\"9da0e87f56a3349387ed61e6163338af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.13628557209279,\"y\":38.084882168335895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04143122061\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره برق مهربان\",\"location\":{\"x\":47.13628557209279,\"y\":38.084882168335895,\"valid\":true},\"crowdId\":\"9da0e87f56a3349387ed61e6163338af\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره برق مهربان\",\"crowdId\":\"9da0e87f56a3349387ed61e6163338af\",\"zoom\":18.0,\"location\":{\"x\":47.13628557209279,\"y\":38.084882168335895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.2241981,
+     38.062476
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "آذربایجان شرقی، بخش مهربان",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "254497d65e8f8b9009040c8f503b0a3d",
+    "poi_id": "poi_2225540",
+    "neshan_url": "https://neshan.org/maps/places/254497d65e8f8b9009040c8f503b0a3d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2225540",
+     "title": "مرکز مخابرات",
+     "subtitle": "آذربایجان شرقی، بخش مهربان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.224198099999995,
+      "y": 38.06247599999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "254497d65e8f8b9009040c8f503b0a3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"254497d65e8f8b9009040c8f503b0a3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.224198099999995,\"y\":38.06247599999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"254497d65e8f8b9009040c8f503b0a3d\",\"zoom\":18.0,\"location\":{\"x\":47.224198099999995,\"y\":38.06247599999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.2552808,
+     37.8664799
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات داراب",
+    "address": "استان آذربایجان شرقی",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984143252200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b5e01490bc4eb8aeaf30f852032ec403",
+    "poi_id": "poi_1807265",
+    "neshan_url": "https://neshan.org/maps/places/b5e01490bc4eb8aeaf30f852032ec403",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1807265",
+     "title": "مرکز مخابرات داراب",
+     "subtitle": "استان آذربایجان شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.2552808,
+      "y": 37.86647989999998
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b5e01490bc4eb8aeaf30f852032ec403",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات داراب\",\"crowdId\":\"b5e01490bc4eb8aeaf30f852032ec403\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.2552808,\"y\":37.86647989999998}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+984143252200\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات داراب\",\"crowdId\":\"b5e01490bc4eb8aeaf30f852032ec403\",\"zoom\":18.0,\"location\":{\"x\":47.2552808,\"y\":37.86647989999998}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3490354,
+     38.0560463
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات رزگاه",
+    "address": "آذربایجان شرقی، بخش مهربان",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1e8/382514_919708_Thumbnail.jpeg"
+    ],
+    "hash_id": "1e8d4ec3beabaad04398931bf5e8194e",
+    "poi_id": "poi_6158851",
+    "neshan_url": "https://neshan.org/maps/places/1e8d4ec3beabaad04398931bf5e8194e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6158851",
+     "title": "مرکز مخابرات رزگاه",
+     "subtitle": "آذربایجان شرقی، بخش مهربان",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 47.3490353709452,
+      "y": 38.05604627818261
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "1e8d4ec3beabaad04398931bf5e8194e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1e8/382514_919708_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات رزگاه\",\"crowdId\":\"1e8d4ec3beabaad04398931bf5e8194e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.3490353709452,\"y\":38.05604627818261}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات رزگاه\",\"crowdId\":\"1e8d4ec3beabaad04398931bf5e8194e\",\"zoom\":18.0,\"location\":{\"x\":47.3490353709452,\"y\":38.05604627818261}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3651972,
+     37.776348
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "آذربایجان شرقی، شهرستان سراب",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d94f9a0cdbdd475d8d6ccf18c06030e2",
+    "poi_id": "poi_8215446",
+    "neshan_url": "https://neshan.org/maps/places/d94f9a0cdbdd475d8d6ccf18c06030e2",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8215446",
+     "title": "مخابرات ",
+     "subtitle": "آذربایجان شرقی، شهرستان سراب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.365197208093015,
+      "y": 37.77634798131384
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d94f9a0cdbdd475d8d6ccf18c06030e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"d94f9a0cdbdd475d8d6ccf18c06030e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.365197208093015,\"y\":37.77634798131384}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"d94f9a0cdbdd475d8d6ccf18c06030e2\",\"zoom\":18.0,\"location\":{\"x\":47.365197208093015,\"y\":37.77634798131384}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.4114094,
+     37.8268916
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای جهیزدان ",
+    "address": "استان آذربایجان شرقی",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7cf1488e39f862d02df1fc6c79fc58f7",
+    "poi_id": "poi_7152357",
+    "neshan_url": "https://neshan.org/maps/places/7cf1488e39f862d02df1fc6c79fc58f7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7152357",
+     "title": "مخابرات روستای جهیزدان ",
+     "subtitle": "استان آذربایجان شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.411409449039645,
+      "y": 37.82689155113484
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7cf1488e39f862d02df1fc6c79fc58f7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای جهیزدان \",\"crowdId\":\"7cf1488e39f862d02df1fc6c79fc58f7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.411409449039645,\"y\":37.82689155113484}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای جهیزدان \",\"crowdId\":\"7cf1488e39f862d02df1fc6c79fc58f7\",\"zoom\":18.0,\"location\":{\"x\":47.411409449039645,\"y\":37.82689155113484}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5435869,
+     37.9347009
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، سراب، مخابرات",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56777072",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56777072",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، سراب، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 47.543586949995316,
+      "y": 37.93470093243512
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.543586949995316,\"y\":37.93470093243512}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":47.543586949995316,\"y\":37.93470093243512}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5452402,
+     37.9344994
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "آذربایجان شرقی، سراب، شهرک مخابرات",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56777071",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56777071",
+     "title": "شهرک مخابرات",
+     "subtitle": "آذربایجان شرقی، سراب، شهرک مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 47.5452401688582,
+      "y": 37.93449937314171
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"شهرک مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.5452401688582,\"y\":37.93449937314171}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"zoom\":15.0,\"location\":{\"x\":47.5452401688582,\"y\":37.93449937314171}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5224171,
+     37.9842741
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شیره جین",
+    "address": "استان آذربایجان شرقی",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e28/309578_741098_Thumbnail.jpeg"
+    ],
+    "hash_id": "e28776dca9010b2e642438a848782eee",
+    "poi_id": "poi_6025571",
+    "neshan_url": "https://neshan.org/maps/places/e28776dca9010b2e642438a848782eee",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6025571",
+     "title": "مرکز مخابرات شیره جین",
+     "subtitle": "استان آذربایجان شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.52241714170482,
+      "y": 37.98427409264695
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e28776dca9010b2e642438a848782eee",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e28/309578_741098_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شیره جین\",\"crowdId\":\"e28776dca9010b2e642438a848782eee\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.52241714170482,\"y\":37.98427409264695}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شیره جین\",\"crowdId\":\"e28776dca9010b2e642438a848782eee\",\"zoom\":18.0,\"location\":{\"x\":47.52241714170482,\"y\":37.98427409264695}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5672525,
+     37.966391
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چقوش",
+    "address": "آذربایجان شرقی، شهرستان سراب، بزرگراه علامه امینی، جاده چقوش",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/19a/3952331_14594682_Thumbnail.jpeg"
+    ],
+    "hash_id": "19ae7c8d1d0f5dd1ce8bb1fcf8a7f93c",
+    "poi_id": "poi_8128715",
+    "neshan_url": "https://neshan.org/maps/places/19ae7c8d1d0f5dd1ce8bb1fcf8a7f93c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8128715",
+     "title": "مخابرات چقوش",
+     "subtitle": "آذربایجان شرقی، شهرستان سراب، بزرگراه علامه امینی، جاده چقوش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.56725254782224,
+      "y": 37.96639101548772
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "19ae7c8d1d0f5dd1ce8bb1fcf8a7f93c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/19a/3952331_14594682_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چقوش\",\"crowdId\":\"19ae7c8d1d0f5dd1ce8bb1fcf8a7f93c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.56725254782224,\"y\":37.96639101548772}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چقوش\",\"crowdId\":\"19ae7c8d1d0f5dd1ce8bb1fcf8a7f93c\",\"zoom\":18.0,\"location\":{\"x\":47.56725254782224,\"y\":37.96639101548772}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5409099,
+     37.9437688
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات",
+    "address": "آذربایجان شرقی، سراب، بهشتی، شهید پیرایش ( گلفام)",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ac1/4015798_14926216_Thumbnail.jpeg"
+    ],
+    "hash_id": "ac14ceacec878d59b7863222d6029fc5",
+    "poi_id": "poi_8176643",
+    "neshan_url": "https://neshan.org/maps/places/ac14ceacec878d59b7863222d6029fc5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8176643",
+     "title": "دکل مخابرات",
+     "subtitle": "آذربایجان شرقی، سراب، بهشتی، شهید پیرایش ( گلفام)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.54090992020664,
+      "y": 37.9437688384767
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ac14ceacec878d59b7863222d6029fc5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ac1/4015798_14926216_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات\",\"crowdId\":\"ac14ceacec878d59b7863222d6029fc5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.54090992020664,\"y\":37.9437688384767}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"crowdId\":\"ac14ceacec878d59b7863222d6029fc5\",\"zoom\":18.0,\"location\":{\"x\":47.54090992020664,\"y\":37.9437688384767}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5384315,
+     37.9423582
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سراب",
+    "address": "آذربایجان شرقی، سراب، بهشتی",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04143222121",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2e4273d94903ccc1d6eeaa49e59fc07c",
+    "poi_id": "poi_268997",
+    "neshan_url": "https://neshan.org/maps/places/2e4273d94903ccc1d6eeaa49e59fc07c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_268997",
+     "title": "اداره مخابرات سراب",
+     "subtitle": "آذربایجان شرقی، سراب، بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.538431499999994,
+      "y": 37.9423582
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2e4273d94903ccc1d6eeaa49e59fc07c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سراب\",\"crowdId\":\"2e4273d94903ccc1d6eeaa49e59fc07c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.538431499999994,\"y\":37.9423582}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"04143222121\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سراب\",\"crowdId\":\"2e4273d94903ccc1d6eeaa49e59fc07c\",\"zoom\":18.0,\"location\":{\"x\":47.538431499999994,\"y\":37.9423582}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5402602,
+     37.9406548
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قدیم",
+    "address": "آذربایجان شرقی، سراب، بهشتی، قدس شمالی، میرزا حسنلو",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "211fc230b81a3b88f3b0c0f05708d887",
+    "poi_id": "poi_7466517",
+    "neshan_url": "https://neshan.org/maps/places/211fc230b81a3b88f3b0c0f05708d887",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7466517",
+     "title": "مخابرات قدیم",
+     "subtitle": "آذربایجان شرقی، سراب، بهشتی، قدس شمالی، میرزا حسنلو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.540260179708035,
+      "y": 37.94065484441313
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "211fc230b81a3b88f3b0c0f05708d887",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قدیم\",\"crowdId\":\"211fc230b81a3b88f3b0c0f05708d887\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.540260179708035,\"y\":37.94065484441313}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قدیم\",\"crowdId\":\"211fc230b81a3b88f3b0c0f05708d887\",\"zoom\":18.0,\"location\":{\"x\":47.540260179708035,\"y\":37.94065484441313}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5419844,
+     37.9371263
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سراب",
+    "address": "آذربایجان شرقی، سراب، چمران",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "26571f686aad456cf090620f98ca3e15",
+    "poi_id": "poi_1435240",
+    "neshan_url": "https://neshan.org/maps/places/26571f686aad456cf090620f98ca3e15",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1435240",
+     "title": "مخابرات سراب",
+     "subtitle": "آذربایجان شرقی، سراب، چمران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.54198436167066,
+      "y": 37.937126343560365
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "26571f686aad456cf090620f98ca3e15",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سراب\",\"crowdId\":\"26571f686aad456cf090620f98ca3e15\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.54198436167066,\"y\":37.937126343560365}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سراب\",\"crowdId\":\"26571f686aad456cf090620f98ca3e15\",\"zoom\":18.0,\"location\":{\"x\":47.54198436167066,\"y\":37.937126343560365}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6014024,
+     37.9321395
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات اسفستان",
+    "address": "آذربایجان شرقی، شهرستان سراب، بزرگراه شهید مهدی داوودی",
+    "address_city": null,
+    "county": "Sarab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b14f0ee1e35a0b884d22615695736798",
+    "poi_id": "poi_7221412",
+    "neshan_url": "https://neshan.org/maps/places/b14f0ee1e35a0b884d22615695736798",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7221412",
+     "title": "مرکز مخابرات اسفستان",
+     "subtitle": "آذربایجان شرقی، شهرستان سراب، بزرگراه شهید مهدی داوودی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.60140240019182,
+      "y": 37.932139491165465
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b14f0ee1e35a0b884d22615695736798",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات اسفستان\",\"crowdId\":\"b14f0ee1e35a0b884d22615695736798\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.60140240019182,\"y\":37.932139491165465}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات اسفستان\",\"crowdId\":\"b14f0ee1e35a0b884d22615695736798\",\"zoom\":18.0,\"location\":{\"x\":47.60140240019182,\"y\":37.932139491165465}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

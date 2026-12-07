@@ -1,0 +1,302 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khomeini Shahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.867Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5535743,
+     32.6149381
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات درچه",
+    "address": "استان اصفهان، درچه، امام خمینی",
+    "address_city": null,
+    "county": "Khomeini Shahr",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03133755550",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f2169370c55513625d3f4411daabd74a",
+    "poi_id": "poi_931070",
+    "neshan_url": "https://neshan.org/maps/places/f2169370c55513625d3f4411daabd74a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_931070",
+     "title": "مرکز مخابرات درچه",
+     "subtitle": "استان اصفهان، درچه، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.55357433573272,
+      "y": 32.61493806782634
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f2169370c55513625d3f4411daabd74a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات درچه\",\"crowdId\":\"f2169370c55513625d3f4411daabd74a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55357433573272,\"y\":32.61493806782634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03133755550\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات درچه\",\"location\":{\"x\":51.55357433573272,\"y\":32.61493806782634,\"valid\":true},\"crowdId\":\"f2169370c55513625d3f4411daabd74a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات درچه\",\"crowdId\":\"f2169370c55513625d3f4411daabd74a\",\"zoom\":18.0,\"location\":{\"x\":51.55357433573272,\"y\":32.61493806782634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5333447,
+     32.6014748
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ولاشان",
+    "address": "استان اصفهان، درچه، علامه امینی، امام خمینی (محله ولاشان)",
+    "address_city": null,
+    "county": "Khomeini Shahr",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03133761100",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "28b988be5d348acc5aa1b202930b8888",
+    "poi_id": "poi_1162075",
+    "neshan_url": "https://neshan.org/maps/places/28b988be5d348acc5aa1b202930b8888",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1162075",
+     "title": "مخابرات ولاشان",
+     "subtitle": "استان اصفهان، درچه، علامه امینی، امام خمینی (محله ولاشان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.533344727954955,
+      "y": 32.601474791685426
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "28b988be5d348acc5aa1b202930b8888",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ولاشان\",\"crowdId\":\"28b988be5d348acc5aa1b202930b8888\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.533344727954955,\"y\":32.601474791685426,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03133761100\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tce.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ولاشان\",\"location\":{\"x\":51.533344727954955,\"y\":32.601474791685426,\"valid\":true},\"crowdId\":\"28b988be5d348acc5aa1b202930b8888\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ولاشان\",\"crowdId\":\"28b988be5d348acc5aa1b202930b8888\",\"zoom\":18.0,\"location\":{\"x\":51.533344727954955,\"y\":32.601474791685426,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "type": "FeatureCollection",
+ "name": "Hendijan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.881Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7103825,
+     30.2315264
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هندیجان",
+    "address": "خوزستان، هندیجان، شهید علوی، بلوار نماز",
+    "address_city": null,
+    "county": "Hendijan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "fe10d425b08dd58c3d50b0944427e0ca",
+    "poi_id": "poi_5942677",
+    "neshan_url": "https://neshan.org/maps/places/fe10d425b08dd58c3d50b0944427e0ca",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5942677",
+     "title": "مخابرات هندیجان",
+     "subtitle": "خوزستان، هندیجان، شهید علوی، بلوار نماز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.71038245720813,
+      "y": 30.231526449332524
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fe10d425b08dd58c3d50b0944427e0ca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هندیجان\",\"crowdId\":\"fe10d425b08dd58c3d50b0944427e0ca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.71038245720813,\"y\":30.231526449332524}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هندیجان\",\"crowdId\":\"fe10d425b08dd58c3d50b0944427e0ca\",\"zoom\":18.0,\"location\":{\"x\":49.71038245720813,\"y\":30.231526449332524}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

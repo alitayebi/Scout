@@ -1,0 +1,319 @@
+{
+ "type": "FeatureCollection",
+ "name": "Nain",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.837Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1371598,
+     32.8350199
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بافران",
+    "address": "بزرگراه اردکان  نایین، بافران، ابتدای خیابان امام خمینی",
+    "address_city": null,
+    "county": "Nain",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/7cd/482416_1302009_Thumbnail.jpeg"
+    ],
+    "hash_id": "7cd295e4833191b0cfbe8f7b5abb513f",
+    "poi_id": "poi_6280483",
+    "neshan_url": "https://neshan.org/maps/places/7cd295e4833191b0cfbe8f7b5abb513f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6280483",
+     "title": "اداره مخابرات بافران",
+     "subtitle": "بزرگراه اردکان  نایین، بافران، ابتدای خیابان امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.137159844388094,
+      "y": 32.83501994372154
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7cd295e4833191b0cfbe8f7b5abb513f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7cd/482416_1302009_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بافران\",\"crowdId\":\"7cd295e4833191b0cfbe8f7b5abb513f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.137159844388094,\"y\":32.83501994372154}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بافران\",\"crowdId\":\"7cd295e4833191b0cfbe8f7b5abb513f\",\"zoom\":18.0,\"location\":{\"x\":53.137159844388094,\"y\":32.83501994372154}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.09327,
+     32.8604226
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان اصفهان، نائین، بلوار بعثت، معلم، معلم 4",
+    "address_city": null,
+    "county": "Nain",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bf4255a46f9c63e79c2066b69c640f62",
+    "poi_id": "poi_304305",
+    "neshan_url": "https://neshan.org/maps/places/bf4255a46f9c63e79c2066b69c640f62",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_304305",
+     "title": "اداره مخابرات",
+     "subtitle": "استان اصفهان، نائین، بلوار بعثت، معلم، معلم 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.09327,
+      "y": 32.86042259999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf4255a46f9c63e79c2066b69c640f62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"bf4255a46f9c63e79c2066b69c640f62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.09327,\"y\":32.86042259999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"bf4255a46f9c63e79c2066b69c640f62\",\"zoom\":18.0,\"location\":{\"x\":53.09327,\"y\":32.86042259999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0915656,
+     32.8630472
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نایین",
+    "address": "استان اصفهان، نائین، امام خمینی",
+    "address_city": null,
+    "county": "Nain",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "697362d4fe1027f76f8b56092b6f5215",
+    "poi_id": "poi_531359",
+    "neshan_url": "https://neshan.org/maps/places/697362d4fe1027f76f8b56092b6f5215",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_531359",
+     "title": "مخابرات نایین",
+     "subtitle": "استان اصفهان، نائین، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.091565588381236,
+      "y": 32.86304716394232
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "697362d4fe1027f76f8b56092b6f5215",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نایین\",\"crowdId\":\"697362d4fe1027f76f8b56092b6f5215\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.091565588381236,\"y\":32.86304716394232}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نایین\",\"crowdId\":\"697362d4fe1027f76f8b56092b6f5215\",\"zoom\":18.0,\"location\":{\"x\":53.091565588381236,\"y\":32.86304716394232}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

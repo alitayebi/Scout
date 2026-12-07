@@ -1,0 +1,1072 @@
+{
+ "type": "FeatureCollection",
+ "name": "Torbat-e-jam",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.783Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.1704422,
+     35.3895358
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت جام، بخش نصرآباد",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "650633c74045850807f740b7ad8b8187",
+    "poi_id": "poi_8096724",
+    "neshan_url": "https://neshan.org/maps/places/650633c74045850807f740b7ad8b8187",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8096724",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام، بخش نصرآباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.17044224094432,
+      "y": 35.38953577666763
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "650633c74045850807f740b7ad8b8187",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"650633c74045850807f740b7ad8b8187\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.17044224094432,\"y\":35.38953577666763}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":60.17044224094432,\"y\":35.38953577666763},\"crowdId\":\"650633c74045850807f740b7ad8b8187\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"650633c74045850807f740b7ad8b8187\",\"zoom\":18.0,\"location\":{\"x\":60.17044224094432,\"y\":35.38953577666763}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.0930331,
+     35.6876521
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، صالح اباد، چمران، فردوسی",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05152753333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e6d72f851598a0fb47124ab12426ba9c",
+    "poi_id": "poi_1906790",
+    "neshan_url": "https://neshan.org/maps/places/e6d72f851598a0fb47124ab12426ba9c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1906790",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، صالح اباد، چمران، فردوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.09303308404567,
+      "y": 35.68765208562186
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e6d72f851598a0fb47124ab12426ba9c",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"e6d72f851598a0fb47124ab12426ba9c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.09303308404567,\"y\":35.68765208562186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05152753333\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":61.09303308404567,\"y\":35.68765208562186,\"valid\":true},\"crowdId\":\"e6d72f851598a0fb47124ab12426ba9c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"e6d72f851598a0fb47124ab12426ba9c\",\"zoom\":18.0,\"location\":{\"x\":61.09303308404567,\"y\":35.68765208562186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.2049146,
+     35.4720027
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت جام، بخش نصراباد، تربت جام - فریمان، ولی عصر",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05152723333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "0ebaac080e430df6a6947f24e05283bf",
+    "poi_id": "poi_7519351",
+    "neshan_url": "https://neshan.org/maps/places/0ebaac080e430df6a6947f24e05283bf",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7519351",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام، بخش نصراباد، تربت جام - فریمان، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.204914633227034,
+      "y": 35.47200274803204
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0ebaac080e430df6a6947f24e05283bf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0ebaac080e430df6a6947f24e05283bf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.204914633227034,\"y\":35.47200274803204,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05152723333\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":60.204914633227034,\"y\":35.47200274803204,\"valid\":true},\"crowdId\":\"0ebaac080e430df6a6947f24e05283bf\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0ebaac080e430df6a6947f24e05283bf\",\"zoom\":18.0,\"location\":{\"x\":60.204914633227034,\"y\":35.47200274803204,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.3961669,
+     35.3876151
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خرم آباد",
+    "address": "خراسان رضوی، شهرستان تربت جام، بزرگراه تربت جام - مشهد، جاده تقی اباد",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d581791f69895912158e96a7aa62f22",
+    "poi_id": "poi_8139073",
+    "neshan_url": "https://neshan.org/maps/places/0d581791f69895912158e96a7aa62f22",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8139073",
+     "title": "مخابرات خرم آباد",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام، بزرگراه تربت جام - مشهد، جاده تقی اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.39616686021085,
+      "y": 35.38761508731968
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0d581791f69895912158e96a7aa62f22",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خرم آباد\",\"crowdId\":\"0d581791f69895912158e96a7aa62f22\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.39616686021085,\"y\":35.38761508731968,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خرم آباد\",\"location\":{\"x\":60.39616686021085,\"y\":35.38761508731968,\"valid\":true},\"crowdId\":\"0d581791f69895912158e96a7aa62f22\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خرم آباد\",\"crowdId\":\"0d581791f69895912158e96a7aa62f22\",\"zoom\":18.0,\"location\":{\"x\":60.39616686021085,\"y\":35.38761508731968,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.2875848,
+     35.4902353
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حسن آباد",
+    "address": "خراسان رضوی، شهرستان تربت جام، بخش نصراباد، خیر اباد - سما خون",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "57a460c1d25d46f3dee83347597f5479",
+    "poi_id": "poi_1820260",
+    "neshan_url": "https://neshan.org/maps/places/57a460c1d25d46f3dee83347597f5479",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1820260",
+     "title": "مخابرات حسن آباد",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام، بخش نصراباد، خیر اباد - سما خون",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.28758476838234,
+      "y": 35.490235312840085
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "57a460c1d25d46f3dee83347597f5479",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حسن آباد\",\"crowdId\":\"57a460c1d25d46f3dee83347597f5479\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.28758476838234,\"y\":35.490235312840085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات حسن آباد\",\"location\":{\"x\":60.28758476838234,\"y\":35.490235312840085,\"valid\":true},\"crowdId\":\"57a460c1d25d46f3dee83347597f5479\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حسن آباد\",\"crowdId\":\"57a460c1d25d46f3dee83347597f5479\",\"zoom\":18.0,\"location\":{\"x\":60.28758476838234,\"y\":35.490235312840085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.660039,
+     35.2843831
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان تربت جام",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0882271b1a62443f11e60678e7026234",
+    "poi_id": "poi_6711515",
+    "neshan_url": "https://neshan.org/maps/places/0882271b1a62443f11e60678e7026234",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6711515",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.66003898504476,
+      "y": 35.28438313616568
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0882271b1a62443f11e60678e7026234",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0882271b1a62443f11e60678e7026234\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.66003898504476,\"y\":35.28438313616568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":60.66003898504476,\"y\":35.28438313616568,\"valid\":true},\"crowdId\":\"0882271b1a62443f11e60678e7026234\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0882271b1a62443f11e60678e7026234\",\"zoom\":18.0,\"location\":{\"x\":60.66003898504476,\"y\":35.28438313616568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.3301594,
+     35.2607147
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابرات کلات سفید",
+    "address": "خراسان رضوی، شهرستان تربت جام",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "684f981beb1a75ec6ef545339f602854",
+    "poi_id": "poi_7596501",
+    "neshan_url": "https://neshan.org/maps/places/684f981beb1a75ec6ef545339f602854",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7596501",
+     "title": "ایستگاه مخابرات کلات سفید",
+     "subtitle": "خراسان رضوی، شهرستان تربت جام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.33015937587666,
+      "y": 35.26071469568109
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "684f981beb1a75ec6ef545339f602854",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابرات کلات سفید\",\"crowdId\":\"684f981beb1a75ec6ef545339f602854\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.33015937587666,\"y\":35.26071469568109,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابرات کلات سفید\",\"location\":{\"x\":60.33015937587666,\"y\":35.26071469568109,\"valid\":true},\"crowdId\":\"684f981beb1a75ec6ef545339f602854\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابرات کلات سفید\",\"crowdId\":\"684f981beb1a75ec6ef545339f602854\",\"zoom\":18.0,\"location\":{\"x\":60.33015937587666,\"y\":35.26071469568109,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.6256022,
+     35.2390261
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات جدید",
+    "address": "خراسان رضوی، تربت جام، شهید بهشتی، ابومسلم، ابومسلم 1",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "79f7ecdd5bab6faf047c9f3af95aa0e8",
+    "poi_id": "poi_129536",
+    "neshan_url": "https://neshan.org/maps/places/79f7ecdd5bab6faf047c9f3af95aa0e8",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_129536",
+     "title": "اداره مخابرات جدید",
+     "subtitle": "خراسان رضوی، تربت جام، شهید بهشتی، ابومسلم، ابومسلم 1",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.6256021550105,
+      "y": 35.23902605274306
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "79f7ecdd5bab6faf047c9f3af95aa0e8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات جدید\",\"crowdId\":\"79f7ecdd5bab6faf047c9f3af95aa0e8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.6256021550105,\"y\":35.23902605274306,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات جدید\",\"location\":{\"x\":60.6256021550105,\"y\":35.23902605274306,\"valid\":true},\"crowdId\":\"79f7ecdd5bab6faf047c9f3af95aa0e8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات جدید\",\"crowdId\":\"79f7ecdd5bab6faf047c9f3af95aa0e8\",\"zoom\":18.0,\"location\":{\"x\":60.6256021550105,\"y\":35.23902605274306,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.6251729,
+     35.2415878
+    ]
+   },
+   "properties": {
+    "name": "بانک سپه شعبه چهارراه مخابرات - کد 1503218",
+    "address": "خراسان رضوی، تربت جام، شهید بهشتی",
+    "address_city": null,
+    "county": "Torbat-e-jam",
+    "province": "خراسان رضوی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "05152520519",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "07144d520589b2d13a09f45989fa1ed1",
+    "poi_id": "poi_1949340",
+    "neshan_url": "https://neshan.org/maps/places/07144d520589b2d13a09f45989fa1ed1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1949340",
+     "title": "بانک سپه شعبه چهارراه مخابرات - کد 1503218",
+     "subtitle": "خراسان رضوی، تربت جام، شهید بهشتی",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 60.62517294951249,
+      "y": 35.24158781182809
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "07144d520589b2d13a09f45989fa1ed1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503218\",\"crowdId\":\"07144d520589b2d13a09f45989fa1ed1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.62517294951249,\"y\":35.24158781182809,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05152520519\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.banksepah.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503218\",\"location\":{\"x\":60.62517294951249,\"y\":35.24158781182809,\"valid\":true},\"crowdId\":\"07144d520589b2d13a09f45989fa1ed1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503218\",\"crowdId\":\"07144d520589b2d13a09f45989fa1ed1\",\"zoom\":18.0,\"location\":{\"x\":60.62517294951249,\"y\":35.24158781182809,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

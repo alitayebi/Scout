@@ -1,0 +1,461 @@
+{
+ "type": "FeatureCollection",
+ "name": "Meybod",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.826Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5448198,
+     32.019801
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان یزد، ندوشن، بسیج",
+    "address_city": null,
+    "county": "Meybod",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "61afb5ef948f51c895667eeda5747a29",
+    "poi_id": "poi_6791164",
+    "neshan_url": "https://neshan.org/maps/places/61afb5ef948f51c895667eeda5747a29",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6791164",
+     "title": "اداره مخابرات",
+     "subtitle": "استان یزد، ندوشن، بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.54481982190327,
+      "y": 32.019801033648534
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "61afb5ef948f51c895667eeda5747a29",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"61afb5ef948f51c895667eeda5747a29\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.54481982190327,\"y\":32.019801033648534,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":53.54481982190327,\"y\":32.019801033648534,\"valid\":true},\"crowdId\":\"61afb5ef948f51c895667eeda5747a29\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"61afb5ef948f51c895667eeda5747a29\",\"zoom\":18.0,\"location\":{\"x\":53.54481982190327,\"y\":32.019801033648534,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.545692,
+     32.0220824
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ندوشن",
+    "address": "استان یزد، ندوشن، بسیج",
+    "address_city": null,
+    "county": "Meybod",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a7000644e0166fe7ac3f051dd6a4a074",
+    "poi_id": "poi_521843",
+    "neshan_url": "https://neshan.org/maps/places/a7000644e0166fe7ac3f051dd6a4a074",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_521843",
+     "title": "مخابرات ندوشن",
+     "subtitle": "استان یزد، ندوشن، بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.54569203881496,
+      "y": 32.02208237176125
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a7000644e0166fe7ac3f051dd6a4a074",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ندوشن\",\"crowdId\":\"a7000644e0166fe7ac3f051dd6a4a074\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.54569203881496,\"y\":32.02208237176125,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ندوشن\",\"location\":{\"x\":53.54569203881496,\"y\":32.02208237176125,\"valid\":true},\"crowdId\":\"a7000644e0166fe7ac3f051dd6a4a074\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ندوشن\",\"crowdId\":\"a7000644e0166fe7ac3f051dd6a4a074\",\"zoom\":18.0,\"location\":{\"x\":53.54569203881496,\"y\":32.02208237176125,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0153895,
+     32.242127
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان یزد، میبد، بلوار سعیدی",
+    "address_city": null,
+    "county": "Meybod",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/56f/1744080_7263853_Thumbnail.jpeg"
+    ],
+    "hash_id": "56f20f2af57c35ba04d010163bd32821",
+    "poi_id": "poi_6217089",
+    "neshan_url": "https://neshan.org/maps/places/56f20f2af57c35ba04d010163bd32821",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6217089",
+     "title": "مخابرات",
+     "subtitle": "استان یزد، میبد، بلوار سعیدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.01538952486437,
+      "y": 32.24212697444637
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "56f20f2af57c35ba04d010163bd32821",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/56f/1744080_7263853_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"56f20f2af57c35ba04d010163bd32821\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.01538952486437,\"y\":32.24212697444637}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"56f20f2af57c35ba04d010163bd32821\",\"zoom\":18.0,\"location\":{\"x\":54.01538952486437,\"y\":32.24212697444637}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0173839,
+     32.2247258
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات میبد",
+    "address": "استان یزد، میبد، بلوار بسیج، عادل 4",
+    "address_city": null,
+    "county": "Meybod",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0448a98f3f80bd3f070326d13029bb35",
+    "poi_id": "poi_1233955",
+    "neshan_url": "https://neshan.org/maps/places/0448a98f3f80bd3f070326d13029bb35",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1233955",
+     "title": "اداره مخابرات میبد",
+     "subtitle": "استان یزد، میبد، بلوار بسیج، عادل 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.017383863645605,
+      "y": 32.224725837681106
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0448a98f3f80bd3f070326d13029bb35",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات میبد\",\"crowdId\":\"0448a98f3f80bd3f070326d13029bb35\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.017383863645605,\"y\":32.224725837681106}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات میبد\",\"crowdId\":\"0448a98f3f80bd3f070326d13029bb35\",\"zoom\":18.0,\"location\":{\"x\":54.017383863645605,\"y\":32.224725837681106}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

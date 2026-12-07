@@ -1,0 +1,766 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sirjan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.795Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.5351289,
+     29.5979491
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زیداباد",
+    "address": "استان کرمان، زیداباد، بزرگراه سیرجان - شهر بابک، امام خمینی",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0e2f04155aa35b89179d899630a3e8f7",
+    "poi_id": "poi_7569845",
+    "neshan_url": "https://neshan.org/maps/places/0e2f04155aa35b89179d899630a3e8f7",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7569845",
+     "title": "مخابرات زیداباد",
+     "subtitle": "استان کرمان، زیداباد، بزرگراه سیرجان - شهر بابک، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.53512887518847,
+      "y": 29.597949050344948
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0e2f04155aa35b89179d899630a3e8f7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زیداباد\",\"crowdId\":\"0e2f04155aa35b89179d899630a3e8f7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.53512887518847,\"y\":29.597949050344948}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زیداباد\",\"crowdId\":\"0e2f04155aa35b89179d899630a3e8f7\",\"zoom\":18.0,\"location\":{\"x\":55.53512887518847,\"y\":29.597949050344948}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.6751476,
+     29.4523529
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی سیرجان",
+    "address": "استان کرمان، سیرجان، شریعتی",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "f1a781ce003c873b5ac87270b5ed558b",
+    "poi_id": "poi_132902",
+    "neshan_url": "https://neshan.org/maps/places/f1a781ce003c873b5ac87270b5ed558b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_132902",
+     "title": "مخابرات مرکزی سیرجان",
+     "subtitle": "استان کرمان، سیرجان، شریعتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.6751476,
+      "y": 29.452352899999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1a781ce003c873b5ac87270b5ed558b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی سیرجان\",\"crowdId\":\"f1a781ce003c873b5ac87270b5ed558b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.6751476,\"y\":29.452352899999994}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی سیرجان\",\"crowdId\":\"f1a781ce003c873b5ac87270b5ed558b\",\"zoom\":18.0,\"location\":{\"x\":55.6751476,\"y\":29.452352899999994}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.6724751,
+     29.4307209
+    ]
+   },
+   "properties": {
+    "name": "مخابرات علی ابن ابیطالب (ع)",
+    "address": "استان کرمان، سیرجان، بلوار سید احمد خمینی، بلوار دکتر طاهره صفارزاده، بلوار فاطمیه (محله گل گهر)",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "041ee787bb942ea43e4ccd6703164849",
+    "poi_id": "poi_1151803",
+    "neshan_url": "https://neshan.org/maps/places/041ee787bb942ea43e4ccd6703164849",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1151803",
+     "title": "مخابرات علی ابن ابیطالب (ع)",
+     "subtitle": "استان کرمان، سیرجان، بلوار سید احمد خمینی، بلوار دکتر طاهره صفارزاده، بلوار فاطمیه (محله گل گهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.672475144474134,
+      "y": 29.430720855986472
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "041ee787bb942ea43e4ccd6703164849",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات علی ابن ابیطالب (ع)\",\"crowdId\":\"041ee787bb942ea43e4ccd6703164849\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.672475144474134,\"y\":29.430720855986472}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات علی ابن ابیطالب (ع)\",\"crowdId\":\"041ee787bb942ea43e4ccd6703164849\",\"zoom\":18.0,\"location\":{\"x\":55.672475144474134,\"y\":29.430720855986472}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.6972619,
+     29.4439281
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید بهشتی",
+    "address": "استان کرمان، سیرجان، بلوار شهید عباسپور، درخشان، سایپا",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "42302060",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c76/404951_973484_Thumbnail.jpeg"
+    ],
+    "hash_id": "c76d62ddeabd1f89ac5c2bd136f79369",
+    "poi_id": "poi_6193416",
+    "neshan_url": "https://neshan.org/maps/places/c76d62ddeabd1f89ac5c2bd136f79369",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6193416",
+     "title": "مرکز مخابرات شهید بهشتی",
+     "subtitle": "استان کرمان، سیرجان، بلوار شهید عباسپور، درخشان، سایپا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.69726190000001,
+      "y": 29.443928099999997
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c76d62ddeabd1f89ac5c2bd136f79369",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c76/404951_973484_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید بهشتی\",\"crowdId\":\"c76d62ddeabd1f89ac5c2bd136f79369\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.69726190000001,\"y\":29.443928099999997}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"42302060\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید بهشتی\",\"crowdId\":\"c76d62ddeabd1f89ac5c2bd136f79369\",\"zoom\":18.0,\"location\":{\"x\":55.69726190000001,\"y\":29.443928099999997}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.717558,
+     29.3871068
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی نجف شهر",
+    "address": "استان کرمان، نجف شهر، بلوار امام رضا، بلوار امام حسین",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9ebf2efa06ca86ea852b42bba43bb315",
+    "poi_id": "poi_6625461",
+    "neshan_url": "https://neshan.org/maps/places/9ebf2efa06ca86ea852b42bba43bb315",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6625461",
+     "title": "مخابرات مرکزی نجف شهر",
+     "subtitle": "استان کرمان، نجف شهر، بلوار امام رضا، بلوار امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.71755799301487,
+      "y": 29.38710678365202
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9ebf2efa06ca86ea852b42bba43bb315",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی نجف شهر\",\"crowdId\":\"9ebf2efa06ca86ea852b42bba43bb315\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.71755799301487,\"y\":29.38710678365202}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی نجف شهر\",\"crowdId\":\"9ebf2efa06ca86ea852b42bba43bb315\",\"zoom\":18.0,\"location\":{\"x\":55.71755799301487,\"y\":29.38710678365202}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.6815396,
+     29.4554823
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات",
+    "address": "استان کرمان، سیرجان، بلوار سردار جنگل",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "انبار",
+    "category_id": "storage",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "741da1137eff207b784fcbfa29b855cd",
+    "poi_id": "poi_7586630",
+    "neshan_url": "https://neshan.org/maps/places/741da1137eff207b784fcbfa29b855cd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7586630",
+     "title": "انبار مخابرات",
+     "subtitle": "استان کرمان، سیرجان، بلوار سردار جنگل",
+     "category": "place",
+     "type": "storage",
+     "location": {
+      "x": 55.681539597572005,
+      "y": 29.455482349252357
+     },
+     "zoom": 20,
+     "iconUri": "64/storage.png",
+     "typeTitle": "انبار",
+     "crowdId": "741da1137eff207b784fcbfa29b855cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/storage.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"انبار مخابرات\",\"crowdId\":\"741da1137eff207b784fcbfa29b855cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.681539597572005,\"y\":29.455482349252357,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مخابرات\",\"location\":{\"x\":55.681539597572005,\"y\":29.455482349252357,\"valid\":true},\"crowdId\":\"741da1137eff207b784fcbfa29b855cd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات\",\"crowdId\":\"741da1137eff207b784fcbfa29b855cd\",\"zoom\":20.0,\"location\":{\"x\":55.681539597572005,\"y\":29.455482349252357,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.698648,
+     29.44579
+    ]
+   },
+   "properties": {
+    "name": "الماس فولاد وادی جنوب",
+    "address": "استان کرمان، سیرجان، بلوار شهید عباسپور، تابان",
+    "address_city": null,
+    "county": "Sirjan",
+    "province": "کرمان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09137467395",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "920e3ed1928861c16d1e4c937bfbc478",
+    "poi_id": "poi_8656639",
+    "neshan_url": "https://neshan.org/maps/places/920e3ed1928861c16d1e4c937bfbc478",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8656639",
+     "title": "الماس فولاد وادی جنوب",
+     "subtitle": "استان کرمان، سیرجان، بلوار شهید عباسپور، تابان",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 55.698648000000006,
+      "y": 29.445790000000006
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "920e3ed1928861c16d1e4c937bfbc478",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"الماس فولاد وادی جنوب\",\"crowdId\":\"920e3ed1928861c16d1e4c937bfbc478\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.698648000000006,\"y\":29.445790000000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09137467395\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"الماس فولاد وادی جنوب\",\"location\":{\"x\":55.698648000000006,\"y\":29.445790000000006,\"valid\":true},\"crowdId\":\"920e3ed1928861c16d1e4c937bfbc478\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"الماس فولاد وادی جنوب\",\"crowdId\":\"920e3ed1928861c16d1e4c937bfbc478\",\"zoom\":20.0,\"location\":{\"x\":55.698648000000006,\"y\":29.445790000000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

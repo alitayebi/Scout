@@ -1,0 +1,334 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zaveh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.846Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.5248847,
+     35.2840675
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، دولت اباد، رجایی",
+    "address_city": null,
+    "county": "Zaveh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8aabd44ef9723317317b16ac034283b6",
+    "poi_id": "poi_1055985",
+    "neshan_url": "https://neshan.org/maps/places/8aabd44ef9723317317b16ac034283b6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1055985",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، دولت اباد، رجایی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.524884699999994,
+      "y": 35.284067549999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8aabd44ef9723317317b16ac034283b6",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8aabd44ef9723317317b16ac034283b6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.524884699999994,\"y\":35.284067549999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":59.524884699999994,\"y\":35.284067549999996,\"valid\":true},\"crowdId\":\"8aabd44ef9723317317b16ac034283b6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8aabd44ef9723317317b16ac034283b6\",\"zoom\":18.0,\"location\":{\"x\":59.524884699999994,\"y\":35.284067549999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.662236,
+     35.4085928
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پطرو",
+    "address": "خراسان رضوی، شهرستان زاوه",
+    "address_city": null,
+    "county": "Zaveh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "7ef047c92ec780e0cbe409ab0538af62",
+    "poi_id": "poi_6535813",
+    "neshan_url": "https://neshan.org/maps/places/7ef047c92ec780e0cbe409ab0538af62",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6535813",
+     "title": "مخابرات پطرو",
+     "subtitle": "خراسان رضوی، شهرستان زاوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.662235978545965,
+      "y": 35.40859280898475
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7ef047c92ec780e0cbe409ab0538af62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پطرو\",\"crowdId\":\"7ef047c92ec780e0cbe409ab0538af62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.662235978545965,\"y\":35.40859280898475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات پطرو\",\"location\":{\"x\":59.662235978545965,\"y\":35.40859280898475,\"valid\":true},\"crowdId\":\"7ef047c92ec780e0cbe409ab0538af62\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پطرو\",\"crowdId\":\"7ef047c92ec780e0cbe409ab0538af62\",\"zoom\":18.0,\"location\":{\"x\":59.662235978545965,\"y\":35.40859280898475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.913296,
+     35.2392263
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ",
+    "address": "خراسان رضوی، شهرستان زاوه، بخش سلیمان، دولت آباد - باخرز",
+    "address_city": null,
+    "county": "Zaveh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a39272615b9fbd8b5023f1412f8d4395",
+    "poi_id": "poi_6998160",
+    "neshan_url": "https://neshan.org/maps/places/a39272615b9fbd8b5023f1412f8d4395",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6998160",
+     "title": "مرکز مخابرات ",
+     "subtitle": "خراسان رضوی، شهرستان زاوه، بخش سلیمان، دولت آباد - باخرز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.91329600710862,
+      "y": 35.23922630010431
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a39272615b9fbd8b5023f1412f8d4395",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات \",\"crowdId\":\"a39272615b9fbd8b5023f1412f8d4395\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.91329600710862,\"y\":35.23922630010431}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات \",\"crowdId\":\"a39272615b9fbd8b5023f1412f8d4395\",\"zoom\":18.0,\"location\":{\"x\":59.91329600710862,\"y\":35.23922630010431}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

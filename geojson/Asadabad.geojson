@@ -1,0 +1,339 @@
+{
+ "type": "FeatureCollection",
+ "name": "Asadabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.836Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0113734,
+     34.8353493
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان اسدآباد",
+    "address_city": null,
+    "county": "Asadabad",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1eeb222368642f73985861cb21a4b171",
+    "poi_id": "poi_6979571",
+    "neshan_url": "https://neshan.org/maps/places/1eeb222368642f73985861cb21a4b171",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6979571",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان اسدآباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.01137338457845,
+      "y": 34.8353492612599
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1eeb222368642f73985861cb21a4b171",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"1eeb222368642f73985861cb21a4b171\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.01137338457845,\"y\":34.8353492612599}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.01137338457845,\"y\":34.8353492612599},\"crowdId\":\"1eeb222368642f73985861cb21a4b171\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"1eeb222368642f73985861cb21a4b171\",\"zoom\":18.0,\"location\":{\"x\":48.01137338457845,\"y\":34.8353492612599}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9267033,
+     34.7345676
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، آجین",
+    "address_city": null,
+    "county": "Asadabad",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/c52/264689_626241_Thumbnail.jpeg"
+    ],
+    "hash_id": "c522897eefd4a16595bb7cbef04a5002",
+    "poi_id": "poi_1455505",
+    "neshan_url": "https://neshan.org/maps/places/c522897eefd4a16595bb7cbef04a5002",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1455505",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، آجین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.92670325814862,
+      "y": 34.734567631891274
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c522897eefd4a16595bb7cbef04a5002",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c52/264689_626241_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c522897eefd4a16595bb7cbef04a5002\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.92670325814862,\"y\":34.734567631891274}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c522897eefd4a16595bb7cbef04a5002\",\"zoom\":18.0,\"location\":{\"x\":47.92670325814862,\"y\":34.734567631891274}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.125459,
+     34.7835666
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات اسداباد",
+    "address": "استان همدان، اسدآباد، امام خمینی، بن بست امام خمینی",
+    "address_city": null,
+    "county": "Asadabad",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "87a50daf1f52adbd9ea1519d936fb283",
+    "poi_id": "poi_6008914",
+    "neshan_url": "https://neshan.org/maps/places/87a50daf1f52adbd9ea1519d936fb283",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6008914",
+     "title": "اداره مخابرات اسداباد",
+     "subtitle": "استان همدان، اسدآباد، امام خمینی، بن بست امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.125459000000006,
+      "y": 34.7835666
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "87a50daf1f52adbd9ea1519d936fb283",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات اسداباد\",\"crowdId\":\"87a50daf1f52adbd9ea1519d936fb283\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.125459000000006,\"y\":34.7835666}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات اسداباد\",\"location\":{\"x\":48.125459000000006,\"y\":34.7835666},\"crowdId\":\"87a50daf1f52adbd9ea1519d936fb283\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات اسداباد\",\"crowdId\":\"87a50daf1f52adbd9ea1519d936fb283\",\"zoom\":18.0,\"location\":{\"x\":48.125459000000006,\"y\":34.7835666}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

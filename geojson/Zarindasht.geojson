@@ -1,0 +1,247 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zarindasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.858Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3326358,
+     28.3140749
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرپیر",
+    "address": "فارس، شهر پیر، میدان ادینه",
+    "address_city": null,
+    "county": "Zarindasht",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "32e8e03514479ed9a9b198d59ff716d0",
+    "poi_id": "poi_5987491",
+    "neshan_url": "https://neshan.org/maps/places/32e8e03514479ed9a9b198d59ff716d0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5987491",
+     "title": "مخابرات شهرپیر",
+     "subtitle": "فارس، شهر پیر، میدان ادینه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.33263581031987,
+      "y": 28.314074917487762
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "32e8e03514479ed9a9b198d59ff716d0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرپیر\",\"crowdId\":\"32e8e03514479ed9a9b198d59ff716d0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.33263581031987,\"y\":28.314074917487762,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرپیر\",\"location\":{\"x\":54.33263581031987,\"y\":28.314074917487762,\"valid\":true},\"crowdId\":\"32e8e03514479ed9a9b198d59ff716d0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرپیر\",\"crowdId\":\"32e8e03514479ed9a9b198d59ff716d0\",\"zoom\":18.0,\"location\":{\"x\":54.33263581031987,\"y\":28.314074917487762,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4231073,
+     28.3571682
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، حاجی آباد، امام خمینی",
+    "address_city": null,
+    "county": "Zarindasht",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07153722020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/8ef/186959_440131_Thumbnail.jpeg"
+    ],
+    "hash_id": "8ef46efa9048520c97305aa19c57d81c",
+    "poi_id": "poi_20648",
+    "neshan_url": "https://neshan.org/maps/places/8ef46efa9048520c97305aa19c57d81c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_20648",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، حاجی آباد، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.4231073,
+      "y": 28.357168199999986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8ef46efa9048520c97305aa19c57d81c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8ef/186959_440131_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"8ef46efa9048520c97305aa19c57d81c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.4231073,\"y\":28.357168199999986}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"07153722020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"8ef46efa9048520c97305aa19c57d81c\",\"zoom\":18.0,\"location\":{\"x\":54.4231073,\"y\":28.357168199999986}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

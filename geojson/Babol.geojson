@@ -1,0 +1,2983 @@
+{
+ "type": "FeatureCollection",
+ "name": "Babol",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.758Z",
+  "feature_count": 27
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7759469,
+     36.3323965
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات گونه‌ کلا",
+    "address": "مازندران، شهرستان بابل، بخش بابل کنار، جاده بابلکنار - لفور",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d6a/1565421_6398832_Thumbnail.jpeg"
+    ],
+    "hash_id": "d6a1c3ffb0813156bdc46a949d1345d9",
+    "poi_id": "poi_6725457",
+    "neshan_url": "https://neshan.org/maps/places/d6a1c3ffb0813156bdc46a949d1345d9",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6725457",
+     "title": "مرکز مخابرات گونه‌ کلا",
+     "subtitle": "مازندران، شهرستان بابل، بخش بابل کنار، جاده بابلکنار - لفور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.77594689466432,
+      "y": 36.3323965432
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d6a1c3ffb0813156bdc46a949d1345d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d6a/1565421_6398832_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات گونه‌ کلا\",\"crowdId\":\"d6a1c3ffb0813156bdc46a949d1345d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.77594689466432,\"y\":36.3323965432}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات گونه‌ کلا\",\"crowdId\":\"d6a1c3ffb0813156bdc46a949d1345d9\",\"zoom\":18.0,\"location\":{\"x\":52.77594689466432,\"y\":36.3323965432}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.627779,
+     36.313992
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بندپی شرقی (گلیا)",
+    "address": "مازندران، گلوگاه بابل، بلوار امام خمینی، جاده حبیبی",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01132723333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a0506bff58c31aad26de6b3f0e03f7c9",
+    "poi_id": "poi_8516341",
+    "neshan_url": "https://neshan.org/maps/places/a0506bff58c31aad26de6b3f0e03f7c9",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8516341",
+     "title": "اداره مخابرات بندپی شرقی (گلیا)",
+     "subtitle": "مازندران، گلوگاه بابل، بلوار امام خمینی، جاده حبیبی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.62777899267415,
+      "y": 36.313991995623034
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a0506bff58c31aad26de6b3f0e03f7c9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بندپی شرقی (گلیا)\",\"crowdId\":\"a0506bff58c31aad26de6b3f0e03f7c9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.62777899267415,\"y\":36.313991995623034}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01132723333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بندپی شرقی (گلیا)\",\"crowdId\":\"a0506bff58c31aad26de6b3f0e03f7c9\",\"zoom\":18.0,\"location\":{\"x\":52.62777899267415,\"y\":36.313991995623034}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4884192,
+     36.1868409
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سنگچال",
+    "address": "مازندران، شهرستان آمل، بخش امامزاده عبدالله، جاده گنگرج کلا، جاده فیلبند",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dfcf2701f2a6d5f1d0343a2ffc1cf051",
+    "poi_id": "poi_8036540",
+    "neshan_url": "https://neshan.org/maps/places/dfcf2701f2a6d5f1d0343a2ffc1cf051",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8036540",
+     "title": "اداره مخابرات سنگچال",
+     "subtitle": "مازندران، شهرستان آمل، بخش امامزاده عبدالله، جاده گنگرج کلا، جاده فیلبند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.4884191553824,
+      "y": 36.18684088750438
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dfcf2701f2a6d5f1d0343a2ffc1cf051",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سنگچال\",\"crowdId\":\"dfcf2701f2a6d5f1d0343a2ffc1cf051\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.4884191553824,\"y\":36.18684088750438}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سنگچال\",\"crowdId\":\"dfcf2701f2a6d5f1d0343a2ffc1cf051\",\"zoom\":18.0,\"location\":{\"x\":52.4884191553824,\"y\":36.18684088750438}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6907974,
+     36.4369423
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کشتلی",
+    "address": "مازندران، شهرستان بابل، مخابرات",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "589e1afecbd1b5d822b30bbea33ce22e",
+    "poi_id": "poi_1637035",
+    "neshan_url": "https://neshan.org/maps/places/589e1afecbd1b5d822b30bbea33ce22e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1637035",
+     "title": "مخابرات کشتلی",
+     "subtitle": "مازندران، شهرستان بابل، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.690797360397184,
+      "y": 36.436942304431504
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "589e1afecbd1b5d822b30bbea33ce22e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کشتلی\",\"crowdId\":\"589e1afecbd1b5d822b30bbea33ce22e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.690797360397184,\"y\":36.436942304431504}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کشتلی\",\"crowdId\":\"589e1afecbd1b5d822b30bbea33ce22e\",\"zoom\":18.0,\"location\":{\"x\":52.690797360397184,\"y\":36.436942304431504}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6912039,
+     36.437208
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کشتلی میدانسر",
+    "address": "مازندران، شهرستان بابل، جاده پایین سرست",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8d8a51abc9fb2133527b60b50580310b",
+    "poi_id": "poi_7434422",
+    "neshan_url": "https://neshan.org/maps/places/8d8a51abc9fb2133527b60b50580310b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7434422",
+     "title": "مخابرات کشتلی میدانسر",
+     "subtitle": "مازندران، شهرستان بابل، جاده پایین سرست",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.69120388817479,
+      "y": 36.43720800323309
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d8a51abc9fb2133527b60b50580310b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کشتلی میدانسر\",\"crowdId\":\"8d8a51abc9fb2133527b60b50580310b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69120388817479,\"y\":36.43720800323309}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کشتلی میدانسر\",\"crowdId\":\"8d8a51abc9fb2133527b60b50580310b\",\"zoom\":18.0,\"location\":{\"x\":52.69120388817479,\"y\":36.43720800323309}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.567673,
+     36.3733787
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، خوشرودپی، جاده خوش رودپی",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bc0c51f62dd4c8ec3e86604f96eb098b",
+    "poi_id": "poi_8571010",
+    "neshan_url": "https://neshan.org/maps/places/bc0c51f62dd4c8ec3e86604f96eb098b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8571010",
+     "title": "مخابرات",
+     "subtitle": "مازندران، خوشرودپی، جاده خوش رودپی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.5676730181811,
+      "y": 36.37337874120363
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bc0c51f62dd4c8ec3e86604f96eb098b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"bc0c51f62dd4c8ec3e86604f96eb098b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.5676730181811,\"y\":36.37337874120363}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"bc0c51f62dd4c8ec3e86604f96eb098b\",\"zoom\":18.0,\"location\":{\"x\":52.5676730181811,\"y\":36.37337874120363}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7324507,
+     36.5473058
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سلطان محمدطاهر",
+    "address": "مازندران، شهرستان بابل، جاده بابل - کیاکلا، طاهر 20 - شهدای 4",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9c4/1517159_6168834_Thumbnail.jpeg"
+    ],
+    "hash_id": "9c46d5b0fd63f30d83e057120e313def",
+    "poi_id": "poi_7062109",
+    "neshan_url": "https://neshan.org/maps/places/9c46d5b0fd63f30d83e057120e313def",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7062109",
+     "title": "مخابرات سلطان محمدطاهر",
+     "subtitle": "مازندران، شهرستان بابل، جاده بابل - کیاکلا، طاهر 20 - شهدای 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.732450707672825,
+      "y": 36.54730579004845
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9c46d5b0fd63f30d83e057120e313def",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9c4/1517159_6168834_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سلطان محمدطاهر\",\"crowdId\":\"9c46d5b0fd63f30d83e057120e313def\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.732450707672825,\"y\":36.54730579004845}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سلطان محمدطاهر\",\"crowdId\":\"9c46d5b0fd63f30d83e057120e313def\",\"zoom\":18.0,\"location\":{\"x\":52.732450707672825,\"y\":36.54730579004845}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6329659,
+     36.4590985
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، شهرستان بابل، جاده بالا درویش خاک - نقاره چی محله، جاده شیر سوار",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1446cd27c3837c175c7ae120b6e4abcc",
+    "poi_id": "poi_6992162",
+    "neshan_url": "https://neshan.org/maps/places/1446cd27c3837c175c7ae120b6e4abcc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6992162",
+     "title": "مخابرات",
+     "subtitle": "مازندران، شهرستان بابل، جاده بالا درویش خاک - نقاره چی محله، جاده شیر سوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.63296590411665,
+      "y": 36.45909853877784
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1446cd27c3837c175c7ae120b6e4abcc",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"1446cd27c3837c175c7ae120b6e4abcc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.63296590411665,\"y\":36.45909853877784,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"1446cd27c3837c175c7ae120b6e4abcc\",\"zoom\":18.0,\"location\":{\"x\":52.63296590411665,\"y\":36.45909853877784,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6768419,
+     36.5407476
+    ]
+   },
+   "properties": {
+    "name": "مخابرات انقلاب",
+    "address": "مازندران، بابل، بلوار صالح طبری",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/863/10894_20545_Thumbnail.jpeg"
+    ],
+    "hash_id": "863ee7243468f6375166cb76a8d0b9e1",
+    "poi_id": "poi_990745",
+    "neshan_url": "https://neshan.org/maps/places/863ee7243468f6375166cb76a8d0b9e1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_990745",
+     "title": "مخابرات انقلاب",
+     "subtitle": "مازندران، بابل، بلوار صالح طبری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6768419,
+      "y": 36.54074763333333
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "863ee7243468f6375166cb76a8d0b9e1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/863/10894_20545_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات انقلاب\",\"crowdId\":\"863ee7243468f6375166cb76a8d0b9e1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6768419,\"y\":36.54074763333333,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات انقلاب\",\"crowdId\":\"863ee7243468f6375166cb76a8d0b9e1\",\"zoom\":18.0,\"location\":{\"x\":52.6768419,\"y\":36.54074763333333,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6083696,
+     36.5448298
+    ]
+   },
+   "properties": {
+    "name": "مخابرات برسمنان",
+    "address": "مازندران، شهرستان بابل، بخش لاله اباد، بابل - امل",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01132112333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1bf/339727_817680_Thumbnail.jpeg"
+    ],
+    "hash_id": "1bf24720472de2558bd713851f4f5d49",
+    "poi_id": "poi_6068981",
+    "neshan_url": "https://neshan.org/maps/places/1bf24720472de2558bd713851f4f5d49",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6068981",
+     "title": "مخابرات برسمنان",
+     "subtitle": "مازندران، شهرستان بابل، بخش لاله اباد، بابل - امل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.608369599999996,
+      "y": 36.544829799999995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1bf24720472de2558bd713851f4f5d49",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "باز است",
+      "color": "#218C5E",
+      "balloonDetails": [
+       {
+        "description": "باز است"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1bf/339727_817680_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات برسمنان\",\"crowdId\":\"1bf24720472de2558bd713851f4f5d49\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.608369599999996,\"y\":36.544829799999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01132112333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات برسمنان\",\"crowdId\":\"1bf24720472de2558bd713851f4f5d49\",\"zoom\":18.0,\"location\":{\"x\":52.608369599999996,\"y\":36.544829799999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6775265,
+     36.5523289
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات منطقه مازندران",
+    "address": "مازندران، بابل، بلوار مدرس (محله چال زمین)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981132334065",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/65e/2095511_9091155_Thumbnail.jpeg"
+    ],
+    "hash_id": "65e1565939b2d1ffc60e29dffcee34c5",
+    "poi_id": "poi_758160",
+    "neshan_url": "https://neshan.org/maps/places/65e1565939b2d1ffc60e29dffcee34c5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_758160",
+     "title": "شرکت مخابرات منطقه مازندران",
+     "subtitle": "مازندران، بابل، بلوار مدرس (محله چال زمین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.677526455132906,
+      "y": 36.55232888518643
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "65e1565939b2d1ffc60e29dffcee34c5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/65e/2095511_9091155_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات منطقه مازندران\",\"crowdId\":\"65e1565939b2d1ffc60e29dffcee34c5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.677526455132906,\"y\":36.55232888518643,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+981132334065\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه مازندران\",\"crowdId\":\"65e1565939b2d1ffc60e29dffcee34c5\",\"zoom\":18.0,\"location\":{\"x\":52.677526455132906,\"y\":36.55232888518643,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6790294,
+     36.5590978
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دانشگاه",
+    "address": "مازندران، بابل، شریعتی (محله خورشید کلا)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8c152c5fd24d59fa6ed9d62a6a62d77f",
+    "poi_id": "poi_5692757",
+    "neshan_url": "https://neshan.org/maps/places/8c152c5fd24d59fa6ed9d62a6a62d77f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5692757",
+     "title": "مخابرات دانشگاه",
+     "subtitle": "مازندران، بابل، شریعتی (محله خورشید کلا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.67902936477484,
+      "y": 36.55909780833671
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8c152c5fd24d59fa6ed9d62a6a62d77f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دانشگاه\",\"crowdId\":\"8c152c5fd24d59fa6ed9d62a6a62d77f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.67902936477484,\"y\":36.55909780833671,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دانشگاه\",\"crowdId\":\"8c152c5fd24d59fa6ed9d62a6a62d77f\",\"zoom\":18.0,\"location\":{\"x\":52.67902936477484,\"y\":36.55909780833671,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.680227,
+     36.5561212
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات بابل",
+    "address": "مازندران، بابل، بلوار ایت الله مطهری (محله حکیم اباد)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b4e/11317_21502_Thumbnail.jpeg"
+    ],
+    "hash_id": "b4e3e4b0816cb1f963f5b1318ecd3c44",
+    "poi_id": "poi_1125840",
+    "neshan_url": "https://neshan.org/maps/places/b4e3e4b0816cb1f963f5b1318ecd3c44",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1125840",
+     "title": "مدیریت مخابرات بابل",
+     "subtitle": "مازندران، بابل، بلوار ایت الله مطهری (محله حکیم اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.68022696553393,
+      "y": 36.55612119073812
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b4e3e4b0816cb1f963f5b1318ecd3c44",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b4e/11317_21502_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات بابل\",\"crowdId\":\"b4e3e4b0816cb1f963f5b1318ecd3c44\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.68022696553393,\"y\":36.55612119073812,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات بابل\",\"crowdId\":\"b4e3e4b0816cb1f963f5b1318ecd3c44\",\"zoom\":18.0,\"location\":{\"x\":52.68022696553393,\"y\":36.55612119073812,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6938322,
+     36.5593958
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بابل",
+    "address": "مازندران، بابل، سرخ پر (محله قایم)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/420/576962_1714269_Thumbnail.jpeg"
+    ],
+    "hash_id": "39e2592ea7d6d6959330f66b29c39bf2",
+    "poi_id": "poi_5957541",
+    "neshan_url": "https://neshan.org/maps/places/39e2592ea7d6d6959330f66b29c39bf2",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5957541",
+     "title": "اداره مخابرات بابل",
+     "subtitle": "مازندران، بابل، سرخ پر (محله قایم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.693832177501484,
+      "y": 36.55939584685667
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "39e2592ea7d6d6959330f66b29c39bf2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/420/576962_1714269_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بابل\",\"crowdId\":\"39e2592ea7d6d6959330f66b29c39bf2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.693832177501484,\"y\":36.55939584685667,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بابل\",\"crowdId\":\"39e2592ea7d6d6959330f66b29c39bf2\",\"zoom\":18.0,\"location\":{\"x\":52.693832177501484,\"y\":36.55939584685667,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6961509,
+     36.5527437
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات",
+    "address": "مازندران، بابل، بلوار ولی عصر، شهید مظاهری - بوستان 27 (شهرک بهمن)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/09f/1600805_6575532_Thumbnail.jpeg"
+    ],
+    "hash_id": "09f7ee94e955af9415f8a6a0d23e739c",
+    "poi_id": "poi_7125424",
+    "neshan_url": "https://neshan.org/maps/places/09f7ee94e955af9415f8a6a0d23e739c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7125424",
+     "title": "اداره کل مخابرات",
+     "subtitle": "مازندران، بابل، بلوار ولی عصر، شهید مظاهری - بوستان 27 (شهرک بهمن)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.69615089330039,
+      "y": 36.55274368888401
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "09f7ee94e955af9415f8a6a0d23e739c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/09f/1600805_6575532_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات\",\"crowdId\":\"09f7ee94e955af9415f8a6a0d23e739c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69615089330039,\"y\":36.55274368888401,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات\",\"crowdId\":\"09f7ee94e955af9415f8a6a0d23e739c\",\"zoom\":18.0,\"location\":{\"x\":52.69615089330039,\"y\":36.55274368888401,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6908856,
+     36.4373201
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، شهرستان بابل، مخابرات",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56534842_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56534842_0",
+     "title": "مخابرات",
+     "subtitle": "مازندران، شهرستان بابل، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 52.69088556287203,
+      "y": 36.43732005738451
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.69088556287203,\"y\":36.43732005738451,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.69088556287203,\"y\":36.43732005738451,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.704517,
+     36.5798418
+    ]
+   },
+   "properties": {
+    "name": "مخابرات آغوزبن",
+    "address": "مازندران، بابل، بابل - بهنمیر",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8fa5ea4bce55cc8e26bc91dfa0c00302",
+    "poi_id": "poi_7542998",
+    "neshan_url": "https://neshan.org/maps/places/8fa5ea4bce55cc8e26bc91dfa0c00302",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7542998",
+     "title": "مخابرات آغوزبن",
+     "subtitle": "مازندران، بابل، بابل - بهنمیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.70451697139902,
+      "y": 36.57984178995762
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8fa5ea4bce55cc8e26bc91dfa0c00302",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات آغوزبن\",\"crowdId\":\"8fa5ea4bce55cc8e26bc91dfa0c00302\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.70451697139902,\"y\":36.57984178995762,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات آغوزبن\",\"crowdId\":\"8fa5ea4bce55cc8e26bc91dfa0c00302\",\"zoom\":18.0,\"location\":{\"x\":52.70451697139902,\"y\":36.57984178995762,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6934967,
+     36.536224
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید بهشتی بابل",
+    "address": "مازندران، بابل، بزرگراه امام رضا (محله کتی)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01132251117",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "59c143fc18662cd0a6aa973bc660ebd3",
+    "poi_id": "poi_7834157",
+    "neshan_url": "https://neshan.org/maps/places/59c143fc18662cd0a6aa973bc660ebd3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7834157",
+     "title": "مرکز مخابرات شهید بهشتی بابل",
+     "subtitle": "مازندران، بابل، بزرگراه امام رضا (محله کتی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6934967055313,
+      "y": 36.5362240437573
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "59c143fc18662cd0a6aa973bc660ebd3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید بهشتی بابل\",\"crowdId\":\"59c143fc18662cd0a6aa973bc660ebd3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6934967055313,\"y\":36.5362240437573,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01132251117\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید بهشتی بابل\",\"crowdId\":\"59c143fc18662cd0a6aa973bc660ebd3\",\"zoom\":18.0,\"location\":{\"x\":52.6934967055313,\"y\":36.5362240437573,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6956602,
+     36.5523397
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات",
+    "address": "مازندران، بابل، بلوار ولی عصر (شهرک فاطمیه)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bc685399122c65cbd5dd2451462c5615",
+    "poi_id": "poi_7209327",
+    "neshan_url": "https://neshan.org/maps/places/bc685399122c65cbd5dd2451462c5615",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7209327",
+     "title": "انبار مخابرات",
+     "subtitle": "مازندران، بابل، بلوار ولی عصر (شهرک فاطمیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.69566017858783,
+      "y": 36.55233967776387
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bc685399122c65cbd5dd2451462c5615",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"انبار مخابرات\",\"crowdId\":\"bc685399122c65cbd5dd2451462c5615\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69566017858783,\"y\":36.55233967776387,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات\",\"crowdId\":\"bc685399122c65cbd5dd2451462c5615\",\"zoom\":18.0,\"location\":{\"x\":52.69566017858783,\"y\":36.55233967776387,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7220812,
+     36.494349
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هریکنده",
+    "address": "مازندران، شهرستان بابل، کمربندی جنوبی بابل",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981132162222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b174cbaf4fe3bf07575e7787b536bb8c",
+    "poi_id": "poi_6734592",
+    "neshan_url": "https://neshan.org/maps/places/b174cbaf4fe3bf07575e7787b536bb8c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6734592",
+     "title": "مخابرات هریکنده",
+     "subtitle": "مازندران، شهرستان بابل، کمربندی جنوبی بابل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.72208119862645,
+      "y": 36.494349015556764
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b174cbaf4fe3bf07575e7787b536bb8c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هریکنده\",\"crowdId\":\"b174cbaf4fe3bf07575e7787b536bb8c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.72208119862645,\"y\":36.494349015556764,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+981132162222\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هریکنده\",\"crowdId\":\"b174cbaf4fe3bf07575e7787b536bb8c\",\"zoom\":18.0,\"location\":{\"x\":52.72208119862645,\"y\":36.494349015556764,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6789009,
+     36.5530154
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ مخابرات استان",
+    "address": "مازندران، بابل، بلوار مدرس، مدرس 25 (محله چال زمین)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "df7a70f51ff0e1e7461daade1b36303e",
+    "poi_id": "poi_6456528",
+    "neshan_url": "https://neshan.org/maps/places/df7a70f51ff0e1e7461daade1b36303e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6456528",
+     "title": "پارکینگ مخابرات استان",
+     "subtitle": "مازندران، بابل، بلوار مدرس، مدرس 25 (محله چال زمین)",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 52.678900899156616,
+      "y": 36.553015378250485
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "df7a70f51ff0e1e7461daade1b36303e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ مخابرات استان\",\"crowdId\":\"df7a70f51ff0e1e7461daade1b36303e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.678900899156616,\"y\":36.553015378250485,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ مخابرات استان\",\"crowdId\":\"df7a70f51ff0e1e7461daade1b36303e\",\"zoom\":18.0,\"location\":{\"x\":52.678900899156616,\"y\":36.553015378250485,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.69278,
+     36.5489489
+    ]
+   },
+   "properties": {
+    "name": "سالن مخابرات",
+    "address": "مازندران، بابل، بلوار ولی عصر، ملا نصیرا (شهرک فاطمیه)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "37d28fcea228271c695e89e2c3c6e61c",
+    "poi_id": "poi_1533115",
+    "neshan_url": "https://neshan.org/maps/places/37d28fcea228271c695e89e2c3c6e61c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1533115",
+     "title": "سالن مخابرات",
+     "subtitle": "مازندران، بابل، بلوار ولی عصر، ملا نصیرا (شهرک فاطمیه)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 52.69278002149033,
+      "y": 36.548948886307215
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "37d28fcea228271c695e89e2c3c6e61c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن مخابرات\",\"crowdId\":\"37d28fcea228271c695e89e2c3c6e61c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69278002149033,\"y\":36.548948886307215,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن مخابرات\",\"crowdId\":\"37d28fcea228271c695e89e2c3c6e61c\",\"zoom\":17.5,\"location\":{\"x\":52.69278002149033,\"y\":36.548948886307215,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6524828,
+     36.5343213
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز۷ شهید فهمیده",
+    "address": "مازندران، بابل، بزرگراه ایت الله خامنه ای (محله موزیرج)",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b82a8535d97c289ed767105a86c429a1",
+    "poi_id": "poi_6178244",
+    "neshan_url": "https://neshan.org/maps/places/b82a8535d97c289ed767105a86c429a1",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6178244",
+     "title": "مخابرات مرکز۷ شهید فهمیده",
+     "subtitle": "مازندران، بابل، بزرگراه ایت الله خامنه ای (محله موزیرج)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.65248283213609,
+      "y": 36.534321345299084
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b82a8535d97c289ed767105a86c429a1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز۷ شهید فهمیده\",\"crowdId\":\"b82a8535d97c289ed767105a86c429a1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.65248283213609,\"y\":36.534321345299084,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکز۷ شهید فهمیده\",\"location\":{\"x\":52.65248283213609,\"y\":36.534321345299084,\"valid\":true},\"crowdId\":\"b82a8535d97c289ed767105a86c429a1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز۷ شهید فهمیده\",\"crowdId\":\"b82a8535d97c289ed767105a86c429a1\",\"zoom\":18.0,\"location\":{\"x\":52.65248283213609,\"y\":36.534321345299084,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6899268,
+     36.5430518
+    ]
+   },
+   "properties": {
+    "name": "مامور سرای مخابرات",
+    "address": "مازندران، بابل، نواب صفوی",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2db7efc16de75f804b1eeb853e12843d",
+    "poi_id": "poi_7917933",
+    "neshan_url": "https://neshan.org/maps/places/2db7efc16de75f804b1eeb853e12843d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7917933",
+     "title": "مامور سرای مخابرات",
+     "subtitle": "مازندران، بابل، نواب صفوی",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 52.68992679835656,
+      "y": 36.543051822299645
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "2db7efc16de75f804b1eeb853e12843d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مامور سرای مخابرات\",\"crowdId\":\"2db7efc16de75f804b1eeb853e12843d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.68992679835656,\"y\":36.543051822299645,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مامور سرای مخابرات\",\"location\":{\"x\":52.68992679835656,\"y\":36.543051822299645,\"valid\":true},\"crowdId\":\"2db7efc16de75f804b1eeb853e12843d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مامور سرای مخابرات\",\"crowdId\":\"2db7efc16de75f804b1eeb853e12843d\",\"zoom\":19.0,\"location\":{\"x\":52.68992679835656,\"y\":36.543051822299645,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.660067,
+     36.593918
+    ]
+   },
+   "properties": {
+    "name": "پلی اتیلن مازندران",
+    "address": "مازندران، امیرکلا، فدائیان اسلام، احسان 14",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09117400518",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "b1a00a62a12ed2a9fec77020f5074eb3",
+    "poi_id": "poi_8708065",
+    "neshan_url": "https://neshan.org/maps/places/b1a00a62a12ed2a9fec77020f5074eb3",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8708065",
+     "title": "پلی اتیلن مازندران",
+     "subtitle": "مازندران، امیرکلا، فدائیان اسلام، احسان 14",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 52.660067000000005,
+      "y": 36.593917999999995
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "b1a00a62a12ed2a9fec77020f5074eb3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"پلی اتیلن مازندران\",\"crowdId\":\"b1a00a62a12ed2a9fec77020f5074eb3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.660067000000005,\"y\":36.593917999999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09117400518\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پلی اتیلن مازندران\",\"location\":{\"x\":52.660067000000005,\"y\":36.593917999999995,\"valid\":true},\"crowdId\":\"b1a00a62a12ed2a9fec77020f5074eb3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پلی اتیلن مازندران\",\"crowdId\":\"b1a00a62a12ed2a9fec77020f5074eb3\",\"zoom\":20.0,\"location\":{\"x\":52.660067000000005,\"y\":36.593917999999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6817392,
+     36.5520884
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابراتی صدرا افق",
+    "address": "استان مازندران، بابل، مراد بيک، مطهری، بابل، ساختمان آریان ، طبقه 2 واحد 7",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "01144423150",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9e44424bab6072c1b4df3519d01b8f93",
+    "poi_id": "poi_7396787",
+    "neshan_url": "https://neshan.org/maps/places/9e44424bab6072c1b4df3519d01b8f93",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7396787",
+     "title": "شرکت مخابراتی صدرا افق",
+     "subtitle": "استان مازندران، بابل، مراد بيک، مطهری، بابل، ساختمان آریان ، طبقه 2 واحد 7",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 52.68173918419956,
+      "y": 36.5520884320972
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "9e44424bab6072c1b4df3519d01b8f93",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت مخابراتی صدرا افق\",\"crowdId\":\"9e44424bab6072c1b4df3519d01b8f93\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.68173918419956,\"y\":36.5520884320972,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01144423150\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابراتی صدرا افق\",\"location\":{\"x\":52.68173918419956,\"y\":36.5520884320972,\"valid\":true},\"crowdId\":\"9e44424bab6072c1b4df3519d01b8f93\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابراتی صدرا افق\",\"crowdId\":\"9e44424bab6072c1b4df3519d01b8f93\",\"zoom\":20.0,\"location\":{\"x\":52.68173918419956,\"y\":36.5520884320972,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7213304,
+     36.6047663
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بیشه سر ",
+    "address": "مازندران، شهرستان بابل، بابل - بهنمیر، گلزار شهدا",
+    "address_city": null,
+    "county": "Babol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f7b6ff1d88814cdaeb6adebcf82080c1",
+    "poi_id": "poi_6301991",
+    "neshan_url": "https://neshan.org/maps/places/f7b6ff1d88814cdaeb6adebcf82080c1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6301991",
+     "title": "مخابرات بیشه سر ",
+     "subtitle": "مازندران، شهرستان بابل، بابل - بهنمیر، گلزار شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.7213304449492,
+      "y": 36.6047663464145
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f7b6ff1d88814cdaeb6adebcf82080c1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بیشه سر \",\"crowdId\":\"f7b6ff1d88814cdaeb6adebcf82080c1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.7213304449492,\"y\":36.6047663464145}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بیشه سر \",\"crowdId\":\"f7b6ff1d88814cdaeb6adebcf82080c1\",\"zoom\":18.0,\"location\":{\"x\":52.7213304449492,\"y\":36.6047663464145}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

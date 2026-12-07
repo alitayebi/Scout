@@ -1,0 +1,215 @@
+{
+ "type": "FeatureCollection",
+ "name": "Islamshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.861Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.2479095,
+     35.5809056
+    ]
+   },
+   "properties": {
+    "name": "شهدای مخابرات",
+    "address": "استان تهران، شهرستان اسلامشهر، شهدای مخابرات",
+    "address_city": null,
+    "county": "Islamshahr",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "primary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56652984",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56652984",
+     "title": "شهدای مخابرات",
+     "subtitle": "استان تهران، شهرستان اسلامشهر، شهدای مخابرات",
+     "category": "municipal",
+     "type": "primary",
+     "location": {
+      "x": 51.24790954997812,
+      "y": 35.580905614033334
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":14.0,\"title\":\"شهدای مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.24790954997812,\"y\":35.580905614033334}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهدای مخابرات\",\"zoom\":14.0,\"location\":{\"x\":51.24790954997812,\"y\":35.580905614033334}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.2505694,
+     35.567374
+    ]
+   },
+   "properties": {
+    "name": "شهدای مخابرات",
+    "address": "استان تهران، اسلامشهر، شهدای مخابرات (محله موسی اباد)",
+    "address_city": null,
+    "county": "Islamshahr",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "primary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56652984_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56652984_0",
+     "title": "شهدای مخابرات",
+     "subtitle": "استان تهران، اسلامشهر، شهدای مخابرات (محله موسی اباد)",
+     "category": "municipal",
+     "type": "primary",
+     "location": {
+      "x": 51.250569409830725,
+      "y": 35.5673740214378
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"شهدای مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.250569409830725,\"y\":35.5673740214378,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهدای مخابرات\",\"location\":{\"x\":51.250569409830725,\"y\":35.5673740214378,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهدای مخابرات\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":51.250569409830725,\"y\":35.5673740214378,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

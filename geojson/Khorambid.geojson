@@ -1,0 +1,554 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khorambid",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.814Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2286174,
+     30.2760743
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، قادرآباد",
+    "address_city": null,
+    "county": "Khorambid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b834b31c28bb22228295b7ff032b660f",
+    "poi_id": "poi_1239470",
+    "neshan_url": "https://neshan.org/maps/places/b834b31c28bb22228295b7ff032b660f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1239470",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، قادرآباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.22861744256623,
+      "y": 30.276074309640226
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b834b31c28bb22228295b7ff032b660f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"b834b31c28bb22228295b7ff032b660f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.22861744256623,\"y\":30.276074309640226}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"b834b31c28bb22228295b7ff032b660f\",\"zoom\":18.0,\"location\":{\"x\":53.22861744256623,\"y\":30.276074309640226}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2621191,
+     30.2791557
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قادرآباد ",
+    "address": "فارس، قادرآباد، بلوار امام",
+    "address_city": null,
+    "county": "Khorambid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bcebd53c340d0fcbd7a6fb5c4d0398c5",
+    "poi_id": "poi_7250506",
+    "neshan_url": "https://neshan.org/maps/places/bcebd53c340d0fcbd7a6fb5c4d0398c5",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7250506",
+     "title": "مخابرات قادرآباد ",
+     "subtitle": "فارس، قادرآباد، بلوار امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.26211905758707,
+      "y": 30.27915572262999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bcebd53c340d0fcbd7a6fb5c4d0398c5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قادرآباد \",\"crowdId\":\"bcebd53c340d0fcbd7a6fb5c4d0398c5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.26211905758707,\"y\":30.27915572262999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قادرآباد \",\"crowdId\":\"bcebd53c340d0fcbd7a6fb5c4d0398c5\",\"zoom\":18.0,\"location\":{\"x\":53.26211905758707,\"y\":30.27915572262999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1944409,
+     30.6170636
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات خرم بید",
+    "address": "فارس، صفاشهر، بلوار امام خمینی، بلوار حضرت ابوالفضل",
+    "address_city": null,
+    "county": "Khorambid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "37317058fde4622c5c7b1457fe1aff13",
+    "poi_id": "poi_628115",
+    "neshan_url": "https://neshan.org/maps/places/37317058fde4622c5c7b1457fe1aff13",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_628115",
+     "title": "اداره مخابرات خرم بید",
+     "subtitle": "فارس، صفاشهر، بلوار امام خمینی، بلوار حضرت ابوالفضل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.1944409,
+      "y": 30.617063600000005
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37317058fde4622c5c7b1457fe1aff13",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات خرم بید\",\"crowdId\":\"37317058fde4622c5c7b1457fe1aff13\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.1944409,\"y\":30.617063600000005}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات خرم بید\",\"location\":{\"x\":53.1944409,\"y\":30.617063600000005},\"crowdId\":\"37317058fde4622c5c7b1457fe1aff13\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات خرم بید\",\"crowdId\":\"37317058fde4622c5c7b1457fe1aff13\",\"zoom\":18.0,\"location\":{\"x\":53.1944409,\"y\":30.617063600000005}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2176648,
+     30.4216211
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهیدآباد",
+    "address": "فارس، شهرستان خرم بید، بخش مشهد مرغاب، اصفهان - شیراز",
+    "address_city": null,
+    "county": "Khorambid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "6be79b36c23742c7d2b77e63c7249f4b",
+    "poi_id": "poi_7130291",
+    "neshan_url": "https://neshan.org/maps/places/6be79b36c23742c7d2b77e63c7249f4b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7130291",
+     "title": "مخابرات شهیدآباد",
+     "subtitle": "فارس، شهرستان خرم بید، بخش مشهد مرغاب، اصفهان - شیراز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.217664800127984,
+      "y": 30.421621087733453
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6be79b36c23742c7d2b77e63c7249f4b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهیدآباد\",\"crowdId\":\"6be79b36c23742c7d2b77e63c7249f4b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.217664800127984,\"y\":30.421621087733453}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهیدآباد\",\"location\":{\"x\":53.217664800127984,\"y\":30.421621087733453},\"crowdId\":\"6be79b36c23742c7d2b77e63c7249f4b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهیدآباد\",\"crowdId\":\"6be79b36c23742c7d2b77e63c7249f4b\",\"zoom\":18.0,\"location\":{\"x\":53.217664800127984,\"y\":30.421621087733453}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3221518,
+     30.4289009
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دیجیتال مظفرآباد",
+    "address": "فارس، شهرستان خرم بید، بخش مشهد مرغاب",
+    "address_city": null,
+    "county": "Khorambid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4f36ec2b252edd5dbeeda2d382dfc981",
+    "poi_id": "poi_733095",
+    "neshan_url": "https://neshan.org/maps/places/4f36ec2b252edd5dbeeda2d382dfc981",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_733095",
+     "title": "مرکز مخابرات دیجیتال مظفرآباد",
+     "subtitle": "فارس، شهرستان خرم بید، بخش مشهد مرغاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.32215178396757,
+      "y": 30.42890094388211
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4f36ec2b252edd5dbeeda2d382dfc981",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دیجیتال مظفرآباد\",\"crowdId\":\"4f36ec2b252edd5dbeeda2d382dfc981\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.32215178396757,\"y\":30.42890094388211,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دیجیتال مظفرآباد\",\"location\":{\"x\":53.32215178396757,\"y\":30.42890094388211,\"valid\":true},\"crowdId\":\"4f36ec2b252edd5dbeeda2d382dfc981\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دیجیتال مظفرآباد\",\"crowdId\":\"4f36ec2b252edd5dbeeda2d382dfc981\",\"zoom\":18.0,\"location\":{\"x\":53.32215178396757,\"y\":30.42890094388211,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

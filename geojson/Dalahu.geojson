@@ -1,0 +1,486 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dalahu",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.827Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2553553,
+     34.2822751
+    ]
+   },
+   "properties": {
+    "name": "برج مخابرات کرند غرب",
+    "address": "استان کرمانشاه، شهرستان دالاهو",
+    "address_city": null,
+    "county": "Dalahu",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/b3f/213289_507749_Thumbnail.jpeg"
+    ],
+    "hash_id": "b3f564d1603eb0a9ed7a0d5b7a6a2f71",
+    "poi_id": "poi_5889013",
+    "neshan_url": "https://neshan.org/maps/places/b3f564d1603eb0a9ed7a0d5b7a6a2f71",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5889013",
+     "title": "برج مخابرات کرند غرب",
+     "subtitle": "استان کرمانشاه، شهرستان دالاهو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.25535531655046,
+      "y": 34.28227510449581
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b3f564d1603eb0a9ed7a0d5b7a6a2f71",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b3f/213289_507749_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"برج مخابرات کرند غرب\",\"crowdId\":\"b3f564d1603eb0a9ed7a0d5b7a6a2f71\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.25535531655046,\"y\":34.28227510449581,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"برج مخابرات کرند غرب\",\"location\":{\"x\":46.25535531655046,\"y\":34.28227510449581,\"valid\":true},\"crowdId\":\"b3f564d1603eb0a9ed7a0d5b7a6a2f71\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"برج مخابرات کرند غرب\",\"crowdId\":\"b3f564d1603eb0a9ed7a0d5b7a6a2f71\",\"zoom\":18.0,\"location\":{\"x\":46.25535531655046,\"y\":34.28227510449581,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.9830868,
+     34.4732022
+    ]
+   },
+   "properties": {
+    "name": "مرکز‌ مخابرات شهر ریجاب",
+    "address": "استان کرمانشاه، ریجاب، شالان، بانمزارن",
+    "address_city": null,
+    "county": "Dalahu",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f4b126aa2c31161ffe79dfd12c72fd2e",
+    "poi_id": "poi_5678155",
+    "neshan_url": "https://neshan.org/maps/places/f4b126aa2c31161ffe79dfd12c72fd2e",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5678155",
+     "title": "مرکز‌ مخابرات شهر ریجاب",
+     "subtitle": "استان کرمانشاه، ریجاب، شالان، بانمزارن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.98308683333849,
+      "y": 34.47320215289164
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f4b126aa2c31161ffe79dfd12c72fd2e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز‌ مخابرات شهر ریجاب\",\"crowdId\":\"f4b126aa2c31161ffe79dfd12c72fd2e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.98308683333849,\"y\":34.47320215289164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز‌ مخابرات شهر ریجاب\",\"location\":{\"x\":45.98308683333849,\"y\":34.47320215289164,\"valid\":true},\"crowdId\":\"f4b126aa2c31161ffe79dfd12c72fd2e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز‌ مخابرات شهر ریجاب\",\"crowdId\":\"f4b126aa2c31161ffe79dfd12c72fd2e\",\"zoom\":18.0,\"location\":{\"x\":45.98308683333849,\"y\":34.47320215289164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.319243,
+     34.499312
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات روستای بریشاه تفنگچی",
+    "address": "استان کرمانشاه، شهرستان دالاهو، بخش گهواره",
+    "address_city": null,
+    "county": "Dalahu",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "09189348009",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "de43f79ad82058e05ba01ee7b3145fb4",
+    "poi_id": "poi_8638615",
+    "neshan_url": "https://neshan.org/maps/places/de43f79ad82058e05ba01ee7b3145fb4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8638615",
+     "title": "دکل مخابرات روستای بریشاه تفنگچی",
+     "subtitle": "استان کرمانشاه، شهرستان دالاهو، بخش گهواره",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.319242993552315,
+      "y": 34.49931199577881
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "de43f79ad82058e05ba01ee7b3145fb4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات روستای بریشاه تفنگچی\",\"crowdId\":\"de43f79ad82058e05ba01ee7b3145fb4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.319242993552315,\"y\":34.49931199577881,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09189348009\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابرات روستای بریشاه تفنگچی\",\"location\":{\"x\":46.319242993552315,\"y\":34.49931199577881,\"valid\":true},\"crowdId\":\"de43f79ad82058e05ba01ee7b3145fb4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات روستای بریشاه تفنگچی\",\"crowdId\":\"de43f79ad82058e05ba01ee7b3145fb4\",\"zoom\":18.0,\"location\":{\"x\":46.319242993552315,\"y\":34.49931199577881,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4179134,
+     34.3460152
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گهواره",
+    "address": "استان کرمانشاه، گهواره، امام خمینی",
+    "address_city": null,
+    "county": "Dalahu",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7479180d83c1dd1ad47049b6ac5efec0",
+    "poi_id": "poi_7217354",
+    "neshan_url": "https://neshan.org/maps/places/7479180d83c1dd1ad47049b6ac5efec0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7217354",
+     "title": "مخابرات گهواره",
+     "subtitle": "استان کرمانشاه، گهواره، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.41791344798999,
+      "y": 34.34601519704432
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7479180d83c1dd1ad47049b6ac5efec0",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گهواره\",\"crowdId\":\"7479180d83c1dd1ad47049b6ac5efec0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.41791344798999,\"y\":34.34601519704432,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گهواره\",\"location\":{\"x\":46.41791344798999,\"y\":34.34601519704432,\"valid\":true},\"crowdId\":\"7479180d83c1dd1ad47049b6ac5efec0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گهواره\",\"crowdId\":\"7479180d83c1dd1ad47049b6ac5efec0\",\"zoom\":18.0,\"location\":{\"x\":46.41791344798999,\"y\":34.34601519704432,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

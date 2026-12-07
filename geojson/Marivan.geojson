@@ -1,0 +1,127 @@
+{
+ "type": "FeatureCollection",
+ "name": "Marivan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.875Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1881558,
+     35.520026
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دارسیران مریوان",
+    "address": "کردستان، مریوان، بلوار پرستار، بلوار کردستان",
+    "address_city": null,
+    "county": "Marivan",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7231f59ec1fa2ad3f63ebd769bc14b49",
+    "poi_id": "poi_8246667",
+    "neshan_url": "https://neshan.org/maps/places/7231f59ec1fa2ad3f63ebd769bc14b49",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8246667",
+     "title": "مرکز مخابرات دارسیران مریوان",
+     "subtitle": "کردستان، مریوان، بلوار پرستار، بلوار کردستان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.18815575524247,
+      "y": 35.52002598775861
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7231f59ec1fa2ad3f63ebd769bc14b49",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دارسیران مریوان\",\"crowdId\":\"7231f59ec1fa2ad3f63ebd769bc14b49\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.18815575524247,\"y\":35.52002598775861}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دارسیران مریوان\",\"location\":{\"x\":46.18815575524247,\"y\":35.52002598775861},\"crowdId\":\"7231f59ec1fa2ad3f63ebd769bc14b49\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دارسیران مریوان\",\"crowdId\":\"7231f59ec1fa2ad3f63ebd769bc14b49\",\"zoom\":18.0,\"location\":{\"x\":46.18815575524247,\"y\":35.52002598775861}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

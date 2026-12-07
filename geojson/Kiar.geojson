@@ -1,0 +1,719 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kiar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.790Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.918543,
+     31.9979643
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهار محال و بختیاری، شهرستان کیار، جاده بلداجی - گهرو",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "787af36b7dc6fc977ec25a7b479dd3df",
+    "poi_id": "poi_8431496",
+    "neshan_url": "https://neshan.org/maps/places/787af36b7dc6fc977ec25a7b479dd3df",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8431496",
+     "title": "مخابرات",
+     "subtitle": "چهار محال و بختیاری، شهرستان کیار، جاده بلداجی - گهرو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.91854304530388,
+      "y": 31.997964253153487
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "787af36b7dc6fc977ec25a7b479dd3df",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"787af36b7dc6fc977ec25a7b479dd3df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.91854304530388,\"y\":31.997964253153487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.91854304530388,\"y\":31.997964253153487,\"valid\":true},\"crowdId\":\"787af36b7dc6fc977ec25a7b479dd3df\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"787af36b7dc6fc977ec25a7b479dd3df\",\"zoom\":18.0,\"location\":{\"x\":50.91854304530388,\"y\":31.997964253153487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.885725,
+     32.1100186
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سرتشنیز",
+    "address": "چهار محال و بختیاری، شهرستان کیار، جاده سرتشنیز، ولیعصر، حافظ شرقی",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0895fa59a82c136de68d0b433a550393",
+    "poi_id": "poi_7372532",
+    "neshan_url": "https://neshan.org/maps/places/0895fa59a82c136de68d0b433a550393",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7372532",
+     "title": "مخابرات سرتشنیز",
+     "subtitle": "چهار محال و بختیاری، شهرستان کیار، جاده سرتشنیز، ولیعصر، حافظ شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.88572502177918,
+      "y": 32.11001862024785
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0895fa59a82c136de68d0b433a550393",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سرتشنیز\",\"crowdId\":\"0895fa59a82c136de68d0b433a550393\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.88572502177918,\"y\":32.11001862024785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سرتشنیز\",\"location\":{\"x\":50.88572502177918,\"y\":32.11001862024785,\"valid\":true},\"crowdId\":\"0895fa59a82c136de68d0b433a550393\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سرتشنیز\",\"crowdId\":\"0895fa59a82c136de68d0b433a550393\",\"zoom\":18.0,\"location\":{\"x\":50.88572502177918,\"y\":32.11001862024785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.88607,
+     32.0129611
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر گهرو",
+    "address": "چهار محال و بختیاری، گهرو، کمربندی گهرو، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6978dbd4f0e37162a20f35942cfbe601",
+    "poi_id": "poi_6013640",
+    "neshan_url": "https://neshan.org/maps/places/6978dbd4f0e37162a20f35942cfbe601",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6013640",
+     "title": "مخابرات شهر گهرو",
+     "subtitle": "چهار محال و بختیاری، گهرو، کمربندی گهرو، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.886070018333946,
+      "y": 32.01296108080507
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6978dbd4f0e37162a20f35942cfbe601",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر گهرو\",\"crowdId\":\"6978dbd4f0e37162a20f35942cfbe601\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.886070018333946,\"y\":32.01296108080507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر گهرو\",\"location\":{\"x\":50.886070018333946,\"y\":32.01296108080507,\"valid\":true},\"crowdId\":\"6978dbd4f0e37162a20f35942cfbe601\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر گهرو\",\"crowdId\":\"6978dbd4f0e37162a20f35942cfbe601\",\"zoom\":18.0,\"location\":{\"x\":50.886070018333946,\"y\":32.01296108080507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7692023,
+     32.0557823
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهارمحال و بختیاری، دستنا، معلم",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "af856c2f07c009b839535a4a4f18a87a",
+    "poi_id": "poi_1197562",
+    "neshan_url": "https://neshan.org/maps/places/af856c2f07c009b839535a4a4f18a87a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1197562",
+     "title": "مخابرات",
+     "subtitle": "چهارمحال و بختیاری، دستنا، معلم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.76920233725203,
+      "y": 32.05578225786794
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "af856c2f07c009b839535a4a4f18a87a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"af856c2f07c009b839535a4a4f18a87a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.76920233725203,\"y\":32.05578225786794}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"af856c2f07c009b839535a4a4f18a87a\",\"zoom\":18.0,\"location\":{\"x\":50.76920233725203,\"y\":32.05578225786794}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7798952,
+     32.1242476
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قلعه تک",
+    "address": "چهارمحال و بختیاری، شهرستان کیار",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "15172e3d2bc623af3bff9cb12ca76a2b",
+    "poi_id": "poi_8431503",
+    "neshan_url": "https://neshan.org/maps/places/15172e3d2bc623af3bff9cb12ca76a2b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8431503",
+     "title": "مخابرات قلعه تک",
+     "subtitle": "چهارمحال و بختیاری، شهرستان کیار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.77989516467108,
+      "y": 32.12424761578952
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "15172e3d2bc623af3bff9cb12ca76a2b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قلعه تک\",\"crowdId\":\"15172e3d2bc623af3bff9cb12ca76a2b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.77989516467108,\"y\":32.12424761578952}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قلعه تک\",\"crowdId\":\"15172e3d2bc623af3bff9cb12ca76a2b\",\"zoom\":18.0,\"location\":{\"x\":50.77989516467108,\"y\":32.12424761578952}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7474061,
+     32.0667361
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سلم",
+    "address": "چهارمحال و بختیاری، شهرستان کیار، جاده جونقان",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a3254d95d00325453e8d2e0a9b692ec6",
+    "poi_id": "poi_8447535",
+    "neshan_url": "https://neshan.org/maps/places/a3254d95d00325453e8d2e0a9b692ec6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8447535",
+     "title": "مخابرات سلم",
+     "subtitle": "چهارمحال و بختیاری، شهرستان کیار، جاده جونقان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.74740608508005,
+      "y": 32.0667361141145
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a3254d95d00325453e8d2e0a9b692ec6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سلم\",\"crowdId\":\"a3254d95d00325453e8d2e0a9b692ec6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.74740608508005,\"y\":32.0667361141145}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سلم\",\"crowdId\":\"a3254d95d00325453e8d2e0a9b692ec6\",\"zoom\":18.0,\"location\":{\"x\":50.74740608508005,\"y\":32.0667361141145}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7658672,
+     31.8945805
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای جغدان",
+    "address": "چهارمحال و بختیاری، شهرستان کیار، بخش ناغان",
+    "address_city": null,
+    "county": "Kiar",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "554ec646c646133fd66c882ea08e7773",
+    "poi_id": "poi_7571765",
+    "neshan_url": "https://neshan.org/maps/places/554ec646c646133fd66c882ea08e7773",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7571765",
+     "title": "مخابرات روستای جغدان",
+     "subtitle": "چهارمحال و بختیاری، شهرستان کیار، بخش ناغان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.76586715453332,
+      "y": 31.894580505869314
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "554ec646c646133fd66c882ea08e7773",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای جغدان\",\"crowdId\":\"554ec646c646133fd66c882ea08e7773\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.76586715453332,\"y\":31.894580505869314}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای جغدان\",\"crowdId\":\"554ec646c646133fd66c882ea08e7773\",\"zoom\":18.0,\"location\":{\"x\":50.76586715453332,\"y\":31.894580505869314}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

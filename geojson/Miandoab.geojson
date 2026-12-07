@@ -1,0 +1,399 @@
+{
+ "type": "FeatureCollection",
+ "name": "Miandoab",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.823Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0902413,
+     36.959934
+    ]
+   },
+   "properties": {
+    "name": "خیابان 14 متری مخابرات",
+    "address": "آذربایجان غربی، میاندواب، ۱۴ متری مخابرات، قوشاچای ( میاندوآب )",
+    "address_city": null,
+    "county": "Miandoab",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57140603",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57140603",
+     "title": "خیابان 14 متری مخابرات",
+     "subtitle": "آذربایجان غربی، میاندواب، ۱۴ متری مخابرات، قوشاچای ( میاندوآب )",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.09024127027263,
+      "y": 36.95993396097426
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان 14 متری مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.09024127027263,\"y\":36.95993396097426}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 14 متری مخابرات\",\"zoom\":17.0,\"location\":{\"x\":46.09024127027263,\"y\":36.95993396097426}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1316198,
+     36.9549122
+    ]
+   },
+   "properties": {
+    "name": "قدیم مخابرات",
+    "address": "آذربایجان غربی، میاندواب، قوشاچای ( میاندوآب )",
+    "address_city": null,
+    "county": "Miandoab",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56736141",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56736141",
+     "title": "قدیم مخابرات",
+     "subtitle": "آذربایجان غربی، میاندواب، قوشاچای ( میاندوآب )",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 46.13161982090281,
+      "y": 36.95491218729802
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"قدیم مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.13161982090281,\"y\":36.95491218729802}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قدیم مخابرات\",\"zoom\":15.0,\"location\":{\"x\":46.13161982090281,\"y\":36.95491218729802}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2523189,
+     36.9497791
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان غربی، شهرستان میاندواب، بخش باروق، مخابرات",
+    "address_city": null,
+    "county": "Miandoab",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56577474_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56577474_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان میاندواب، بخش باروق، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.252318916734126,
+      "y": 36.94977907446115
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.252318916734126,\"y\":36.94977907446115,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.252318916734126,\"y\":36.94977907446115,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.252318916734126,\"y\":36.94977907446115,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.97266,
+     37.1210586
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات",
+    "address": "آذربایجان غربی، چهاربرج، امام خمینی",
+    "address_city": null,
+    "county": "Miandoab",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bfef9d8b9609ead463a377695a64310c",
+    "poi_id": "poi_1143933",
+    "neshan_url": "https://neshan.org/maps/places/bfef9d8b9609ead463a377695a64310c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.724Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1143933",
+     "title": "شرکت مخابرات",
+     "subtitle": "آذربایجان غربی، چهاربرج، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.97266002933542,
+      "y": 37.121058632870586
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bfef9d8b9609ead463a377695a64310c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات\",\"crowdId\":\"bfef9d8b9609ead463a377695a64310c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.97266002933542,\"y\":37.121058632870586}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"crowdId\":\"bfef9d8b9609ead463a377695a64310c\",\"zoom\":18.0,\"location\":{\"x\":45.97266002933542,\"y\":37.121058632870586}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

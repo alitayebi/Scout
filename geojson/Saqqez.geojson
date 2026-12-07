@@ -1,0 +1,251 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saqqez",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.854Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.286039,
+     36.2309718
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "کردستان، سقز، قاضی کوثر، دکتر خالدی",
+    "address_city": null,
+    "county": "Saqqez",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4b9de6ad8041a79a26f8bf594bbb7016",
+    "poi_id": "poi_1218265",
+    "neshan_url": "https://neshan.org/maps/places/4b9de6ad8041a79a26f8bf594bbb7016",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1218265",
+     "title": "مخابرات",
+     "subtitle": "کردستان، سقز، قاضی کوثر، دکتر خالدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.28603895957837,
+      "y": 36.23097178697821
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4b9de6ad8041a79a26f8bf594bbb7016",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"4b9de6ad8041a79a26f8bf594bbb7016\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.28603895957837,\"y\":36.23097178697821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.28603895957837,\"y\":36.23097178697821,\"valid\":true},\"crowdId\":\"4b9de6ad8041a79a26f8bf594bbb7016\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"4b9de6ad8041a79a26f8bf594bbb7016\",\"zoom\":18.0,\"location\":{\"x\":46.28603895957837,\"y\":36.23097178697821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.276021,
+     36.2389961
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان سقز",
+    "address": "کردستان، سقز، بلوار صلاح الدین ایوبی، بلوار هفتم تیر",
+    "address_city": null,
+    "county": "Saqqez",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/377/4418813_17248584_Thumbnail.jpeg"
+    ],
+    "hash_id": "377f728b01cbda5ebab0e1f2aadc604b",
+    "poi_id": "poi_1169155",
+    "neshan_url": "https://neshan.org/maps/places/377f728b01cbda5ebab0e1f2aadc604b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1169155",
+     "title": "اداره مخابرات شهرستان سقز",
+     "subtitle": "کردستان، سقز، بلوار صلاح الدین ایوبی، بلوار هفتم تیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.27602101192635,
+      "y": 36.238996134657825
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "377f728b01cbda5ebab0e1f2aadc604b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/377/4418813_17248584_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان سقز\",\"crowdId\":\"377f728b01cbda5ebab0e1f2aadc604b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.27602101192635,\"y\":36.238996134657825,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سقز\",\"location\":{\"x\":46.27602101192635,\"y\":36.238996134657825,\"valid\":true},\"crowdId\":\"377f728b01cbda5ebab0e1f2aadc604b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سقز\",\"crowdId\":\"377f728b01cbda5ebab0e1f2aadc604b\",\"zoom\":18.0,\"location\":{\"x\":46.27602101192635,\"y\":36.238996134657825,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

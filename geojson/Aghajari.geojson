@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "name": "Aghajari",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.895Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.8312861,
+     30.6994924
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، آغاجاری، فرمانداری، امام خمینی",
+    "address_city": null,
+    "county": "Aghajari",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6c882fe9f57537254fd01d1843cca003",
+    "poi_id": "poi_6022309",
+    "neshan_url": "https://neshan.org/maps/places/6c882fe9f57537254fd01d1843cca003",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6022309",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، آغاجاری، فرمانداری، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.83128605913387,
+      "y": 30.699492440193563
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6c882fe9f57537254fd01d1843cca003",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"6c882fe9f57537254fd01d1843cca003\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.83128605913387,\"y\":30.699492440193563}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"6c882fe9f57537254fd01d1843cca003\",\"zoom\":18.0,\"location\":{\"x\":49.83128605913387,\"y\":30.699492440193563}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

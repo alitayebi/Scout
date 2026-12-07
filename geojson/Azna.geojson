@@ -1,0 +1,566 @@
+{
+ "type": "FeatureCollection",
+ "name": "Azna",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.820Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4582461,
+     33.4528684
+    ]
+   },
+   "properties": {
+    "name": "میرصفی (میدان مخابرات)",
+    "address": "لرستان، ازنا، طالقانی، رجایی، میر صفی",
+    "address_city": null,
+    "county": "Azna",
+    "province": "لرستان",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56735171_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56735171_1",
+     "title": "میرصفی (میدان مخابرات)",
+     "subtitle": "لرستان، ازنا، طالقانی، رجایی، میر صفی",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 49.458246132648114,
+      "y": 33.45286841209177
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.5,\"uri\":null,\"title\":\"میرصفی (میدان مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.458246132648114,\"y\":33.45286841209177,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میرصفی (میدان مخابرات)\",\"location\":{\"x\":49.458246132648114,\"y\":33.45286841209177,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میرصفی (میدان مخابرات)\",\"crowdId\":null,\"zoom\":16.5,\"location\":{\"x\":49.458246132648114,\"y\":33.45286841209177,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4584198,
+     33.4532178
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات شهرستان ازنا",
+    "address": "لرستان، ازنا، طالقانی، رجایی، میر صفی",
+    "address_city": null,
+    "county": "Azna",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "189b0fd6112bca2f09c60325146c6504",
+    "poi_id": "poi_1114640",
+    "neshan_url": "https://neshan.org/maps/places/189b0fd6112bca2f09c60325146c6504",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1114640",
+     "title": "اداره کل مخابرات شهرستان ازنا",
+     "subtitle": "لرستان، ازنا، طالقانی، رجایی، میر صفی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.45841975549838,
+      "y": 33.453217813921185
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "189b0fd6112bca2f09c60325146c6504",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات شهرستان ازنا\",\"crowdId\":\"189b0fd6112bca2f09c60325146c6504\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.45841975549838,\"y\":33.453217813921185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات شهرستان ازنا\",\"location\":{\"x\":49.45841975549838,\"y\":33.453217813921185,\"valid\":true},\"crowdId\":\"189b0fd6112bca2f09c60325146c6504\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات شهرستان ازنا\",\"crowdId\":\"189b0fd6112bca2f09c60325146c6504\",\"zoom\":18.0,\"location\":{\"x\":49.45841975549838,\"y\":33.453217813921185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5555191,
+     33.5567863
+    ]
+   },
+   "properties": {
+    "name": "مخابرات فرزیان",
+    "address": "لرستان، شهرستان ازنا، بخش جاپلق، جاده فرزیان",
+    "address_city": null,
+    "county": "Azna",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2e5f57aa4de329e5979dfa754caef063",
+    "poi_id": "poi_1507295",
+    "neshan_url": "https://neshan.org/maps/places/2e5f57aa4de329e5979dfa754caef063",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1507295",
+     "title": "مخابرات فرزیان",
+     "subtitle": "لرستان، شهرستان ازنا، بخش جاپلق، جاده فرزیان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.555519143095964,
+      "y": 33.556786330027
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2e5f57aa4de329e5979dfa754caef063",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات فرزیان\",\"crowdId\":\"2e5f57aa4de329e5979dfa754caef063\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.555519143095964,\"y\":33.556786330027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات فرزیان\",\"location\":{\"x\":49.555519143095964,\"y\":33.556786330027,\"valid\":true},\"crowdId\":\"2e5f57aa4de329e5979dfa754caef063\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات فرزیان\",\"crowdId\":\"2e5f57aa4de329e5979dfa754caef063\",\"zoom\":18.0,\"location\":{\"x\":49.555519143095964,\"y\":33.556786330027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5302128,
+     33.3992201
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات اشرف آباد",
+    "address": "لرستان، شهرستان ازنا",
+    "address_city": null,
+    "county": "Azna",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1e98a338493580a655b24e9bf4693078",
+    "poi_id": "poi_1507245",
+    "neshan_url": "https://neshan.org/maps/places/1e98a338493580a655b24e9bf4693078",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1507245",
+     "title": "مرکز مخابرات اشرف آباد",
+     "subtitle": "لرستان، شهرستان ازنا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.53021277493257,
+      "y": 33.39922010305122
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1e98a338493580a655b24e9bf4693078",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات اشرف آباد\",\"crowdId\":\"1e98a338493580a655b24e9bf4693078\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.53021277493257,\"y\":33.39922010305122,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات اشرف آباد\",\"location\":{\"x\":49.53021277493257,\"y\":33.39922010305122,\"valid\":true},\"crowdId\":\"1e98a338493580a655b24e9bf4693078\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات اشرف آباد\",\"crowdId\":\"1e98a338493580a655b24e9bf4693078\",\"zoom\":18.0,\"location\":{\"x\":49.53021277493257,\"y\":33.39922010305122,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5220904,
+     33.5917334
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مومن آباد",
+    "address": "لرستان، مومن اباد، مومن اباد، بلوار امام جنوبی",
+    "address_city": null,
+    "county": "Azna",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "cdc5031a27fff052bf9ac5dea26fdf84",
+    "poi_id": "poi_8185399",
+    "neshan_url": "https://neshan.org/maps/places/cdc5031a27fff052bf9ac5dea26fdf84",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8185399",
+     "title": "مخابرات مومن آباد",
+     "subtitle": "لرستان، مومن اباد، مومن اباد، بلوار امام جنوبی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.52209041474137,
+      "y": 33.59173337957156
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cdc5031a27fff052bf9ac5dea26fdf84",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مومن آباد\",\"crowdId\":\"cdc5031a27fff052bf9ac5dea26fdf84\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.52209041474137,\"y\":33.59173337957156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مومن آباد\",\"location\":{\"x\":49.52209041474137,\"y\":33.59173337957156,\"valid\":true},\"crowdId\":\"cdc5031a27fff052bf9ac5dea26fdf84\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مومن آباد\",\"crowdId\":\"cdc5031a27fff052bf9ac5dea26fdf84\",\"zoom\":18.0,\"location\":{\"x\":49.52209041474137,\"y\":33.59173337957156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

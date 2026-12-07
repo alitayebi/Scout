@@ -1,0 +1,1634 @@
+{
+ "type": "FeatureCollection",
+ "name": "Isfahan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.771Z",
+  "feature_count": 14
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6896517,
+     32.7161133
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات (28)",
+    "address": "استان اصفهان، اصفهان، مخابرات (۲۸) (محله یونارت)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57175586",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57175586",
+     "title": "خیابان مخابرات (28)",
+     "subtitle": "استان اصفهان، اصفهان، مخابرات (۲۸) (محله یونارت)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.689651749999996,
+      "y": 32.71611325000001
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات (28)\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.689651749999996,\"y\":32.71611325000001}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات (28)\",\"zoom\":17.0,\"location\":{\"x\":51.689651749999996,\"y\":32.71611325000001}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6751436,
+     32.7107018
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، اصفهان، مخابرات (محله بهارستان)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56995851",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56995851",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، اصفهان، مخابرات (محله بهارستان)",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 51.67514360217944,
+      "y": 32.71070182119957
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":14.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.67514360217944,\"y\":32.71070182119957}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":14.0,\"location\":{\"x\":51.67514360217944,\"y\":32.71070182119957}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.609733,
+     32.7241154
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، اصفهان، مخابرات (محله عاشق آباد)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56737689",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56737689",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، اصفهان، مخابرات (محله عاشق آباد)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 51.60973295441482,
+      "y": 32.724115431712704
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.60973295441482,\"y\":32.724115431712704}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":51.60973295441482,\"y\":32.724115431712704}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6610538,
+     32.7110145
+    ]
+   },
+   "properties": {
+    "name": "فضای سبز مخابرات",
+    "address": "استان اصفهان، اصفهان، سید رضی، مخابرات (محله طامه)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "بوستان",
+    "category_id": "park",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f6d1471a1bb01a875e74d633863f7134",
+    "poi_id": "poi_8264808",
+    "neshan_url": "https://neshan.org/maps/places/f6d1471a1bb01a875e74d633863f7134",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8264808",
+     "title": "فضای سبز مخابرات",
+     "subtitle": "استان اصفهان، اصفهان، سید رضی، مخابرات (محله طامه)",
+     "category": "place",
+     "type": "park",
+     "location": {
+      "x": 51.66105380053494,
+      "y": 32.711014478972565
+     },
+     "zoom": 17.5,
+     "iconUri": "64/park.png",
+     "typeTitle": "بوستان",
+     "crowdId": "f6d1471a1bb01a875e74d633863f7134",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/park.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"فضای سبز مخابرات\",\"crowdId\":\"f6d1471a1bb01a875e74d633863f7134\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.66105380053494,\"y\":32.711014478972565}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فضای سبز مخابرات\",\"crowdId\":\"f6d1471a1bb01a875e74d633863f7134\",\"zoom\":17.5,\"location\":{\"x\":51.66105380053494,\"y\":32.711014478972565}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6551927,
+     32.6337895
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان اصفهان، اصفهان، حکیم نظامی، شهید قندی (محله جلفا)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03136244999",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "affed8f72eb4e438cd0c89cb7893fdb7",
+    "poi_id": "poi_7276566",
+    "neshan_url": "https://neshan.org/maps/places/affed8f72eb4e438cd0c89cb7893fdb7",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7276566",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان اصفهان، اصفهان، حکیم نظامی، شهید قندی (محله جلفا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.655192714528816,
+      "y": 32.63378945304346
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "affed8f72eb4e438cd0c89cb7893fdb7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"affed8f72eb4e438cd0c89cb7893fdb7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.655192714528816,\"y\":32.63378945304346,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03136244999\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":51.655192714528816,\"y\":32.63378945304346,\"valid\":true},\"crowdId\":\"affed8f72eb4e438cd0c89cb7893fdb7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"affed8f72eb4e438cd0c89cb7893fdb7\",\"zoom\":18.0,\"location\":{\"x\":51.655192714528816,\"y\":32.63378945304346,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6659624,
+     32.6309114
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات منطقه اصفهان",
+    "address": "استان اصفهان، اصفهان، چهار باغ بالا، شهید اسکندر سرکوب (19) (محله سعادت اباد)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03136660033",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.4,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fd9/193274_457456_Thumbnail.jpeg"
+    ],
+    "hash_id": "fd9d668c3705aaf0197a902f1e587e31",
+    "poi_id": "poi_5860522",
+    "neshan_url": "https://neshan.org/maps/places/fd9d668c3705aaf0197a902f1e587e31",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5860522",
+     "title": "مدیریت مخابرات منطقه اصفهان",
+     "subtitle": "استان اصفهان، اصفهان، چهار باغ بالا، شهید اسکندر سرکوب (19) (محله سعادت اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.66596244272892,
+      "y": 32.630911442974025
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fd9d668c3705aaf0197a902f1e587e31",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.4,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fd9/193274_457456_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات منطقه اصفهان\",\"crowdId\":\"fd9d668c3705aaf0197a902f1e587e31\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.66596244272892,\"y\":32.630911442974025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03136660033\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات منطقه اصفهان\",\"location\":{\"x\":51.66596244272892,\"y\":32.630911442974025,\"valid\":true},\"crowdId\":\"fd9d668c3705aaf0197a902f1e587e31\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات منطقه اصفهان\",\"crowdId\":\"fd9d668c3705aaf0197a902f1e587e31\",\"zoom\":18.0,\"location\":{\"x\":51.66596244272892,\"y\":32.630911442974025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6179189,
+     32.6254733
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات استقلال",
+    "address": "استان اصفهان، اصفهان، حبیب اللهی (محله باغ زیار)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "8b9f65502671a2e59bd868f31863c84c",
+    "poi_id": "poi_297974",
+    "neshan_url": "https://neshan.org/maps/places/8b9f65502671a2e59bd868f31863c84c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_297974",
+     "title": "مرکز مخابرات استقلال",
+     "subtitle": "استان اصفهان، اصفهان، حبیب اللهی (محله باغ زیار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.6179189,
+      "y": 32.62547329999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8b9f65502671a2e59bd868f31863c84c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات استقلال\",\"crowdId\":\"8b9f65502671a2e59bd868f31863c84c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.6179189,\"y\":32.62547329999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://tce.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات استقلال\",\"location\":{\"x\":51.6179189,\"y\":32.62547329999999,\"valid\":true},\"crowdId\":\"8b9f65502671a2e59bd868f31863c84c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات استقلال\",\"crowdId\":\"8b9f65502671a2e59bd868f31863c84c\",\"zoom\":18.0,\"location\":{\"x\":51.6179189,\"y\":32.62547329999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5766118,
+     32.6353892
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56737168_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56737168_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.57661178334405,
+      "y": 32.63538916699313
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.57661178334405,\"y\":32.63538916699313,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.57661178334405,\"y\":32.63538916699313,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.57661178334405,\"y\":32.63538916699313,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6738798,
+     32.550935
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید صدری",
+    "address": "استان اصفهان، اصفهان، غدیر، فارابی 3",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "8799c185adbe3436814956afc8bc87b7",
+    "poi_id": "poi_1307905",
+    "neshan_url": "https://neshan.org/maps/places/8799c185adbe3436814956afc8bc87b7",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1307905",
+     "title": "مرکز مخابرات شهید صدری",
+     "subtitle": "استان اصفهان، اصفهان، غدیر، فارابی 3",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.673879790021836,
+      "y": 32.55093498511305
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8799c185adbe3436814956afc8bc87b7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید صدری\",\"crowdId\":\"8799c185adbe3436814956afc8bc87b7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.673879790021836,\"y\":32.55093498511305,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدری\",\"location\":{\"x\":51.673879790021836,\"y\":32.55093498511305,\"valid\":true},\"crowdId\":\"8799c185adbe3436814956afc8bc87b7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدری\",\"crowdId\":\"8799c185adbe3436814956afc8bc87b7\",\"zoom\":18.0,\"location\":{\"x\":51.673879790021836,\"y\":32.55093498511305,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5986961,
+     32.6161095
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام علی",
+    "address": "استان اصفهان، اصفهان، قایمیه، مقداد (کوی گلزار)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/662/741990_2538505_Thumbnail.jpeg"
+    ],
+    "hash_id": "662d2329cbec912e65145880624e37a9",
+    "poi_id": "poi_6369419",
+    "neshan_url": "https://neshan.org/maps/places/662d2329cbec912e65145880624e37a9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6369419",
+     "title": "مرکز مخابرات امام علی",
+     "subtitle": "استان اصفهان، اصفهان، قایمیه، مقداد (کوی گلزار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.59869613842096,
+      "y": 32.61610953896208
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "662d2329cbec912e65145880624e37a9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/662/741990_2538505_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام علی\",\"crowdId\":\"662d2329cbec912e65145880624e37a9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.59869613842096,\"y\":32.61610953896208,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام علی\",\"location\":{\"x\":51.59869613842096,\"y\":32.61610953896208,\"valid\":true},\"crowdId\":\"662d2329cbec912e65145880624e37a9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام علی\",\"crowdId\":\"662d2329cbec912e65145880624e37a9\",\"zoom\":18.0,\"location\":{\"x\":51.59869613842096,\"y\":32.61610953896208,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.66763,
+     32.5451029
+    ]
+   },
+   "properties": {
+    "name": "خدمات برق و مخابرات کوشا",
+    "address": "استان اصفهان، اصفهان، غدیر",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "فروشگاه کالای برق",
+    "category_id": "electrician",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5a17e21d5f174f50691a3e3944d1404d",
+    "poi_id": "poi_532277",
+    "neshan_url": "https://neshan.org/maps/places/5a17e21d5f174f50691a3e3944d1404d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_532277",
+     "title": "خدمات برق و مخابرات کوشا",
+     "subtitle": "استان اصفهان، اصفهان، غدیر",
+     "category": "place",
+     "type": "electrician",
+     "location": {
+      "x": 51.66763000776997,
+      "y": 32.54510286968775
+     },
+     "zoom": 20,
+     "iconUri": "64/repair.png",
+     "typeTitle": "فروشگاه کالای برق",
+     "crowdId": "5a17e21d5f174f50691a3e3944d1404d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"خدمات برق و مخابرات کوشا\",\"crowdId\":\"5a17e21d5f174f50691a3e3944d1404d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.66763000776997,\"y\":32.54510286968775,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات برق و مخابرات کوشا\",\"location\":{\"x\":51.66763000776997,\"y\":32.54510286968775,\"valid\":true},\"crowdId\":\"5a17e21d5f174f50691a3e3944d1404d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات برق و مخابرات کوشا\",\"crowdId\":\"5a17e21d5f174f50691a3e3944d1404d\",\"zoom\":20.0,\"location\":{\"x\":51.66763000776997,\"y\":32.54510286968775,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5765354,
+     32.6347173
+    ]
+   },
+   "properties": {
+    "name": "تعمیرگاه موتور سیکلت (محسن سجاد)",
+    "address": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "تعمیرگاه موتورسیکلت",
+    "category_id": "motorcycle_repair_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "20c6648425f39e669b5595cb95139b6e",
+    "poi_id": "poi_2070655",
+    "neshan_url": "https://neshan.org/maps/places/20c6648425f39e669b5595cb95139b6e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2070655",
+     "title": "تعمیرگاه موتور سیکلت (محسن سجاد)",
+     "subtitle": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+     "category": "place",
+     "type": "motorcycle_repair_shop",
+     "location": {
+      "x": 51.57653543601344,
+      "y": 32.63471731995947
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "تعمیرگاه موتورسیکلت",
+     "crowdId": "20c6648425f39e669b5595cb95139b6e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعمیرگاه موتور سیکلت (محسن سجاد)\",\"crowdId\":\"20c6648425f39e669b5595cb95139b6e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.57653543601344,\"y\":32.63471731995947,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعمیرگاه موتور سیکلت (محسن سجاد)\",\"location\":{\"x\":51.57653543601344,\"y\":32.63471731995947,\"valid\":true},\"crowdId\":\"20c6648425f39e669b5595cb95139b6e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعمیرگاه موتور سیکلت (محسن سجاد)\",\"crowdId\":\"20c6648425f39e669b5595cb95139b6e\",\"zoom\":19.0,\"location\":{\"x\":51.57653543601344,\"y\":32.63471731995947,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5766977,
+     32.6359232
+    ]
+   },
+   "properties": {
+    "name": "لبنیات مزرعه",
+    "address": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "لبنیاتی",
+    "category_id": "dairy_store",
+    "category_group": "place",
+    "phone": "09139660931",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8e05ef83f4afdca7d7d2785a0bdf6c66",
+    "poi_id": "poi_7627481",
+    "neshan_url": "https://neshan.org/maps/places/8e05ef83f4afdca7d7d2785a0bdf6c66",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7627481",
+     "title": "لبنیات مزرعه",
+     "subtitle": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+     "category": "place",
+     "type": "dairy_store",
+     "location": {
+      "x": 51.576697660850854,
+      "y": 32.63592322168487
+     },
+     "zoom": 18,
+     "iconUri": "64/dairy_store.png",
+     "typeTitle": "لبنیاتی",
+     "crowdId": "8e05ef83f4afdca7d7d2785a0bdf6c66",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/dairy_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"لبنیات مزرعه\",\"crowdId\":\"8e05ef83f4afdca7d7d2785a0bdf6c66\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.576697660850854,\"y\":32.63592322168487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09139660931\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لبنیات مزرعه\",\"location\":{\"x\":51.576697660850854,\"y\":32.63592322168487,\"valid\":true},\"crowdId\":\"8e05ef83f4afdca7d7d2785a0bdf6c66\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لبنیات مزرعه\",\"crowdId\":\"8e05ef83f4afdca7d7d2785a0bdf6c66\",\"zoom\":18.0,\"location\":{\"x\":51.576697660850854,\"y\":32.63592322168487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5764412,
+     32.6346282
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت ساحل",
+    "address": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+    "address_city": null,
+    "county": "Isfahan",
+    "province": "اصفهان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": "03137882070",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "56effae848080de9c00f72441f8b1b9d",
+    "poi_id": "poi_177570",
+    "neshan_url": "https://neshan.org/maps/places/56effae848080de9c00f72441f8b1b9d",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_177570",
+     "title": "سوپر مارکت ساحل",
+     "subtitle": "استان اصفهان، اصفهان، قایمیه، مخابرات (محله قایمیه)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 51.5764412,
+      "y": 32.634628199999995
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "56effae848080de9c00f72441f8b1b9d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت ساحل\",\"crowdId\":\"56effae848080de9c00f72441f8b1b9d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.5764412,\"y\":32.634628199999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03137882070\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت ساحل\",\"location\":{\"x\":51.5764412,\"y\":32.634628199999995,\"valid\":true},\"crowdId\":\"56effae848080de9c00f72441f8b1b9d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت ساحل\",\"crowdId\":\"56effae848080de9c00f72441f8b1b9d\",\"zoom\":18.0,\"location\":{\"x\":51.5764412,\"y\":32.634628199999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "شبانه‌روزی",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bajestan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.862Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.8499922,
+     34.5174585
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان بجستان",
+    "address_city": null,
+    "county": "Bajestan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "40e69a2c8186829560ad6cd9f835acf1",
+    "poi_id": "poi_8526878",
+    "neshan_url": "https://neshan.org/maps/places/40e69a2c8186829560ad6cd9f835acf1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8526878",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان بجستان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.84999223520701,
+      "y": 34.51745851419848
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "40e69a2c8186829560ad6cd9f835acf1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"40e69a2c8186829560ad6cd9f835acf1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.84999223520701,\"y\":34.51745851419848}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"40e69a2c8186829560ad6cd9f835acf1\",\"zoom\":18.0,\"location\":{\"x\":57.84999223520701,\"y\":34.51745851419848}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.1758931,
+     34.5166831
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، بجستان، ایت الله مدنی، امام خمینی",
+    "address_city": null,
+    "county": "Bajestan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05156525903",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "36b3f9413a9b77f23a070a70e283c1bf",
+    "poi_id": "poi_5804178",
+    "neshan_url": "https://neshan.org/maps/places/36b3f9413a9b77f23a070a70e283c1bf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5804178",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، بجستان، ایت الله مدنی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.17589305072563,
+      "y": 34.51668307358747
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "36b3f9413a9b77f23a070a70e283c1bf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"36b3f9413a9b77f23a070a70e283c1bf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.17589305072563,\"y\":34.51668307358747,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05156525903\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":58.17589305072563,\"y\":34.51668307358747,\"valid\":true},\"crowdId\":\"36b3f9413a9b77f23a070a70e283c1bf\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"36b3f9413a9b77f23a070a70e283c1bf\",\"zoom\":18.0,\"location\":{\"x\":58.17589305072563,\"y\":34.51668307358747,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

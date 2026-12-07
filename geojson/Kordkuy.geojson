@@ -1,0 +1,457 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kordkuy",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.826Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.1940593,
+     36.7987296
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "گلستان، شهرستان کردکوی، کردکوی - گرگان، جاده ایلوار",
+    "address_city": null,
+    "county": "Kordkuy",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "05f6db659c8ac052ae265eb9928f1d2e",
+    "poi_id": "poi_8262674",
+    "neshan_url": "https://neshan.org/maps/places/05f6db659c8ac052ae265eb9928f1d2e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8262674",
+     "title": "مخابرات",
+     "subtitle": "گلستان، شهرستان کردکوی، کردکوی - گرگان، جاده ایلوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.194059288766816,
+      "y": 36.79872959778534
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "05f6db659c8ac052ae265eb9928f1d2e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"05f6db659c8ac052ae265eb9928f1d2e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.194059288766816,\"y\":36.79872959778534}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"05f6db659c8ac052ae265eb9928f1d2e\",\"zoom\":18.0,\"location\":{\"x\":54.194059288766816,\"y\":36.79872959778534}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.1719721,
+     36.7617612
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "گلستان، شهرستان کردکوی، جاده قدیم گرگان - کردکوی، بالاجاده",
+    "address_city": null,
+    "county": "Kordkuy",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5ec76fd6e502345087bffabdb7f21f35",
+    "poi_id": "poi_6368628",
+    "neshan_url": "https://neshan.org/maps/places/5ec76fd6e502345087bffabdb7f21f35",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6368628",
+     "title": "اداره مخابرات",
+     "subtitle": "گلستان، شهرستان کردکوی، جاده قدیم گرگان - کردکوی، بالاجاده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.1719721362169,
+      "y": 36.761761191686574
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5ec76fd6e502345087bffabdb7f21f35",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"5ec76fd6e502345087bffabdb7f21f35\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.1719721362169,\"y\":36.761761191686574}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"5ec76fd6e502345087bffabdb7f21f35\",\"zoom\":18.0,\"location\":{\"x\":54.1719721362169,\"y\":36.761761191686574}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2381393,
+     36.8036447
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستای دنگلان",
+    "address": "گلستان، شهرستان کردکوی، کردکوی - گرگان، امام خمینی",
+    "address_city": null,
+    "county": "Kordkuy",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01734338200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "236cd547746006360a0c20cee49e70f4",
+    "poi_id": "poi_5940674",
+    "neshan_url": "https://neshan.org/maps/places/236cd547746006360a0c20cee49e70f4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.727Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5940674",
+     "title": "مرکز مخابرات روستای دنگلان",
+     "subtitle": "گلستان، شهرستان کردکوی، کردکوی - گرگان، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.238139329371045,
+      "y": 36.80364468354686
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "236cd547746006360a0c20cee49e70f4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستای دنگلان\",\"crowdId\":\"236cd547746006360a0c20cee49e70f4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.238139329371045,\"y\":36.80364468354686,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01734338200\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای دنگلان\",\"location\":{\"x\":54.238139329371045,\"y\":36.80364468354686,\"valid\":true},\"crowdId\":\"236cd547746006360a0c20cee49e70f4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای دنگلان\",\"crowdId\":\"236cd547746006360a0c20cee49e70f4\",\"zoom\":18.0,\"location\":{\"x\":54.238139329371045,\"y\":36.80364468354686,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.1100413,
+     36.7983636
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان کردکوی",
+    "address": "گلستان، کردکوی، بلوار ولی عصر",
+    "address_city": null,
+    "county": "Kordkuy",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b69/2566657_11544132_Thumbnail.jpeg"
+    ],
+    "hash_id": "b6918d3e02ed9bf7a8226c319ed5e1b2",
+    "poi_id": "poi_525573",
+    "neshan_url": "https://neshan.org/maps/places/b6918d3e02ed9bf7a8226c319ed5e1b2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_525573",
+     "title": "مخابرات شهرستان کردکوی",
+     "subtitle": "گلستان، کردکوی، بلوار ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.11004131688464,
+      "y": 36.79836362541979
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b6918d3e02ed9bf7a8226c319ed5e1b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b69/2566657_11544132_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان کردکوی\",\"crowdId\":\"b6918d3e02ed9bf7a8226c319ed5e1b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.11004131688464,\"y\":36.79836362541979,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان کردکوی\",\"location\":{\"x\":54.11004131688464,\"y\":36.79836362541979,\"valid\":true},\"crowdId\":\"b6918d3e02ed9bf7a8226c319ed5e1b2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان کردکوی\",\"crowdId\":\"b6918d3e02ed9bf7a8226c319ed5e1b2\",\"zoom\":18.0,\"location\":{\"x\":54.11004131688464,\"y\":36.79836362541979,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

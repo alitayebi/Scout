@@ -1,0 +1,597 @@
+{
+ "type": "FeatureCollection",
+ "name": "Iranshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.812Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.4466032,
+     27.1927305
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "سیستان و بلوچستان، بمپور، مخابرات",
+    "address_city": null,
+    "county": "Iranshahr",
+    "province": "سیستان و بلوچستان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56529884",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56529884",
+     "title": "مخابرات",
+     "subtitle": "سیستان و بلوچستان، بمپور، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 60.44660316426064,
+      "y": 27.192730541008757
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":60.44660316426064,\"y\":27.192730541008757}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":60.44660316426064,\"y\":27.192730541008757}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":60.44660316426064,\"y\":27.192730541008757}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.4468019,
+     27.1924503
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات مرکزی بمپور",
+    "address": "سیستان و بلوچستان، بمپور، بلوار امام خمینی، معلم، دبیرستان، مخابرات",
+    "address_city": null,
+    "county": "Iranshahr",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c190cae808ebaa628ad6dc6550298139",
+    "poi_id": "poi_1179660",
+    "neshan_url": "https://neshan.org/maps/places/c190cae808ebaa628ad6dc6550298139",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1179660",
+     "title": "اداره مخابرات مرکزی بمپور",
+     "subtitle": "سیستان و بلوچستان، بمپور، بلوار امام خمینی، معلم، دبیرستان، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.44680186281202,
+      "y": 27.192450339013345
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c190cae808ebaa628ad6dc6550298139",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات مرکزی بمپور\",\"crowdId\":\"c190cae808ebaa628ad6dc6550298139\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.44680186281202,\"y\":27.192450339013345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات مرکزی بمپور\",\"location\":{\"x\":60.44680186281202,\"y\":27.192450339013345,\"valid\":true},\"crowdId\":\"c190cae808ebaa628ad6dc6550298139\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات مرکزی بمپور\",\"crowdId\":\"c190cae808ebaa628ad6dc6550298139\",\"zoom\":18.0,\"location\":{\"x\":60.44680186281202,\"y\":27.192450339013345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.685986,
+     27.2009276
+    ]
+   },
+   "properties": {
+    "name": "مجتمع فنی مخابراتی استقلال",
+    "address": "سیستان و بلوچستان، ایرانشهر، بلوار معلم، دانش",
+    "address_city": null,
+    "county": "Iranshahr",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0592223c561cc593b95c2a5a7bc0f345",
+    "poi_id": "poi_1389435",
+    "neshan_url": "https://neshan.org/maps/places/0592223c561cc593b95c2a5a7bc0f345",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1389435",
+     "title": "مجتمع فنی مخابراتی استقلال",
+     "subtitle": "سیستان و بلوچستان، ایرانشهر، بلوار معلم، دانش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.685986009978706,
+      "y": 27.200927614369622
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0592223c561cc593b95c2a5a7bc0f345",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع فنی مخابراتی استقلال\",\"crowdId\":\"0592223c561cc593b95c2a5a7bc0f345\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.685986009978706,\"y\":27.200927614369622,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع فنی مخابراتی استقلال\",\"location\":{\"x\":60.685986009978706,\"y\":27.200927614369622,\"valid\":true},\"crowdId\":\"0592223c561cc593b95c2a5a7bc0f345\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع فنی مخابراتی استقلال\",\"crowdId\":\"0592223c561cc593b95c2a5a7bc0f345\",\"zoom\":18.0,\"location\":{\"x\":60.685986009978706,\"y\":27.200927614369622,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.666746,
+     27.2011407
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان ایرانشهر",
+    "address": "سیستان و بلوچستان، ایرانشهر، بلوار خاتم، خاتم 3",
+    "address_city": null,
+    "county": "Iranshahr",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f09/472819_1256783_Thumbnail.jpeg"
+    ],
+    "hash_id": "f096ab212d4c010005c1a2b69353e4f0",
+    "poi_id": "poi_6269705",
+    "neshan_url": "https://neshan.org/maps/places/f096ab212d4c010005c1a2b69353e4f0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6269705",
+     "title": "اداره مخابرات شهرستان ایرانشهر",
+     "subtitle": "سیستان و بلوچستان، ایرانشهر، بلوار خاتم، خاتم 3",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.66674600381706,
+      "y": 27.201140666637638
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f096ab212d4c010005c1a2b69353e4f0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f09/472819_1256783_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان ایرانشهر\",\"crowdId\":\"f096ab212d4c010005c1a2b69353e4f0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.66674600381706,\"y\":27.201140666637638,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان ایرانشهر\",\"location\":{\"x\":60.66674600381706,\"y\":27.201140666637638,\"valid\":true},\"crowdId\":\"f096ab212d4c010005c1a2b69353e4f0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان ایرانشهر\",\"crowdId\":\"f096ab212d4c010005c1a2b69353e4f0\",\"zoom\":18.0,\"location\":{\"x\":60.66674600381706,\"y\":27.201140666637638,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.4480634,
+     27.1921315
+    ]
+   },
+   "properties": {
+    "name": "کمیته امداد امام خمینی",
+    "address": "سیستان و بلوچستان، بمپور، دبیرستان، مخابرات",
+    "address_city": null,
+    "county": "Iranshahr",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/6ab/2545406_11438458_Thumbnail.jpeg"
+    ],
+    "hash_id": "6ab9c3f296f8733aee19c0cbc3b194ac",
+    "poi_id": "poi_1865750",
+    "neshan_url": "https://neshan.org/maps/places/6ab9c3f296f8733aee19c0cbc3b194ac",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1865750",
+     "title": "کمیته امداد امام خمینی",
+     "subtitle": "سیستان و بلوچستان، بمپور، دبیرستان، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.44806335422568,
+      "y": 27.192131450186135
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6ab9c3f296f8733aee19c0cbc3b194ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6ab/2545406_11438458_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کمیته امداد امام خمینی\",\"crowdId\":\"6ab9c3f296f8733aee19c0cbc3b194ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.44806335422568,\"y\":27.192131450186135,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کمیته امداد امام خمینی\",\"location\":{\"x\":60.44806335422568,\"y\":27.192131450186135,\"valid\":true},\"crowdId\":\"6ab9c3f296f8733aee19c0cbc3b194ac\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کمیته امداد امام خمینی\",\"crowdId\":\"6ab9c3f296f8733aee19c0cbc3b194ac\",\"zoom\":18.0,\"location\":{\"x\":60.44806335422568,\"y\":27.192131450186135,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

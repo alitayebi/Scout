@@ -1,0 +1,338 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gotvand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.834Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8196519,
+     32.2472513
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خوزستان، گتوند، شهید قاسم سلیمانی، شهدای تاج بخش",
+    "address_city": null,
+    "county": "Gotvand",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "08f3fecb462b4d9ab39cc4da3b8fb750",
+    "poi_id": "poi_736935",
+    "neshan_url": "https://neshan.org/maps/places/08f3fecb462b4d9ab39cc4da3b8fb750",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_736935",
+     "title": "اداره مخابرات",
+     "subtitle": "خوزستان، گتوند، شهید قاسم سلیمانی، شهدای تاج بخش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.819651888405154,
+      "y": 32.24725129699787
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "08f3fecb462b4d9ab39cc4da3b8fb750",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"08f3fecb462b4d9ab39cc4da3b8fb750\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.819651888405154,\"y\":32.24725129699787,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":48.819651888405154,\"y\":32.24725129699787,\"valid\":true},\"crowdId\":\"08f3fecb462b4d9ab39cc4da3b8fb750\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"08f3fecb462b4d9ab39cc4da3b8fb750\",\"zoom\":18.0,\"location\":{\"x\":48.819651888405154,\"y\":32.24725129699787,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.899781,
+     32.1943679
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کایدان",
+    "address": "خوزستان، شهرستان گتوند، بخش عقیلی، ایستادگی، بلوار ستارخان",
+    "address_city": null,
+    "county": "Gotvand",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5c898ec163aedc1ef1d143d4be163bc7",
+    "poi_id": "poi_6170469",
+    "neshan_url": "https://neshan.org/maps/places/5c898ec163aedc1ef1d143d4be163bc7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6170469",
+     "title": "مخابرات کایدان",
+     "subtitle": "خوزستان، شهرستان گتوند، بخش عقیلی، ایستادگی، بلوار ستارخان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.89978101937015,
+      "y": 32.19436792363749
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5c898ec163aedc1ef1d143d4be163bc7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کایدان\",\"crowdId\":\"5c898ec163aedc1ef1d143d4be163bc7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.89978101937015,\"y\":32.19436792363749,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کایدان\",\"location\":{\"x\":48.89978101937015,\"y\":32.19436792363749,\"valid\":true},\"crowdId\":\"5c898ec163aedc1ef1d143d4be163bc7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کایدان\",\"crowdId\":\"5c898ec163aedc1ef1d143d4be163bc7\",\"zoom\":18.0,\"location\":{\"x\":48.89978101937015,\"y\":32.19436792363749,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6722497,
+     32.2147859
+    ]
+   },
+   "properties": {
+    "name": "مخابرات صالح شهر",
+    "address": "خوزستان، صالح شهر، شوشتر - دزفول، صالح شهر، امام خمینی",
+    "address_city": null,
+    "county": "Gotvand",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2e3c8c8bd18f695b1ea0938ab9361723",
+    "poi_id": "poi_6804086",
+    "neshan_url": "https://neshan.org/maps/places/2e3c8c8bd18f695b1ea0938ab9361723",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6804086",
+     "title": "مخابرات صالح شهر",
+     "subtitle": "خوزستان، صالح شهر، شوشتر - دزفول، صالح شهر، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.6722496816131,
+      "y": 32.21478588732269
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2e3c8c8bd18f695b1ea0938ab9361723",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات صالح شهر\",\"crowdId\":\"2e3c8c8bd18f695b1ea0938ab9361723\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6722496816131,\"y\":32.21478588732269}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات صالح شهر\",\"crowdId\":\"2e3c8c8bd18f695b1ea0938ab9361723\",\"zoom\":18.0,\"location\":{\"x\":48.6722496816131,\"y\":32.21478588732269}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

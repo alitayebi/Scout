@@ -1,0 +1,160 @@
+{
+ "type": "FeatureCollection",
+ "name": "Eshtehard",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.887Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.3670833,
+     35.7215788
+    ]
+   },
+   "properties": {
+    "name": "اِداره مخابرات شهرستان اشتهارد",
+    "address": "البرز، اشتهارد، بلوار ایت الله خامنه ای",
+    "address_city": null,
+    "county": "Eshtehard",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982637720250",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "23bc3c3d4377b75d0fd6e0fb869c32f8",
+    "poi_id": "poi_1895225",
+    "neshan_url": "https://neshan.org/maps/places/23bc3c3d4377b75d0fd6e0fb869c32f8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1895225",
+     "title": "اِداره مخابرات شهرستان اشتهارد",
+     "subtitle": "البرز، اشتهارد، بلوار ایت الله خامنه ای",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.367083338234664,
+      "y": 35.72157883358818
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "23bc3c3d4377b75d0fd6e0fb869c32f8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اِداره مخابرات شهرستان اشتهارد\",\"crowdId\":\"23bc3c3d4377b75d0fd6e0fb869c32f8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.367083338234664,\"y\":35.72157883358818,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982637720250\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.tci.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اِداره مخابرات شهرستان اشتهارد\",\"location\":{\"x\":50.367083338234664,\"y\":35.72157883358818,\"valid\":true},\"crowdId\":\"23bc3c3d4377b75d0fd6e0fb869c32f8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اِداره مخابرات شهرستان اشتهارد\",\"crowdId\":\"23bc3c3d4377b75d0fd6e0fb869c32f8\",\"zoom\":18.0,\"location\":{\"x\":50.367083338234664,\"y\":35.72157883358818,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

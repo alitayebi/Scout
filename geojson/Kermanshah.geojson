@@ -1,0 +1,3145 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kermanshah",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.759Z",
+  "feature_count": 26
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1082458,
+     34.3168202
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید اشرفی",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار فاضل تونی، رسالت (شهرک رسالت)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/061/471145_1249680_Thumbnail.jpeg"
+    ],
+    "hash_id": "061f1f284dbaa31bcd8f97034eba7e94",
+    "poi_id": "poi_2152420",
+    "neshan_url": "https://neshan.org/maps/places/061f1f284dbaa31bcd8f97034eba7e94",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2152420",
+     "title": "مرکز مخابرات شهید اشرفی",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار فاضل تونی، رسالت (شهرک رسالت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.10824576205626,
+      "y": 34.316820208401154
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "061f1f284dbaa31bcd8f97034eba7e94",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/061/471145_1249680_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید اشرفی\",\"crowdId\":\"061f1f284dbaa31bcd8f97034eba7e94\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.10824576205626,\"y\":34.316820208401154,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اشرفی\",\"location\":{\"x\":47.10824576205626,\"y\":34.316820208401154,\"valid\":true},\"crowdId\":\"061f1f284dbaa31bcd8f97034eba7e94\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اشرفی\",\"crowdId\":\"061f1f284dbaa31bcd8f97034eba7e94\",\"zoom\":18.0,\"location\":{\"x\":47.10824576205626,\"y\":34.316820208401154,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0360662,
+     34.2972391
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر",
+    "address": "استان کرمانشاه، کرمانشاه، شب بو صدرا، نسیم شرقی (محله صدرا)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988337251313",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/143/2666410_12064233_Thumbnail.jpeg"
+    ],
+    "hash_id": "14378d29dab956ea3304ecffd1d23563",
+    "poi_id": "poi_1549770",
+    "neshan_url": "https://neshan.org/maps/places/14378d29dab956ea3304ecffd1d23563",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1549770",
+     "title": "مرکز مخابرات ولیعصر",
+     "subtitle": "استان کرمانشاه، کرمانشاه، شب بو صدرا، نسیم شرقی (محله صدرا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.0360662,
+      "y": 34.29723909999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "14378d29dab956ea3304ecffd1d23563",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/143/2666410_12064233_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"14378d29dab956ea3304ecffd1d23563\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.0360662,\"y\":34.29723909999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988337251313\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"location\":{\"x\":47.0360662,\"y\":34.29723909999999,\"valid\":true},\"crowdId\":\"14378d29dab956ea3304ecffd1d23563\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"14378d29dab956ea3304ecffd1d23563\",\"zoom\":18.0,\"location\":{\"x\":47.0360662,\"y\":34.29723909999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0603258,
+     34.3097305
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کل استان کرمانشاه",
+    "address": "استان کرمانشاه، کرمانشاه، مصوری، شهید جلیلیان (محله مصوری)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/147/418810_1015642_Thumbnail.jpeg"
+    ],
+    "hash_id": "1477f4e8e8056639e70d6cdd48afcc78",
+    "poi_id": "poi_298233",
+    "neshan_url": "https://neshan.org/maps/places/1477f4e8e8056639e70d6cdd48afcc78",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_298233",
+     "title": "مخابرات کل استان کرمانشاه",
+     "subtitle": "استان کرمانشاه، کرمانشاه، مصوری، شهید جلیلیان (محله مصوری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.06032580000001,
+      "y": 34.309730499999986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1477f4e8e8056639e70d6cdd48afcc78",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/147/418810_1015642_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کل استان کرمانشاه\",\"crowdId\":\"1477f4e8e8056639e70d6cdd48afcc78\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.06032580000001,\"y\":34.309730499999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کل استان کرمانشاه\",\"location\":{\"x\":47.06032580000001,\"y\":34.309730499999986,\"valid\":true},\"crowdId\":\"1477f4e8e8056639e70d6cdd48afcc78\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کل استان کرمانشاه\",\"crowdId\":\"1477f4e8e8056639e70d6cdd48afcc78\",\"zoom\":18.0,\"location\":{\"x\":47.06032580000001,\"y\":34.309730499999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0630458,
+     34.3097675
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام خمینی",
+    "address": "استان کرمانشاه، کرمانشاه، دارایی (محله دبیراعظم)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "05930c3da692238ff5588731d1b32451",
+    "poi_id": "poi_1247658",
+    "neshan_url": "https://neshan.org/maps/places/05930c3da692238ff5588731d1b32451",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1247658",
+     "title": "مرکز مخابرات امام خمینی",
+     "subtitle": "استان کرمانشاه، کرمانشاه، دارایی (محله دبیراعظم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.0630458086324,
+      "y": 34.309767515620024
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "05930c3da692238ff5588731d1b32451",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام خمینی\",\"crowdId\":\"05930c3da692238ff5588731d1b32451\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.0630458086324,\"y\":34.309767515620024,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام خمینی\",\"location\":{\"x\":47.0630458086324,\"y\":34.309767515620024,\"valid\":true},\"crowdId\":\"05930c3da692238ff5588731d1b32451\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام خمینی\",\"crowdId\":\"05930c3da692238ff5588731d1b32451\",\"zoom\":18.0,\"location\":{\"x\":47.0630458086324,\"y\":34.309767515620024,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.095695,
+     34.3516227
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بعثت",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار زن (محله بهزیستی)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08335353229",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "823cb1cfc97392018ed29bd0ba4c5264",
+    "poi_id": "poi_191327",
+    "neshan_url": "https://neshan.org/maps/places/823cb1cfc97392018ed29bd0ba4c5264",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_191327",
+     "title": "مرکز مخابرات بعثت",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار زن (محله بهزیستی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.095695000000006,
+      "y": 34.3516227
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "823cb1cfc97392018ed29bd0ba4c5264",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بعثت\",\"crowdId\":\"823cb1cfc97392018ed29bd0ba4c5264\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.095695000000006,\"y\":34.3516227,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08335353229\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات بعثت\",\"location\":{\"x\":47.095695000000006,\"y\":34.3516227,\"valid\":true},\"crowdId\":\"823cb1cfc97392018ed29bd0ba4c5264\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بعثت\",\"crowdId\":\"823cb1cfc97392018ed29bd0ba4c5264\",\"zoom\":18.0,\"location\":{\"x\":47.095695000000006,\"y\":34.3516227,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0927775,
+     34.3844609
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دانشگاه",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار حافظ، بلوار عطار، عدالت 7 (شهرک معلم)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+989032078680",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "829d6cdd1552bdb940c14b87db8730c8",
+    "poi_id": "poi_573844",
+    "neshan_url": "https://neshan.org/maps/places/829d6cdd1552bdb940c14b87db8730c8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_573844",
+     "title": "مرکز مخابرات دانشگاه",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار حافظ، بلوار عطار، عدالت 7 (شهرک معلم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.09277749061585,
+      "y": 34.38446085735021
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "829d6cdd1552bdb940c14b87db8730c8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دانشگاه\",\"crowdId\":\"829d6cdd1552bdb940c14b87db8730c8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.09277749061585,\"y\":34.38446085735021,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989032078680\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tck.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دانشگاه\",\"location\":{\"x\":47.09277749061585,\"y\":34.38446085735021,\"valid\":true},\"crowdId\":\"829d6cdd1552bdb940c14b87db8730c8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دانشگاه\",\"crowdId\":\"829d6cdd1552bdb940c14b87db8730c8\",\"zoom\":18.0,\"location\":{\"x\":47.09277749061585,\"y\":34.38446085735021,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1756969,
+     34.362676
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "بلوار سرحدی، 14 متری حسنی، مخابرات",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56692930_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56692930_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "بلوار سرحدی، 14 متری حسنی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 47.17569686213188,
+      "y": 34.36267603600356
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.17569686213188,\"y\":34.36267603600356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":47.17569686213188,\"y\":34.36267603600356,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":47.17569686213188,\"y\":34.36267603600356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1193165,
+     34.3077093
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات قدیم",
+    "address": "استان کرمانشاه، کرمانشاه، بیست و پنج متری ازادگان، شهید قاسمی، مسجد، مخابرات قدیم (محله کهریز)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56791432_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56791432_0",
+     "title": "خیابان مخابرات قدیم",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بیست و پنج متری ازادگان، شهید قاسمی، مسجد، مخابرات قدیم (محله کهریز)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 47.11931645839747,
+      "y": 34.30770930566271
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات قدیم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.11931645839747,\"y\":34.30770930566271,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات قدیم\",\"location\":{\"x\":47.11931645839747,\"y\":34.30770930566271,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات قدیم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":47.11931645839747,\"y\":34.30770930566271,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1207798,
+     34.3674192
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات فجر",
+    "address": "استان کرمانشاه، کرمانشاه، کارمندان (محله کارمندان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08334231313",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.4,
+    "votes": "11 رای",
+    "images": [],
+    "hash_id": "de9e684fd2840206b580188afca778e8",
+    "poi_id": "poi_411788",
+    "neshan_url": "https://neshan.org/maps/places/de9e684fd2840206b580188afca778e8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_411788",
+     "title": "مرکز مخابرات فجر",
+     "subtitle": "استان کرمانشاه، کرمانشاه، کارمندان (محله کارمندان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.12077980000001,
+      "y": 34.3674192
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "de9e684fd2840206b580188afca778e8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.4,
+      "vote": "11 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات فجر\",\"crowdId\":\"de9e684fd2840206b580188afca778e8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.12077980000001,\"y\":34.3674192,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08334231313\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات فجر\",\"location\":{\"x\":47.12077980000001,\"y\":34.3674192,\"valid\":true},\"crowdId\":\"de9e684fd2840206b580188afca778e8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات فجر\",\"crowdId\":\"de9e684fd2840206b580188afca778e8\",\"zoom\":18.0,\"location\":{\"x\":47.12077980000001,\"y\":34.3674192,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0891324,
+     34.1431001
+    ]
+   },
+   "properties": {
+    "name": "دفتر مخابرات و پست بانک",
+    "address": "استان کرمانشاه، شهرستان کرمانشاه، بخش فیروزاباد، جاده سروند - سردار، جاده کرمانشاه - هلشی",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "08334724222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "53be9f67ec19a738c0ee834663abf1b1",
+    "poi_id": "poi_356664",
+    "neshan_url": "https://neshan.org/maps/places/53be9f67ec19a738c0ee834663abf1b1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_356664",
+     "title": "دفتر مخابرات و پست بانک",
+     "subtitle": "استان کرمانشاه، شهرستان کرمانشاه، بخش فیروزاباد، جاده سروند - سردار، جاده کرمانشاه - هلشی",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 47.0891324,
+      "y": 34.14310009999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "53be9f67ec19a738c0ee834663abf1b1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مخابرات و پست بانک\",\"crowdId\":\"53be9f67ec19a738c0ee834663abf1b1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.0891324,\"y\":34.14310009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08334724222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر مخابرات و پست بانک\",\"location\":{\"x\":47.0891324,\"y\":34.14310009999999,\"valid\":true},\"crowdId\":\"53be9f67ec19a738c0ee834663abf1b1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مخابرات و پست بانک\",\"crowdId\":\"53be9f67ec19a738c0ee834663abf1b1\",\"zoom\":18.0,\"location\":{\"x\":47.0891324,\"y\":34.14310009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1511944,
+     34.362412
+    ]
+   },
+   "properties": {
+    "name": "شهرک 404 مخابرات",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار نماز، ارتش و جهاد، نبوت (شهرک جهاد)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "شهرک مسکونی",
+    "category_id": "residential_zone",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c549d20ab060a866e97dfc8858903e26",
+    "poi_id": "poi_780095",
+    "neshan_url": "https://neshan.org/maps/places/c549d20ab060a866e97dfc8858903e26",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_780095",
+     "title": "شهرک 404 مخابرات",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار نماز، ارتش و جهاد، نبوت (شهرک جهاد)",
+     "category": "place",
+     "type": "residential_zone",
+     "location": {
+      "x": 47.15119438648198,
+      "y": 34.36241196478632
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "شهرک مسکونی",
+     "crowdId": "c549d20ab060a866e97dfc8858903e26",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شهرک 404 مخابرات\",\"crowdId\":\"c549d20ab060a866e97dfc8858903e26\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.15119438648198,\"y\":34.36241196478632,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک 404 مخابرات\",\"location\":{\"x\":47.15119438648198,\"y\":34.36241196478632,\"valid\":true},\"crowdId\":\"c549d20ab060a866e97dfc8858903e26\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک 404 مخابرات\",\"crowdId\":\"c549d20ab060a866e97dfc8858903e26\",\"zoom\":19.0,\"location\":{\"x\":47.15119438648198,\"y\":34.36241196478632,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1651649,
+     34.3721974
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ظفر",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، چکاد، اراسته (شهرک ظفر)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "80989365b72c1b59e68aedf315fb2f4b",
+    "poi_id": "poi_1218885",
+    "neshan_url": "https://neshan.org/maps/places/80989365b72c1b59e68aedf315fb2f4b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1218885",
+     "title": "مرکز مخابرات ظفر",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، چکاد، اراسته (شهرک ظفر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.165164866918836,
+      "y": 34.37219743532696
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "80989365b72c1b59e68aedf315fb2f4b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ظفر\",\"crowdId\":\"80989365b72c1b59e68aedf315fb2f4b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.165164866918836,\"y\":34.37219743532696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ظفر\",\"location\":{\"x\":47.165164866918836,\"y\":34.37219743532696,\"valid\":true},\"crowdId\":\"80989365b72c1b59e68aedf315fb2f4b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ظفر\",\"crowdId\":\"80989365b72c1b59e68aedf315fb2f4b\",\"zoom\":18.0,\"location\":{\"x\":47.165164866918836,\"y\":34.37219743532696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1089149,
+     34.3534437
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه غرب",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08331498060",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3b8/215432_512835_Thumbnail.jpeg"
+    ],
+    "hash_id": "3b884c617807b38ddff8073858da71cc",
+    "poi_id": "poi_5891755",
+    "neshan_url": "https://neshan.org/maps/places/3b884c617807b38ddff8073858da71cc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5891755",
+     "title": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه غرب",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.10891491871445,
+      "y": 34.35344374294487
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3b884c617807b38ddff8073858da71cc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3b8/215432_512835_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه غرب\",\"crowdId\":\"3b884c617807b38ddff8073858da71cc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.10891491871445,\"y\":34.35344374294487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08331498060\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه غرب\",\"location\":{\"x\":47.10891491871445,\"y\":34.35344374294487,\"valid\":true},\"crowdId\":\"3b884c617807b38ddff8073858da71cc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه غرب\",\"crowdId\":\"3b884c617807b38ddff8073858da71cc\",\"zoom\":18.0,\"location\":{\"x\":47.10891491871445,\"y\":34.35344374294487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0721561,
+     34.3236881
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات منطقه کرمانشاه (ساختمان توسعه و مهندسی)",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار کارگر (محله جوانشیر)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d43/1167220_4462482_Thumbnail.jpeg"
+    ],
+    "hash_id": "d43e4c3c766698f580df53eed91c5e04",
+    "poi_id": "poi_2136930",
+    "neshan_url": "https://neshan.org/maps/places/d43e4c3c766698f580df53eed91c5e04",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2136930",
+     "title": "شرکت مخابرات منطقه کرمانشاه (ساختمان توسعه و مهندسی)",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار کارگر (محله جوانشیر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.07215611525633,
+      "y": 34.32368813421522
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d43e4c3c766698f580df53eed91c5e04",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d43/1167220_4462482_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات منطقه کرمانشاه (ساختمان توسعه و مهندسی)\",\"crowdId\":\"d43e4c3c766698f580df53eed91c5e04\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.07215611525633,\"y\":34.32368813421522,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه کرمانشاه (ساختمان توسعه و مهندسی)\",\"location\":{\"x\":47.07215611525633,\"y\":34.32368813421522,\"valid\":true},\"crowdId\":\"d43e4c3c766698f580df53eed91c5e04\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه کرمانشاه (ساختمان توسعه و مهندسی)\",\"crowdId\":\"d43e4c3c766698f580df53eed91c5e04\",\"zoom\":18.0,\"location\":{\"x\":47.07215611525633,\"y\":34.32368813421522,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0779819,
+     34.3281338
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آزادی",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی (محله فرهنگیان فاز یک)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9f4/1187432_4575729_Thumbnail.jpeg"
+    ],
+    "hash_id": "9f481b27d32413ae75f84cfa3676e045",
+    "poi_id": "poi_2138210",
+    "neshan_url": "https://neshan.org/maps/places/9f481b27d32413ae75f84cfa3676e045",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2138210",
+     "title": "مرکز مخابرات آزادی",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی (محله فرهنگیان فاز یک)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.07798187303989,
+      "y": 34.32813378422463
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9f481b27d32413ae75f84cfa3676e045",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9f4/1187432_4575729_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آزادی\",\"crowdId\":\"9f481b27d32413ae75f84cfa3676e045\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.07798187303989,\"y\":34.32813378422463,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات آزادی\",\"location\":{\"x\":47.07798187303989,\"y\":34.32813378422463,\"valid\":true},\"crowdId\":\"9f481b27d32413ae75f84cfa3676e045\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آزادی\",\"crowdId\":\"9f481b27d32413ae75f84cfa3676e045\",\"zoom\":18.0,\"location\":{\"x\":47.07798187303989,\"y\":34.32813378422463,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0754471,
+     34.324636
+    ]
+   },
+   "properties": {
+    "name": "سالن ورزشی شهدای شرکت مخابرات کرمانشاه",
+    "address": "استان کرمانشاه، کرمانشاه، شهید قیطاسیان، شیرین (محله بنت الهدی)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "f3e6b3c7dd6552d681f5833fce8e298e",
+    "poi_id": "poi_254569",
+    "neshan_url": "https://neshan.org/maps/places/f3e6b3c7dd6552d681f5833fce8e298e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_254569",
+     "title": "سالن ورزشی شهدای شرکت مخابرات کرمانشاه",
+     "subtitle": "استان کرمانشاه، کرمانشاه، شهید قیطاسیان، شیرین (محله بنت الهدی)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 47.0754471,
+      "y": 34.32463599999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "f3e6b3c7dd6552d681f5833fce8e298e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن ورزشی شهدای شرکت مخابرات کرمانشاه\",\"crowdId\":\"f3e6b3c7dd6552d681f5833fce8e298e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.0754471,\"y\":34.32463599999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن ورزشی شهدای شرکت مخابرات کرمانشاه\",\"location\":{\"x\":47.0754471,\"y\":34.32463599999999,\"valid\":true},\"crowdId\":\"f3e6b3c7dd6552d681f5833fce8e298e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن ورزشی شهدای شرکت مخابرات کرمانشاه\",\"crowdId\":\"f3e6b3c7dd6552d681f5833fce8e298e\",\"zoom\":17.5,\"location\":{\"x\":47.0754471,\"y\":34.32463599999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.061249,
+     34.3097675
+    ]
+   },
+   "properties": {
+    "name": "چهارراه شهدای مخابرات",
+    "address": "استان کرمانشاه، کرمانشاه، مصوری (محله مصوری)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "4cca0e4b7b379bdcae98f71bbceb563c",
+    "poi_id": "poi_2171345",
+    "neshan_url": "https://neshan.org/maps/places/4cca0e4b7b379bdcae98f71bbceb563c",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2171345",
+     "title": "چهارراه شهدای مخابرات",
+     "subtitle": "استان کرمانشاه، کرمانشاه، مصوری (محله مصوری)",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 47.061249000000004,
+      "y": 34.309767499999985
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "4cca0e4b7b379bdcae98f71bbceb563c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه شهدای مخابرات\",\"crowdId\":\"4cca0e4b7b379bdcae98f71bbceb563c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.061249000000004,\"y\":34.309767499999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه شهدای مخابرات\",\"location\":{\"x\":47.061249000000004,\"y\":34.309767499999985,\"valid\":true},\"crowdId\":\"4cca0e4b7b379bdcae98f71bbceb563c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه شهدای مخابرات\",\"crowdId\":\"4cca0e4b7b379bdcae98f71bbceb563c\",\"zoom\":18.0,\"location\":{\"x\":47.061249000000004,\"y\":34.309767499999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0824799,
+     34.3313999
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای پیام (مخابرات منطقه کرمانشاه)",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی، دوازدهم (محله برق)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "24bbf987455a7d0ccf236c47c0a42109",
+    "poi_id": "poi_80321",
+    "neshan_url": "https://neshan.org/maps/places/24bbf987455a7d0ccf236c47c0a42109",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_80321",
+     "title": "مهمانسرای پیام (مخابرات منطقه کرمانشاه)",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار شهید بهشتی، دوازدهم (محله برق)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 47.08247987720481,
+      "y": 34.331399890163766
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "24bbf987455a7d0ccf236c47c0a42109",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای پیام (مخابرات منطقه کرمانشاه)\",\"crowdId\":\"24bbf987455a7d0ccf236c47c0a42109\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.08247987720481,\"y\":34.331399890163766,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای پیام (مخابرات منطقه کرمانشاه)\",\"location\":{\"x\":47.08247987720481,\"y\":34.331399890163766,\"valid\":true},\"crowdId\":\"24bbf987455a7d0ccf236c47c0a42109\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای پیام (مخابرات منطقه کرمانشاه)\",\"crowdId\":\"24bbf987455a7d0ccf236c47c0a42109\",\"zoom\":19.0,\"location\":{\"x\":47.08247987720481,\"y\":34.331399890163766,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.086269,
+     34.392623
+    ]
+   },
+   "properties": {
+    "name": "مرادی کارشناس مخابرات",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار پرستار، اناهیتا 17، دیبا، کرمی 20 (شهرک اناهیتا)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1c2d9196aec51ed0685b5f84b1c6fc1b",
+    "poi_id": "poi_8537148",
+    "neshan_url": "https://neshan.org/maps/places/1c2d9196aec51ed0685b5f84b1c6fc1b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8537148",
+     "title": "مرادی کارشناس مخابرات",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار پرستار، اناهیتا 17، دیبا، کرمی 20 (شهرک اناهیتا)",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 47.08626899344554,
+      "y": 34.392622995788265
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "1c2d9196aec51ed0685b5f84b1c6fc1b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرادی کارشناس مخابرات\",\"crowdId\":\"1c2d9196aec51ed0685b5f84b1c6fc1b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.08626899344554,\"y\":34.392622995788265,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرادی کارشناس مخابرات\",\"location\":{\"x\":47.08626899344554,\"y\":34.392622995788265,\"valid\":true},\"crowdId\":\"1c2d9196aec51ed0685b5f84b1c6fc1b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرادی کارشناس مخابرات\",\"crowdId\":\"1c2d9196aec51ed0685b5f84b1c6fc1b\",\"zoom\":18.0,\"location\":{\"x\":47.08626899344554,\"y\":34.392622995788265,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1723611,
+     34.3639207
+    ]
+   },
+   "properties": {
+    "name": "کتابخانه عمومی سیدالشهدا",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، شهید عزیزی، مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "کتابخانه",
+    "category_id": "library",
+    "category_group": "place",
+    "phone": "0836744197913",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a44e39d4f7b5a9f950846adac780f5d4",
+    "poi_id": "poi_1776295",
+    "neshan_url": "https://neshan.org/maps/places/a44e39d4f7b5a9f950846adac780f5d4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1776295",
+     "title": "کتابخانه عمومی سیدالشهدا",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، شهید عزیزی، مخابرات (محله نوکان)",
+     "category": "place",
+     "type": "library",
+     "location": {
+      "x": 47.17236114813566,
+      "y": 34.36392067896145
+     },
+     "zoom": 17.5,
+     "iconUri": "64/library.png",
+     "typeTitle": "کتابخانه",
+     "crowdId": "a44e39d4f7b5a9f950846adac780f5d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/library.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"کتابخانه عمومی سیدالشهدا\",\"crowdId\":\"a44e39d4f7b5a9f950846adac780f5d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.17236114813566,\"y\":34.36392067896145,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"0836744197913\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://121078.samanpl.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کتابخانه عمومی سیدالشهدا\",\"location\":{\"x\":47.17236114813566,\"y\":34.36392067896145,\"valid\":true},\"crowdId\":\"a44e39d4f7b5a9f950846adac780f5d4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کتابخانه عمومی سیدالشهدا\",\"crowdId\":\"a44e39d4f7b5a9f950846adac780f5d4\",\"zoom\":17.5,\"location\":{\"x\":47.17236114813566,\"y\":34.36392067896145,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1736605,
+     34.3634539
+    ]
+   },
+   "properties": {
+    "name": "قالیشویی مشتاق",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، هشت متری بهداشت، مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "خدمات قالیشویی",
+    "category_id": "carpet_cleaning",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "264f45b3d6b1801562f0acd64b7dd53d",
+    "poi_id": "poi_8062200",
+    "neshan_url": "https://neshan.org/maps/places/264f45b3d6b1801562f0acd64b7dd53d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8062200",
+     "title": "قالیشویی مشتاق",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، هشت متری بهداشت، مخابرات (محله نوکان)",
+     "category": "place",
+     "type": "carpet_cleaning",
+     "location": {
+      "x": 47.17366046987612,
+      "y": 34.36345394394677
+     },
+     "zoom": 18,
+     "iconUri": "64/carpet_cleaning.png",
+     "typeTitle": "خدمات قالیشویی",
+     "crowdId": "264f45b3d6b1801562f0acd64b7dd53d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/carpet_cleaning.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"قالیشویی مشتاق\",\"crowdId\":\"264f45b3d6b1801562f0acd64b7dd53d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.17366046987612,\"y\":34.36345394394677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قالیشویی مشتاق\",\"location\":{\"x\":47.17366046987612,\"y\":34.36345394394677,\"valid\":true},\"crowdId\":\"264f45b3d6b1801562f0acd64b7dd53d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قالیشویی مشتاق\",\"crowdId\":\"264f45b3d6b1801562f0acd64b7dd53d\",\"zoom\":18.0,\"location\":{\"x\":47.17366046987612,\"y\":34.36345394394677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1745362,
+     34.3630373
+    ]
+   },
+   "properties": {
+    "name": "مرکز یادگیری محلی مائده",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، ازادگان، مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "موسسه آموزشی",
+    "category_id": "school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/831/771350_2671118_Thumbnail.jpeg"
+    ],
+    "hash_id": "831e3e987084be272bfbe8f0d3879e98",
+    "poi_id": "poi_6517262",
+    "neshan_url": "https://neshan.org/maps/places/831e3e987084be272bfbe8f0d3879e98",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6517262",
+     "title": "مرکز یادگیری محلی مائده",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، ازادگان، مخابرات (محله نوکان)",
+     "category": "place",
+     "type": "school",
+     "location": {
+      "x": 47.174536228593645,
+      "y": 34.363037345635405
+     },
+     "zoom": 18,
+     "iconUri": "64/school.png",
+     "typeTitle": "موسسه آموزشی",
+     "crowdId": "831e3e987084be272bfbe8f0d3879e98",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/831/771350_2671118_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز یادگیری محلی مائده\",\"crowdId\":\"831e3e987084be272bfbe8f0d3879e98\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.174536228593645,\"y\":34.363037345635405,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز یادگیری محلی مائده\",\"location\":{\"x\":47.174536228593645,\"y\":34.363037345635405,\"valid\":true},\"crowdId\":\"831e3e987084be272bfbe8f0d3879e98\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز یادگیری محلی مائده\",\"crowdId\":\"831e3e987084be272bfbe8f0d3879e98\",\"zoom\":18.0,\"location\":{\"x\":47.174536228593645,\"y\":34.363037345635405,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1749769,
+     34.3629699
+    ]
+   },
+   "properties": {
+    "name": "سبزی خورد کنی عمو رمضان",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، ازادگان، مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "15f69bb519a4ec0041844a39a2ebf162",
+    "poi_id": "poi_8483745",
+    "neshan_url": "https://neshan.org/maps/places/15f69bb519a4ec0041844a39a2ebf162",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8483745",
+     "title": "سبزی خورد کنی عمو رمضان",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، ازادگان، مخابرات (محله نوکان)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 47.17497690412413,
+      "y": 34.3629698848936
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "15f69bb519a4ec0041844a39a2ebf162",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سبزی خورد کنی عمو رمضان\",\"crowdId\":\"15f69bb519a4ec0041844a39a2ebf162\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.17497690412413,\"y\":34.3629698848936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سبزی خورد کنی عمو رمضان\",\"location\":{\"x\":47.17497690412413,\"y\":34.3629698848936,\"valid\":true},\"crowdId\":\"15f69bb519a4ec0041844a39a2ebf162\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سبزی خورد کنی عمو رمضان\",\"crowdId\":\"15f69bb519a4ec0041844a39a2ebf162\",\"zoom\":18.0,\"location\":{\"x\":47.17497690412413,\"y\":34.3629698848936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1735928,
+     34.3635043
+    ]
+   },
+   "properties": {
+    "name": "شاهنشین ایرانی",
+    "address": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، هشت متری بهداشت، مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "بازار و مرکز خرید",
+    "category_id": "shopping_mall",
+    "category_group": "place",
+    "phone": "09188318767",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/684/3858629_14088338_Thumbnail.jpeg"
+    ],
+    "hash_id": "684d3173b2d4dea51fd2cdd15a2c4f31",
+    "poi_id": "poi_8062172",
+    "neshan_url": "https://neshan.org/maps/places/684d3173b2d4dea51fd2cdd15a2c4f31",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8062172",
+     "title": "شاهنشین ایرانی",
+     "subtitle": "استان کرمانشاه، کرمانشاه، بلوار سرحدی، هشت متری بهداشت، مخابرات (محله نوکان)",
+     "category": "place",
+     "type": "shopping_mall",
+     "location": {
+      "x": 47.173592810623674,
+      "y": 34.36350432798531
+     },
+     "zoom": 16,
+     "iconUri": "64/shopping_mall.png",
+     "typeTitle": "بازار و مرکز خرید",
+     "crowdId": "684d3173b2d4dea51fd2cdd15a2c4f31",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shopping_mall.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/684/3858629_14088338_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"شاهنشین ایرانی\",\"crowdId\":\"684d3173b2d4dea51fd2cdd15a2c4f31\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.173592810623674,\"y\":34.36350432798531,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09188318767\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شاهنشین ایرانی\",\"location\":{\"x\":47.173592810623674,\"y\":34.36350432798531,\"valid\":true},\"crowdId\":\"684d3173b2d4dea51fd2cdd15a2c4f31\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شاهنشین ایرانی\",\"crowdId\":\"684d3173b2d4dea51fd2cdd15a2c4f31\",\"zoom\":16.0,\"location\":{\"x\":47.173592810623674,\"y\":34.36350432798531,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1740569,
+     34.3632378
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان کرمانشاه، کرمانشاه، خیابان مخابرات (محله نوکان)",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56692930",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56692930",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان کرمانشاه، کرمانشاه، خیابان مخابرات (محله نوکان)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 47.174056855341625,
+      "y": 34.363237843579945
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.174056855341625,\"y\":34.363237843579945}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":47.174056855341625,\"y\":34.363237843579945}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":47.174056855341625,\"y\":34.363237843579945}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0599686,
+     34.4083182
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات کرمانشاه",
+    "address": "استان کرمانشاه، شهرستان کرمانشاه، بزرگراه کشوری",
+    "address_city": null,
+    "county": "Kermanshah",
+    "province": "کرمانشاه",
+    "category": "انبار",
+    "category_id": "storage",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8b8498d6d4df9d1fea07eb5e8fc664e3",
+    "poi_id": "poi_5985636",
+    "neshan_url": "https://neshan.org/maps/places/8b8498d6d4df9d1fea07eb5e8fc664e3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5985636",
+     "title": "انبار مخابرات کرمانشاه",
+     "subtitle": "استان کرمانشاه، شهرستان کرمانشاه، بزرگراه کشوری",
+     "category": "place",
+     "type": "storage",
+     "location": {
+      "x": 47.05996861370747,
+      "y": 34.40831818218995
+     },
+     "zoom": 20,
+     "iconUri": "64/storage.png",
+     "typeTitle": "انبار",
+     "crowdId": "8b8498d6d4df9d1fea07eb5e8fc664e3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/storage.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"انبار مخابرات کرمانشاه\",\"crowdId\":\"8b8498d6d4df9d1fea07eb5e8fc664e3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.05996861370747,\"y\":34.40831818218995}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مخابرات کرمانشاه\",\"location\":{\"x\":47.05996861370747,\"y\":34.40831818218995},\"crowdId\":\"8b8498d6d4df9d1fea07eb5e8fc664e3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات کرمانشاه\",\"crowdId\":\"8b8498d6d4df9d1fea07eb5e8fc664e3\",\"zoom\":20.0,\"location\":{\"x\":47.05996861370747,\"y\":34.40831818218995}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

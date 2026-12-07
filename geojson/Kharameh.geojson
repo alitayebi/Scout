@@ -1,0 +1,471 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kharameh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.828Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.4106138,
+     29.4610499
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، شهرستان خرامه",
+    "address_city": null,
+    "county": "Kharameh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a479e0c616c4451ac68e84040dd9ec37",
+    "poi_id": "poi_7845646",
+    "neshan_url": "https://neshan.org/maps/places/a479e0c616c4451ac68e84040dd9ec37",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7845646",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، شهرستان خرامه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.41061384666577,
+      "y": 29.461049853970025
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a479e0c616c4451ac68e84040dd9ec37",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"a479e0c616c4451ac68e84040dd9ec37\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.41061384666577,\"y\":29.461049853970025}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"a479e0c616c4451ac68e84040dd9ec37\",\"zoom\":18.0,\"location\":{\"x\":53.41061384666577,\"y\":29.461049853970025}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.367508,
+     29.4786364
+    ]
+   },
+   "properties": {
+    "name": "مرکز‌مخابرات",
+    "address": "فارس، شهرستان خرامه، جاده نی ریز-خرامه، بلوار ولایت",
+    "address_city": null,
+    "county": "Kharameh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "720822977876e02c1f7341ead16eab33",
+    "poi_id": "poi_5888307",
+    "neshan_url": "https://neshan.org/maps/places/720822977876e02c1f7341ead16eab33",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5888307",
+     "title": "مرکز‌مخابرات",
+     "subtitle": "فارس، شهرستان خرامه، جاده نی ریز-خرامه، بلوار ولایت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.36750797618579,
+      "y": 29.478636400548307
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "720822977876e02c1f7341ead16eab33",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز‌مخابرات\",\"crowdId\":\"720822977876e02c1f7341ead16eab33\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.36750797618579,\"y\":29.478636400548307,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز‌مخابرات\",\"location\":{\"x\":53.36750797618579,\"y\":29.478636400548307,\"valid\":true},\"crowdId\":\"720822977876e02c1f7341ead16eab33\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز‌مخابرات\",\"crowdId\":\"720822977876e02c1f7341ead16eab33\",\"zoom\":18.0,\"location\":{\"x\":53.36750797618579,\"y\":29.478636400548307,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.424223,
+     29.4880441
+    ]
+   },
+   "properties": {
+    "name": "مخابرات‌ و دفتر پست‌ بانک‌ روستای‌ هلال‌ آباد",
+    "address": "فارس، شهرستان خرامه",
+    "address_city": null,
+    "county": "Kharameh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07132732500",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ae9/210261_500656_Thumbnail.jpeg"
+    ],
+    "hash_id": "ae90441aa15d96c92efac3b618f2c702",
+    "poi_id": "poi_2191210",
+    "neshan_url": "https://neshan.org/maps/places/ae90441aa15d96c92efac3b618f2c702",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2191210",
+     "title": "مخابرات‌ و دفتر پست‌ بانک‌ روستای‌ هلال‌ آباد",
+     "subtitle": "فارس، شهرستان خرامه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.424223038491036,
+      "y": 29.488044144065206
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ae90441aa15d96c92efac3b618f2c702",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ae9/210261_500656_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات‌ و دفتر پست‌ بانک‌ روستای‌ هلال‌ آباد\",\"crowdId\":\"ae90441aa15d96c92efac3b618f2c702\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.424223038491036,\"y\":29.488044144065206,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07132732500\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات‌ و دفتر پست‌ بانک‌ روستای‌ هلال‌ آباد\",\"location\":{\"x\":53.424223038491036,\"y\":29.488044144065206,\"valid\":true},\"crowdId\":\"ae90441aa15d96c92efac3b618f2c702\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات‌ و دفتر پست‌ بانک‌ روستای‌ هلال‌ آباد\",\"crowdId\":\"ae90441aa15d96c92efac3b618f2c702\",\"zoom\":18.0,\"location\":{\"x\":53.424223038491036,\"y\":29.488044144065206,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3188896,
+     29.499088
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان خرامه",
+    "address": "فارس، خرامه، بلوار خاتم الانبیا ء، امام خمینی، مهدی",
+    "address_city": null,
+    "county": "Kharameh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2ee3be7cb8fa610a53cfde647ad95afb",
+    "poi_id": "poi_6311855",
+    "neshan_url": "https://neshan.org/maps/places/2ee3be7cb8fa610a53cfde647ad95afb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6311855",
+     "title": "مخابرات شهرستان خرامه",
+     "subtitle": "فارس، خرامه، بلوار خاتم الانبیا ء، امام خمینی، مهدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.31888964886576,
+      "y": 29.49908799986623
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2ee3be7cb8fa610a53cfde647ad95afb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان خرامه\",\"crowdId\":\"2ee3be7cb8fa610a53cfde647ad95afb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.31888964886576,\"y\":29.49908799986623,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان خرامه\",\"location\":{\"x\":53.31888964886576,\"y\":29.49908799986623,\"valid\":true},\"crowdId\":\"2ee3be7cb8fa610a53cfde647ad95afb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان خرامه\",\"crowdId\":\"2ee3be7cb8fa610a53cfde647ad95afb\",\"zoom\":18.0,\"location\":{\"x\":53.31888964886576,\"y\":29.49908799986623,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

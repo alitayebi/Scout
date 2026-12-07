@@ -1,0 +1,404 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ajabshir",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.823Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.9084037,
+     37.4369742
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "آذربایجان شرقی، شهرستان عجب شیر، شیراز",
+    "address_city": null,
+    "county": "Ajabshir",
+    "province": "آذربایجان شرقی",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56517223",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56517223",
+     "title": "میدان مخابرات",
+     "subtitle": "آذربایجان شرقی، شهرستان عجب شیر، شیراز",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 45.90840365075497,
+      "y": 37.43697423086275
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.5,\"title\":\"میدان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.90840365075497,\"y\":37.43697423086275}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"zoom\":16.5,\"location\":{\"x\":45.90840365075497,\"y\":37.43697423086275}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1811456,
+     37.5681913
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قوزلوجه",
+    "address": "اذربایجان شرقی، شهرستان عجب شیر، بخش قلعه چای، امام",
+    "address_city": null,
+    "county": "Ajabshir",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8440dc2ffe63cc1c147ef20b56b80313",
+    "poi_id": "poi_6294861",
+    "neshan_url": "https://neshan.org/maps/places/8440dc2ffe63cc1c147ef20b56b80313",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6294861",
+     "title": "مخابرات قوزلوجه",
+     "subtitle": "اذربایجان شرقی، شهرستان عجب شیر، بخش قلعه چای، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.18114559361824,
+      "y": 37.56819126675648
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8440dc2ffe63cc1c147ef20b56b80313",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قوزلوجه\",\"crowdId\":\"8440dc2ffe63cc1c147ef20b56b80313\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.18114559361824,\"y\":37.56819126675648,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات قوزلوجه\",\"location\":{\"x\":46.18114559361824,\"y\":37.56819126675648,\"valid\":true},\"crowdId\":\"8440dc2ffe63cc1c147ef20b56b80313\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قوزلوجه\",\"crowdId\":\"8440dc2ffe63cc1c147ef20b56b80313\",\"zoom\":18.0,\"location\":{\"x\":46.18114559361824,\"y\":37.56819126675648,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.8932607,
+     37.480243
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، عجب شیر، امام خمینی، رضایی",
+    "address_city": null,
+    "county": "Ajabshir",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a216381b99b72ec196deba0250422f4d",
+    "poi_id": "poi_1411060",
+    "neshan_url": "https://neshan.org/maps/places/a216381b99b72ec196deba0250422f4d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.724Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1411060",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، عجب شیر، امام خمینی، رضایی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.893260746282614,
+      "y": 37.48024301048398
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a216381b99b72ec196deba0250422f4d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"a216381b99b72ec196deba0250422f4d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.893260746282614,\"y\":37.48024301048398}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"a216381b99b72ec196deba0250422f4d\",\"zoom\":18.0,\"location\":{\"x\":45.893260746282614,\"y\":37.48024301048398}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.9554244,
+     37.4280237
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "آذربایجان شرقی، شهرستان عجب شیر، جاده خضرلو",
+    "address_city": null,
+    "county": "Ajabshir",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6709c99a2977314bc113e36cfaa01c85",
+    "poi_id": "poi_8359459",
+    "neshan_url": "https://neshan.org/maps/places/6709c99a2977314bc113e36cfaa01c85",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.724Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8359459",
+     "title": "مخابرات ",
+     "subtitle": "آذربایجان شرقی، شهرستان عجب شیر، جاده خضرلو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.95542444568427,
+      "y": 37.42802372826591
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6709c99a2977314bc113e36cfaa01c85",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"6709c99a2977314bc113e36cfaa01c85\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.95542444568427,\"y\":37.42802372826591}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"6709c99a2977314bc113e36cfaa01c85\",\"zoom\":18.0,\"location\":{\"x\":45.95542444568427,\"y\":37.42802372826591}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

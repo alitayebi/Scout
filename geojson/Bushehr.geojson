@@ -1,0 +1,1202 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bushehr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.785Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8329871,
+     28.9828972
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات استان بوشهر",
+    "address": "استان بوشهر، بوشهر، ولی عصر (محله مرکز شهر)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e62962027b0c8890624906977da2f656",
+    "poi_id": "poi_1230496",
+    "neshan_url": "https://neshan.org/maps/places/e62962027b0c8890624906977da2f656",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1230496",
+     "title": "اداره مخابرات استان بوشهر",
+     "subtitle": "استان بوشهر، بوشهر، ولی عصر (محله مرکز شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.83298711912397,
+      "y": 28.98289715241169
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e62962027b0c8890624906977da2f656",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات استان بوشهر\",\"crowdId\":\"e62962027b0c8890624906977da2f656\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83298711912397,\"y\":28.98289715241169,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات استان بوشهر\",\"location\":{\"x\":50.83298711912397,\"y\":28.98289715241169,\"valid\":true},\"crowdId\":\"e62962027b0c8890624906977da2f656\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات استان بوشهر\",\"crowdId\":\"e62962027b0c8890624906977da2f656\",\"zoom\":18.0,\"location\":{\"x\":50.83298711912397,\"y\":28.98289715241169,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.828362,
+     28.9150452
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان بوشهر",
+    "address": "استان بوشهر، بوشهر، بلوار شهید ماهینی، پژوهش 17 (محله مخ بلند)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/2da/1453592_5864272_Thumbnail.jpeg"
+    ],
+    "hash_id": "2daa6b6e0bf391675997512fc38dd2cf",
+    "poi_id": "poi_7015057",
+    "neshan_url": "https://neshan.org/maps/places/2daa6b6e0bf391675997512fc38dd2cf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7015057",
+     "title": "مدیریت مخابرات شهرستان بوشهر",
+     "subtitle": "استان بوشهر، بوشهر، بلوار شهید ماهینی، پژوهش 17 (محله مخ بلند)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.828362018687315,
+      "y": 28.915045159624594
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2daa6b6e0bf391675997512fc38dd2cf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/2da/1453592_5864272_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان بوشهر\",\"crowdId\":\"2daa6b6e0bf391675997512fc38dd2cf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.828362018687315,\"y\":28.915045159624594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان بوشهر\",\"location\":{\"x\":50.828362018687315,\"y\":28.915045159624594,\"valid\":true},\"crowdId\":\"2daa6b6e0bf391675997512fc38dd2cf\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان بوشهر\",\"crowdId\":\"2daa6b6e0bf391675997512fc38dd2cf\",\"zoom\":18.0,\"location\":{\"x\":50.828362018687315,\"y\":28.915045159624594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8383083,
+     28.9574532
+    ]
+   },
+   "properties": {
+    "name": "ارایه دهنده خدمات اینترنت مخابرات",
+    "address": "استان بوشهر، بوشهر، بلوار شهید مطهری، عرفان 30 (محله مدرس)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07734432199",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "be1a952656df3224b3f169777fff782d",
+    "poi_id": "poi_54362",
+    "neshan_url": "https://neshan.org/maps/places/be1a952656df3224b3f169777fff782d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_54362",
+     "title": "ارایه دهنده خدمات اینترنت مخابرات",
+     "subtitle": "استان بوشهر، بوشهر، بلوار شهید مطهری، عرفان 30 (محله مدرس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.838308299999994,
+      "y": 28.957453199999993
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "be1a952656df3224b3f169777fff782d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ارایه دهنده خدمات اینترنت مخابرات\",\"crowdId\":\"be1a952656df3224b3f169777fff782d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.838308299999994,\"y\":28.957453199999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07734432199\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.butc.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ارایه دهنده خدمات اینترنت مخابرات\",\"location\":{\"x\":50.838308299999994,\"y\":28.957453199999993,\"valid\":true},\"crowdId\":\"be1a952656df3224b3f169777fff782d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ارایه دهنده خدمات اینترنت مخابرات\",\"crowdId\":\"be1a952656df3224b3f169777fff782d\",\"zoom\":18.0,\"location\":{\"x\":50.838308299999994,\"y\":28.957453199999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.830909,
+     28.9708457
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات منطقه بوشهر",
+    "address": "استان بوشهر، بوشهر، رییس علی دلواری، عاشوری (محله بن مانع)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07733553866",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/675/1224748_4767126_Thumbnail.jpeg"
+    ],
+    "hash_id": "675195264fe630c40bfaa521493b0315",
+    "poi_id": "poi_1988130",
+    "neshan_url": "https://neshan.org/maps/places/675195264fe630c40bfaa521493b0315",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1988130",
+     "title": "شرکت مخابرات منطقه بوشهر",
+     "subtitle": "استان بوشهر، بوشهر، رییس علی دلواری، عاشوری (محله بن مانع)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.83090898999999,
+      "y": 28.97084572
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "675195264fe630c40bfaa521493b0315",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/675/1224748_4767126_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات منطقه بوشهر\",\"crowdId\":\"675195264fe630c40bfaa521493b0315\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83090898999999,\"y\":28.97084572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07733553866\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه بوشهر\",\"location\":{\"x\":50.83090898999999,\"y\":28.97084572,\"valid\":true},\"crowdId\":\"675195264fe630c40bfaa521493b0315\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه بوشهر\",\"crowdId\":\"675195264fe630c40bfaa521493b0315\",\"zoom\":18.0,\"location\":{\"x\":50.83090898999999,\"y\":28.97084572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.834332,
+     28.9572491
+    ]
+   },
+   "properties": {
+    "name": "امور مشترکین مخابرات منطقه بوشهر",
+    "address": "استان بوشهر، بوشهر، شهید دکتر بهشتی، بدر (محله اریو برزن)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07733541004",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f5aead987f5b5cb4092839d6b2d4b48c",
+    "poi_id": "poi_7735770",
+    "neshan_url": "https://neshan.org/maps/places/f5aead987f5b5cb4092839d6b2d4b48c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7735770",
+     "title": "امور مشترکین مخابرات منطقه بوشهر",
+     "subtitle": "استان بوشهر، بوشهر، شهید دکتر بهشتی، بدر (محله اریو برزن)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.83433201655055,
+      "y": 28.957249064159438
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f5aead987f5b5cb4092839d6b2d4b48c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امور مشترکین مخابرات منطقه بوشهر\",\"crowdId\":\"f5aead987f5b5cb4092839d6b2d4b48c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83433201655055,\"y\":28.957249064159438,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07733541004\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات منطقه بوشهر\",\"location\":{\"x\":50.83433201655055,\"y\":28.957249064159438,\"valid\":true},\"crowdId\":\"f5aead987f5b5cb4092839d6b2d4b48c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات منطقه بوشهر\",\"crowdId\":\"f5aead987f5b5cb4092839d6b2d4b48c\",\"zoom\":18.0,\"location\":{\"x\":50.83433201655055,\"y\":28.957249064159438,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.879,
+     28.8349
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هلیله",
+    "address": "استان بوشهر، شهرستان بوشهر، روستای هلیله، فرهنگ",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e6b65c43749f41fd10a13a2a93e4bb93",
+    "poi_id": "poi_8331530",
+    "neshan_url": "https://neshan.org/maps/places/e6b65c43749f41fd10a13a2a93e4bb93",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8331530",
+     "title": "مخابرات هلیله",
+     "subtitle": "استان بوشهر، شهرستان بوشهر، روستای هلیله، فرهنگ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.878999992917585,
+      "y": 28.834899996325237
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e6b65c43749f41fd10a13a2a93e4bb93",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هلیله\",\"crowdId\":\"e6b65c43749f41fd10a13a2a93e4bb93\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.878999992917585,\"y\":28.834899996325237,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هلیله\",\"location\":{\"x\":50.878999992917585,\"y\":28.834899996325237,\"valid\":true},\"crowdId\":\"e6b65c43749f41fd10a13a2a93e4bb93\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هلیله\",\"crowdId\":\"e6b65c43749f41fd10a13a2a93e4bb93\",\"zoom\":18.0,\"location\":{\"x\":50.878999992917585,\"y\":28.834899996325237,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8453899,
+     28.9575648
+    ]
+   },
+   "properties": {
+    "name": "اطلس تلکام (فیبرنوری مخابرات)",
+    "address": "استان بوشهر، بوشهر، بلوار شهید مطهری، کارگر (محله هلالی)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "فروشگاه رایانه و لوازم جانبی",
+    "category_id": "hardware_store",
+    "category_group": "place",
+    "phone": "07733663366",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ce0d9c2830aaa4d5bf14000c074c1831",
+    "poi_id": "poi_8170685",
+    "neshan_url": "https://neshan.org/maps/places/ce0d9c2830aaa4d5bf14000c074c1831",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8170685",
+     "title": "اطلس تلکام (فیبرنوری مخابرات)",
+     "subtitle": "استان بوشهر، بوشهر، بلوار شهید مطهری، کارگر (محله هلالی)",
+     "category": "place",
+     "type": "hardware_store",
+     "location": {
+      "x": 50.84538990226818,
+      "y": 28.957564760065654
+     },
+     "zoom": 18,
+     "iconUri": "64/hardware_store.png",
+     "typeTitle": "فروشگاه رایانه و لوازم جانبی",
+     "crowdId": "ce0d9c2830aaa4d5bf14000c074c1831",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/hardware_store.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اطلس تلکام (فیبرنوری مخابرات)\",\"crowdId\":\"ce0d9c2830aaa4d5bf14000c074c1831\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.84538990226818,\"y\":28.957564760065654,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07733663366\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://atlastelecom.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اطلس تلکام (فیبرنوری مخابرات)\",\"location\":{\"x\":50.84538990226818,\"y\":28.957564760065654,\"valid\":true},\"crowdId\":\"ce0d9c2830aaa4d5bf14000c074c1831\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اطلس تلکام (فیبرنوری مخابرات)\",\"crowdId\":\"ce0d9c2830aaa4d5bf14000c074c1831\",\"zoom\":18.0,\"location\":{\"x\":50.84538990226818,\"y\":28.957564760065654,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8396333,
+     28.9499287
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای کوثر مخابرات",
+    "address": "استان بوشهر، بوشهر، شهید دکتر بهشتی، بلوار جانبازان، لاله 6 (محله باغ نار)",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "19587b7f57ba7c18d22ead38d3d4d15e",
+    "poi_id": "poi_6317305",
+    "neshan_url": "https://neshan.org/maps/places/19587b7f57ba7c18d22ead38d3d4d15e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6317305",
+     "title": "مهمانسرای کوثر مخابرات",
+     "subtitle": "استان بوشهر، بوشهر، شهید دکتر بهشتی، بلوار جانبازان، لاله 6 (محله باغ نار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.83963326827202,
+      "y": 28.94992871567735
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "19587b7f57ba7c18d22ead38d3d4d15e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مهمانسرای کوثر مخابرات\",\"crowdId\":\"19587b7f57ba7c18d22ead38d3d4d15e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83963326827202,\"y\":28.94992871567735,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای کوثر مخابرات\",\"location\":{\"x\":50.83963326827202,\"y\":28.94992871567735,\"valid\":true},\"crowdId\":\"19587b7f57ba7c18d22ead38d3d4d15e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای کوثر مخابرات\",\"crowdId\":\"19587b7f57ba7c18d22ead38d3d4d15e\",\"zoom\":18.0,\"location\":{\"x\":50.83963326827202,\"y\":28.94992871567735,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0254253,
+     28.9887216
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات چغادک",
+    "address": "استان بوشهر، شهرستان بوشهر، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Bushehr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ccbb206d9ace73d5e68c80ebb9a09f61",
+    "poi_id": "poi_5648591",
+    "neshan_url": "https://neshan.org/maps/places/ccbb206d9ace73d5e68c80ebb9a09f61",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5648591",
+     "title": "اداره مخابرات چغادک",
+     "subtitle": "استان بوشهر، شهرستان بوشهر، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.02542534714135,
+      "y": 28.988721551970148
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ccbb206d9ace73d5e68c80ebb9a09f61",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات چغادک\",\"crowdId\":\"ccbb206d9ace73d5e68c80ebb9a09f61\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.02542534714135,\"y\":28.988721551970148,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات چغادک\",\"location\":{\"x\":51.02542534714135,\"y\":28.988721551970148,\"valid\":true},\"crowdId\":\"ccbb206d9ace73d5e68c80ebb9a09f61\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات چغادک\",\"crowdId\":\"ccbb206d9ace73d5e68c80ebb9a09f61\",\"zoom\":18.0,\"location\":{\"x\":51.02542534714135,\"y\":28.988721551970148,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

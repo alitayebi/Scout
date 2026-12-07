@@ -1,0 +1,596 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shushtar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.813Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8456577,
+     32.0359154
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات المهدی",
+    "address": "خوزستان، شوشتر، بلوار علامه شیخ شوشتری، رجایی غربی، طالقانی",
+    "address_city": null,
+    "county": "Shushtar",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.9,
+    "votes": "7 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ef9/1221805_4753959_Thumbnail.jpeg"
+    ],
+    "hash_id": "ef935a3ae3d8565be2b0ef1f1e8423d5",
+    "poi_id": "poi_717540",
+    "neshan_url": "https://neshan.org/maps/places/ef935a3ae3d8565be2b0ef1f1e8423d5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_717540",
+     "title": "مرکز مخابرات المهدی",
+     "subtitle": "خوزستان، شوشتر، بلوار علامه شیخ شوشتری، رجایی غربی، طالقانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.845657700000004,
+      "y": 32.035915399999986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ef935a3ae3d8565be2b0ef1f1e8423d5",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.9,
+      "vote": "7 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ef9/1221805_4753959_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات المهدی\",\"crowdId\":\"ef935a3ae3d8565be2b0ef1f1e8423d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.845657700000004,\"y\":32.035915399999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات المهدی\",\"location\":{\"x\":48.845657700000004,\"y\":32.035915399999986,\"valid\":true},\"crowdId\":\"ef935a3ae3d8565be2b0ef1f1e8423d5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات المهدی\",\"crowdId\":\"ef935a3ae3d8565be2b0ef1f1e8423d5\",\"zoom\":18.0,\"location\":{\"x\":48.845657700000004,\"y\":32.035915399999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8643003,
+     32.0442048
+    ]
+   },
+   "properties": {
+    "name": "مخابرات علامه شوشتری (ره)",
+    "address": "خوزستان، شوشتر، ایت الله ال طیب، فخاریان 1، خلج افشار، کشوری",
+    "address_city": null,
+    "county": "Shushtar",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e58198c55a447929e06ae8a8c5e0383e",
+    "poi_id": "poi_6055473",
+    "neshan_url": "https://neshan.org/maps/places/e58198c55a447929e06ae8a8c5e0383e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6055473",
+     "title": "مخابرات علامه شوشتری (ره)",
+     "subtitle": "خوزستان، شوشتر، ایت الله ال طیب، فخاریان 1، خلج افشار، کشوری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.86430025041845,
+      "y": 32.04420479665325
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e58198c55a447929e06ae8a8c5e0383e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات علامه شوشتری (ره)\",\"crowdId\":\"e58198c55a447929e06ae8a8c5e0383e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.86430025041845,\"y\":32.04420479665325,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات علامه شوشتری (ره)\",\"location\":{\"x\":48.86430025041845,\"y\":32.04420479665325,\"valid\":true},\"crowdId\":\"e58198c55a447929e06ae8a8c5e0383e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات علامه شوشتری (ره)\",\"crowdId\":\"e58198c55a447929e06ae8a8c5e0383e\",\"zoom\":18.0,\"location\":{\"x\":48.86430025041845,\"y\":32.04420479665325,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8286882,
+     32.0588507
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شوشتر",
+    "address": "خوزستان، شوشتر، امام حسین، جواد الایمه، ابوذر غفاری (محله فرهنگ شهر)",
+    "address_city": null,
+    "county": "Shushtar",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "364ef6671d25b48bcc047d73c5753b4e",
+    "poi_id": "poi_7792661",
+    "neshan_url": "https://neshan.org/maps/places/364ef6671d25b48bcc047d73c5753b4e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7792661",
+     "title": "مرکز مخابرات شوشتر",
+     "subtitle": "خوزستان، شوشتر، امام حسین، جواد الایمه، ابوذر غفاری (محله فرهنگ شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.8286881958766,
+      "y": 32.05885074284091
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "364ef6671d25b48bcc047d73c5753b4e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شوشتر\",\"crowdId\":\"364ef6671d25b48bcc047d73c5753b4e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.8286881958766,\"y\":32.05885074284091,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شوشتر\",\"location\":{\"x\":48.8286881958766,\"y\":32.05885074284091,\"valid\":true},\"crowdId\":\"364ef6671d25b48bcc047d73c5753b4e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شوشتر\",\"crowdId\":\"364ef6671d25b48bcc047d73c5753b4e\",\"zoom\":18.0,\"location\":{\"x\":48.8286881958766,\"y\":32.05885074284091,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.858074,
+     31.9572776
+    ]
+   },
+   "properties": {
+    "name": "شعبه پست بانک و اداره مخابرات مهدی آباد",
+    "address": "خوزستان، شهرستان شوشتر، بخش میان اب، بزرگراه اهواز - شوشتر، اهواز",
+    "address_city": null,
+    "county": "Shushtar",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06136216000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d6fbab24eac4de4e9e6da8a4e790dca5",
+    "poi_id": "poi_130426",
+    "neshan_url": "https://neshan.org/maps/places/d6fbab24eac4de4e9e6da8a4e790dca5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_130426",
+     "title": "شعبه پست بانک و اداره مخابرات مهدی آباد",
+     "subtitle": "خوزستان، شهرستان شوشتر، بخش میان اب، بزرگراه اهواز - شوشتر، اهواز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.85807399999999,
+      "y": 31.957277600000005
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d6fbab24eac4de4e9e6da8a4e790dca5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شعبه پست بانک و اداره مخابرات مهدی آباد\",\"crowdId\":\"d6fbab24eac4de4e9e6da8a4e790dca5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.85807399999999,\"y\":31.957277600000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06136216000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شعبه پست بانک و اداره مخابرات مهدی آباد\",\"location\":{\"x\":48.85807399999999,\"y\":31.957277600000005,\"valid\":true},\"crowdId\":\"d6fbab24eac4de4e9e6da8a4e790dca5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شعبه پست بانک و اداره مخابرات مهدی آباد\",\"crowdId\":\"d6fbab24eac4de4e9e6da8a4e790dca5\",\"zoom\":18.0,\"location\":{\"x\":48.85807399999999,\"y\":31.957277600000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8186281,
+     31.7535437
+    ]
+   },
+   "properties": {
+    "name": "اداره پست و مرکز مخابرات",
+    "address": "خوزستان، شهرستان شوشتر، بخش شعیبیه",
+    "address_city": null,
+    "county": "Shushtar",
+    "province": "خوزستان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": "+986136219784",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b49c0c0d6c61fede9d99f3993d6956bb",
+    "poi_id": "poi_112817",
+    "neshan_url": "https://neshan.org/maps/places/b49c0c0d6c61fede9d99f3993d6956bb",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_112817",
+     "title": "اداره پست و مرکز مخابرات",
+     "subtitle": "خوزستان، شهرستان شوشتر، بخش شعیبیه",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 48.8186281,
+      "y": 31.753543699999998
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "b49c0c0d6c61fede9d99f3993d6956bb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره پست و مرکز مخابرات\",\"crowdId\":\"b49c0c0d6c61fede9d99f3993d6956bb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.8186281,\"y\":31.753543699999998}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+986136219784\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره پست و مرکز مخابرات\",\"crowdId\":\"b49c0c0d6c61fede9d99f3993d6956bb\",\"zoom\":18.0,\"location\":{\"x\":48.8186281,\"y\":31.753543699999998}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

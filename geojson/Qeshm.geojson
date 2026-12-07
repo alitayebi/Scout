@@ -1,0 +1,1272 @@
+{
+ "type": "FeatureCollection",
+ "name": "Qeshm",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.778Z",
+  "feature_count": 11
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2721383,
+     26.9601383
+    ]
+   },
+   "properties": {
+    "name": "سه راه مخابرات",
+    "address": "هرمزگان، قشم، غفاری",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "تقاطع",
+    "category_id": "intersection",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57211202",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57211202",
+     "title": "سه راه مخابرات",
+     "subtitle": "هرمزگان، قشم، غفاری",
+     "category": "municipal",
+     "type": "intersection",
+     "location": {
+      "x": 56.2721383,
+      "y": 26.9601383
+     },
+     "zoom": 16,
+     "iconUri": "64/municipal_intersection.png",
+     "typeTitle": "تقاطع",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_intersection.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"title\":\"سه راه مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":56.2721383,\"y\":26.9601383}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سه راه مخابرات\",\"location\":{\"x\":56.2721383,\"y\":26.9601383}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سه راه مخابرات\",\"zoom\":16.0,\"location\":{\"x\":56.2721383,\"y\":26.9601383}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.7628987,
+     26.8959231
+    ]
+   },
+   "properties": {
+    "name": "مخابرات لافت",
+    "address": "هرمزگان، جزیره قشم، جاده لافت",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f9aa7d12cdc8d2e90b7a2d69e543ecaf",
+    "poi_id": "poi_358040",
+    "neshan_url": "https://neshan.org/maps/places/f9aa7d12cdc8d2e90b7a2d69e543ecaf",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_358040",
+     "title": "مخابرات لافت",
+     "subtitle": "هرمزگان، جزیره قشم، جاده لافت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.76289870000001,
+      "y": 26.8959231
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f9aa7d12cdc8d2e90b7a2d69e543ecaf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات لافت\",\"crowdId\":\"f9aa7d12cdc8d2e90b7a2d69e543ecaf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.76289870000001,\"y\":26.8959231}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات لافت\",\"crowdId\":\"f9aa7d12cdc8d2e90b7a2d69e543ecaf\",\"zoom\":18.0,\"location\":{\"x\":55.76289870000001,\"y\":26.8959231}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.0048032,
+     26.8618306
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پیامبر اعظم",
+    "address": "هرمزگان، جزیره قشم، توریان، کوشه - کاروان",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a2334eb7a9a65b749de790d81d51b426",
+    "poi_id": "poi_329236",
+    "neshan_url": "https://neshan.org/maps/places/a2334eb7a9a65b749de790d81d51b426",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_329236",
+     "title": "مخابرات پیامبر اعظم",
+     "subtitle": "هرمزگان، جزیره قشم، توریان، کوشه - کاروان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.0048032,
+      "y": 26.861830600000005
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a2334eb7a9a65b749de790d81d51b426",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پیامبر اعظم\",\"crowdId\":\"a2334eb7a9a65b749de790d81d51b426\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.0048032,\"y\":26.861830600000005}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پیامبر اعظم\",\"crowdId\":\"a2334eb7a9a65b749de790d81d51b426\",\"zoom\":18.0,\"location\":{\"x\":56.0048032,\"y\":26.861830600000005}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.7266638,
+     26.7588808
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "هرمزگان، جزیره قشم، اسکله کسیری، بلوار حرا",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "47dc7f793552b706bb7f840890c4da94",
+    "poi_id": "poi_601161",
+    "neshan_url": "https://neshan.org/maps/places/47dc7f793552b706bb7f840890c4da94",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_601161",
+     "title": "مخابرات",
+     "subtitle": "هرمزگان، جزیره قشم، اسکله کسیری، بلوار حرا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.7266638,
+      "y": 26.758880799999982
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "47dc7f793552b706bb7f840890c4da94",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"47dc7f793552b706bb7f840890c4da94\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.7266638,\"y\":26.758880799999982}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"47dc7f793552b706bb7f840890c4da94\",\"zoom\":18.0,\"location\":{\"x\":55.7266638,\"y\":26.758880799999982}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2721383,
+     26.9601383
+    ]
+   },
+   "properties": {
+    "name": "سه راه مخابرات",
+    "address": "هرمزگان، قشم، بلوار ولی عصر، غفاری",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fc1e1b5908209655847537ee87f90802",
+    "poi_id": "poi_5856758",
+    "neshan_url": "https://neshan.org/maps/places/fc1e1b5908209655847537ee87f90802",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5856758",
+     "title": "سه راه مخابرات",
+     "subtitle": "هرمزگان، قشم، بلوار ولی عصر، غفاری",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 56.272138292166865,
+      "y": 26.960138296524235
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "fc1e1b5908209655847537ee87f90802",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سه راه مخابرات\",\"crowdId\":\"fc1e1b5908209655847537ee87f90802\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.272138292166865,\"y\":26.960138296524235,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سه راه مخابرات\",\"location\":{\"x\":56.272138292166865,\"y\":26.960138296524235,\"valid\":true},\"crowdId\":\"fc1e1b5908209655847537ee87f90802\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سه راه مخابرات\",\"crowdId\":\"fc1e1b5908209655847537ee87f90802\",\"zoom\":18.0,\"location\":{\"x\":56.272138292166865,\"y\":26.960138296524235,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2717155,
+     26.9427815
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی گلستان قشم",
+    "address": "هرمزگان، جزیره قشم، بلوار گلستان، پژوهش (شهرک طلایی)",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07635242121",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d79/529320_1508309_Thumbnail.jpeg"
+    ],
+    "hash_id": "270cee2fc59f7bd02eed4b463d4b69e4",
+    "poi_id": "poi_113978",
+    "neshan_url": "https://neshan.org/maps/places/270cee2fc59f7bd02eed4b463d4b69e4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_113978",
+     "title": "مرکز مخابراتی گلستان قشم",
+     "subtitle": "هرمزگان، جزیره قشم، بلوار گلستان، پژوهش (شهرک طلایی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.271715500000006,
+      "y": 26.942781499999995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "270cee2fc59f7bd02eed4b463d4b69e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d79/529320_1508309_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی گلستان قشم\",\"crowdId\":\"270cee2fc59f7bd02eed4b463d4b69e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.271715500000006,\"y\":26.942781499999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07635242121\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی گلستان قشم\",\"location\":{\"x\":56.271715500000006,\"y\":26.942781499999995,\"valid\":true},\"crowdId\":\"270cee2fc59f7bd02eed4b463d4b69e4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی گلستان قشم\",\"crowdId\":\"270cee2fc59f7bd02eed4b463d4b69e4\",\"zoom\":18.0,\"location\":{\"x\":56.271715500000006,\"y\":26.942781499999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.0113,
+     26.9447
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کوویی",
+    "address": "هرمزگان، جزیره قشم، بلوار پیامبر اعظم",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "خدمات عمومی",
+    "category_id": "public_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1c643a920708736c5be7daefe12102b1",
+    "poi_id": "poi_8282658",
+    "neshan_url": "https://neshan.org/maps/places/1c643a920708736c5be7daefe12102b1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8282658",
+     "title": "مخابرات کوویی",
+     "subtitle": "هرمزگان، جزیره قشم، بلوار پیامبر اعظم",
+     "category": "place",
+     "type": "public_service",
+     "location": {
+      "x": 56.01129999220317,
+      "y": 26.944699996525905
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "خدمات عمومی",
+     "crowdId": "1c643a920708736c5be7daefe12102b1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کوویی\",\"crowdId\":\"1c643a920708736c5be7daefe12102b1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.01129999220317,\"y\":26.944699996525905,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کوویی\",\"location\":{\"x\":56.01129999220317,\"y\":26.944699996525905,\"valid\":true},\"crowdId\":\"1c643a920708736c5be7daefe12102b1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کوویی\",\"crowdId\":\"1c643a920708736c5be7daefe12102b1\",\"zoom\":18.0,\"location\":{\"x\":56.01129999220317,\"y\":26.944699996525905,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.0777906,
+     26.9667503
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بعثت",
+    "address": "هرمزگان، جزیره قشم، درگهان",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+987635262000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0f7/1562900_6386410_Thumbnail.jpeg"
+    ],
+    "hash_id": "0f7c871566846a4dd4d4bbcd27a07f31",
+    "poi_id": "poi_1038700",
+    "neshan_url": "https://neshan.org/maps/places/0f7c871566846a4dd4d4bbcd27a07f31",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1038700",
+     "title": "مخابرات بعثت",
+     "subtitle": "هرمزگان، جزیره قشم، درگهان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.07779065,
+      "y": 26.966750349999995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0f7c871566846a4dd4d4bbcd27a07f31",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0f7/1562900_6386410_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بعثت\",\"crowdId\":\"0f7c871566846a4dd4d4bbcd27a07f31\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.07779065,\"y\":26.966750349999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+987635262000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بعثت\",\"location\":{\"x\":56.07779065,\"y\":26.966750349999995,\"valid\":true},\"crowdId\":\"0f7c871566846a4dd4d4bbcd27a07f31\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بعثت\",\"crowdId\":\"0f7c871566846a4dd4d4bbcd27a07f31\",\"zoom\":18.0,\"location\":{\"x\":56.07779065,\"y\":26.966750349999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2719018,
+     26.960132
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ساختمان نگین خلیج فارس قشم",
+    "address": "هرمزگان، جزیره قشم، بلوار ولی عصر",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/e02/1690262_7007332_Thumbnail.jpeg"
+    ],
+    "hash_id": "e0205c72325c3d79e05b36957ccba1ea",
+    "poi_id": "poi_5860417",
+    "neshan_url": "https://neshan.org/maps/places/e0205c72325c3d79e05b36957ccba1ea",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5860417",
+     "title": "مخابرات ساختمان نگین خلیج فارس قشم",
+     "subtitle": "هرمزگان، جزیره قشم، بلوار ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.271901828732794,
+      "y": 26.960131988273897
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e0205c72325c3d79e05b36957ccba1ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e02/1690262_7007332_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ساختمان نگین خلیج فارس قشم\",\"crowdId\":\"e0205c72325c3d79e05b36957ccba1ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.271901828732794,\"y\":26.960131988273897,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ساختمان نگین خلیج فارس قشم\",\"location\":{\"x\":56.271901828732794,\"y\":26.960131988273897,\"valid\":true},\"crowdId\":\"e0205c72325c3d79e05b36957ccba1ea\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ساختمان نگین خلیج فارس قشم\",\"crowdId\":\"e0205c72325c3d79e05b36957ccba1ea\",\"zoom\":18.0,\"location\":{\"x\":56.271901828732794,\"y\":26.960131988273897,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2719975,
+     26.9601766
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات ساختمان نگین",
+    "address": "هرمزگان، جزیره قشم، بلوار ولی عصر",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/01e/193184_457271_Thumbnail.jpeg"
+    ],
+    "hash_id": "01e7547de7f8cbe7df32cb9a6afc5828",
+    "poi_id": "poi_5860405",
+    "neshan_url": "https://neshan.org/maps/places/01e7547de7f8cbe7df32cb9a6afc5828",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5860405",
+     "title": "مهمانسرای مخابرات ساختمان نگین",
+     "subtitle": "هرمزگان، جزیره قشم، بلوار ولی عصر",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 56.2719974942013,
+      "y": 26.960176614909816
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "01e7547de7f8cbe7df32cb9a6afc5828",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/01e/193184_457271_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات ساختمان نگین\",\"crowdId\":\"01e7547de7f8cbe7df32cb9a6afc5828\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.2719974942013,\"y\":26.960176614909816,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات ساختمان نگین\",\"location\":{\"x\":56.2719974942013,\"y\":26.960176614909816,\"valid\":true},\"crowdId\":\"01e7547de7f8cbe7df32cb9a6afc5828\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات ساختمان نگین\",\"crowdId\":\"01e7547de7f8cbe7df32cb9a6afc5828\",\"zoom\":19.0,\"location\":{\"x\":56.2719974942013,\"y\":26.960176614909816,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.273126,
+     26.9399858
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات قشم",
+    "address": "هرمزگان، جزیره قشم، بلوار ولی عصر (شهرک گلستان)",
+    "address_city": null,
+    "county": "Qeshm",
+    "province": "هرمزگان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "07635330500",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "38e3ea712423baee39823b5f64e7c68d",
+    "poi_id": "poi_187219",
+    "neshan_url": "https://neshan.org/maps/places/38e3ea712423baee39823b5f64e7c68d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_187219",
+     "title": "مهمانسرای مخابرات قشم",
+     "subtitle": "هرمزگان، جزیره قشم، بلوار ولی عصر (شهرک گلستان)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 56.27312599999999,
+      "y": 26.93998579999999
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "38e3ea712423baee39823b5f64e7c68d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات قشم\",\"crowdId\":\"38e3ea712423baee39823b5f64e7c68d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.27312599999999,\"y\":26.93998579999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07635330500\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات قشم\",\"location\":{\"x\":56.27312599999999,\"y\":26.93998579999999,\"valid\":true},\"crowdId\":\"38e3ea712423baee39823b5f64e7c68d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات قشم\",\"crowdId\":\"38e3ea712423baee39823b5f64e7c68d\",\"zoom\":19.0,\"location\":{\"x\":56.27312599999999,\"y\":26.93998579999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

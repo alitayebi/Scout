@@ -1,0 +1,587 @@
+{
+ "type": "FeatureCollection",
+ "name": "Salmas",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.816Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.9684751,
+     38.1338311
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان غربی، شهرستان سلماس، قوشچی",
+    "address_city": null,
+    "county": "Salmas",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c507e962af68469a6f2e01406b1c5974",
+    "poi_id": "poi_6782781",
+    "neshan_url": "https://neshan.org/maps/places/c507e962af68469a6f2e01406b1c5974",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6782781",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان سلماس، قوشچی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.968475132389194,
+      "y": 38.13383113379709
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c507e962af68469a6f2e01406b1c5974",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c507e962af68469a6f2e01406b1c5974\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.968475132389194,\"y\":38.13383113379709,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":44.968475132389194,\"y\":38.13383113379709,\"valid\":true},\"crowdId\":\"c507e962af68469a6f2e01406b1c5974\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c507e962af68469a6f2e01406b1c5974\",\"zoom\":18.0,\"location\":{\"x\":44.968475132389194,\"y\":38.13383113379709,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.7544641,
+     38.1686185
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان غربی، شهرستان سلماس، ملت، جاده هفتوان، امام، مخابرات",
+    "address_city": null,
+    "county": "Salmas",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56769414_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56769414_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان سلماس، ملت، جاده هفتوان، امام، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 44.75446405992382,
+      "y": 38.1686184854785
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":44.75446405992382,\"y\":38.1686184854785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":44.75446405992382,\"y\":38.1686184854785,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":44.75446405992382,\"y\":38.1686184854785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.7647344,
+     38.1960942
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان سلماس (مرکز رسالت)",
+    "address": "اذربایجان غربی، سلماس، امام خمینی، شهید مدرس",
+    "address_city": null,
+    "county": "Salmas",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ebf/1936992_8249546_Thumbnail.jpeg"
+    ],
+    "hash_id": "ebfde336b22b7e2b0bce94b935e49cea",
+    "poi_id": "poi_1204860",
+    "neshan_url": "https://neshan.org/maps/places/ebfde336b22b7e2b0bce94b935e49cea",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1204860",
+     "title": "اداره مخابرات شهرستان سلماس (مرکز رسالت)",
+     "subtitle": "اذربایجان غربی، سلماس، امام خمینی، شهید مدرس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.764734366108,
+      "y": 38.19609424164315
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ebfde336b22b7e2b0bce94b935e49cea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ebf/1936992_8249546_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان سلماس (مرکز رسالت)\",\"crowdId\":\"ebfde336b22b7e2b0bce94b935e49cea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.764734366108,\"y\":38.19609424164315,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سلماس (مرکز رسالت)\",\"location\":{\"x\":44.764734366108,\"y\":38.19609424164315,\"valid\":true},\"crowdId\":\"ebfde336b22b7e2b0bce94b935e49cea\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سلماس (مرکز رسالت)\",\"crowdId\":\"ebfde336b22b7e2b0bce94b935e49cea\",\"zoom\":18.0,\"location\":{\"x\":44.764734366108,\"y\":38.19609424164315,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.7582584,
+     38.1962875
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سلماس",
+    "address": "اذربایجان غربی، سلماس، امام خمینی، شهید مدرس",
+    "address_city": null,
+    "county": "Salmas",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/578/1936986_8249472_Thumbnail.jpeg"
+    ],
+    "hash_id": "578752adf602b9d7a895da363b954e01",
+    "poi_id": "poi_6567200",
+    "neshan_url": "https://neshan.org/maps/places/578752adf602b9d7a895da363b954e01",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6567200",
+     "title": "مخابرات سلماس",
+     "subtitle": "اذربایجان غربی، سلماس، امام خمینی، شهید مدرس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.75825844410171,
+      "y": 38.196287544122896
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "578752adf602b9d7a895da363b954e01",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/578/1936986_8249472_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سلماس\",\"crowdId\":\"578752adf602b9d7a895da363b954e01\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.75825844410171,\"y\":38.196287544122896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سلماس\",\"location\":{\"x\":44.75825844410171,\"y\":38.196287544122896,\"valid\":true},\"crowdId\":\"578752adf602b9d7a895da363b954e01\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سلماس\",\"crowdId\":\"578752adf602b9d7a895da363b954e01\",\"zoom\":18.0,\"location\":{\"x\":44.75825844410171,\"y\":38.196287544122896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.7547884,
+     38.1685902
+    ]
+   },
+   "properties": {
+    "name": "نانوایی لواش",
+    "address": "اذربایجان غربی، شهرستان سلماس، ملت، جاده هفتوان، امام، مخابرات",
+    "address_city": null,
+    "county": "Salmas",
+    "province": "آذربایجان غربی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8a09220fe08d36266685663d6e5419d5",
+    "poi_id": "poi_8174246",
+    "neshan_url": "https://neshan.org/maps/places/8a09220fe08d36266685663d6e5419d5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8174246",
+     "title": "نانوایی لواش",
+     "subtitle": "اذربایجان غربی، شهرستان سلماس، ملت، جاده هفتوان، امام، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 44.75478842188908,
+      "y": 38.168590230544275
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "8a09220fe08d36266685663d6e5419d5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی لواش\",\"crowdId\":\"8a09220fe08d36266685663d6e5419d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.75478842188908,\"y\":38.168590230544275,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی لواش\",\"location\":{\"x\":44.75478842188908,\"y\":38.168590230544275,\"valid\":true},\"crowdId\":\"8a09220fe08d36266685663d6e5419d5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی لواش\",\"crowdId\":\"8a09220fe08d36266685663d6e5419d5\",\"zoom\":17.5,\"location\":{\"x\":44.75478842188908,\"y\":38.168590230544275,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

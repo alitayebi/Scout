@@ -1,0 +1,450 @@
+{
+ "type": "FeatureCollection",
+ "name": "Deyr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.825Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4732705,
+     28.0664249
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بردخون",
+    "address": "استان بوشهر، بردخون، بلوار ولی عصر",
+    "address_city": null,
+    "county": "Deyr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "198d05446a08ff9db1857921b1d3aac3",
+    "poi_id": "poi_5988875",
+    "neshan_url": "https://neshan.org/maps/places/198d05446a08ff9db1857921b1d3aac3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5988875",
+     "title": "مخابرات بردخون",
+     "subtitle": "استان بوشهر، بردخون، بلوار ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.47327051888659,
+      "y": 28.066424909333108
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "198d05446a08ff9db1857921b1d3aac3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بردخون\",\"crowdId\":\"198d05446a08ff9db1857921b1d3aac3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.47327051888659,\"y\":28.066424909333108,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بردخون\",\"location\":{\"x\":51.47327051888659,\"y\":28.066424909333108,\"valid\":true},\"crowdId\":\"198d05446a08ff9db1857921b1d3aac3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بردخون\",\"crowdId\":\"198d05446a08ff9db1857921b1d3aac3\",\"zoom\":18.0,\"location\":{\"x\":51.47327051888659,\"y\":28.066424909333108,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8908979,
+     27.8398581
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان بوشهر، شهرستان دیر",
+    "address_city": null,
+    "county": "Deyr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "16c943a429577eaec0ae3a5c781b3534",
+    "poi_id": "poi_7536086",
+    "neshan_url": "https://neshan.org/maps/places/16c943a429577eaec0ae3a5c781b3534",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7536086",
+     "title": "مخابرات",
+     "subtitle": "استان بوشهر، شهرستان دیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.8908978692506,
+      "y": 27.839858086877893
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "16c943a429577eaec0ae3a5c781b3534",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"16c943a429577eaec0ae3a5c781b3534\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.8908978692506,\"y\":27.839858086877893,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.8908978692506,\"y\":27.839858086877893,\"valid\":true},\"crowdId\":\"16c943a429577eaec0ae3a5c781b3534\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"16c943a429577eaec0ae3a5c781b3534\",\"zoom\":18.0,\"location\":{\"x\":51.8908978692506,\"y\":27.839858086877893,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9378157,
+     27.8380834
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان بوشهر، بندر دیر، شهید بهشتی، امام خمینی",
+    "address_city": null,
+    "county": "Deyr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3169afa3025f35a267966010e58e46f1",
+    "poi_id": "poi_5644037",
+    "neshan_url": "https://neshan.org/maps/places/3169afa3025f35a267966010e58e46f1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5644037",
+     "title": "مخابرات",
+     "subtitle": "استان بوشهر، بندر دیر، شهید بهشتی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.937815728923304,
+      "y": 27.83808338053991
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3169afa3025f35a267966010e58e46f1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"3169afa3025f35a267966010e58e46f1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.937815728923304,\"y\":27.83808338053991,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.937815728923304,\"y\":27.83808338053991,\"valid\":true},\"crowdId\":\"3169afa3025f35a267966010e58e46f1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"3169afa3025f35a267966010e58e46f1\",\"zoom\":18.0,\"location\":{\"x\":51.937815728923304,\"y\":27.83808338053991,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9580017,
+     27.8718939
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بردستان ",
+    "address": "استان بوشهر، بردستان، جاده لمبدان، دانش آموز",
+    "address_city": null,
+    "county": "Deyr",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dc96ee126665dc8ea67cde5909fc7190",
+    "poi_id": "poi_5644063",
+    "neshan_url": "https://neshan.org/maps/places/dc96ee126665dc8ea67cde5909fc7190",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5644063",
+     "title": "مخابرات بردستان ",
+     "subtitle": "استان بوشهر، بردستان، جاده لمبدان، دانش آموز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.95800171167637,
+      "y": 27.87189393355336
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dc96ee126665dc8ea67cde5909fc7190",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بردستان \",\"crowdId\":\"dc96ee126665dc8ea67cde5909fc7190\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.95800171167637,\"y\":27.87189393355336}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بردستان \",\"crowdId\":\"dc96ee126665dc8ea67cde5909fc7190\",\"zoom\":18.0,\"location\":{\"x\":51.95800171167637,\"y\":27.87189393355336}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

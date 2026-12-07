@@ -1,0 +1,751 @@
+{
+ "type": "FeatureCollection",
+ "name": "Astan-e-Ashrafieh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.805Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9747658,
+     37.2712963
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای چورکوچان",
+    "address": "گیلان، شهرستان استانه اشرفیه، رودبنه - استانه، خوش سیرت",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01342163333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ca9971e8acd628e275f2477335629f5c",
+    "poi_id": "poi_6910207",
+    "neshan_url": "https://neshan.org/maps/places/ca9971e8acd628e275f2477335629f5c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6910207",
+     "title": "مخابرات روستای چورکوچان",
+     "subtitle": "گیلان، شهرستان استانه اشرفیه، رودبنه - استانه، خوش سیرت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.97476581757683,
+      "y": 37.27129626146777
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ca9971e8acd628e275f2477335629f5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای چورکوچان\",\"crowdId\":\"ca9971e8acd628e275f2477335629f5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.97476581757683,\"y\":37.27129626146777,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01342163333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای چورکوچان\",\"location\":{\"x\":49.97476581757683,\"y\":37.27129626146777,\"valid\":true},\"crowdId\":\"ca9971e8acd628e275f2477335629f5c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای چورکوچان\",\"crowdId\":\"ca9971e8acd628e275f2477335629f5c\",\"zoom\":18.0,\"location\":{\"x\":49.97476581757683,\"y\":37.27129626146777,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9959988,
+     37.323213
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستایی پوشل",
+    "address": "گیلان، شهرستان استانه اشرفیه، جاده لسکوکلایه، نفس",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e2eec8762c5b2c622e01d8d1e090f4ae",
+    "poi_id": "poi_7990651",
+    "neshan_url": "https://neshan.org/maps/places/e2eec8762c5b2c622e01d8d1e090f4ae",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7990651",
+     "title": "مرکز مخابرات روستایی پوشل",
+     "subtitle": "گیلان، شهرستان استانه اشرفیه، جاده لسکوکلایه، نفس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.995998789951905,
+      "y": 37.32321298237077
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e2eec8762c5b2c622e01d8d1e090f4ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستایی پوشل\",\"crowdId\":\"e2eec8762c5b2c622e01d8d1e090f4ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.995998789951905,\"y\":37.32321298237077,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات روستایی پوشل\",\"location\":{\"x\":49.995998789951905,\"y\":37.32321298237077,\"valid\":true},\"crowdId\":\"e2eec8762c5b2c622e01d8d1e090f4ae\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستایی پوشل\",\"crowdId\":\"e2eec8762c5b2c622e01d8d1e090f4ae\",\"zoom\":18.0,\"location\":{\"x\":49.995998789951905,\"y\":37.32321298237077,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.942487,
+     37.268447
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "گیلان، استانه اشرفیه، بلوار دکتر معین",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/5be/1216969_4730675_Thumbnail.jpeg"
+    ],
+    "hash_id": "5bee48f787ec66b7ff45b1e031313cd8",
+    "poi_id": "poi_913305",
+    "neshan_url": "https://neshan.org/maps/places/5bee48f787ec66b7ff45b1e031313cd8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_913305",
+     "title": "اداره مخابرات",
+     "subtitle": "گیلان، استانه اشرفیه، بلوار دکتر معین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.94248702489083,
+      "y": 37.26844701654521
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5bee48f787ec66b7ff45b1e031313cd8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5be/1216969_4730675_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"5bee48f787ec66b7ff45b1e031313cd8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.94248702489083,\"y\":37.26844701654521,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":49.94248702489083,\"y\":37.26844701654521,\"valid\":true},\"crowdId\":\"5bee48f787ec66b7ff45b1e031313cd8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"5bee48f787ec66b7ff45b1e031313cd8\",\"zoom\":18.0,\"location\":{\"x\":49.94248702489083,\"y\":37.26844701654521,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9347776,
+     37.3696596
+    ]
+   },
+   "properties": {
+    "name": "دفتر پست و مخابرات نقره ده",
+    "address": "گیلان، شهرستان استانه اشرفیه، بخش کیاشهر، استانه - کیاشهر، کیاشهر - استانه",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/1b8/312076_747405_Thumbnail.jpeg"
+    ],
+    "hash_id": "1b8ea259eb988f970269972ff28e1341",
+    "poi_id": "poi_6029512",
+    "neshan_url": "https://neshan.org/maps/places/1b8ea259eb988f970269972ff28e1341",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6029512",
+     "title": "دفتر پست و مخابرات نقره ده",
+     "subtitle": "گیلان، شهرستان استانه اشرفیه، بخش کیاشهر، استانه - کیاشهر، کیاشهر - استانه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.934777596591026,
+      "y": 37.3696596319256
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1b8ea259eb988f970269972ff28e1341",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1b8/312076_747405_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر پست و مخابرات نقره ده\",\"crowdId\":\"1b8ea259eb988f970269972ff28e1341\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.934777596591026,\"y\":37.3696596319256,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر پست و مخابرات نقره ده\",\"location\":{\"x\":49.934777596591026,\"y\":37.3696596319256,\"valid\":true},\"crowdId\":\"1b8ea259eb988f970269972ff28e1341\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر پست و مخابرات نقره ده\",\"crowdId\":\"1b8ea259eb988f970269972ff28e1341\",\"zoom\":18.0,\"location\":{\"x\":49.934777596591026,\"y\":37.3696596319256,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1429774,
+     37.3890462
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات دستک",
+    "address": "گیلان، شهرستان استانه اشرفیه، بخش کیاشهر، انبارسر - چمخاله، حسینی، دکتر معین",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1c624f65f92c630b7083f7592ff47467",
+    "poi_id": "poi_7811427",
+    "neshan_url": "https://neshan.org/maps/places/1c624f65f92c630b7083f7592ff47467",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7811427",
+     "title": "اداره مخابرات دستک",
+     "subtitle": "گیلان، شهرستان استانه اشرفیه، بخش کیاشهر، انبارسر - چمخاله، حسینی، دکتر معین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.1429774222962,
+      "y": 37.38904618697428
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1c624f65f92c630b7083f7592ff47467",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات دستک\",\"crowdId\":\"1c624f65f92c630b7083f7592ff47467\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.1429774222962,\"y\":37.38904618697428,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات دستک\",\"location\":{\"x\":50.1429774222962,\"y\":37.38904618697428,\"valid\":true},\"crowdId\":\"1c624f65f92c630b7083f7592ff47467\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات دستک\",\"crowdId\":\"1c624f65f92c630b7083f7592ff47467\",\"zoom\":18.0,\"location\":{\"x\":50.1429774222962,\"y\":37.38904618697428,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9273096,
+     37.4221751
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کیاشهر",
+    "address": "گیلان، کیاشهر، فلسطین شمالی، امام خمینی",
+    "address_city": null,
+    "county": "Astan-e-Ashrafieh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bf2f691b7673d69d899e3a0fb499469c",
+    "poi_id": "poi_8140132",
+    "neshan_url": "https://neshan.org/maps/places/bf2f691b7673d69d899e3a0fb499469c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8140132",
+     "title": "اداره مخابرات کیاشهر",
+     "subtitle": "گیلان، کیاشهر، فلسطین شمالی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.92730959285572,
+      "y": 37.422175138689475
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf2f691b7673d69d899e3a0fb499469c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کیاشهر\",\"crowdId\":\"bf2f691b7673d69d899e3a0fb499469c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.92730959285572,\"y\":37.422175138689475,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات کیاشهر\",\"location\":{\"x\":49.92730959285572,\"y\":37.422175138689475,\"valid\":true},\"crowdId\":\"bf2f691b7673d69d899e3a0fb499469c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کیاشهر\",\"crowdId\":\"bf2f691b7673d69d899e3a0fb499469c\",\"zoom\":18.0,\"location\":{\"x\":49.92730959285572,\"y\":37.422175138689475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

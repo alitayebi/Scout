@@ -1,0 +1,360 @@
+{
+ "type": "FeatureCollection",
+ "name": "Najafabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.847Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4436102,
+     32.6279402
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی",
+    "address": "استان اصفهان، گلدشت، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Najafabad",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9a3090357a9569206f9c0ed121766db4",
+    "poi_id": "poi_7657955",
+    "neshan_url": "https://neshan.org/maps/places/9a3090357a9569206f9c0ed121766db4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7657955",
+     "title": "مرکز مخابرات شهید قندی",
+     "subtitle": "استان اصفهان، گلدشت، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.44361024659931,
+      "y": 32.627940163108974
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9a3090357a9569206f9c0ed121766db4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"9a3090357a9569206f9c0ed121766db4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44361024659931,\"y\":32.627940163108974,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"location\":{\"x\":51.44361024659931,\"y\":32.627940163108974,\"valid\":true},\"crowdId\":\"9a3090357a9569206f9c0ed121766db4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"9a3090357a9569206f9c0ed121766db4\",\"zoom\":18.0,\"location\":{\"x\":51.44361024659931,\"y\":32.627940163108974,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3756375,
+     32.5532492
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات جوزدان",
+    "address": "استان اصفهان، جوزدان، امام خمینی، ابوذر",
+    "address_city": null,
+    "county": "Najafabad",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ec4acc98c42cc5b36025a186dd45f3ee",
+    "poi_id": "poi_6176601",
+    "neshan_url": "https://neshan.org/maps/places/ec4acc98c42cc5b36025a186dd45f3ee",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6176601",
+     "title": "مرکز مخابرات جوزدان",
+     "subtitle": "استان اصفهان، جوزدان، امام خمینی، ابوذر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.37563751455158,
+      "y": 32.5532492201421
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ec4acc98c42cc5b36025a186dd45f3ee",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات جوزدان\",\"crowdId\":\"ec4acc98c42cc5b36025a186dd45f3ee\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.37563751455158,\"y\":32.5532492201421,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات جوزدان\",\"location\":{\"x\":51.37563751455158,\"y\":32.5532492201421,\"valid\":true},\"crowdId\":\"ec4acc98c42cc5b36025a186dd45f3ee\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات جوزدان\",\"crowdId\":\"ec4acc98c42cc5b36025a186dd45f3ee\",\"zoom\":18.0,\"location\":{\"x\":51.37563751455158,\"y\":32.5532492201421,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3730649,
+     32.5429878
+    ]
+   },
+   "properties": {
+    "name": "مرکز آموزش مخابرات ایران",
+    "address": "استان اصفهان، شهرستان نجف اباد، نجف اباد - فولاد شهر",
+    "address_city": null,
+    "county": "Najafabad",
+    "province": "اصفهان",
+    "category": "موسسه آموزشی",
+    "category_id": "school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "863efa336a8c610f209fcbb4a96cc57c",
+    "poi_id": "poi_6290923",
+    "neshan_url": "https://neshan.org/maps/places/863efa336a8c610f209fcbb4a96cc57c",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6290923",
+     "title": "مرکز آموزش مخابرات ایران",
+     "subtitle": "استان اصفهان، شهرستان نجف اباد، نجف اباد - فولاد شهر",
+     "category": "place",
+     "type": "school",
+     "location": {
+      "x": 51.3730649485161,
+      "y": 32.54298779768434
+     },
+     "zoom": 18,
+     "iconUri": "64/school.png",
+     "typeTitle": "موسسه آموزشی",
+     "crowdId": "863efa336a8c610f209fcbb4a96cc57c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز آموزش مخابرات ایران\",\"crowdId\":\"863efa336a8c610f209fcbb4a96cc57c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3730649485161,\"y\":32.54298779768434,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز آموزش مخابرات ایران\",\"location\":{\"x\":51.3730649485161,\"y\":32.54298779768434,\"valid\":true},\"crowdId\":\"863efa336a8c610f209fcbb4a96cc57c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز آموزش مخابرات ایران\",\"crowdId\":\"863efa336a8c610f209fcbb4a96cc57c\",\"zoom\":18.0,\"location\":{\"x\":51.3730649485161,\"y\":32.54298779768434,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

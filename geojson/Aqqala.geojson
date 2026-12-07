@@ -1,0 +1,2069 @@
+{
+ "type": "FeatureCollection",
+ "name": "Aqqala",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.765Z",
+  "feature_count": 19
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4469121,
+     36.9968822
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "گلستان، آق قلا، شهرک مخابرات (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56686245",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56686245",
+     "title": "شهرک مخابرات",
+     "subtitle": "گلستان، آق قلا، شهرک مخابرات (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 54.44691214596267,
+      "y": 36.996882165369996
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"شهرک مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44691214596267,\"y\":36.996882165369996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"zoom\":15.0,\"location\":{\"x\":54.44691214596267,\"y\":36.996882165369996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4474647,
+     36.9972446
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "گلستان، اق قلا، استان گلستان، اق قلا",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e1b59e135217cd56dc70889f1bc1fe54",
+    "poi_id": "poi_5761321",
+    "neshan_url": "https://neshan.org/maps/places/e1b59e135217cd56dc70889f1bc1fe54",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5761321",
+     "title": "شهرک مخابرات",
+     "subtitle": "گلستان، اق قلا، استان گلستان، اق قلا",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 54.447464692420844,
+      "y": 36.99724459556702
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "e1b59e135217cd56dc70889f1bc1fe54",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"e1b59e135217cd56dc70889f1bc1fe54\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.447464692420844,\"y\":36.99724459556702,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"location\":{\"x\":54.447464692420844,\"y\":36.99724459556702,\"valid\":true},\"crowdId\":\"e1b59e135217cd56dc70889f1bc1fe54\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"e1b59e135217cd56dc70889f1bc1fe54\",\"zoom\":15.0,\"location\":{\"x\":54.447464692420844,\"y\":36.99724459556702,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4472395,
+     36.9977225
+    ]
+   },
+   "properties": {
+    "name": "شرکت بازرگانی سدن تجارت آسیا",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت سوم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09117267226",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ad7ccf90867c8201e1fa4bb06dd17a3c",
+    "poi_id": "poi_8280409",
+    "neshan_url": "https://neshan.org/maps/places/ad7ccf90867c8201e1fa4bb06dd17a3c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8280409",
+     "title": "شرکت بازرگانی سدن تجارت آسیا",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت سوم (شهرک مخابرات)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 54.447239533447764,
+      "y": 36.99772248678077
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "ad7ccf90867c8201e1fa4bb06dd17a3c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت بازرگانی سدن تجارت آسیا\",\"crowdId\":\"ad7ccf90867c8201e1fa4bb06dd17a3c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.447239533447764,\"y\":36.99772248678077,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09117267226\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://sadantejaratasia.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت بازرگانی سدن تجارت آسیا\",\"location\":{\"x\":54.447239533447764,\"y\":36.99772248678077,\"valid\":true},\"crowdId\":\"ad7ccf90867c8201e1fa4bb06dd17a3c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت بازرگانی سدن تجارت آسیا\",\"crowdId\":\"ad7ccf90867c8201e1fa4bb06dd17a3c\",\"zoom\":20.0,\"location\":{\"x\":54.447239533447764,\"y\":36.99772248678077,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4469748,
+     36.9982937
+    ]
+   },
+   "properties": {
+    "name": "ظروف کرایه بهنام",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09368773119",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ea773c5bfdbcfc30459d693d9785f8d4",
+    "poi_id": "poi_388743",
+    "neshan_url": "https://neshan.org/maps/places/ea773c5bfdbcfc30459d693d9785f8d4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_388743",
+     "title": "ظروف کرایه بهنام",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوم (شهرک مخابرات)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 54.44697480000001,
+      "y": 36.998293699999984
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "ea773c5bfdbcfc30459d693d9785f8d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"ظروف کرایه بهنام\",\"crowdId\":\"ea773c5bfdbcfc30459d693d9785f8d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.44697480000001,\"y\":36.998293699999984,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09368773119\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.aghghala.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ظروف کرایه بهنام\",\"location\":{\"x\":54.44697480000001,\"y\":36.998293699999984,\"valid\":true},\"crowdId\":\"ea773c5bfdbcfc30459d693d9785f8d4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ظروف کرایه بهنام\",\"crowdId\":\"ea773c5bfdbcfc30459d693d9785f8d4\",\"zoom\":19.0,\"location\":{\"x\":54.44697480000001,\"y\":36.998293699999984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4468324,
+     36.9956121
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت نهم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت نهم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56749759_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56749759_0",
+     "title": "خیابان رسالت نهم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت نهم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44683235,
+      "y": 36.9956121
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت نهم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44683235,\"y\":36.9956121,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت نهم\",\"location\":{\"x\":54.44683235,\"y\":36.9956121,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت نهم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44683235,\"y\":36.9956121,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4464685,
+     36.9960408
+    ]
+   },
+   "properties": {
+    "name": "رسالت دوازدهم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوازدهم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57068282_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57068282_0",
+     "title": "رسالت دوازدهم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوازدهم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 54.44646855,
+      "y": 36.99604085
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"رسالت دوازدهم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44646855,\"y\":36.99604085,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رسالت دوازدهم\",\"location\":{\"x\":54.44646855,\"y\":36.99604085,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رسالت دوازدهم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44646855,\"y\":36.99604085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.447534,
+     36.9983922
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت یکم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت یکم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872436_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872436_0",
+     "title": "خیابان رسالت یکم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت یکم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.447534,
+      "y": 36.9983922
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت یکم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.447534,\"y\":36.9983922,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت یکم\",\"location\":{\"x\":54.447534,\"y\":36.9983922,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت یکم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.447534,\"y\":36.9983922,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4463302,
+     36.995597
+    ]
+   },
+   "properties": {
+    "name": "رسالت 14",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت چهاردهم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57068283_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57068283_0",
+     "title": "رسالت 14",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت چهاردهم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 54.4463302,
+      "y": 36.995597
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"رسالت 14\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.4463302,\"y\":36.995597,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رسالت 14\",\"location\":{\"x\":54.4463302,\"y\":36.995597,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رسالت 14\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.4463302,\"y\":36.995597,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4473763,
+     36.9968934
+    ]
+   },
+   "properties": {
+    "name": "خیابان پدیده یکم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت پنجم، پدیده یکم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56747474_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56747474_0",
+     "title": "خیابان پدیده یکم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت پنجم، پدیده یکم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44737635,
+      "y": 36.996893400000005
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان پدیده یکم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44737635,\"y\":36.996893400000005,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان پدیده یکم\",\"location\":{\"x\":54.44737635,\"y\":36.996893400000005,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان پدیده یکم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44737635,\"y\":36.996893400000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4476017,
+     36.9976703
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت سوم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت سوم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56749752_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56749752_0",
+     "title": "خیابان رسالت سوم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت سوم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.4476017,
+      "y": 36.997670299999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت سوم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.4476017,\"y\":36.997670299999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت سوم\",\"location\":{\"x\":54.4476017,\"y\":36.997670299999996,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت سوم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.4476017,\"y\":36.997670299999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4466085,
+     36.9965323
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت دهم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دهم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872910_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872910_0",
+     "title": "خیابان رسالت دهم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دهم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.446608499999996,
+      "y": 36.9965323
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت دهم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.446608499999996,\"y\":36.9965323,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت دهم\",\"location\":{\"x\":54.446608499999996,\"y\":36.9965323,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت دهم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.446608499999996,\"y\":36.9965323,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4472584,
+     36.9971972
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت پنجم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت پنجم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56747472_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56747472_0",
+     "title": "خیابان رسالت پنجم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت پنجم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.447258399999996,
+      "y": 36.99719725
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت پنجم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.447258399999996,\"y\":36.99719725,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت پنجم\",\"location\":{\"x\":54.447258399999996,\"y\":36.99719725,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت پنجم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.447258399999996,\"y\":36.99719725,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4474376,
+     36.9981782
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت دوم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872438_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872438_0",
+     "title": "خیابان رسالت دوم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت دوم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44743755562758,
+      "y": 36.99817818895663
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت دوم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44743755562758,\"y\":36.99817818895663,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت دوم\",\"location\":{\"x\":54.44743755562758,\"y\":36.99817818895663,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت دوم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44743755562758,\"y\":36.99817818895663,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4477863,
+     36.9965229
+    ]
+   },
+   "properties": {
+    "name": "خیابان گل مریم سوم",
+    "address": "گلستان، اق قلا، شهرک مخابرات، رسالت هفتم، پدیده یکم، گل مریم سوم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56747475_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56747475_0",
+     "title": "خیابان گل مریم سوم",
+     "subtitle": "گلستان، اق قلا، شهرک مخابرات، رسالت هفتم، پدیده یکم، گل مریم سوم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44778625,
+      "y": 36.99652295
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان گل مریم سوم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44778625,\"y\":36.99652295,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان گل مریم سوم\",\"location\":{\"x\":54.44778625,\"y\":36.99652295,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان گل مریم سوم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44778625,\"y\":36.99652295,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4477971,
+     36.9970747
+    ]
+   },
+   "properties": {
+    "name": "خیابان گل مریم یکم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، گل مریم یکم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56747473_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56747473_0",
+     "title": "خیابان گل مریم یکم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، گل مریم یکم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.4477971,
+      "y": 36.997074749999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان گل مریم یکم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.4477971,\"y\":36.997074749999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان گل مریم یکم\",\"location\":{\"x\":54.4477971,\"y\":36.997074749999996,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان گل مریم یکم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.4477971,\"y\":36.997074749999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4470532,
+     36.9977973
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت چهارم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت چهارم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872439_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872439_0",
+     "title": "خیابان رسالت چهارم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت چهارم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44705315,
+      "y": 36.99779735
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت چهارم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44705315,\"y\":36.99779735,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت چهارم\",\"location\":{\"x\":54.44705315,\"y\":36.99779735,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت چهارم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44705315,\"y\":36.99779735,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.44688,
+     36.9972937
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت ششم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت ششم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872437_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872437_0",
+     "title": "خیابان رسالت ششم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت ششم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44688005,
+      "y": 36.9972937
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت ششم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44688005,\"y\":36.9972937,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت ششم\",\"location\":{\"x\":54.44688005,\"y\":36.9972937,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت ششم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44688005,\"y\":36.9972937,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4472467,
+     36.9960677
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت هفتم",
+    "address": "گلستان، اق قلا، شهرک مخابرات، رسالت هفتم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56747476_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56747476_0",
+     "title": "خیابان رسالت هفتم",
+     "subtitle": "گلستان، اق قلا، شهرک مخابرات، رسالت هفتم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.447246726268126,
+      "y": 36.9960677200881
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت هفتم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.447246726268126,\"y\":36.9960677200881,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت هفتم\",\"location\":{\"x\":54.447246726268126,\"y\":36.9960677200881,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت هفتم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.447246726268126,\"y\":36.9960677200881,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4467664,
+     36.9969183
+    ]
+   },
+   "properties": {
+    "name": "خیابان رسالت هشتم",
+    "address": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت هشتم (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Aqqala",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56872440_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56872440_0",
+     "title": "خیابان رسالت هشتم",
+     "subtitle": "گلستان، اق قلا، نماز، شهرک مخابرات، رسالت هشتم (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.4467664,
+      "y": 36.99691825
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان رسالت هشتم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.4467664,\"y\":36.99691825,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان رسالت هشتم\",\"location\":{\"x\":54.4467664,\"y\":36.99691825,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان رسالت هشتم\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.4467664,\"y\":36.99691825,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bostanabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.801Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9879774,
+     38.0064014
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، شهرستان بستان اباد",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56616887_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56616887_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان بستان اباد",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.98797740394303,
+      "y": 38.006401400026505
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.98797740394303,\"y\":38.006401400026505,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.98797740394303,\"y\":38.006401400026505,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.98797740394303,\"y\":38.006401400026505,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9643909,
+     37.9147943
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن و مخابرات",
+    "address": "اذربایجان شرقی، شهرستان بستان اباد، جاده نوجه ده سادات",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "32b38b692240e6acabe8aee1fccf2889",
+    "poi_id": "poi_360672",
+    "neshan_url": "https://neshan.org/maps/places/32b38b692240e6acabe8aee1fccf2889",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_360672",
+     "title": "مرکز تلفن و مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان بستان اباد، جاده نوجه ده سادات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.9643909,
+      "y": 37.91479429999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "32b38b692240e6acabe8aee1fccf2889",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن و مخابرات\",\"crowdId\":\"32b38b692240e6acabe8aee1fccf2889\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.9643909,\"y\":37.91479429999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن و مخابرات\",\"location\":{\"x\":46.9643909,\"y\":37.91479429999999,\"valid\":true},\"crowdId\":\"32b38b692240e6acabe8aee1fccf2889\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن و مخابرات\",\"crowdId\":\"32b38b692240e6acabe8aee1fccf2889\",\"zoom\":18.0,\"location\":{\"x\":46.9643909,\"y\":37.91479429999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.8371519,
+     37.8439023
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، بستان آباد، طالقانی شرقی",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04143332231",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d7b/66020_143237_Thumbnail.jpeg"
+    ],
+    "hash_id": "d7bfbc03fb1c2e2ddb18c8670bc820d1",
+    "poi_id": "poi_1217396",
+    "neshan_url": "https://neshan.org/maps/places/d7bfbc03fb1c2e2ddb18c8670bc820d1",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1217396",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، بستان آباد، طالقانی شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.8371519,
+      "y": 37.843902299999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d7bfbc03fb1c2e2ddb18c8670bc820d1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d7b/66020_143237_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"d7bfbc03fb1c2e2ddb18c8670bc820d1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.8371519,\"y\":37.843902299999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"04143332231\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"d7bfbc03fb1c2e2ddb18c8670bc820d1\",\"zoom\":18.0,\"location\":{\"x\":46.8371519,\"y\":37.843902299999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.849423,
+     37.8102109
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای چرزه خون",
+    "address": "آذربایجان شرقی، شهرستان بستان آباد، شهرک صنعتی بستان آباد، صنعت 1، جاده اشرف آباد، میانه - تبریز",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4c63dcc7152aaf57b3dc473ec3d02e32",
+    "poi_id": "poi_8652129",
+    "neshan_url": "https://neshan.org/maps/places/4c63dcc7152aaf57b3dc473ec3d02e32",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8652129",
+     "title": "مخابرات روستای چرزه خون",
+     "subtitle": "آذربایجان شرقی، شهرستان بستان آباد، شهرک صنعتی بستان آباد، صنعت 1، جاده اشرف آباد، میانه - تبریز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.84942300190652,
+      "y": 37.81021094797039
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4c63dcc7152aaf57b3dc473ec3d02e32",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای چرزه خون\",\"crowdId\":\"4c63dcc7152aaf57b3dc473ec3d02e32\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.84942300190652,\"y\":37.81021094797039}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای چرزه خون\",\"crowdId\":\"4c63dcc7152aaf57b3dc473ec3d02e32\",\"zoom\":18.0,\"location\":{\"x\":46.84942300190652,\"y\":37.81021094797039}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7828603,
+     37.8398009
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات روستای حاج آقا",
+    "address": "آذربایجان شرقی، شهرستان بستان آباد، آزادراه پیامبر اعظم",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4bf0346222e2fd7f27c498968f21f196",
+    "poi_id": "poi_1264495",
+    "neshan_url": "https://neshan.org/maps/places/4bf0346222e2fd7f27c498968f21f196",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1264495",
+     "title": "اداره مخابرات روستای حاج آقا",
+     "subtitle": "آذربایجان شرقی، شهرستان بستان آباد، آزادراه پیامبر اعظم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.78286027989164,
+      "y": 37.83980090683049
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4bf0346222e2fd7f27c498968f21f196",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات روستای حاج آقا\",\"crowdId\":\"4bf0346222e2fd7f27c498968f21f196\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.78286027989164,\"y\":37.83980090683049}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات روستای حاج آقا\",\"crowdId\":\"4bf0346222e2fd7f27c498968f21f196\",\"zoom\":18.0,\"location\":{\"x\":46.78286027989164,\"y\":37.83980090683049}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5787418,
+     37.9486351
+    ]
+   },
+   "properties": {
+    "name": "مخابرات وپست سعید آباد",
+    "address": "آذربایجان شرقی، شهرستان بستان آباد، بستان آباد - تبریز، امام خمینی",
+    "address_city": null,
+    "county": "Bostanabad",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4c28488d77609e06cfe321a2f20d3f8f",
+    "poi_id": "poi_1209130",
+    "neshan_url": "https://neshan.org/maps/places/4c28488d77609e06cfe321a2f20d3f8f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1209130",
+     "title": "مخابرات وپست سعید آباد",
+     "subtitle": "آذربایجان شرقی، شهرستان بستان آباد، بستان آباد - تبریز، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.578741751672105,
+      "y": 37.94863510431904
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4c28488d77609e06cfe321a2f20d3f8f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات وپست سعید آباد\",\"crowdId\":\"4c28488d77609e06cfe321a2f20d3f8f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.578741751672105,\"y\":37.94863510431904}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات وپست سعید آباد\",\"crowdId\":\"4c28488d77609e06cfe321a2f20d3f8f\",\"zoom\":18.0,\"location\":{\"x\":46.578741751672105,\"y\":37.94863510431904}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

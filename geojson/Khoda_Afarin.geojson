@@ -1,0 +1,134 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khoda Afarin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.885Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0317253,
+     39.155625
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان خداآفرین",
+    "address": "اذربایجان شرقی، خمارلو، جاده خمارلو - جلفا، جاده خمارلو، جاده لوتجان",
+    "address_city": null,
+    "county": "Khoda Afarin",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0c2cda8b6e82510603e76dd2df5e69b5",
+    "poi_id": "poi_7010491",
+    "neshan_url": "https://neshan.org/maps/places/0c2cda8b6e82510603e76dd2df5e69b5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7010491",
+     "title": "اداره مخابرات شهرستان خداآفرین",
+     "subtitle": "اذربایجان شرقی، خمارلو، جاده خمارلو - جلفا، جاده خمارلو، جاده لوتجان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.031725261719274,
+      "y": 39.15562495297182
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0c2cda8b6e82510603e76dd2df5e69b5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان خداآفرین\",\"crowdId\":\"0c2cda8b6e82510603e76dd2df5e69b5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.031725261719274,\"y\":39.15562495297182,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان خداآفرین\",\"location\":{\"x\":47.031725261719274,\"y\":39.15562495297182,\"valid\":true},\"crowdId\":\"0c2cda8b6e82510603e76dd2df5e69b5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان خداآفرین\",\"crowdId\":\"0c2cda8b6e82510603e76dd2df5e69b5\",\"zoom\":18.0,\"location\":{\"x\":47.031725261719274,\"y\":39.15562495297182,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

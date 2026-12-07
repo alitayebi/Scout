@@ -1,0 +1,343 @@
+{
+ "type": "FeatureCollection",
+ "name": "Karun",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.847Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6560761,
+     31.2434605
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان کارون",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، شهید مورجانی (محله گاومیش اباد)",
+    "address_city": null,
+    "county": "Karun",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "9cd0c4fd081e1eb595feb86dee4e06e2",
+    "poi_id": "poi_1189549",
+    "neshan_url": "https://neshan.org/maps/places/9cd0c4fd081e1eb595feb86dee4e06e2",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1189549",
+     "title": "مخابرات شهرستان کارون",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، شهید مورجانی (محله گاومیش اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.6560761413496,
+      "y": 31.243460466445793
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9cd0c4fd081e1eb595feb86dee4e06e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان کارون\",\"crowdId\":\"9cd0c4fd081e1eb595feb86dee4e06e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6560761413496,\"y\":31.243460466445793,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان کارون\",\"location\":{\"x\":48.6560761413496,\"y\":31.243460466445793,\"valid\":true},\"crowdId\":\"9cd0c4fd081e1eb595feb86dee4e06e2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان کارون\",\"crowdId\":\"9cd0c4fd081e1eb595feb86dee4e06e2\",\"zoom\":18.0,\"location\":{\"x\":48.6560761413496,\"y\":31.243460466445793,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6585483,
+     31.2434809
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله گاومیش اباد)",
+    "address_city": null,
+    "county": "Karun",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2418c10e3c9f8359575bcfa1f42b7306",
+    "poi_id": "poi_786400",
+    "neshan_url": "https://neshan.org/maps/places/2418c10e3c9f8359575bcfa1f42b7306",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_786400",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله گاومیش اباد)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.65854827976,
+      "y": 31.243480901319998
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "2418c10e3c9f8359575bcfa1f42b7306",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"2418c10e3c9f8359575bcfa1f42b7306\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.65854827976,\"y\":31.243480901319998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.65854827976,\"y\":31.243480901319998,\"valid\":true},\"crowdId\":\"2418c10e3c9f8359575bcfa1f42b7306\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"2418c10e3c9f8359575bcfa1f42b7306\",\"zoom\":18.0,\"location\":{\"x\":48.65854827976,\"y\":31.243480901319998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.65887,
+     31.2435182
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله شریعتی یک)",
+    "address_city": null,
+    "county": "Karun",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3d40c106efebe984a77df605dd7ac86f",
+    "poi_id": "poi_786430",
+    "neshan_url": "https://neshan.org/maps/places/3d40c106efebe984a77df605dd7ac86f",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_786430",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله شریعتی یک)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.65886999999999,
+      "y": 31.24351821451
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "3d40c106efebe984a77df605dd7ac86f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"3d40c106efebe984a77df605dd7ac86f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.65886999999999,\"y\":31.24351821451,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.65886999999999,\"y\":31.24351821451,\"valid\":true},\"crowdId\":\"3d40c106efebe984a77df605dd7ac86f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"3d40c106efebe984a77df605dd7ac86f\",\"zoom\":18.0,\"location\":{\"x\":48.65886999999999,\"y\":31.24351821451,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,455 @@
+{
+ "type": "FeatureCollection",
+ "name": "Maragheh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.828Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.320874,
+     37.3504571
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چکان",
+    "address": "آذربایجان شرقی، شهرستان مراغه، جاده مراغه - هشترود",
+    "address_city": null,
+    "county": "Maragheh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "58eb5e7faed6ccf81f698c92e7b90068",
+    "poi_id": "poi_6668915",
+    "neshan_url": "https://neshan.org/maps/places/58eb5e7faed6ccf81f698c92e7b90068",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6668915",
+     "title": "مخابرات چکان",
+     "subtitle": "آذربایجان شرقی، شهرستان مراغه، جاده مراغه - هشترود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.320874020072154,
+      "y": 37.350457119080694
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "58eb5e7faed6ccf81f698c92e7b90068",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چکان\",\"crowdId\":\"58eb5e7faed6ccf81f698c92e7b90068\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.320874020072154,\"y\":37.350457119080694}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چکان\",\"crowdId\":\"58eb5e7faed6ccf81f698c92e7b90068\",\"zoom\":18.0,\"location\":{\"x\":46.320874020072154,\"y\":37.350457119080694}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5109039,
+     37.3740264
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کرمجوان",
+    "address": "اذربایجان شرقی، شهرستان مراغه، بخش سراجو، جاده کرم جوان - احمد اباد",
+    "address_city": null,
+    "county": "Maragheh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "451d2fe5d8512ec6437f20a170bae947",
+    "poi_id": "poi_1807020",
+    "neshan_url": "https://neshan.org/maps/places/451d2fe5d8512ec6437f20a170bae947",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1807020",
+     "title": "مخابرات کرمجوان",
+     "subtitle": "اذربایجان شرقی، شهرستان مراغه، بخش سراجو، جاده کرم جوان - احمد اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.510903930790235,
+      "y": 37.374026394741094
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "451d2fe5d8512ec6437f20a170bae947",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کرمجوان\",\"crowdId\":\"451d2fe5d8512ec6437f20a170bae947\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.510903930790235,\"y\":37.374026394741094,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کرمجوان\",\"location\":{\"x\":46.510903930790235,\"y\":37.374026394741094,\"valid\":true},\"crowdId\":\"451d2fe5d8512ec6437f20a170bae947\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کرمجوان\",\"crowdId\":\"451d2fe5d8512ec6437f20a170bae947\",\"zoom\":18.0,\"location\":{\"x\":46.510903930790235,\"y\":37.374026394741094,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2389088,
+     37.3938057
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات مراغه",
+    "address": "اذربایجان شرقی، مراغه، بلوار شهیدان کرمی، خواجه نصیر شمالی، خواجه نصیر جنوبی (محله اتابک)",
+    "address_city": null,
+    "county": "Maragheh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b8dad84197b7a7a07ab3db42446cb834",
+    "poi_id": "poi_762625",
+    "neshan_url": "https://neshan.org/maps/places/b8dad84197b7a7a07ab3db42446cb834",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_762625",
+     "title": "اداره مخابرات مراغه",
+     "subtitle": "اذربایجان شرقی، مراغه، بلوار شهیدان کرمی، خواجه نصیر شمالی، خواجه نصیر جنوبی (محله اتابک)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.23890878747176,
+      "y": 37.3938056561826
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b8dad84197b7a7a07ab3db42446cb834",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات مراغه\",\"crowdId\":\"b8dad84197b7a7a07ab3db42446cb834\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.23890878747176,\"y\":37.3938056561826,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات مراغه\",\"location\":{\"x\":46.23890878747176,\"y\":37.3938056561826,\"valid\":true},\"crowdId\":\"b8dad84197b7a7a07ab3db42446cb834\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات مراغه\",\"crowdId\":\"b8dad84197b7a7a07ab3db42446cb834\",\"zoom\":18.0,\"location\":{\"x\":46.23890878747176,\"y\":37.3938056561826,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.26897,
+     37.3992833
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات اوحدی",
+    "address": "اذربایجان شرقی، مراغه، ورامین، شهید دهقان (شهرک ولی عصر)",
+    "address_city": null,
+    "county": "Maragheh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "12ba26ff83d6a2f9fea79652ce46b917",
+    "poi_id": "poi_5676161",
+    "neshan_url": "https://neshan.org/maps/places/12ba26ff83d6a2f9fea79652ce46b917",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5676161",
+     "title": "مرکز مخابرات اوحدی",
+     "subtitle": "اذربایجان شرقی، مراغه، ورامین، شهید دهقان (شهرک ولی عصر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.268970044385796,
+      "y": 37.39928334928414
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12ba26ff83d6a2f9fea79652ce46b917",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات اوحدی\",\"crowdId\":\"12ba26ff83d6a2f9fea79652ce46b917\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.268970044385796,\"y\":37.39928334928414,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات اوحدی\",\"location\":{\"x\":46.268970044385796,\"y\":37.39928334928414,\"valid\":true},\"crowdId\":\"12ba26ff83d6a2f9fea79652ce46b917\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات اوحدی\",\"crowdId\":\"12ba26ff83d6a2f9fea79652ce46b917\",\"zoom\":18.0,\"location\":{\"x\":46.268970044385796,\"y\":37.39928334928414,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

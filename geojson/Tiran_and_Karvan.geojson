@@ -1,0 +1,122 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tiran and Karvan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.884Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8602012,
+     32.8166094
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حسن آباد علیاء ",
+    "address": "استان اصفهان، شهرستان تیران و کرون، بخش کرون، جاده چادگان",
+    "address_city": null,
+    "county": "Tiran and Karvan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e4c4dac0a05ac51890cb2174936967d9",
+    "poi_id": "poi_7277727",
+    "neshan_url": "https://neshan.org/maps/places/e4c4dac0a05ac51890cb2174936967d9",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7277727",
+     "title": "مخابرات حسن آباد علیاء ",
+     "subtitle": "استان اصفهان، شهرستان تیران و کرون، بخش کرون، جاده چادگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.86020121161394,
+      "y": 32.81660939421307
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e4c4dac0a05ac51890cb2174936967d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حسن آباد علیاء \",\"crowdId\":\"e4c4dac0a05ac51890cb2174936967d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.86020121161394,\"y\":32.81660939421307}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://hasanabadoliya.ir\"}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حسن آباد علیاء \",\"crowdId\":\"e4c4dac0a05ac51890cb2174936967d9\",\"zoom\":18.0,\"location\":{\"x\":50.86020121161394,\"y\":32.81660939421307}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

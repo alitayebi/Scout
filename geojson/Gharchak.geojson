@@ -1,0 +1,621 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gharchak",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.819Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5770081,
+     35.4323242
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات باهنر قرچک",
+    "address": "استان تهران، قرچک، بلوار شهید سلیمانی",
+    "address_city": null,
+    "county": "Gharchak",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ccc/1327995_5268038_Thumbnail.jpeg"
+    ],
+    "hash_id": "ccc1a01df23c52e105939001d6da9274",
+    "poi_id": "poi_5884685",
+    "neshan_url": "https://neshan.org/maps/places/ccc1a01df23c52e105939001d6da9274",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5884685",
+     "title": "مرکز مخابرات باهنر قرچک",
+     "subtitle": "استان تهران، قرچک، بلوار شهید سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.5770081,
+      "y": 35.4323242
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ccc1a01df23c52e105939001d6da9274",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ccc/1327995_5268038_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات باهنر قرچک\",\"crowdId\":\"ccc1a01df23c52e105939001d6da9274\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.5770081,\"y\":35.4323242,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات باهنر قرچک\",\"location\":{\"x\":51.5770081,\"y\":35.4323242,\"valid\":true},\"crowdId\":\"ccc1a01df23c52e105939001d6da9274\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات باهنر قرچک\",\"crowdId\":\"ccc1a01df23c52e105939001d6da9274\",\"zoom\":18.0,\"location\":{\"x\":51.5770081,\"y\":35.4323242,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5748522,
+     35.4328414
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید بهشتی",
+    "address": "استان تهران، قرچک، ازادگان (شهرک طلاییه)",
+    "address_city": null,
+    "county": "Gharchak",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b05/2161481_9425974_Thumbnail.jpeg"
+    ],
+    "hash_id": "b05b541af29238823d39e089a610c359",
+    "poi_id": "poi_538675",
+    "neshan_url": "https://neshan.org/maps/places/b05b541af29238823d39e089a610c359",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_538675",
+     "title": "مرکز مخابرات شهید بهشتی",
+     "subtitle": "استان تهران، قرچک، ازادگان (شهرک طلاییه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.574852178082814,
+      "y": 35.432841436498855
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b05b541af29238823d39e089a610c359",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b05/2161481_9425974_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید بهشتی\",\"crowdId\":\"b05b541af29238823d39e089a610c359\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.574852178082814,\"y\":35.432841436498855,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید بهشتی\",\"location\":{\"x\":51.574852178082814,\"y\":35.432841436498855,\"valid\":true},\"crowdId\":\"b05b541af29238823d39e089a610c359\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید بهشتی\",\"crowdId\":\"b05b541af29238823d39e089a610c359\",\"zoom\":18.0,\"location\":{\"x\":51.574852178082814,\"y\":35.432841436498855,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.574411,
+     35.432837
+    ]
+   },
+   "properties": {
+    "name": "هفت شعبه مخابرات - قرچك",
+    "address": "استان تهران، قرچک، ازادگان (شهرک طلاییه)",
+    "address_city": null,
+    "county": "Gharchak",
+    "province": "تهران",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "300fa00e252ba896caed688aa0ff20fc",
+    "poi_id": "poi_8700152",
+    "neshan_url": "https://neshan.org/maps/places/300fa00e252ba896caed688aa0ff20fc",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8700152",
+     "title": "هفت شعبه مخابرات - قرچك",
+     "subtitle": "استان تهران، قرچک، ازادگان (شهرک طلاییه)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 51.574411,
+      "y": 35.432837000000006
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "300fa00e252ba896caed688aa0ff20fc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هفت شعبه مخابرات - قرچك\",\"crowdId\":\"300fa00e252ba896caed688aa0ff20fc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.574411,\"y\":35.432837000000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هفت شعبه مخابرات - قرچك\",\"location\":{\"x\":51.574411,\"y\":35.432837000000006,\"valid\":true},\"crowdId\":\"300fa00e252ba896caed688aa0ff20fc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هفت شعبه مخابرات - قرچك\",\"crowdId\":\"300fa00e252ba896caed688aa0ff20fc\",\"zoom\":18.0,\"location\":{\"x\":51.574411,\"y\":35.432837000000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5710687,
+     35.4314389
+    ]
+   },
+   "properties": {
+    "name": "املاک بغدادی",
+    "address": "استان تهران، قرچک، ازادگان، سی متری (شهرک طلاییه)",
+    "address_city": null,
+    "county": "Gharchak",
+    "province": "تهران",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": "02136123005",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f02/3850029_14044728_Thumbnail.jpeg"
+    ],
+    "hash_id": "f02eccd81cca565e5b324df06ec94a95",
+    "poi_id": "poi_5854587",
+    "neshan_url": "https://neshan.org/maps/places/f02eccd81cca565e5b324df06ec94a95",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5854587",
+     "title": "املاک بغدادی",
+     "subtitle": "استان تهران، قرچک، ازادگان، سی متری (شهرک طلاییه)",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 51.57106873118671,
+      "y": 35.43143894606593
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "f02eccd81cca565e5b324df06ec94a95",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f02/3850029_14044728_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"املاک بغدادی\",\"crowdId\":\"f02eccd81cca565e5b324df06ec94a95\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.57106873118671,\"y\":35.43143894606593,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02136123005\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"املاک بغدادی\",\"location\":{\"x\":51.57106873118671,\"y\":35.43143894606593,\"valid\":true},\"crowdId\":\"f02eccd81cca565e5b324df06ec94a95\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"املاک بغدادی\",\"crowdId\":\"f02eccd81cca565e5b324df06ec94a95\",\"zoom\":19.0,\"location\":{\"x\":51.57106873118671,\"y\":35.43143894606593,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5658034,
+     35.4292898
+    ]
+   },
+   "properties": {
+    "name": "پمپ بنزین آزادگان",
+    "address": "استان تهران، قرچک، کمربندی جنوبی قرچک، ازادگان (شهرک طلاییه)",
+    "address_city": null,
+    "county": "Gharchak",
+    "province": "تهران",
+    "category": "پمپ بنزین",
+    "category_id": "gas_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.9,
+    "votes": "27 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c45/131004_289047_Thumbnail.jpeg"
+    ],
+    "hash_id": "c457ffb5cee28713ae5e3033f01dac30",
+    "poi_id": "poi_822595",
+    "neshan_url": "https://neshan.org/maps/places/c457ffb5cee28713ae5e3033f01dac30",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_822595",
+     "title": "پمپ بنزین آزادگان",
+     "subtitle": "استان تهران، قرچک، کمربندی جنوبی قرچک، ازادگان (شهرک طلاییه)",
+     "category": "place",
+     "type": "gas_station",
+     "location": {
+      "x": 51.56580341508152,
+      "y": 35.429289835700196
+     },
+     "zoom": 15,
+     "iconUri": "64/gas_station.png",
+     "typeTitle": "پمپ بنزین",
+     "crowdId": "c457ffb5cee28713ae5e3033f01dac30",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gas_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.9,
+      "vote": "27 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c45/131004_289047_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"پمپ بنزین آزادگان\",\"crowdId\":\"c457ffb5cee28713ae5e3033f01dac30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.56580341508152,\"y\":35.429289835700196,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پمپ بنزین آزادگان\",\"location\":{\"x\":51.56580341508152,\"y\":35.429289835700196,\"valid\":true},\"crowdId\":\"c457ffb5cee28713ae5e3033f01dac30\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پمپ بنزین آزادگان\",\"crowdId\":\"c457ffb5cee28713ae5e3033f01dac30\",\"zoom\":15.0,\"location\":{\"x\":51.56580341508152,\"y\":35.429289835700196,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

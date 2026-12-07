@@ -1,0 +1,961 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shazand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.782Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2891468,
+     34.0431129
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، توره، بزرگراه اراک - ملایر، جاده توره، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "988824a9ed6856ecb71d99234eef447c",
+    "poi_id": "poi_7544086",
+    "neshan_url": "https://neshan.org/maps/places/988824a9ed6856ecb71d99234eef447c",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7544086",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، توره، بزرگراه اراک - ملایر، جاده توره، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.28914683073464,
+      "y": 34.043112915761114
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "988824a9ed6856ecb71d99234eef447c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"988824a9ed6856ecb71d99234eef447c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.28914683073464,\"y\":34.043112915761114,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.28914683073464,\"y\":34.043112915761114,\"valid\":true},\"crowdId\":\"988824a9ed6856ecb71d99234eef447c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"988824a9ed6856ecb71d99234eef447c\",\"zoom\":18.0,\"location\":{\"x\":49.28914683073464,\"y\":34.043112915761114,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3089559,
+     34.0303387
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، شهرستان شازند، بخش زالیان، جاده شازند-حصار، مخابرات",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57157348_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57157348_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، شهرستان شازند، بخش زالیان، جاده شازند-حصار، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.30895591918452,
+      "y": 34.03033867405248
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.30895591918452,\"y\":34.03033867405248,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.30895591918452,\"y\":34.03033867405248,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.30895591918452,\"y\":34.03033867405248,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3349779,
+     33.8816636
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، استانه، بلوار شهید احمدی، بلوار مطهری، بهاران، مخابرات",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56691473_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56691473_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، استانه، بلوار شهید احمدی، بلوار مطهری، بهاران، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.334977949999995,
+      "y": 33.881663599999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.334977949999995,\"y\":33.881663599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.334977949999995,\"y\":33.881663599999996,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.334977949999995,\"y\":33.881663599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3094596,
+     34.0316252
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات حصار",
+    "address": "مرکزی، شهرستان شازند، بخش زالیان، جاده شازند-حصار، مخابرات",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a02c5fa61be9a9024371201bae6cbfbd",
+    "poi_id": "poi_881770",
+    "neshan_url": "https://neshan.org/maps/places/a02c5fa61be9a9024371201bae6cbfbd",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_881770",
+     "title": "مرکز مخابرات حصار",
+     "subtitle": "مرکزی، شهرستان شازند، بخش زالیان، جاده شازند-حصار، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.30945957179217,
+      "y": 34.03162519403623
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a02c5fa61be9a9024371201bae6cbfbd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات حصار\",\"crowdId\":\"a02c5fa61be9a9024371201bae6cbfbd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.30945957179217,\"y\":34.03162519403623,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات حصار\",\"location\":{\"x\":49.30945957179217,\"y\":34.03162519403623,\"valid\":true},\"crowdId\":\"a02c5fa61be9a9024371201bae6cbfbd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات حصار\",\"crowdId\":\"a02c5fa61be9a9024371201bae6cbfbd\",\"zoom\":18.0,\"location\":{\"x\":49.30945957179217,\"y\":34.03162519403623,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.406646,
+     33.932073
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان شازند",
+    "address": "مرکزی، شازند، بلوار مطهری، قدس",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7fcac8ca86dbd889ed030e371f19ddac",
+    "poi_id": "poi_8008185",
+    "neshan_url": "https://neshan.org/maps/places/7fcac8ca86dbd889ed030e371f19ddac",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8008185",
+     "title": "اداره مخابرات شهرستان شازند",
+     "subtitle": "مرکزی، شازند، بلوار مطهری، قدس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.40664604272563,
+      "y": 33.93207298649764
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7fcac8ca86dbd889ed030e371f19ddac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان شازند\",\"crowdId\":\"7fcac8ca86dbd889ed030e371f19ddac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.40664604272563,\"y\":33.93207298649764}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان شازند\",\"crowdId\":\"7fcac8ca86dbd889ed030e371f19ddac\",\"zoom\":18.0,\"location\":{\"x\":49.40664604272563,\"y\":33.93207298649764}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4095302,
+     33.9381873
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ناحیه مرکزی شازند",
+    "address": "مرکزی، شازند، بلوار شهید بهشتی",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "a4d87327d2f72cd560ae0f953c9997c0",
+    "poi_id": "poi_1185612",
+    "neshan_url": "https://neshan.org/maps/places/a4d87327d2f72cd560ae0f953c9997c0",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1185612",
+     "title": "مخابرات ناحیه مرکزی شازند",
+     "subtitle": "مرکزی، شازند، بلوار شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.40953024265638,
+      "y": 33.938187317389165
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a4d87327d2f72cd560ae0f953c9997c0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ناحیه مرکزی شازند\",\"crowdId\":\"a4d87327d2f72cd560ae0f953c9997c0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.40953024265638,\"y\":33.938187317389165}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ناحیه مرکزی شازند\",\"crowdId\":\"a4d87327d2f72cd560ae0f953c9997c0\",\"zoom\":18.0,\"location\":{\"x\":49.40953024265638,\"y\":33.938187317389165}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4318539,
+     34.0450595
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر ",
+    "address": "مرکزی، مهاجران، بلوار امام خمینی، داوودی، مخابرات",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/7f0/418795_1015586_Thumbnail.jpeg"
+    ],
+    "hash_id": "058c2581d4383e2b0bb0be312188989d",
+    "poi_id": "poi_5985158",
+    "neshan_url": "https://neshan.org/maps/places/058c2581d4383e2b0bb0be312188989d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5985158",
+     "title": "مرکز مخابرات ولیعصر ",
+     "subtitle": "مرکزی، مهاجران، بلوار امام خمینی، داوودی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.43185390035334,
+      "y": 34.0450595350219
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "058c2581d4383e2b0bb0be312188989d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7f0/418795_1015586_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر \",\"crowdId\":\"058c2581d4383e2b0bb0be312188989d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.43185390035334,\"y\":34.0450595350219}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر \",\"crowdId\":\"058c2581d4383e2b0bb0be312188989d\",\"zoom\":18.0,\"location\":{\"x\":49.43185390035334,\"y\":34.0450595350219}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.43072,
+     34.0450604
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، مهاجران، خیابان مخابرات",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56681873",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56681873",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، مهاجران، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.43072,
+      "y": 34.0450604
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.43072,\"y\":34.0450604}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":49.43072,\"y\":34.0450604}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5356888,
+     33.8816589
+    ]
+   },
+   "properties": {
+    "name": "دفتر پیشخوان دولت",
+    "address": "مرکزی، شهباز، بلوار امام خمینی (محله بازنه)",
+    "address_city": null,
+    "county": "Shazand",
+    "province": "مرکزی",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "08638233333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a169b4a4089d25a4c5529704660a6bfa",
+    "poi_id": "poi_1715830",
+    "neshan_url": "https://neshan.org/maps/places/a169b4a4089d25a4c5529704660a6bfa",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1715830",
+     "title": "دفتر پیشخوان دولت",
+     "subtitle": "مرکزی، شهباز، بلوار امام خمینی (محله بازنه)",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 49.535688788144476,
+      "y": 33.88165890615172
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "a169b4a4089d25a4c5529704660a6bfa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر پیشخوان دولت\",\"crowdId\":\"a169b4a4089d25a4c5529704660a6bfa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.535688788144476,\"y\":33.88165890615172,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08638233333\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر پیشخوان دولت\",\"location\":{\"x\":49.535688788144476,\"y\":33.88165890615172,\"valid\":true},\"crowdId\":\"a169b4a4089d25a4c5529704660a6bfa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر پیشخوان دولت\",\"crowdId\":\"a169b4a4089d25a4c5529704660a6bfa\",\"zoom\":18.0,\"location\":{\"x\":49.535688788144476,\"y\":33.88165890615172,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

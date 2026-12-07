@@ -1,0 +1,695 @@
+{
+ "type": "FeatureCollection",
+ "name": "Asaluyeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.810Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5927705,
+     27.5068289
+    ]
+   },
+   "properties": {
+    "name": "مانیتورینگ آزمایشگاه مخابرات نفت و گاز پارس",
+    "address": "استان بوشهر، شهرستان عسلویه، سه راه عسلویه، بلوار سیراف",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0471a6fc801a2978ba830b1b703c1c62",
+    "poi_id": "poi_2167750",
+    "neshan_url": "https://neshan.org/maps/places/0471a6fc801a2978ba830b1b703c1c62",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2167750",
+     "title": "مانیتورینگ آزمایشگاه مخابرات نفت و گاز پارس",
+     "subtitle": "استان بوشهر، شهرستان عسلویه، سه راه عسلویه، بلوار سیراف",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.59277051047932,
+      "y": 27.506828910298598
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0471a6fc801a2978ba830b1b703c1c62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مانیتورینگ آزمایشگاه مخابرات نفت و گاز پارس\",\"crowdId\":\"0471a6fc801a2978ba830b1b703c1c62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.59277051047932,\"y\":27.506828910298598}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مانیتورینگ آزمایشگاه مخابرات نفت و گاز پارس\",\"crowdId\":\"0471a6fc801a2978ba830b1b703c1c62\",\"zoom\":18.0,\"location\":{\"x\":52.59277051047932,\"y\":27.506828910298598}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6098889,
+     27.4784681
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان بوشهر، عسلویه، دولت، مخابرات",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56814845_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56814845_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان بوشهر، عسلویه، دولت، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.609888850000004,
+      "y": 27.478468149999998
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.609888850000004,\"y\":27.478468149999998,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.609888850000004,\"y\":27.478468149999998,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.609888850000004,\"y\":27.478468149999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5859513,
+     27.4999382
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی نخل تقی",
+    "address": "استان بوشهر، نخل تقی، شهید شهریاری، دولت، عرفان",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e177b6d1b5b55bf34225f93c7f0292d5",
+    "poi_id": "poi_7633786",
+    "neshan_url": "https://neshan.org/maps/places/e177b6d1b5b55bf34225f93c7f0292d5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7633786",
+     "title": "مخابرات مرکزی نخل تقی",
+     "subtitle": "استان بوشهر، نخل تقی، شهید شهریاری، دولت، عرفان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.585951334631105,
+      "y": 27.499938172319556
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e177b6d1b5b55bf34225f93c7f0292d5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی نخل تقی\",\"crowdId\":\"e177b6d1b5b55bf34225f93c7f0292d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.585951334631105,\"y\":27.499938172319556,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزی نخل تقی\",\"location\":{\"x\":52.585951334631105,\"y\":27.499938172319556,\"valid\":true},\"crowdId\":\"e177b6d1b5b55bf34225f93c7f0292d5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی نخل تقی\",\"crowdId\":\"e177b6d1b5b55bf34225f93c7f0292d5\",\"zoom\":18.0,\"location\":{\"x\":52.585951334631105,\"y\":27.499938172319556,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.610323,
+     27.478999
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات عسلویه",
+    "address": "استان بوشهر، عسلویه، دولت، مخابرات",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c6888ea63b323414d9376c54b577817e",
+    "poi_id": "poi_6991159",
+    "neshan_url": "https://neshan.org/maps/places/c6888ea63b323414d9376c54b577817e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6991159",
+     "title": "اداره مخابرات عسلویه",
+     "subtitle": "استان بوشهر، عسلویه، دولت، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6103230205801,
+      "y": 27.478999001539854
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c6888ea63b323414d9376c54b577817e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات عسلویه\",\"crowdId\":\"c6888ea63b323414d9376c54b577817e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6103230205801,\"y\":27.478999001539854,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات عسلویه\",\"location\":{\"x\":52.6103230205801,\"y\":27.478999001539854,\"valid\":true},\"crowdId\":\"c6888ea63b323414d9376c54b577817e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات عسلویه\",\"crowdId\":\"c6888ea63b323414d9376c54b577817e\",\"zoom\":18.0,\"location\":{\"x\":52.6103230205801,\"y\":27.478999001539854,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6097621,
+     27.4784539
+    ]
+   },
+   "properties": {
+    "name": "دفتر پیشخوان اشکن",
+    "address": "استان بوشهر، عسلویه، دولت، مخابرات",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "07737262504",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3ea18e7bf21e575c7fb5c47f7f5c330c",
+    "poi_id": "poi_2184785",
+    "neshan_url": "https://neshan.org/maps/places/3ea18e7bf21e575c7fb5c47f7f5c330c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2184785",
+     "title": "دفتر پیشخوان اشکن",
+     "subtitle": "استان بوشهر، عسلویه، دولت، مخابرات",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 52.609762137977775,
+      "y": 27.47845387867567
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "3ea18e7bf21e575c7fb5c47f7f5c330c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر پیشخوان اشکن\",\"crowdId\":\"3ea18e7bf21e575c7fb5c47f7f5c330c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.609762137977775,\"y\":27.47845387867567,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07737262504\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.instagram.com/pishkhan_asaluyeh/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر پیشخوان اشکن\",\"location\":{\"x\":52.609762137977775,\"y\":27.47845387867567,\"valid\":true},\"crowdId\":\"3ea18e7bf21e575c7fb5c47f7f5c330c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر پیشخوان اشکن\",\"crowdId\":\"3ea18e7bf21e575c7fb5c47f7f5c330c\",\"zoom\":18.0,\"location\":{\"x\":52.609762137977775,\"y\":27.47845387867567,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6098286,
+     27.4782844
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ",
+    "address": "استان بوشهر، عسلویه، دولت، مخابرات",
+    "address_city": null,
+    "county": "Asaluyeh",
+    "province": "بوشهر",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1b5b55ec9df3d708727586ea59e93507",
+    "poi_id": "poi_7568129",
+    "neshan_url": "https://neshan.org/maps/places/1b5b55ec9df3d708727586ea59e93507",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7568129",
+     "title": "پارکینگ",
+     "subtitle": "استان بوشهر، عسلویه، دولت، مخابرات",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 52.60982864284412,
+      "y": 27.47828443979456
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "1b5b55ec9df3d708727586ea59e93507",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ\",\"crowdId\":\"1b5b55ec9df3d708727586ea59e93507\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.60982864284412,\"y\":27.47828443979456,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارکینگ\",\"location\":{\"x\":52.60982864284412,\"y\":27.47828443979456,\"valid\":true},\"crowdId\":\"1b5b55ec9df3d708727586ea59e93507\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ\",\"crowdId\":\"1b5b55ec9df3d708727586ea59e93507\",\"zoom\":18.0,\"location\":{\"x\":52.60982864284412,\"y\":27.47828443979456,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

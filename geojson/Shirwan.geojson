@@ -1,0 +1,209 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shirwan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.854Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.696944,
+     37.9077948
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "خراسان شمالی، شهرستان شیروان، بخش قوشخانه، شهید سید حسن سرور، شهید سرور 4",
+    "address_city": null,
+    "county": "Shirwan",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3ff36fe224850db22fc7ad5cd3630267",
+    "poi_id": "poi_7339516",
+    "neshan_url": "https://neshan.org/maps/places/3ff36fe224850db22fc7ad5cd3630267",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7339516",
+     "title": "مخابرات ",
+     "subtitle": "خراسان شمالی، شهرستان شیروان، بخش قوشخانه، شهید سید حسن سرور، شهید سرور 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.6969439501838,
+      "y": 37.90779481899886
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ff36fe224850db22fc7ad5cd3630267",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"3ff36fe224850db22fc7ad5cd3630267\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.6969439501838,\"y\":37.90779481899886}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"3ff36fe224850db22fc7ad5cd3630267\",\"zoom\":18.0,\"location\":{\"x\":57.6969439501838,\"y\":37.90779481899886}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.9301502,
+     37.3946753
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان شیروان",
+    "address": "خراسان شمالی، شیروان، بلوار سعدی",
+    "address_city": null,
+    "county": "Shirwan",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ea457bb7d9b1731da2dac33d4f47a749",
+    "poi_id": "poi_6301537",
+    "neshan_url": "https://neshan.org/maps/places/ea457bb7d9b1731da2dac33d4f47a749",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6301537",
+     "title": "مخابرات شهرستان شیروان",
+     "subtitle": "خراسان شمالی، شیروان، بلوار سعدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.93015020781844,
+      "y": 37.39467534190434
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ea457bb7d9b1731da2dac33d4f47a749",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان شیروان\",\"crowdId\":\"ea457bb7d9b1731da2dac33d4f47a749\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.93015020781844,\"y\":37.39467534190434}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان شیروان\",\"crowdId\":\"ea457bb7d9b1731da2dac33d4f47a749\",\"zoom\":18.0,\"location\":{\"x\":57.93015020781844,\"y\":37.39467534190434}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

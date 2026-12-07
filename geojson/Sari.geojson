@@ -1,0 +1,960 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sari",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.783Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.9517481,
+     36.5284725
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات پاشاکلا اربابی",
+    "address": "مازندران، شهرستان ساری، قائم، پاشاکلا",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "24d6aa5aea01cd745da5e0fcbde163d7",
+    "poi_id": "poi_6976278",
+    "neshan_url": "https://neshan.org/maps/places/24d6aa5aea01cd745da5e0fcbde163d7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6976278",
+     "title": "مرکز مخابرات پاشاکلا اربابی",
+     "subtitle": "مازندران، شهرستان ساری، قائم، پاشاکلا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.95174812279946,
+      "y": 36.528472474020234
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "24d6aa5aea01cd745da5e0fcbde163d7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات پاشاکلا اربابی\",\"crowdId\":\"24d6aa5aea01cd745da5e0fcbde163d7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.95174812279946,\"y\":36.528472474020234}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات پاشاکلا اربابی\",\"crowdId\":\"24d6aa5aea01cd745da5e0fcbde163d7\",\"zoom\":18.0,\"location\":{\"x\":52.95174812279946,\"y\":36.528472474020234}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0908524,
+     36.6659066
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید عزیز دهقان ماهفروزمحله",
+    "address": "مازندران، شهرستان ساری، بخش رودپی، جاده فرح اباد - دریا",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/746/1723816_7166131_Thumbnail.jpeg"
+    ],
+    "hash_id": "746f0f5fa4249d045a96340770253022",
+    "poi_id": "poi_6663634",
+    "neshan_url": "https://neshan.org/maps/places/746f0f5fa4249d045a96340770253022",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6663634",
+     "title": "مرکز مخابرات شهید عزیز دهقان ماهفروزمحله",
+     "subtitle": "مازندران، شهرستان ساری، بخش رودپی، جاده فرح اباد - دریا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.090852419398885,
+      "y": 36.665906579404314
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "746f0f5fa4249d045a96340770253022",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/746/1723816_7166131_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید عزیز دهقان ماهفروزمحله\",\"crowdId\":\"746f0f5fa4249d045a96340770253022\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.090852419398885,\"y\":36.665906579404314,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید عزیز دهقان ماهفروزمحله\",\"location\":{\"x\":53.090852419398885,\"y\":36.665906579404314,\"valid\":true},\"crowdId\":\"746f0f5fa4249d045a96340770253022\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید عزیز دهقان ماهفروزمحله\",\"crowdId\":\"746f0f5fa4249d045a96340770253022\",\"zoom\":18.0,\"location\":{\"x\":53.090852419398885,\"y\":36.665906579404314,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0367766,
+     36.5632162
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز امام خمینی ساری",
+    "address": "مازندران، ساری، بزرگراه شهید سلیمانی، ابراهیمی (محله بینجلو)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b4738a3746f4d8ca6973cf0737e05c9c",
+    "poi_id": "poi_585561",
+    "neshan_url": "https://neshan.org/maps/places/b4738a3746f4d8ca6973cf0737e05c9c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_585561",
+     "title": "مخابرات مرکز امام خمینی ساری",
+     "subtitle": "مازندران، ساری، بزرگراه شهید سلیمانی، ابراهیمی (محله بینجلو)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.03677663207054,
+      "y": 36.563216191716485
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b4738a3746f4d8ca6973cf0737e05c9c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز امام خمینی ساری\",\"crowdId\":\"b4738a3746f4d8ca6973cf0737e05c9c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.03677663207054,\"y\":36.563216191716485}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز امام خمینی ساری\",\"crowdId\":\"b4738a3746f4d8ca6973cf0737e05c9c\",\"zoom\":18.0,\"location\":{\"x\":53.03677663207054,\"y\":36.563216191716485}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0992246,
+     36.564042
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بلوار امام رضا",
+    "address": "مازندران، ساری، بلوار امام رضا (کوی ابوالفضل)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01133280000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "1682cbe484fa48526abb1f2754347f85",
+    "poi_id": "poi_6142645",
+    "neshan_url": "https://neshan.org/maps/places/1682cbe484fa48526abb1f2754347f85",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6142645",
+     "title": "مخابرات بلوار امام رضا",
+     "subtitle": "مازندران، ساری، بلوار امام رضا (کوی ابوالفضل)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.09922455670843,
+      "y": 36.56404197882744
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1682cbe484fa48526abb1f2754347f85",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بلوار امام رضا\",\"crowdId\":\"1682cbe484fa48526abb1f2754347f85\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.09922455670843,\"y\":36.56404197882744}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01133280000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بلوار امام رضا\",\"crowdId\":\"1682cbe484fa48526abb1f2754347f85\",\"zoom\":18.0,\"location\":{\"x\":53.09922455670843,\"y\":36.56404197882744}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0755654,
+     36.5659298
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت شمال",
+    "address": "مازندران، ساری، بلوار طالقانی (محله قائم)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01133854000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "881efd58a2c2869dded257e6ae47a3fb",
+    "poi_id": "poi_6677206",
+    "neshan_url": "https://neshan.org/maps/places/881efd58a2c2869dded257e6ae47a3fb",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6677206",
+     "title": "شرکت خطوط لوله و مخابرات نفت شمال",
+     "subtitle": "مازندران، ساری، بلوار طالقانی (محله قائم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.07556542010672,
+      "y": 36.5659297575051
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "881efd58a2c2869dded257e6ae47a3fb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت شمال\",\"crowdId\":\"881efd58a2c2869dded257e6ae47a3fb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.07556542010672,\"y\":36.5659297575051}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01133854000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت شمال\",\"crowdId\":\"881efd58a2c2869dded257e6ae47a3fb\",\"zoom\":18.0,\"location\":{\"x\":53.07556542010672,\"y\":36.5659297575051}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0712041,
+     36.5722844
+    ]
+   },
+   "properties": {
+    "name": "مخابرات معلم",
+    "address": "مازندران، ساری، معلم (کوی معلم)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "5b05b9c5b1f941b630b6f75a4a6acb2a",
+    "poi_id": "poi_181072",
+    "neshan_url": "https://neshan.org/maps/places/5b05b9c5b1f941b630b6f75a4a6acb2a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_181072",
+     "title": "مخابرات معلم",
+     "subtitle": "مازندران، ساری، معلم (کوی معلم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.0712041,
+      "y": 36.5722844
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5b05b9c5b1f941b630b6f75a4a6acb2a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات معلم\",\"crowdId\":\"5b05b9c5b1f941b630b6f75a4a6acb2a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.0712041,\"y\":36.5722844}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات معلم\",\"crowdId\":\"5b05b9c5b1f941b630b6f75a4a6acb2a\",\"zoom\":18.0,\"location\":{\"x\":53.0712041,\"y\":36.5722844}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0585852,
+     36.5622158
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات مرکز انقلاب",
+    "address": "مازندران، ساری، انقلاب اسلامی (محله چال مسجد)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/386/392724_944285_Thumbnail.jpeg"
+    ],
+    "hash_id": "3862d40aab2de92e0b295eb5abd3cdc5",
+    "poi_id": "poi_131164",
+    "neshan_url": "https://neshan.org/maps/places/3862d40aab2de92e0b295eb5abd3cdc5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_131164",
+     "title": "اداره مخابرات مرکز انقلاب",
+     "subtitle": "مازندران، ساری، انقلاب اسلامی (محله چال مسجد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.058585189827525,
+      "y": 36.56221577876804
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3862d40aab2de92e0b295eb5abd3cdc5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/386/392724_944285_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات مرکز انقلاب\",\"crowdId\":\"3862d40aab2de92e0b295eb5abd3cdc5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.058585189827525,\"y\":36.56221577876804}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات مرکز انقلاب\",\"crowdId\":\"3862d40aab2de92e0b295eb5abd3cdc5\",\"zoom\":18.0,\"location\":{\"x\":53.058585189827525,\"y\":36.56221577876804}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0426194,
+     36.5580868
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان ساری و میاندرود",
+    "address": "مازندران، ساری، بلوار آزادی، دسترسی محلی (کوی آزادی)",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/de7/32799_66616_Thumbnail.jpeg"
+    ],
+    "hash_id": "de78cb85ccbbac64db90a5d02176735b",
+    "poi_id": "poi_1602170",
+    "neshan_url": "https://neshan.org/maps/places/de78cb85ccbbac64db90a5d02176735b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1602170",
+     "title": "مدیریت مخابرات شهرستان ساری و میاندرود",
+     "subtitle": "مازندران، ساری، بلوار آزادی، دسترسی محلی (کوی آزادی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.04261939999999,
+      "y": 36.55808681999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "de78cb85ccbbac64db90a5d02176735b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/de7/32799_66616_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان ساری و میاندرود\",\"crowdId\":\"de78cb85ccbbac64db90a5d02176735b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.04261939999999,\"y\":36.55808681999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان ساری و میاندرود\",\"crowdId\":\"de78cb85ccbbac64db90a5d02176735b\",\"zoom\":18.0,\"location\":{\"x\":53.04261939999999,\"y\":36.55808681999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0272103,
+     36.6111147
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستای خرم آباد",
+    "address": "مازندران، شهرستان ساری",
+    "address_city": null,
+    "county": "Sari",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "559cf9ce190781ef4f88fb3231abf15a",
+    "poi_id": "poi_6648094",
+    "neshan_url": "https://neshan.org/maps/places/559cf9ce190781ef4f88fb3231abf15a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6648094",
+     "title": "مرکز مخابرات روستای خرم آباد",
+     "subtitle": "مازندران، شهرستان ساری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.02721028944917,
+      "y": 36.611114679973966
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "559cf9ce190781ef4f88fb3231abf15a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستای خرم آباد\",\"crowdId\":\"559cf9ce190781ef4f88fb3231abf15a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.02721028944917,\"y\":36.611114679973966}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای خرم آباد\",\"crowdId\":\"559cf9ce190781ef4f88fb3231abf15a\",\"zoom\":18.0,\"location\":{\"x\":53.02721028944917,\"y\":36.611114679973966}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,851 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tangestan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.795Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0700108,
+     28.7650447
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دلوار",
+    "address": "استان بوشهر، دلوار، بلوار شهید رییس علی دلواری، میدان شهید رییس علی دلواری",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "2ee81cb786dfced6a67c7e74fc4c98e5",
+    "poi_id": "poi_5865967",
+    "neshan_url": "https://neshan.org/maps/places/2ee81cb786dfced6a67c7e74fc4c98e5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5865967",
+     "title": "مخابرات دلوار",
+     "subtitle": "استان بوشهر، دلوار، بلوار شهید رییس علی دلواری، میدان شهید رییس علی دلواری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.07001082704452,
+      "y": 28.765044713592314
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2ee81cb786dfced6a67c7e74fc4c98e5",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دلوار\",\"crowdId\":\"2ee81cb786dfced6a67c7e74fc4c98e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.07001082704452,\"y\":28.765044713592314,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دلوار\",\"location\":{\"x\":51.07001082704452,\"y\":28.765044713592314,\"valid\":true},\"crowdId\":\"2ee81cb786dfced6a67c7e74fc4c98e5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دلوار\",\"crowdId\":\"2ee81cb786dfced6a67c7e74fc4c98e5\",\"zoom\":18.0,\"location\":{\"x\":51.07001082704452,\"y\":28.765044713592314,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.094848,
+     28.5301076
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان بوشهر، شهرستان تنگستان، بخش دلوار، بلوار خلیج فارس، پروین اعتصامی",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5be73897142198c1bf856857868a2aa5",
+    "poi_id": "poi_6164699",
+    "neshan_url": "https://neshan.org/maps/places/5be73897142198c1bf856857868a2aa5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6164699",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان بوشهر، شهرستان تنگستان، بخش دلوار، بلوار خلیج فارس، پروین اعتصامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.09484804109941,
+      "y": 28.530107592235296
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5be73897142198c1bf856857868a2aa5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"5be73897142198c1bf856857868a2aa5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.09484804109941,\"y\":28.530107592235296,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":51.09484804109941,\"y\":28.530107592235296,\"valid\":true},\"crowdId\":\"5be73897142198c1bf856857868a2aa5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"5be73897142198c1bf856857868a2aa5\",\"zoom\":18.0,\"location\":{\"x\":51.09484804109941,\"y\":28.530107592235296,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.043067,
+     28.856781
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستا",
+    "address": "استان بوشهر، شهرستان تنگستان، بخش دلوار، دلوار - بوشهر، بوشهر",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "352aca51ed957a8014395e470d644012",
+    "poi_id": "poi_8680440",
+    "neshan_url": "https://neshan.org/maps/places/352aca51ed957a8014395e470d644012",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8680440",
+     "title": "مخابرات روستا",
+     "subtitle": "استان بوشهر، شهرستان تنگستان، بخش دلوار، دلوار - بوشهر، بوشهر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.043066992894744,
+      "y": 28.856780996322968
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "352aca51ed957a8014395e470d644012",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستا\",\"crowdId\":\"352aca51ed957a8014395e470d644012\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.043066992894744,\"y\":28.856780996322968,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستا\",\"location\":{\"x\":51.043066992894744,\"y\":28.856780996322968,\"valid\":true},\"crowdId\":\"352aca51ed957a8014395e470d644012\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستا\",\"crowdId\":\"352aca51ed957a8014395e470d644012\",\"zoom\":18.0,\"location\":{\"x\":51.043066992894744,\"y\":28.856780996322968,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0377832,
+     28.9075593
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان بوشهر، شهرستان تنگستان، بخش دلوار، سید مرتضی علم الهدی، جاده دلوار - چغادک",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "40ab156d5aeeaffd2a079c9864c36149",
+    "poi_id": "poi_7849740",
+    "neshan_url": "https://neshan.org/maps/places/40ab156d5aeeaffd2a079c9864c36149",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7849740",
+     "title": "اداره مخابرات",
+     "subtitle": "استان بوشهر، شهرستان تنگستان، بخش دلوار، سید مرتضی علم الهدی، جاده دلوار - چغادک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.03778318566681,
+      "y": 28.90755928394688
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "40ab156d5aeeaffd2a079c9864c36149",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"40ab156d5aeeaffd2a079c9864c36149\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.03778318566681,\"y\":28.90755928394688,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":51.03778318566681,\"y\":28.90755928394688,\"valid\":true},\"crowdId\":\"40ab156d5aeeaffd2a079c9864c36149\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"40ab156d5aeeaffd2a079c9864c36149\",\"zoom\":18.0,\"location\":{\"x\":51.03778318566681,\"y\":28.90755928394688,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0689287,
+     28.9255434
+    ]
+   },
+   "properties": {
+    "name": "مخابرات عالیشهر",
+    "address": "استان بوشهر، شهر جدید عالیشهر، بلوار خلیج فارس (محله فاز یک)",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/8ce/514883_1443764_Thumbnail.jpeg"
+    ],
+    "hash_id": "8ce9f7f4293adfa739b7fa78d24d27a0",
+    "poi_id": "poi_75648",
+    "neshan_url": "https://neshan.org/maps/places/8ce9f7f4293adfa739b7fa78d24d27a0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_75648",
+     "title": "مخابرات عالیشهر",
+     "subtitle": "استان بوشهر، شهر جدید عالیشهر، بلوار خلیج فارس (محله فاز یک)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.068928731256115,
+      "y": 28.925543435655783
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8ce9f7f4293adfa739b7fa78d24d27a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8ce/514883_1443764_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات عالیشهر\",\"crowdId\":\"8ce9f7f4293adfa739b7fa78d24d27a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.068928731256115,\"y\":28.925543435655783,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات عالیشهر\",\"location\":{\"x\":51.068928731256115,\"y\":28.925543435655783,\"valid\":true},\"crowdId\":\"8ce9f7f4293adfa739b7fa78d24d27a0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات عالیشهر\",\"crowdId\":\"8ce9f7f4293adfa739b7fa78d24d27a0\",\"zoom\":18.0,\"location\":{\"x\":51.068928731256115,\"y\":28.925543435655783,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0486324,
+     28.9427237
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گورک سادات",
+    "address": "استان بوشهر، شهرستان تنگستان، بخش دلوار، بلوار ولایت، ولی عصر، سید الشهدا",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e902666d5f050bfe80cee3328958b6ba",
+    "poi_id": "poi_7354946",
+    "neshan_url": "https://neshan.org/maps/places/e902666d5f050bfe80cee3328958b6ba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7354946",
+     "title": "مخابرات گورک سادات",
+     "subtitle": "استان بوشهر، شهرستان تنگستان، بخش دلوار، بلوار ولایت، ولی عصر، سید الشهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.04863236427804,
+      "y": 28.942723712279008
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e902666d5f050bfe80cee3328958b6ba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گورک سادات\",\"crowdId\":\"e902666d5f050bfe80cee3328958b6ba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.04863236427804,\"y\":28.942723712279008,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گورک سادات\",\"location\":{\"x\":51.04863236427804,\"y\":28.942723712279008,\"valid\":true},\"crowdId\":\"e902666d5f050bfe80cee3328958b6ba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گورک سادات\",\"crowdId\":\"e902666d5f050bfe80cee3328958b6ba\",\"zoom\":18.0,\"location\":{\"x\":51.04863236427804,\"y\":28.942723712279008,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.040207,
+     28.931143
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گورک دژگاه",
+    "address": "استان بوشهر، شهرستان تنگستان، بخش دلوار، جاده چغادک - عالی شهر، شهید میگلی نژاد",
+    "address_city": null,
+    "county": "Tangestan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f1709337edba9545d1e66e0c5a194c9b",
+    "poi_id": "poi_6043265",
+    "neshan_url": "https://neshan.org/maps/places/f1709337edba9545d1e66e0c5a194c9b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6043265",
+     "title": "مخابرات گورک دژگاه",
+     "subtitle": "استان بوشهر، شهرستان تنگستان، بخش دلوار، جاده چغادک - عالی شهر، شهید میگلی نژاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.040207,
+      "y": 28.93114300000001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1709337edba9545d1e66e0c5a194c9b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گورک دژگاه\",\"crowdId\":\"f1709337edba9545d1e66e0c5a194c9b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.040207,\"y\":28.93114300000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گورک دژگاه\",\"location\":{\"x\":51.040207,\"y\":28.93114300000001,\"valid\":true},\"crowdId\":\"f1709337edba9545d1e66e0c5a194c9b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گورک دژگاه\",\"crowdId\":\"f1709337edba9545d1e66e0c5a194c9b\",\"zoom\":18.0,\"location\":{\"x\":51.040207,\"y\":28.93114300000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

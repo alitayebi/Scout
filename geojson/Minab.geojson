@@ -1,0 +1,316 @@
+{
+ "type": "FeatureCollection",
+ "name": "Minab",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.836Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9778707,
+     27.3286418
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گوربند",
+    "address": "هرمزگان، شهرستان میناب، امام خمینی",
+    "address_city": null,
+    "county": "Minab",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f17a25fea941142b6278041e5761c518",
+    "poi_id": "poi_1122690",
+    "neshan_url": "https://neshan.org/maps/places/f17a25fea941142b6278041e5761c518",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1122690",
+     "title": "مخابرات گوربند",
+     "subtitle": "هرمزگان، شهرستان میناب، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.97787067716714,
+      "y": 27.328641829405687
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f17a25fea941142b6278041e5761c518",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گوربند\",\"crowdId\":\"f17a25fea941142b6278041e5761c518\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.97787067716714,\"y\":27.328641829405687}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گوربند\",\"crowdId\":\"f17a25fea941142b6278041e5761c518\",\"zoom\":18.0,\"location\":{\"x\":56.97787067716714,\"y\":27.328641829405687}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0722108,
+     27.1495651
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات میناب",
+    "address": "هرمزگان، میناب، شهید امینی",
+    "address_city": null,
+    "county": "Minab",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/34e/2126626_9249413_Thumbnail.jpeg"
+    ],
+    "hash_id": "34e34f8d2c5bb084ee4f50d304ed5c51",
+    "poi_id": "poi_6500881",
+    "neshan_url": "https://neshan.org/maps/places/34e34f8d2c5bb084ee4f50d304ed5c51",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6500881",
+     "title": "اداره مخابرات میناب",
+     "subtitle": "هرمزگان، میناب، شهید امینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.07221080402544,
+      "y": 27.149565123432215
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "34e34f8d2c5bb084ee4f50d304ed5c51",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/34e/2126626_9249413_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات میناب\",\"crowdId\":\"34e34f8d2c5bb084ee4f50d304ed5c51\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.07221080402544,\"y\":27.149565123432215}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات میناب\",\"crowdId\":\"34e34f8d2c5bb084ee4f50d304ed5c51\",\"zoom\":18.0,\"location\":{\"x\":57.07221080402544,\"y\":27.149565123432215}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.090412,
+     27.0949489
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات المهدی",
+    "address": "هرمزگان، شهرستان میناب، بخش بندزرک، بلوار رسالت، بلوار المهدی",
+    "address_city": null,
+    "county": "Minab",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e3c5cf7ee7c74e145b61894dc7317065",
+    "poi_id": "poi_968765",
+    "neshan_url": "https://neshan.org/maps/places/e3c5cf7ee7c74e145b61894dc7317065",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_968765",
+     "title": "مرکز مخابرات المهدی",
+     "subtitle": "هرمزگان، شهرستان میناب، بخش بندزرک، بلوار رسالت، بلوار المهدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.090412005264795,
+      "y": 27.09494894038766
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e3c5cf7ee7c74e145b61894dc7317065",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات المهدی\",\"crowdId\":\"e3c5cf7ee7c74e145b61894dc7317065\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.090412005264795,\"y\":27.09494894038766}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات المهدی\",\"crowdId\":\"e3c5cf7ee7c74e145b61894dc7317065\",\"zoom\":18.0,\"location\":{\"x\":57.090412005264795,\"y\":27.09494894038766}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

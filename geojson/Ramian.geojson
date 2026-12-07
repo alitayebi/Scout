@@ -1,0 +1,237 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ramian",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.857Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.9900634,
+     37.011568
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "گلستان، خان ببین، آزادشهر - علی آباد - گرگان، 17 شهریور",
+    "address_city": null,
+    "county": "Ramian",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bf830ac90bf9b5f737a894386ef265ea",
+    "poi_id": "poi_6828751",
+    "neshan_url": "https://neshan.org/maps/places/bf830ac90bf9b5f737a894386ef265ea",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6828751",
+     "title": "مخابرات",
+     "subtitle": "گلستان، خان ببین، آزادشهر - علی آباد - گرگان، 17 شهریور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.99006343338197,
+      "y": 37.01156799134592
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf830ac90bf9b5f737a894386ef265ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"bf830ac90bf9b5f737a894386ef265ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.99006343338197,\"y\":37.01156799134592}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"bf830ac90bf9b5f737a894386ef265ea\",\"zoom\":18.0,\"location\":{\"x\":54.99006343338197,\"y\":37.01156799134592}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.0424719,
+     37.0336575
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهر دلند",
+    "address": "گلستان، دلند، ازاد شهر - علی اباد - گرگان",
+    "address_city": null,
+    "county": "Ramian",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/73c/1454064_5866144_Thumbnail.jpeg"
+    ],
+    "hash_id": "73cefffaf95e09c9969298a4c6b52044",
+    "poi_id": "poi_7015461",
+    "neshan_url": "https://neshan.org/maps/places/73cefffaf95e09c9969298a4c6b52044",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7015461",
+     "title": "اداره مخابرات شهر دلند",
+     "subtitle": "گلستان، دلند، ازاد شهر - علی اباد - گرگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.04247192413959,
+      "y": 37.03365746268066
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "73cefffaf95e09c9969298a4c6b52044",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/73c/1454064_5866144_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهر دلند\",\"crowdId\":\"73cefffaf95e09c9969298a4c6b52044\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.04247192413959,\"y\":37.03365746268066,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهر دلند\",\"location\":{\"x\":55.04247192413959,\"y\":37.03365746268066,\"valid\":true},\"crowdId\":\"73cefffaf95e09c9969298a4c6b52044\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهر دلند\",\"crowdId\":\"73cefffaf95e09c9969298a4c6b52044\",\"zoom\":18.0,\"location\":{\"x\":55.04247192413959,\"y\":37.03365746268066,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

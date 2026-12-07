@@ -1,0 +1,458 @@
+{
+ "type": "FeatureCollection",
+ "name": "Qir and Karzin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.824Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.9663091,
+     28.3474102
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، افزر",
+    "address_city": null,
+    "county": "Qir and Karzin",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "09e97d376855fdc99f550c6ac228bd49",
+    "poi_id": "poi_7291344",
+    "neshan_url": "https://neshan.org/maps/places/09e97d376855fdc99f550c6ac228bd49",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7291344",
+     "title": "مخابرات",
+     "subtitle": "فارس، افزر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.9663091463228,
+      "y": 28.347410152799704
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "09e97d376855fdc99f550c6ac228bd49",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"09e97d376855fdc99f550c6ac228bd49\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.9663091463228,\"y\":28.347410152799704}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"09e97d376855fdc99f550c6ac228bd49\",\"zoom\":18.0,\"location\":{\"x\":52.9663091463228,\"y\":28.347410152799704}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2284194,
+     28.3069668
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن دیجیتال (مخابرات)",
+    "address": "فارس، شهرستان قیر و کارزین",
+    "address_city": null,
+    "county": "Qir and Karzin",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07154569000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "1c9d51f3b3fedee0f4129707d75a035a",
+    "poi_id": "poi_1254955",
+    "neshan_url": "https://neshan.org/maps/places/1c9d51f3b3fedee0f4129707d75a035a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1254955",
+     "title": "مرکز تلفن دیجیتال (مخابرات)",
+     "subtitle": "فارس، شهرستان قیر و کارزین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.2284194187223,
+      "y": 28.30696679508704
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1c9d51f3b3fedee0f4129707d75a035a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن دیجیتال (مخابرات)\",\"crowdId\":\"1c9d51f3b3fedee0f4129707d75a035a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.2284194187223,\"y\":28.30696679508704,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07154569000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن دیجیتال (مخابرات)\",\"location\":{\"x\":53.2284194187223,\"y\":28.30696679508704,\"valid\":true},\"crowdId\":\"1c9d51f3b3fedee0f4129707d75a035a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن دیجیتال (مخابرات)\",\"crowdId\":\"1c9d51f3b3fedee0f4129707d75a035a\",\"zoom\":18.0,\"location\":{\"x\":53.2284194187223,\"y\":28.30696679508704,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0627997,
+     28.3464287
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اسلام آباد",
+    "address": "فارس، شهرستان قیر و کارزین، بخش افزر، جاده باغ نو افزر، قیر - خنج",
+    "address_city": null,
+    "county": "Qir and Karzin",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0dea583ace1cd7becdac00d1041dfa65",
+    "poi_id": "poi_2171655",
+    "neshan_url": "https://neshan.org/maps/places/0dea583ace1cd7becdac00d1041dfa65",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2171655",
+     "title": "مخابرات اسلام آباد",
+     "subtitle": "فارس، شهرستان قیر و کارزین، بخش افزر، جاده باغ نو افزر، قیر - خنج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.062799707101405,
+      "y": 28.34642868510559
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0dea583ace1cd7becdac00d1041dfa65",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اسلام آباد\",\"crowdId\":\"0dea583ace1cd7becdac00d1041dfa65\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.062799707101405,\"y\":28.34642868510559,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اسلام آباد\",\"location\":{\"x\":53.062799707101405,\"y\":28.34642868510559,\"valid\":true},\"crowdId\":\"0dea583ace1cd7becdac00d1041dfa65\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اسلام آباد\",\"crowdId\":\"0dea583ace1cd7becdac00d1041dfa65\",\"zoom\":18.0,\"location\":{\"x\":53.062799707101405,\"y\":28.34642868510559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1529139,
+     28.4480745
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امامشهر",
+    "address": "فارس، امام شهر، جهرم - قیر، بلوار فرهنگ",
+    "address_city": null,
+    "county": "Qir and Karzin",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "549a29f1bd5c94af4c7392cb01afdd3e",
+    "poi_id": "poi_5667616",
+    "neshan_url": "https://neshan.org/maps/places/549a29f1bd5c94af4c7392cb01afdd3e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5667616",
+     "title": "مرکز مخابرات امامشهر",
+     "subtitle": "فارس، امام شهر، جهرم - قیر، بلوار فرهنگ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.15291385699217,
+      "y": 28.448074525713505
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "549a29f1bd5c94af4c7392cb01afdd3e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امامشهر\",\"crowdId\":\"549a29f1bd5c94af4c7392cb01afdd3e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.15291385699217,\"y\":28.448074525713505}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امامشهر\",\"crowdId\":\"549a29f1bd5c94af4c7392cb01afdd3e\",\"zoom\":18.0,\"location\":{\"x\":53.15291385699217,\"y\":28.448074525713505}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

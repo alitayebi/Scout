@@ -1,0 +1,725 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mehriz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.800Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4491925,
+     31.5836613
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان یزد، مهریز، شهید بهشتی، مخابرات",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56766719_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56766719_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان یزد، مهریز، شهید بهشتی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.44919249464117,
+      "y": 31.583661271969483
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.44919249464117,\"y\":31.583661271969483,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":54.44919249464117,\"y\":31.583661271969483,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.44919249464117,\"y\":31.583661271969483,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4407296,
+     31.5801579
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان مهریز",
+    "address": "استان یزد، شهرستان مهریز، بلوار هفتم تیر",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03532546914",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8d8/2477002_11082438_Thumbnail.jpeg"
+    ],
+    "hash_id": "73b49e0ce1f83d918c3620e2ccab12c9",
+    "poi_id": "poi_694880",
+    "neshan_url": "https://neshan.org/maps/places/73b49e0ce1f83d918c3620e2ccab12c9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_694880",
+     "title": "اداره مخابرات شهرستان مهریز",
+     "subtitle": "استان یزد، شهرستان مهریز، بلوار هفتم تیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.44072959678453,
+      "y": 31.58015792493168
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "73b49e0ce1f83d918c3620e2ccab12c9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8d8/2477002_11082438_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان مهریز\",\"crowdId\":\"73b49e0ce1f83d918c3620e2ccab12c9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.44072959678453,\"y\":31.58015792493168,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03532546914\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://mehrizjoo.blog.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهریز\",\"location\":{\"x\":54.44072959678453,\"y\":31.58015792493168,\"valid\":true},\"crowdId\":\"73b49e0ce1f83d918c3620e2ccab12c9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهریز\",\"crowdId\":\"73b49e0ce1f83d918c3620e2ccab12c9\",\"zoom\":18.0,\"location\":{\"x\":54.44072959678453,\"y\":31.58015792493168,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4482092,
+     31.5912135
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "استان یزد، مهریز، بلوار امام خمینی، دوازده امام، میری (شهرک رجایی)",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "61b39ecd9a2bd6b353342aa9f40efb16",
+    "poi_id": "poi_6041313",
+    "neshan_url": "https://neshan.org/maps/places/61b39ecd9a2bd6b353342aa9f40efb16",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6041313",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "استان یزد، مهریز، بلوار امام خمینی، دوازده امام، میری (شهرک رجایی)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 54.448209221241704,
+      "y": 31.591213479122604
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "61b39ecd9a2bd6b353342aa9f40efb16",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"61b39ecd9a2bd6b353342aa9f40efb16\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.448209221241704,\"y\":31.591213479122604,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":54.448209221241704,\"y\":31.591213479122604,\"valid\":true},\"crowdId\":\"61b39ecd9a2bd6b353342aa9f40efb16\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"61b39ecd9a2bd6b353342aa9f40efb16\",\"zoom\":19.0,\"location\":{\"x\":54.448209221241704,\"y\":31.591213479122604,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.217248,
+     31.529728
+    ]
+   },
+   "properties": {
+    "name": "پست و مخابرات منشاد",
+    "address": "استان یزد، شهرستان مهریز، جاده منشاد",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "254a778908e040f0f49f85b78eb895b4",
+    "poi_id": "poi_327208",
+    "neshan_url": "https://neshan.org/maps/places/254a778908e040f0f49f85b78eb895b4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_327208",
+     "title": "پست و مخابرات منشاد",
+     "subtitle": "استان یزد، شهرستان مهریز، جاده منشاد",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 54.217248,
+      "y": 31.529728000000002
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "254a778908e040f0f49f85b78eb895b4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست و مخابرات منشاد\",\"crowdId\":\"254a778908e040f0f49f85b78eb895b4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.217248,\"y\":31.529728000000002,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست و مخابرات منشاد\",\"location\":{\"x\":54.217248,\"y\":31.529728000000002,\"valid\":true},\"crowdId\":\"254a778908e040f0f49f85b78eb895b4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست و مخابرات منشاد\",\"crowdId\":\"254a778908e040f0f49f85b78eb895b4\",\"zoom\":18.0,\"location\":{\"x\":54.217248,\"y\":31.529728000000002,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4495779,
+     31.583971
+    ]
+   },
+   "properties": {
+    "name": "مسجد بازارنو",
+    "address": "استان یزد، مهریز، بهشتی، مخابرات",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "13b049c2822867562fef252fa69b9892",
+    "poi_id": "poi_207496",
+    "neshan_url": "https://neshan.org/maps/places/13b049c2822867562fef252fa69b9892",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_207496",
+     "title": "مسجد بازارنو",
+     "subtitle": "استان یزد، مهریز، بهشتی، مخابرات",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 54.449577899999994,
+      "y": 31.583971
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "13b049c2822867562fef252fa69b9892",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد بازارنو\",\"crowdId\":\"13b049c2822867562fef252fa69b9892\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.449577899999994,\"y\":31.583971,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد بازارنو\",\"location\":{\"x\":54.449577899999994,\"y\":31.583971,\"valid\":true},\"crowdId\":\"13b049c2822867562fef252fa69b9892\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد بازارنو\",\"crowdId\":\"13b049c2822867562fef252fa69b9892\",\"zoom\":17.0,\"location\":{\"x\":54.449577899999994,\"y\":31.583971,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.503431,
+     31.629227
+    ]
+   },
+   "properties": {
+    "name": "سازه های فولادی مهندس سالم",
+    "address": "استان یزد، شهرستان مهریز، جاده هرفته، بلوار یاس",
+    "address_city": null,
+    "county": "Mehriz",
+    "province": "یزد",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09131532486",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "3bc432153b267dba2022aee5053d312a",
+    "poi_id": "poi_8656493",
+    "neshan_url": "https://neshan.org/maps/places/3bc432153b267dba2022aee5053d312a",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8656493",
+     "title": "سازه های فولادی مهندس سالم",
+     "subtitle": "استان یزد، شهرستان مهریز، جاده هرفته، بلوار یاس",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 54.503431,
+      "y": 31.62922699999999
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "3bc432153b267dba2022aee5053d312a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"سازه های فولادی مهندس سالم\",\"crowdId\":\"3bc432153b267dba2022aee5053d312a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.503431,\"y\":31.62922699999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09131532486\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سازه های فولادی مهندس سالم\",\"location\":{\"x\":54.503431,\"y\":31.62922699999999,\"valid\":true},\"crowdId\":\"3bc432153b267dba2022aee5053d312a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سازه های فولادی مهندس سالم\",\"crowdId\":\"3bc432153b267dba2022aee5053d312a\",\"zoom\":20.0,\"location\":{\"x\":54.503431,\"y\":31.62922699999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

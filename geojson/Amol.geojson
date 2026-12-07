@@ -1,0 +1,1830 @@
+{
+ "type": "FeatureCollection",
+ "name": "Amol",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.768Z",
+  "feature_count": 16
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1564183,
+     35.8690521
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، شهرستان آمل، بخش لاریجان، جاده هراز",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01143384333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "debd28c576fc5458e41d9c3402e40dff",
+    "poi_id": "poi_7439698",
+    "neshan_url": "https://neshan.org/maps/places/debd28c576fc5458e41d9c3402e40dff",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7439698",
+     "title": "مخابرات",
+     "subtitle": "مازندران، شهرستان آمل، بخش لاریجان، جاده هراز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.156418295778614,
+      "y": 35.86905209666918
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "debd28c576fc5458e41d9c3402e40dff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"debd28c576fc5458e41d9c3402e40dff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.156418295778614,\"y\":35.86905209666918}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01143384333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"debd28c576fc5458e41d9c3402e40dff\",\"zoom\":18.0,\"location\":{\"x\":52.156418295778614,\"y\":35.86905209666918}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.2109104,
+     35.8525366
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "مازندران، شهرستان آمل، بخش لاریجان",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "7b7011ec85e6212e7be3e651aceb0bca",
+    "poi_id": "poi_5892825",
+    "neshan_url": "https://neshan.org/maps/places/7b7011ec85e6212e7be3e651aceb0bca",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5892825",
+     "title": "مخابرات ",
+     "subtitle": "مازندران، شهرستان آمل، بخش لاریجان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.21091044099206,
+      "y": 35.852536567503314
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7b7011ec85e6212e7be3e651aceb0bca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"7b7011ec85e6212e7be3e651aceb0bca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.21091044099206,\"y\":35.852536567503314}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"7b7011ec85e6212e7be3e651aceb0bca\",\"zoom\":18.0,\"location\":{\"x\":52.21091044099206,\"y\":35.852536567503314}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.455499,
+     36.4582794
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هارونکلا",
+    "address": "مازندران، بابکان، آمل - بابل، جاده بابکان",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "86cf1834e0ae7594ead2a817731e3823",
+    "poi_id": "poi_8047649",
+    "neshan_url": "https://neshan.org/maps/places/86cf1834e0ae7594ead2a817731e3823",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8047649",
+     "title": "مخابرات هارونکلا",
+     "subtitle": "مازندران، بابکان، آمل - بابل، جاده بابکان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.45549896226548,
+      "y": 36.45827941251303
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "86cf1834e0ae7594ead2a817731e3823",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هارونکلا\",\"crowdId\":\"86cf1834e0ae7594ead2a817731e3823\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.45549896226548,\"y\":36.45827941251303}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هارونکلا\",\"crowdId\":\"86cf1834e0ae7594ead2a817731e3823\",\"zoom\":18.0,\"location\":{\"x\":52.45549896226548,\"y\":36.45827941251303}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3449015,
+     36.4947972
+    ]
+   },
+   "properties": {
+    "name": "مخابرات طالب آملی",
+    "address": "مازندران، امل، بلوار میرزا هاشم املی (محله کلاک سر)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.9,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b28/148877_333263_Thumbnail.jpeg"
+    ],
+    "hash_id": "b28f7c075bcc7de3acac5633fdd104b1",
+    "poi_id": "poi_523515",
+    "neshan_url": "https://neshan.org/maps/places/b28f7c075bcc7de3acac5633fdd104b1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_523515",
+     "title": "مخابرات طالب آملی",
+     "subtitle": "مازندران، امل، بلوار میرزا هاشم املی (محله کلاک سر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.344901464410974,
+      "y": 36.494797229731695
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b28f7c075bcc7de3acac5633fdd104b1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.9,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b28/148877_333263_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات طالب آملی\",\"crowdId\":\"b28f7c075bcc7de3acac5633fdd104b1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.344901464410974,\"y\":36.494797229731695,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات طالب آملی\",\"crowdId\":\"b28f7c075bcc7de3acac5633fdd104b1\",\"zoom\":18.0,\"location\":{\"x\":52.344901464410974,\"y\":36.494797229731695,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3475382,
+     36.4456953
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مدرس",
+    "address": "مازندران، امل، بلوار مدرس، افتاب 66 (محله مدرس)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1703ebb633f095363dae9f7ef381ba67",
+    "poi_id": "poi_1795295",
+    "neshan_url": "https://neshan.org/maps/places/1703ebb633f095363dae9f7ef381ba67",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1795295",
+     "title": "مرکز مخابرات مدرس",
+     "subtitle": "مازندران، امل، بلوار مدرس، افتاب 66 (محله مدرس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.34753817846786,
+      "y": 36.44569531903161
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1703ebb633f095363dae9f7ef381ba67",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مدرس\",\"crowdId\":\"1703ebb633f095363dae9f7ef381ba67\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.34753817846786,\"y\":36.44569531903161,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مدرس\",\"crowdId\":\"1703ebb633f095363dae9f7ef381ba67\",\"zoom\":18.0,\"location\":{\"x\":52.34753817846786,\"y\":36.44569531903161,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3511732,
+     36.4703174
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حسن زاده",
+    "address": "مازندران، امل، مصطفی خمینی، ایت الله جوادی املی (گرجی محله)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981144253100",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "d05fbdc7d723c5b445190a068be7a9df",
+    "poi_id": "poi_83513",
+    "neshan_url": "https://neshan.org/maps/places/d05fbdc7d723c5b445190a068be7a9df",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_83513",
+     "title": "مخابرات حسن زاده",
+     "subtitle": "مازندران، امل، مصطفی خمینی، ایت الله جوادی املی (گرجی محله)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.35117319999999,
+      "y": 36.4703174
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d05fbdc7d723c5b445190a068be7a9df",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حسن زاده\",\"crowdId\":\"d05fbdc7d723c5b445190a068be7a9df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.35117319999999,\"y\":36.4703174,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+981144253100\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حسن زاده\",\"crowdId\":\"d05fbdc7d723c5b445190a068be7a9df\",\"zoom\":18.0,\"location\":{\"x\":52.35117319999999,\"y\":36.4703174,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3513176,
+     36.4704381
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سبزه میدان",
+    "address": "مازندران، امل، باهنر، شهید مهراب (گرجی محله)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "54e088c7a31d2a33c11b257138275736",
+    "poi_id": "poi_608062",
+    "neshan_url": "https://neshan.org/maps/places/54e088c7a31d2a33c11b257138275736",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_608062",
+     "title": "مخابرات سبزه میدان",
+     "subtitle": "مازندران، امل، باهنر، شهید مهراب (گرجی محله)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.3513176,
+      "y": 36.470438099999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "54e088c7a31d2a33c11b257138275736",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سبزه میدان\",\"crowdId\":\"54e088c7a31d2a33c11b257138275736\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.3513176,\"y\":36.470438099999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سبزه میدان\",\"crowdId\":\"54e088c7a31d2a33c11b257138275736\",\"zoom\":18.0,\"location\":{\"x\":52.3513176,\"y\":36.470438099999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3483766,
+     36.4535097
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قائم",
+    "address": "مازندران، امل، بلوار امام خمینی، میدان قایم (محله مدرس)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "c3fe829a2bdb6ff47cf1e34ba32f5ef9",
+    "poi_id": "poi_6430964",
+    "neshan_url": "https://neshan.org/maps/places/c3fe829a2bdb6ff47cf1e34ba32f5ef9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6430964",
+     "title": "مخابرات قائم",
+     "subtitle": "مازندران، امل، بلوار امام خمینی، میدان قایم (محله مدرس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.34837655300421,
+      "y": 36.453509677143096
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c3fe829a2bdb6ff47cf1e34ba32f5ef9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قائم\",\"crowdId\":\"c3fe829a2bdb6ff47cf1e34ba32f5ef9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.34837655300421,\"y\":36.453509677143096,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قائم\",\"crowdId\":\"c3fe829a2bdb6ff47cf1e34ba32f5ef9\",\"zoom\":18.0,\"location\":{\"x\":52.34837655300421,\"y\":36.453509677143096,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3351136,
+     36.4669685
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شیخ فضل‌الله نوری",
+    "address": "مازندران، امل، بلوار ولایت (محله ساکت تبار)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "3e66c2f5a9c40632a91afd8c6e8e4a4b",
+    "poi_id": "poi_582479",
+    "neshan_url": "https://neshan.org/maps/places/3e66c2f5a9c40632a91afd8c6e8e4a4b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_582479",
+     "title": "مخابرات شیخ فضل‌الله نوری",
+     "subtitle": "مازندران، امل، بلوار ولایت (محله ساکت تبار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.335113559079154,
+      "y": 36.4669684845651
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3e66c2f5a9c40632a91afd8c6e8e4a4b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شیخ فضل‌الله نوری\",\"crowdId\":\"3e66c2f5a9c40632a91afd8c6e8e4a4b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.335113559079154,\"y\":36.4669684845651,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شیخ فضل‌الله نوری\",\"crowdId\":\"3e66c2f5a9c40632a91afd8c6e8e4a4b\",\"zoom\":18.0,\"location\":{\"x\":52.335113559079154,\"y\":36.4669684845651,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4563641,
+     36.5640882
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات اوجاک",
+    "address": "مازندران، شهرستان امل، بخش دابودشت، جاده واسکس، جاده اوجاک",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8322a2b83a8eb1e0c90dd2fc9ea4e08b",
+    "poi_id": "poi_6305699",
+    "neshan_url": "https://neshan.org/maps/places/8322a2b83a8eb1e0c90dd2fc9ea4e08b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6305699",
+     "title": "مرکز مخابرات اوجاک",
+     "subtitle": "مازندران، شهرستان امل، بخش دابودشت، جاده واسکس، جاده اوجاک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.456364066479644,
+      "y": 36.56408824583044
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8322a2b83a8eb1e0c90dd2fc9ea4e08b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات اوجاک\",\"crowdId\":\"8322a2b83a8eb1e0c90dd2fc9ea4e08b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.456364066479644,\"y\":36.56408824583044,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات اوجاک\",\"crowdId\":\"8322a2b83a8eb1e0c90dd2fc9ea4e08b\",\"zoom\":18.0,\"location\":{\"x\":52.456364066479644,\"y\":36.56408824583044,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4841559,
+     36.5878406
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات مرزنگو",
+    "address": "مازندران، شهرستان امل، بخش دابودشت، جاده امل - فریدونکنار، امل",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "19b276c6fe7f943dcb8caa9b2ac7b08b",
+    "poi_id": "poi_7694784",
+    "neshan_url": "https://neshan.org/maps/places/19b276c6fe7f943dcb8caa9b2ac7b08b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7694784",
+     "title": "اداره مخابرات مرزنگو",
+     "subtitle": "مازندران، شهرستان امل، بخش دابودشت، جاده امل - فریدونکنار، امل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.48415591694158,
+      "y": 36.5878405800457
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "19b276c6fe7f943dcb8caa9b2ac7b08b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات مرزنگو\",\"crowdId\":\"19b276c6fe7f943dcb8caa9b2ac7b08b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.48415591694158,\"y\":36.5878405800457,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات مرزنگو\",\"crowdId\":\"19b276c6fe7f943dcb8caa9b2ac7b08b\",\"zoom\":18.0,\"location\":{\"x\":52.48415591694158,\"y\":36.5878405800457,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4184673,
+     36.5503089
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات عالی کلا",
+    "address": "مازندران، شهرستان امل، جاده واسکس",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/c02/1817392_7631675_Thumbnail.jpeg"
+    ],
+    "hash_id": "c0297996be77a18eb0a5f1a861dbbdf2",
+    "poi_id": "poi_7310829",
+    "neshan_url": "https://neshan.org/maps/places/c0297996be77a18eb0a5f1a861dbbdf2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7310829",
+     "title": "مرکز مخابرات عالی کلا",
+     "subtitle": "مازندران، شهرستان امل، جاده واسکس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.41846731615927,
+      "y": 36.55030891905558
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c0297996be77a18eb0a5f1a861dbbdf2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c02/1817392_7631675_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات عالی کلا\",\"crowdId\":\"c0297996be77a18eb0a5f1a861dbbdf2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.41846731615927,\"y\":36.55030891905558,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات عالی کلا\",\"location\":{\"x\":52.41846731615927,\"y\":36.55030891905558,\"valid\":true},\"crowdId\":\"c0297996be77a18eb0a5f1a861dbbdf2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات عالی کلا\",\"crowdId\":\"c0297996be77a18eb0a5f1a861dbbdf2\",\"zoom\":18.0,\"location\":{\"x\":52.41846731615927,\"y\":36.55030891905558,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3689716,
+     36.4795024
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز نبوت آمل",
+    "address": "مازندران، امل، بلوار شهید منفرد نیاکی، امیر 8، انقلاب 18 (محله سیکاپل)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01143260000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "770d188ba177ae87b6f6598b04eeb5ce",
+    "poi_id": "poi_144878",
+    "neshan_url": "https://neshan.org/maps/places/770d188ba177ae87b6f6598b04eeb5ce",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_144878",
+     "title": "مخابرات مرکز نبوت آمل",
+     "subtitle": "مازندران، امل، بلوار شهید منفرد نیاکی، امیر 8، انقلاب 18 (محله سیکاپل)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.368971599999995,
+      "y": 36.479502399999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "770d188ba177ae87b6f6598b04eeb5ce",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "باز است",
+      "color": "#218C5E",
+      "balloonDetails": [
+       {
+        "description": "باز است"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز نبوت آمل\",\"crowdId\":\"770d188ba177ae87b6f6598b04eeb5ce\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.368971599999995,\"y\":36.479502399999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01143260000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://ict-tcm.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکز نبوت آمل\",\"location\":{\"x\":52.368971599999995,\"y\":36.479502399999994,\"valid\":true},\"crowdId\":\"770d188ba177ae87b6f6598b04eeb5ce\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز نبوت آمل\",\"crowdId\":\"770d188ba177ae87b6f6598b04eeb5ce\",\"zoom\":18.0,\"location\":{\"x\":52.368971599999995,\"y\":36.479502399999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3750245,
+     36.4630226
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام رضا",
+    "address": "مازندران، امل، شهید مطهری، تربیت 2 (محله بنفشه)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01143231010",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a5dcff60d453078a79dc09335ee10c1a",
+    "poi_id": "poi_89732",
+    "neshan_url": "https://neshan.org/maps/places/a5dcff60d453078a79dc09335ee10c1a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_89732",
+     "title": "مرکز مخابرات امام رضا",
+     "subtitle": "مازندران، امل، شهید مطهری، تربیت 2 (محله بنفشه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.375024548357864,
+      "y": 36.46302261031718
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a5dcff60d453078a79dc09335ee10c1a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام رضا\",\"crowdId\":\"a5dcff60d453078a79dc09335ee10c1a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.375024548357864,\"y\":36.46302261031718,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01143231010\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام رضا\",\"location\":{\"x\":52.375024548357864,\"y\":36.46302261031718,\"valid\":true},\"crowdId\":\"a5dcff60d453078a79dc09335ee10c1a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام رضا\",\"crowdId\":\"a5dcff60d453078a79dc09335ee10c1a\",\"zoom\":18.0,\"location\":{\"x\":52.375024548357864,\"y\":36.46302261031718,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3863509,
+     36.4984382
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید محمدحسن بهبودی کمانگرکلا هرازپی",
+    "address": "مازندران، شهرستان امل، بزرگراه شهید طاهری - کمربندی، شهدای کمانگر کلا",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/9e9/1817425_7631783_Thumbnail.jpeg"
+    ],
+    "hash_id": "9e916426fbdd256610744e659e6ce0d8",
+    "poi_id": "poi_7310858",
+    "neshan_url": "https://neshan.org/maps/places/9e916426fbdd256610744e659e6ce0d8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7310858",
+     "title": "مرکز مخابرات شهید محمدحسن بهبودی کمانگرکلا هرازپی",
+     "subtitle": "مازندران، شهرستان امل، بزرگراه شهید طاهری - کمربندی، شهدای کمانگر کلا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.3863508867458,
+      "y": 36.498438219968406
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9e916426fbdd256610744e659e6ce0d8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9e9/1817425_7631783_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید محمدحسن بهبودی کمانگرکلا هرازپی\",\"crowdId\":\"9e916426fbdd256610744e659e6ce0d8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.3863508867458,\"y\":36.498438219968406,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید محمدحسن بهبودی کمانگرکلا هرازپی\",\"location\":{\"x\":52.3863508867458,\"y\":36.498438219968406,\"valid\":true},\"crowdId\":\"9e916426fbdd256610744e659e6ce0d8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید محمدحسن بهبودی کمانگرکلا هرازپی\",\"crowdId\":\"9e916426fbdd256610744e659e6ce0d8\",\"zoom\":18.0,\"location\":{\"x\":52.3863508867458,\"y\":36.498438219968406,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3730883,
+     36.464861
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام حسین (ع)",
+    "address": "مازندران، امل، بلوار امام رضا، رضوان 49 (شهرک مروارید)",
+    "address_city": null,
+    "county": "Amol",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4e514773882a061e12b4cb76fb05dcf2",
+    "poi_id": "poi_1770695",
+    "neshan_url": "https://neshan.org/maps/places/4e514773882a061e12b4cb76fb05dcf2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1770695",
+     "title": "مرکز مخابرات امام حسین (ع)",
+     "subtitle": "مازندران، امل، بلوار امام رضا، رضوان 49 (شهرک مروارید)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.37308826943364,
+      "y": 36.46486100521863
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4e514773882a061e12b4cb76fb05dcf2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام حسین (ع)\",\"crowdId\":\"4e514773882a061e12b4cb76fb05dcf2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.37308826943364,\"y\":36.46486100521863,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام حسین (ع)\",\"location\":{\"x\":52.37308826943364,\"y\":36.46486100521863,\"valid\":true},\"crowdId\":\"4e514773882a061e12b4cb76fb05dcf2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام حسین (ع)\",\"crowdId\":\"4e514773882a061e12b4cb76fb05dcf2\",\"zoom\":18.0,\"location\":{\"x\":52.37308826943364,\"y\":36.46486100521863,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

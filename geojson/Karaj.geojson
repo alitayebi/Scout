@@ -1,0 +1,5119 @@
+{
+ "type": "FeatureCollection",
+ "name": "Karaj",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.750Z",
+  "feature_count": 41
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8955074,
+     35.8159359
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قائم",
+    "address": "البرز، کرج، نیکوکار، ولیعصر، اول غربی (محله شعبان اباد)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02633218300",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "11 رای",
+    "images": [],
+    "hash_id": "ad5cdc5c2141dafc264b0148861f3472",
+    "poi_id": "poi_530897",
+    "neshan_url": "https://neshan.org/maps/places/ad5cdc5c2141dafc264b0148861f3472",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.646Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_530897",
+     "title": "مرکز مخابرات قائم",
+     "subtitle": "البرز، کرج، نیکوکار، ولیعصر، اول غربی (محله شعبان اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.895507411332815,
+      "y": 35.81593594661874
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ad5cdc5c2141dafc264b0148861f3472",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "11 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قائم\",\"crowdId\":\"ad5cdc5c2141dafc264b0148861f3472\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.895507411332815,\"y\":35.81593594661874,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02633218300\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات قائم\",\"location\":{\"x\":50.895507411332815,\"y\":35.81593594661874,\"valid\":true},\"crowdId\":\"ad5cdc5c2141dafc264b0148861f3472\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قائم\",\"crowdId\":\"ad5cdc5c2141dafc264b0148861f3472\",\"zoom\":18.0,\"location\":{\"x\":50.895507411332815,\"y\":35.81593594661874,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0062466,
+     35.8425364
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات استان البرز",
+    "address": "البرز، کرج، بلوار طالقانی شمالی، دانشگاه علوم پزشکی (محله عظیمیه)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "0262021",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.1,
+    "votes": "20 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3cb/2552511_11472662_Thumbnail.jpeg"
+    ],
+    "hash_id": "37054606ff48c44019c06e5359273fc3",
+    "poi_id": "poi_10475",
+    "neshan_url": "https://neshan.org/maps/places/37054606ff48c44019c06e5359273fc3",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.646Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_10475",
+     "title": "اداره کل مخابرات استان البرز",
+     "subtitle": "البرز، کرج، بلوار طالقانی شمالی، دانشگاه علوم پزشکی (محله عظیمیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.00624659999999,
+      "y": 35.842536399999965
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37054606ff48c44019c06e5359273fc3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.1,
+      "vote": "20 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3cb/2552511_11472662_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات استان البرز\",\"crowdId\":\"37054606ff48c44019c06e5359273fc3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.00624659999999,\"y\":35.842536399999965,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"0262021\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tct.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان البرز\",\"location\":{\"x\":51.00624659999999,\"y\":35.842536399999965,\"valid\":true},\"crowdId\":\"37054606ff48c44019c06e5359273fc3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان البرز\",\"crowdId\":\"37054606ff48c44019c06e5359273fc3\",\"zoom\":18.0,\"location\":{\"x\":51.00624659999999,\"y\":35.842536399999965,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1115209,
+     35.8456664
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کندر",
+    "address": "البرز، شهرستان کرج، بخش اسارا",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "44814d49c26cb836633a0195725ec0eb",
+    "poi_id": "poi_7424236",
+    "neshan_url": "https://neshan.org/maps/places/44814d49c26cb836633a0195725ec0eb",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.646Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7424236",
+     "title": "مخابرات کندر",
+     "subtitle": "البرز، شهرستان کرج، بخش اسارا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.111520901006365,
+      "y": 35.84566640385125
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "44814d49c26cb836633a0195725ec0eb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کندر\",\"crowdId\":\"44814d49c26cb836633a0195725ec0eb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.111520901006365,\"y\":35.84566640385125,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کندر\",\"location\":{\"x\":51.111520901006365,\"y\":35.84566640385125,\"valid\":true},\"crowdId\":\"44814d49c26cb836633a0195725ec0eb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کندر\",\"crowdId\":\"44814d49c26cb836633a0195725ec0eb\",\"zoom\":18.0,\"location\":{\"x\":51.111520901006365,\"y\":35.84566640385125,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9075493,
+     35.7993065
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید آثاری",
+    "address": "البرز، کرج، بلوار شهرداری، بلوار 112 (محله فاز 1 مهر شهر)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02633403333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "f95b77fa5361fb253cff8b5295eb0993",
+    "poi_id": "poi_190315",
+    "neshan_url": "https://neshan.org/maps/places/f95b77fa5361fb253cff8b5295eb0993",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_190315",
+     "title": "مرکز مخابرات شهید آثاری",
+     "subtitle": "البرز، کرج، بلوار شهرداری، بلوار 112 (محله فاز 1 مهر شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.9075493,
+      "y": 35.79930649999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f95b77fa5361fb253cff8b5295eb0993",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید آثاری\",\"crowdId\":\"f95b77fa5361fb253cff8b5295eb0993\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.9075493,\"y\":35.79930649999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02633403333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://tct.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید آثاری\",\"location\":{\"x\":50.9075493,\"y\":35.79930649999999,\"valid\":true},\"crowdId\":\"f95b77fa5361fb253cff8b5295eb0993\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید آثاری\",\"crowdId\":\"f95b77fa5361fb253cff8b5295eb0993\",\"zoom\":18.0,\"location\":{\"x\":50.9075493,\"y\":35.79930649999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.962476,
+     35.8762724
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید غیاثی",
+    "address": "البرز، کرج، بلوار ولیعصر، بوستان 14 (محله باغستان غربی)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02634341511",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.8,
+    "votes": "11 رای",
+    "images": [],
+    "hash_id": "0fb18f5a1ee7927fa44d294dcb436c20",
+    "poi_id": "poi_754320",
+    "neshan_url": "https://neshan.org/maps/places/0fb18f5a1ee7927fa44d294dcb436c20",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_754320",
+     "title": "مرکز مخابرات شهید غیاثی",
+     "subtitle": "البرز، کرج، بلوار ولیعصر، بوستان 14 (محله باغستان غربی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.96247599013629,
+      "y": 35.876272354976
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0fb18f5a1ee7927fa44d294dcb436c20",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.8,
+      "vote": "11 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید غیاثی\",\"crowdId\":\"0fb18f5a1ee7927fa44d294dcb436c20\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.96247599013629,\"y\":35.876272354976,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02634341511\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید غیاثی\",\"location\":{\"x\":50.96247599013629,\"y\":35.876272354976,\"valid\":true},\"crowdId\":\"0fb18f5a1ee7927fa44d294dcb436c20\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید غیاثی\",\"crowdId\":\"0fb18f5a1ee7927fa44d294dcb436c20\",\"zoom\":18.0,\"location\":{\"x\":50.96247599013629,\"y\":35.876272354976,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9335459,
+     35.830419
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید اندرزگو",
+    "address": "البرز، کرج، بلوار هوشیار",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "076fb9f052c1b250b7f86d7ef8754f7e",
+    "poi_id": "poi_2199585",
+    "neshan_url": "https://neshan.org/maps/places/076fb9f052c1b250b7f86d7ef8754f7e",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2199585",
+     "title": "مرکز مخابرات شهید اندرزگو",
+     "subtitle": "البرز، کرج، بلوار هوشیار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.933545899999984,
+      "y": 35.83041899999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "076fb9f052c1b250b7f86d7ef8754f7e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید اندرزگو\",\"crowdId\":\"076fb9f052c1b250b7f86d7ef8754f7e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.933545899999984,\"y\":35.83041899999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اندرزگو\",\"location\":{\"x\":50.933545899999984,\"y\":35.83041899999999,\"valid\":true},\"crowdId\":\"076fb9f052c1b250b7f86d7ef8754f7e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اندرزگو\",\"crowdId\":\"076fb9f052c1b250b7f86d7ef8754f7e\",\"zoom\":18.0,\"location\":{\"x\":50.933545899999984,\"y\":35.83041899999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0037601,
+     35.8355327
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات طالقانی",
+    "address": "البرز، کرج، بلوار طالقانی شمالی، شجاعی، بنفشه (محله عظیمیه)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02632541007",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "13 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/88a/1126276_4260403_Thumbnail.jpeg"
+    ],
+    "hash_id": "88a547713b96c5263c5a301be3cb11ac",
+    "poi_id": "poi_236998",
+    "neshan_url": "https://neshan.org/maps/places/88a547713b96c5263c5a301be3cb11ac",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_236998",
+     "title": "مرکز مخابرات طالقانی",
+     "subtitle": "البرز، کرج، بلوار طالقانی شمالی، شجاعی، بنفشه (محله عظیمیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.0037601,
+      "y": 35.835532699999995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "88a547713b96c5263c5a301be3cb11ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "13 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/88a/1126276_4260403_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات طالقانی\",\"crowdId\":\"88a547713b96c5263c5a301be3cb11ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.0037601,\"y\":35.835532699999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02632541007\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات طالقانی\",\"location\":{\"x\":51.0037601,\"y\":35.835532699999995,\"valid\":true},\"crowdId\":\"88a547713b96c5263c5a301be3cb11ac\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات طالقانی\",\"crowdId\":\"88a547713b96c5263c5a301be3cb11ac\",\"zoom\":18.0,\"location\":{\"x\":51.0037601,\"y\":35.835532699999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9046277,
+     35.8681084
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شرقی",
+    "address": null,
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56702130_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56702130_0",
+     "title": "مخابرات شرقی",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 50.90462770830204,
+      "y": 35.86810839194526
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"مخابرات شرقی\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.90462770830204,\"y\":35.86810839194526,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شرقی\",\"location\":{\"x\":50.90462770830204,\"y\":35.86810839194526,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شرقی\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":50.90462770830204,\"y\":35.86810839194526,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9028248,
+     35.8262357
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "البرز، کرج، بلوار امام خمینی، حسن زاده، شهید باقری، مخابرات",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56704467_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56704467_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "البرز، کرج، بلوار امام خمینی، حسن زاده، شهید باقری، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.9028248,
+      "y": 35.826235749999995
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.9028248,\"y\":35.826235749999995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.9028248,\"y\":35.826235749999995,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.9028248,\"y\":35.826235749999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0245521,
+     35.7878446
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کوثر",
+    "address": "البرز، کرج، اسکندری، ارش",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02632307400",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "0e2449c3c0230762c0be2ccb1155c525",
+    "poi_id": "poi_8818",
+    "neshan_url": "https://neshan.org/maps/places/0e2449c3c0230762c0be2ccb1155c525",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8818",
+     "title": "مخابرات کوثر",
+     "subtitle": "البرز، کرج، اسکندری، ارش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.02455210000002,
+      "y": 35.78784460000003
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0e2449c3c0230762c0be2ccb1155c525",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کوثر\",\"crowdId\":\"0e2449c3c0230762c0be2ccb1155c525\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.02455210000002,\"y\":35.78784460000003,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02632307400\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tct.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کوثر\",\"location\":{\"x\":51.02455210000002,\"y\":35.78784460000003,\"valid\":true},\"crowdId\":\"0e2449c3c0230762c0be2ccb1155c525\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کوثر\",\"crowdId\":\"0e2449c3c0230762c0be2ccb1155c525\",\"zoom\":18.0,\"location\":{\"x\":51.02455210000002,\"y\":35.78784460000003,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9365873,
+     35.8173421
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید فهمیده",
+    "address": "البرز، کرج، ازاد راه شهید فلاحی، بزرگمهر غربی (محله گلشهر ویلا)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982633503333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.6,
+    "votes": "13 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/12e/780493_2713812_Thumbnail.jpeg"
+    ],
+    "hash_id": "12ea5948c7c777936dfef198e3b23744",
+    "poi_id": "poi_526691",
+    "neshan_url": "https://neshan.org/maps/places/12ea5948c7c777936dfef198e3b23744",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_526691",
+     "title": "مخابرات شهید فهمیده",
+     "subtitle": "البرز، کرج، ازاد راه شهید فلاحی، بزرگمهر غربی (محله گلشهر ویلا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.93658734777345,
+      "y": 35.81734209650388
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12ea5948c7c777936dfef198e3b23744",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.6,
+      "vote": "13 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/12e/780493_2713812_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید فهمیده\",\"crowdId\":\"12ea5948c7c777936dfef198e3b23744\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.93658734777345,\"y\":35.81734209650388,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982633503333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید فهمیده\",\"location\":{\"x\":50.93658734777345,\"y\":35.81734209650388,\"valid\":true},\"crowdId\":\"12ea5948c7c777936dfef198e3b23744\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید فهمیده\",\"crowdId\":\"12ea5948c7c777936dfef198e3b23744\",\"zoom\":18.0,\"location\":{\"x\":50.93658734777345,\"y\":35.81734209650388,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9009685,
+     35.8689404
+    ]
+   },
+   "properties": {
+    "name": "مخابرات غربی",
+    "address": null,
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56702129_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56702129_0",
+     "title": "مخابرات غربی",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 50.90096851262079,
+      "y": 35.86894044772485
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"مخابرات غربی\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.90096851262079,\"y\":35.86894044772485,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات غربی\",\"location\":{\"x\":50.90096851262079,\"y\":35.86894044772485,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات غربی\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":50.90096851262079,\"y\":35.86894044772485,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8655099,
+     35.8656341
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید قندی",
+    "address": "البرز، کمال شهر، بلوار شهرداری",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02634709999",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "ccc34c9a5d6f4562cd1388fc62bb3567",
+    "poi_id": "poi_1505465",
+    "neshan_url": "https://neshan.org/maps/places/ccc34c9a5d6f4562cd1388fc62bb3567",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1505465",
+     "title": "مخابرات شهید قندی",
+     "subtitle": "البرز، کمال شهر، بلوار شهرداری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.86550989081755,
+      "y": 35.86563408018202
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ccc34c9a5d6f4562cd1388fc62bb3567",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید قندی\",\"crowdId\":\"ccc34c9a5d6f4562cd1388fc62bb3567\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.86550989081755,\"y\":35.86563408018202,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02634709999\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید قندی\",\"location\":{\"x\":50.86550989081755,\"y\":35.86563408018202,\"valid\":true},\"crowdId\":\"ccc34c9a5d6f4562cd1388fc62bb3567\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید قندی\",\"crowdId\":\"ccc34c9a5d6f4562cd1388fc62bb3567\",\"zoom\":18.0,\"location\":{\"x\":50.86550989081755,\"y\":35.86563408018202,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1558711,
+     36.0241569
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهیدان لطفی",
+    "address": "البرز، اسارا، جاده چالوس",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/4e0/146385_325888_Thumbnail.jpeg"
+    ],
+    "hash_id": "4e0772e47f8f0768b07bb485397c4b60",
+    "poi_id": "poi_5791442",
+    "neshan_url": "https://neshan.org/maps/places/4e0772e47f8f0768b07bb485397c4b60",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5791442",
+     "title": "مخابرات شهیدان لطفی",
+     "subtitle": "البرز، اسارا، جاده چالوس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.15587105291282,
+      "y": 36.024156925287734
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4e0772e47f8f0768b07bb485397c4b60",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/4e0/146385_325888_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهیدان لطفی\",\"crowdId\":\"4e0772e47f8f0768b07bb485397c4b60\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.15587105291282,\"y\":36.024156925287734,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهیدان لطفی\",\"location\":{\"x\":51.15587105291282,\"y\":36.024156925287734,\"valid\":true},\"crowdId\":\"4e0772e47f8f0768b07bb485397c4b60\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهیدان لطفی\",\"crowdId\":\"4e0772e47f8f0768b07bb485397c4b60\",\"zoom\":18.0,\"location\":{\"x\":51.15587105291282,\"y\":36.024156925287734,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9392895,
+     35.8412403
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ثارالله",
+    "address": "البرز، کرج، ولیعصر، نواب صفوی",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982634541003",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "dbc8ac8f7830953af7b77b0f0228ee11",
+    "poi_id": "poi_5821660",
+    "neshan_url": "https://neshan.org/maps/places/dbc8ac8f7830953af7b77b0f0228ee11",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5821660",
+     "title": "مرکز مخابرات ثارالله",
+     "subtitle": "البرز، کرج، ولیعصر، نواب صفوی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.939289502760744,
+      "y": 35.84124029167354
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dbc8ac8f7830953af7b77b0f0228ee11",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ثارالله\",\"crowdId\":\"dbc8ac8f7830953af7b77b0f0228ee11\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.939289502760744,\"y\":35.84124029167354,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982634541003\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ثارالله\",\"location\":{\"x\":50.939289502760744,\"y\":35.84124029167354,\"valid\":true},\"crowdId\":\"dbc8ac8f7830953af7b77b0f0228ee11\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ثارالله\",\"crowdId\":\"dbc8ac8f7830953af7b77b0f0228ee11\",\"zoom\":18.0,\"location\":{\"x\":50.939289502760744,\"y\":35.84124029167354,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9719706,
+     35.8430995
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات گوهردشت",
+    "address": "البرز، کرج، بلوار ازادی، ارش (کوی اتحاد)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "0262020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "12 رای",
+    "images": [],
+    "hash_id": "1ff7d09c44d0d0939fa4a2372ba491cf",
+    "poi_id": "poi_137033",
+    "neshan_url": "https://neshan.org/maps/places/1ff7d09c44d0d0939fa4a2372ba491cf",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_137033",
+     "title": "مرکز مخابرات گوهردشت",
+     "subtitle": "البرز، کرج، بلوار ازادی، ارش (کوی اتحاد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.9719706,
+      "y": 35.8430995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1ff7d09c44d0d0939fa4a2372ba491cf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "12 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات گوهردشت\",\"crowdId\":\"1ff7d09c44d0d0939fa4a2372ba491cf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.9719706,\"y\":35.8430995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"0262020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات گوهردشت\",\"location\":{\"x\":50.9719706,\"y\":35.8430995,\"valid\":true},\"crowdId\":\"1ff7d09c44d0d0939fa4a2372ba491cf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات گوهردشت\",\"crowdId\":\"1ff7d09c44d0d0939fa4a2372ba491cf\",\"zoom\":18.0,\"location\":{\"x\":50.9719706,\"y\":35.8430995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9009063,
+     35.8565449
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید اوینی",
+    "address": "البرز، کمال شهر، بهشتی، پیشاهنگی، ماشین سازی تک (محله پیشاهنگی)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fcb/93342_207483_Thumbnail.jpeg"
+    ],
+    "hash_id": "fcb3430cd8ed380b703c195951bb9375",
+    "poi_id": "poi_5652234",
+    "neshan_url": "https://neshan.org/maps/places/fcb3430cd8ed380b703c195951bb9375",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5652234",
+     "title": "مرکز مخابرات شهید اوینی",
+     "subtitle": "البرز، کمال شهر، بهشتی، پیشاهنگی، ماشین سازی تک (محله پیشاهنگی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.9009063135664,
+      "y": 35.85654494657696
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fcb3430cd8ed380b703c195951bb9375",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fcb/93342_207483_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید اوینی\",\"crowdId\":\"fcb3430cd8ed380b703c195951bb9375\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.9009063135664,\"y\":35.85654494657696,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اوینی\",\"location\":{\"x\":50.9009063135664,\"y\":35.85654494657696,\"valid\":true},\"crowdId\":\"fcb3430cd8ed380b703c195951bb9375\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید اوینی\",\"crowdId\":\"fcb3430cd8ed380b703c195951bb9375\",\"zoom\":18.0,\"location\":{\"x\":50.9009063135664,\"y\":35.85654494657696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8844833,
+     35.8035069
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "البرز، کرج، دوم شرقی، ولیعصر، مخابرات (محله اق تپه)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56910209_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56910209_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "البرز، کرج، دوم شرقی، ولیعصر، مخابرات (محله اق تپه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.88448325,
+      "y": 35.80350695
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.88448325,\"y\":35.80350695,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.88448325,\"y\":35.80350695,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.88448325,\"y\":35.80350695,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0693695,
+     35.7506867
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گرمدره",
+    "address": "البرز، گرمدره، بزرگراه لشگری، بلوار امیر اباد",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02636101515",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0df29b382398df78320f3d395363d729",
+    "poi_id": "poi_7814334",
+    "neshan_url": "https://neshan.org/maps/places/0df29b382398df78320f3d395363d729",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7814334",
+     "title": "مخابرات گرمدره",
+     "subtitle": "البرز، گرمدره، بزرگراه لشگری، بلوار امیر اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.06936954305292,
+      "y": 35.75068666467574
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0df29b382398df78320f3d395363d729",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گرمدره\",\"crowdId\":\"0df29b382398df78320f3d395363d729\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.06936954305292,\"y\":35.75068666467574,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02636101515\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گرمدره\",\"location\":{\"x\":51.06936954305292,\"y\":35.75068666467574,\"valid\":true},\"crowdId\":\"0df29b382398df78320f3d395363d729\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گرمدره\",\"crowdId\":\"0df29b382398df78320f3d395363d729\",\"zoom\":18.0,\"location\":{\"x\":51.06936954305292,\"y\":35.75068666467574,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9788907,
+     35.8248967
+    ]
+   },
+   "properties": {
+    "name": "مخابرات و زیرساخت البرز",
+    "address": "البرز، کرج، شهید بهشتی (محله چهارصد دستگاه)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "0d154f661249de8dc3ef20bfae1af9c6",
+    "poi_id": "poi_81267",
+    "neshan_url": "https://neshan.org/maps/places/0d154f661249de8dc3ef20bfae1af9c6",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_81267",
+     "title": "مخابرات و زیرساخت البرز",
+     "subtitle": "البرز، کرج، شهید بهشتی (محله چهارصد دستگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.9788907,
+      "y": 35.8248967
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0d154f661249de8dc3ef20bfae1af9c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات و زیرساخت البرز\",\"crowdId\":\"0d154f661249de8dc3ef20bfae1af9c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.9788907,\"y\":35.8248967,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات و زیرساخت البرز\",\"location\":{\"x\":50.9788907,\"y\":35.8248967,\"valid\":true},\"crowdId\":\"0d154f661249de8dc3ef20bfae1af9c6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات و زیرساخت البرز\",\"crowdId\":\"0d154f661249de8dc3ef20bfae1af9c6\",\"zoom\":18.0,\"location\":{\"x\":50.9788907,\"y\":35.8248967,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0280917,
+     35.7904487
+    ]
+   },
+   "properties": {
+    "name": "خیابان مجتمع مخابرات",
+    "address": "البرز، کرج، اسکندری، مجتمع مخابرات (شهرک جهان نما)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56878680_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56878680_0",
+     "title": "خیابان مجتمع مخابرات",
+     "subtitle": "البرز، کرج، اسکندری، مجتمع مخابرات (شهرک جهان نما)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.0280917,
+      "y": 35.7904487
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مجتمع مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.0280917,\"y\":35.7904487,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مجتمع مخابرات\",\"location\":{\"x\":51.0280917,\"y\":35.7904487,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مجتمع مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.0280917,\"y\":35.7904487,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.906074,
+     35.8675518
+    ]
+   },
+   "properties": {
+    "name": "گلدشت بار",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "شرکت حمل و نقل و باربری",
+    "category_id": "moving_company",
+    "category_group": "place",
+    "phone": "09362561028",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "807b6ab2d9ced3a10c4a1056d3b3e353",
+    "poi_id": "poi_275756",
+    "neshan_url": "https://neshan.org/maps/places/807b6ab2d9ced3a10c4a1056d3b3e353",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_275756",
+     "title": "گلدشت بار",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "moving_company",
+     "location": {
+      "x": 50.90607399999999,
+      "y": 35.8675518
+     },
+     "zoom": 19,
+     "iconUri": "64/moving_company.png",
+     "typeTitle": "شرکت حمل و نقل و باربری",
+     "crowdId": "807b6ab2d9ced3a10c4a1056d3b3e353",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/moving_company.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"گلدشت بار\",\"crowdId\":\"807b6ab2d9ced3a10c4a1056d3b3e353\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90607399999999,\"y\":35.8675518,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09362561028\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گلدشت بار\",\"location\":{\"x\":50.90607399999999,\"y\":35.8675518,\"valid\":true},\"crowdId\":\"807b6ab2d9ced3a10c4a1056d3b3e353\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گلدشت بار\",\"crowdId\":\"807b6ab2d9ced3a10c4a1056d3b3e353\",\"zoom\":19.0,\"location\":{\"x\":50.90607399999999,\"y\":35.8675518,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9063375,
+     35.8675241
+    ]
+   },
+   "properties": {
+    "name": "نان بربری",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "e9b52935ed2c747430bbab344f1dd6ce",
+    "poi_id": "poi_553290",
+    "neshan_url": "https://neshan.org/maps/places/e9b52935ed2c747430bbab344f1dd6ce",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_553290",
+     "title": "نان بربری",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 50.90633751322254,
+      "y": 35.86752409715417
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "e9b52935ed2c747430bbab344f1dd6ce",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نان بربری\",\"crowdId\":\"e9b52935ed2c747430bbab344f1dd6ce\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90633751322254,\"y\":35.86752409715417,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نان بربری\",\"location\":{\"x\":50.90633751322254,\"y\":35.86752409715417,\"valid\":true},\"crowdId\":\"e9b52935ed2c747430bbab344f1dd6ce\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نان بربری\",\"crowdId\":\"e9b52935ed2c747430bbab344f1dd6ce\",\"zoom\":17.5,\"location\":{\"x\":50.90633751322254,\"y\":35.86752409715417,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9055143,
+     35.8679961
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت درخشان",
+    "address": "البرز، کرج، گلدشت، فلکه پنجم گلدشت، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c2b/1041213_3889338_Thumbnail.jpeg"
+    ],
+    "hash_id": "c2baf48070a4d55cf00bfdfdb9e7fcfe",
+    "poi_id": "poi_5776914",
+    "neshan_url": "https://neshan.org/maps/places/c2baf48070a4d55cf00bfdfdb9e7fcfe",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5776914",
+     "title": "سوپر مارکت درخشان",
+     "subtitle": "البرز، کرج، گلدشت، فلکه پنجم گلدشت، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 50.905514292005186,
+      "y": 35.867996079480044
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "c2baf48070a4d55cf00bfdfdb9e7fcfe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c2b/1041213_3889338_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت درخشان\",\"crowdId\":\"c2baf48070a4d55cf00bfdfdb9e7fcfe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.905514292005186,\"y\":35.867996079480044,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت درخشان\",\"location\":{\"x\":50.905514292005186,\"y\":35.867996079480044,\"valid\":true},\"crowdId\":\"c2baf48070a4d55cf00bfdfdb9e7fcfe\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت درخشان\",\"crowdId\":\"c2baf48070a4d55cf00bfdfdb9e7fcfe\",\"zoom\":18.0,\"location\":{\"x\":50.905514292005186,\"y\":35.867996079480044,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9060005,
+     35.8676032
+    ]
+   },
+   "properties": {
+    "name": "تعمیرکاه میکانیکی حسن",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09365455184",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/719/318503_764343_Thumbnail.jpeg"
+    ],
+    "hash_id": "719a26aa341148fdca4671cc13c7f826",
+    "poi_id": "poi_6039540",
+    "neshan_url": "https://neshan.org/maps/places/719a26aa341148fdca4671cc13c7f826",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6039540",
+     "title": "تعمیرکاه میکانیکی حسن",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 50.90600053481857,
+      "y": 35.86760317777856
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "719a26aa341148fdca4671cc13c7f826",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/719/318503_764343_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعمیرکاه میکانیکی حسن\",\"crowdId\":\"719a26aa341148fdca4671cc13c7f826\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90600053481857,\"y\":35.86760317777856,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09365455184\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعمیرکاه میکانیکی حسن\",\"location\":{\"x\":50.90600053481857,\"y\":35.86760317777856,\"valid\":true},\"crowdId\":\"719a26aa341148fdca4671cc13c7f826\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعمیرکاه میکانیکی حسن\",\"crowdId\":\"719a26aa341148fdca4671cc13c7f826\",\"zoom\":19.0,\"location\":{\"x\":50.90600053481857,\"y\":35.86760317777856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9059778,
+     35.8677109
+    ]
+   },
+   "properties": {
+    "name": "کافی نت گلدشت",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "کافی‌نت",
+    "category_id": "internet_cafe",
+    "category_group": "place",
+    "phone": "09012933242",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3bc/603596_1843937_Thumbnail.jpeg"
+    ],
+    "hash_id": "3bc8ada92f2c0bb7b9f325d94fd339b9",
+    "poi_id": "poi_6312692",
+    "neshan_url": "https://neshan.org/maps/places/3bc8ada92f2c0bb7b9f325d94fd339b9",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6312692",
+     "title": "کافی نت گلدشت",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "internet_cafe",
+     "location": {
+      "x": 50.90597781083141,
+      "y": 35.8677109239981
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "کافی‌نت",
+     "crowdId": "3bc8ada92f2c0bb7b9f325d94fd339b9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3bc/603596_1843937_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کافی نت گلدشت\",\"crowdId\":\"3bc8ada92f2c0bb7b9f325d94fd339b9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90597781083141,\"y\":35.8677109239981,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09012933242\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کافی نت گلدشت\",\"location\":{\"x\":50.90597781083141,\"y\":35.8677109239981,\"valid\":true},\"crowdId\":\"3bc8ada92f2c0bb7b9f325d94fd339b9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کافی نت گلدشت\",\"crowdId\":\"3bc8ada92f2c0bb7b9f325d94fd339b9\",\"zoom\":20.0,\"location\":{\"x\":50.90597781083141,\"y\":35.8677109239981,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9066208,
+     35.8677004
+    ]
+   },
+   "properties": {
+    "name": "نانوائی لواش گل گندم",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6667a616167a83e5628028dab03585fe",
+    "poi_id": "poi_542400",
+    "neshan_url": "https://neshan.org/maps/places/6667a616167a83e5628028dab03585fe",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_542400",
+     "title": "نانوائی لواش گل گندم",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 50.906620773445134,
+      "y": 35.8677004234512
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "6667a616167a83e5628028dab03585fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوائی لواش گل گندم\",\"crowdId\":\"6667a616167a83e5628028dab03585fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.906620773445134,\"y\":35.8677004234512,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوائی لواش گل گندم\",\"location\":{\"x\":50.906620773445134,\"y\":35.8677004234512,\"valid\":true},\"crowdId\":\"6667a616167a83e5628028dab03585fe\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوائی لواش گل گندم\",\"crowdId\":\"6667a616167a83e5628028dab03585fe\",\"zoom\":17.5,\"location\":{\"x\":50.906620773445134,\"y\":35.8677004234512,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9068288,
+     35.8674124
+    ]
+   },
+   "properties": {
+    "name": "هایپراستار نوین(حاجیلو)",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی، دارالشفا (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": "09369431788",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "495fcbd33e822f38bca1a08d4c53afdc",
+    "poi_id": "poi_5994467",
+    "neshan_url": "https://neshan.org/maps/places/495fcbd33e822f38bca1a08d4c53afdc",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5994467",
+     "title": "هایپراستار نوین(حاجیلو)",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی، دارالشفا (شهرک گلدشت)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 50.90682882788461,
+      "y": 35.86741238665631
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "495fcbd33e822f38bca1a08d4c53afdc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هایپراستار نوین(حاجیلو)\",\"crowdId\":\"495fcbd33e822f38bca1a08d4c53afdc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90682882788461,\"y\":35.86741238665631,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09369431788\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هایپراستار نوین(حاجیلو)\",\"location\":{\"x\":50.90682882788461,\"y\":35.86741238665631,\"valid\":true},\"crowdId\":\"495fcbd33e822f38bca1a08d4c53afdc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هایپراستار نوین(حاجیلو)\",\"crowdId\":\"495fcbd33e822f38bca1a08d4c53afdc\",\"zoom\":18.0,\"location\":{\"x\":50.90682882788461,\"y\":35.86741238665631,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.905751,
+     35.8677074
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت عباس زاده",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3c0eac10d239a0feb7b11cf373888ceb",
+    "poi_id": "poi_586362",
+    "neshan_url": "https://neshan.org/maps/places/3c0eac10d239a0feb7b11cf373888ceb",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_586362",
+     "title": "سوپر مارکت عباس زاده",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 50.905750980969174,
+      "y": 35.86770743466111
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "3c0eac10d239a0feb7b11cf373888ceb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت عباس زاده\",\"crowdId\":\"3c0eac10d239a0feb7b11cf373888ceb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.905750980969174,\"y\":35.86770743466111,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت عباس زاده\",\"location\":{\"x\":50.905750980969174,\"y\":35.86770743466111,\"valid\":true},\"crowdId\":\"3c0eac10d239a0feb7b11cf373888ceb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت عباس زاده\",\"crowdId\":\"3c0eac10d239a0feb7b11cf373888ceb\",\"zoom\":18.0,\"location\":{\"x\":50.905750980969174,\"y\":35.86770743466111,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9066991,
+     35.8676867
+    ]
+   },
+   "properties": {
+    "name": "سنگ مزار آوان",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09362387476",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ee7/2112938_9181430_Thumbnail.jpeg"
+    ],
+    "hash_id": "ee700a061dd593b66663b9ee18ee7955",
+    "poi_id": "poi_7541406",
+    "neshan_url": "https://neshan.org/maps/places/ee700a061dd593b66663b9ee18ee7955",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7541406",
+     "title": "سنگ مزار آوان",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 50.90669912654935,
+      "y": 35.86768670097308
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "ee700a061dd593b66663b9ee18ee7955",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ee7/2112938_9181430_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سنگ مزار آوان\",\"crowdId\":\"ee700a061dd593b66663b9ee18ee7955\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90669912654935,\"y\":35.86768670097308,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09362387476\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://avansang.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سنگ مزار آوان\",\"location\":{\"x\":50.90669912654935,\"y\":35.86768670097308,\"valid\":true},\"crowdId\":\"ee700a061dd593b66663b9ee18ee7955\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سنگ مزار آوان\",\"crowdId\":\"ee700a061dd593b66663b9ee18ee7955\",\"zoom\":19.0,\"location\":{\"x\":50.90669912654935,\"y\":35.86768670097308,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "شبانه‌روزی",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9066955,
+     35.8677054
+    ]
+   },
+   "properties": {
+    "name": "سنگ مزار بهشت سرا",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "+989123975988",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5ecfd6b0368470e7b3ca30d68339a16d",
+    "poi_id": "poi_7881440",
+    "neshan_url": "https://neshan.org/maps/places/5ecfd6b0368470e7b3ca30d68339a16d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7881440",
+     "title": "سنگ مزار بهشت سرا",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 50.90669554729939,
+      "y": 35.867705424192735
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "5ecfd6b0368470e7b3ca30d68339a16d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سنگ مزار بهشت سرا\",\"crowdId\":\"5ecfd6b0368470e7b3ca30d68339a16d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90669554729939,\"y\":35.867705424192735,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989123975988\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://beheshtsara.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سنگ مزار بهشت سرا\",\"location\":{\"x\":50.90669554729939,\"y\":35.867705424192735,\"valid\":true},\"crowdId\":\"5ecfd6b0368470e7b3ca30d68339a16d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سنگ مزار بهشت سرا\",\"crowdId\":\"5ecfd6b0368470e7b3ca30d68339a16d\",\"zoom\":19.0,\"location\":{\"x\":50.90669554729939,\"y\":35.867705424192735,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9066183,
+     35.867737
+    ]
+   },
+   "properties": {
+    "name": "کافه درنا",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "کافی‌شاپ",
+    "category_id": "cafe",
+    "category_group": "place",
+    "phone": "+989128599819",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a93/2523696_11321196_Thumbnail.jpeg"
+    ],
+    "hash_id": "a93173188ac1d3ce66be54cff3fad950",
+    "poi_id": "poi_7841125",
+    "neshan_url": "https://neshan.org/maps/places/a93173188ac1d3ce66be54cff3fad950",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7841125",
+     "title": "کافه درنا",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "cafe",
+     "location": {
+      "x": 50.906618278435566,
+      "y": 35.86773701944304
+     },
+     "zoom": 17,
+     "iconUri": "64/cafe.png",
+     "typeTitle": "کافی‌شاپ",
+     "crowdId": "a93173188ac1d3ce66be54cff3fad950",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cafe.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a93/2523696_11321196_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"کافه درنا\",\"crowdId\":\"a93173188ac1d3ce66be54cff3fad950\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.906618278435566,\"y\":35.86773701944304,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989128599819\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کافه درنا\",\"location\":{\"x\":50.906618278435566,\"y\":35.86773701944304,\"valid\":true},\"crowdId\":\"a93173188ac1d3ce66be54cff3fad950\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کافه درنا\",\"crowdId\":\"a93173188ac1d3ce66be54cff3fad950\",\"zoom\":17.0,\"location\":{\"x\":50.906618278435566,\"y\":35.86773701944304,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9067657,
+     35.8676835
+    ]
+   },
+   "properties": {
+    "name": "دکتر سیب",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فست فود",
+    "category_id": "fast_food",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d76d743b489565ca3b77a2c80bd6c36a",
+    "poi_id": "poi_6059609",
+    "neshan_url": "https://neshan.org/maps/places/d76d743b489565ca3b77a2c80bd6c36a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6059609",
+     "title": "دکتر سیب",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "fast_food",
+     "location": {
+      "x": 50.9067656696392,
+      "y": 35.867683481772005
+     },
+     "zoom": 17.5,
+     "iconUri": "64/fast_food.png",
+     "typeTitle": "فست فود",
+     "crowdId": "d76d743b489565ca3b77a2c80bd6c36a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/fast_food.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"دکتر سیب\",\"crowdId\":\"d76d743b489565ca3b77a2c80bd6c36a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.9067656696392,\"y\":35.867683481772005,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکتر سیب\",\"location\":{\"x\":50.9067656696392,\"y\":35.867683481772005,\"valid\":true},\"crowdId\":\"d76d743b489565ca3b77a2c80bd6c36a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکتر سیب\",\"crowdId\":\"d76d743b489565ca3b77a2c80bd6c36a\",\"zoom\":17.5,\"location\":{\"x\":50.9067656696392,\"y\":35.867683481772005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9058126,
+     35.867683
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه صندلی اداری ایران تولید",
+    "address": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فروشگاه مبلمان اداری",
+    "category_id": "office_furniture_shop",
+    "category_group": "place",
+    "phone": "+989128839324",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/364/2624299_11842428_Thumbnail.jpeg"
+    ],
+    "hash_id": "3641dc64057b8af37043aebd526b1c3d",
+    "poi_id": "poi_7905698",
+    "neshan_url": "https://neshan.org/maps/places/3641dc64057b8af37043aebd526b1c3d",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7905698",
+     "title": "فروشگاه صندلی اداری ایران تولید",
+     "subtitle": "البرز، کرج، بلوار شهدای اصناف، کاج شمالی، مخابرات شرقی (شهرک گلدشت)",
+     "category": "place",
+     "type": "office_furniture_shop",
+     "location": {
+      "x": 50.90581257286361,
+      "y": 35.86768302383933
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه مبلمان اداری",
+     "crowdId": "3641dc64057b8af37043aebd526b1c3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/364/2624299_11842428_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه صندلی اداری ایران تولید\",\"crowdId\":\"3641dc64057b8af37043aebd526b1c3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.90581257286361,\"y\":35.86768302383933,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989128839324\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه صندلی اداری ایران تولید\",\"location\":{\"x\":50.90581257286361,\"y\":35.86768302383933,\"valid\":true},\"crowdId\":\"3641dc64057b8af37043aebd526b1c3d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه صندلی اداری ایران تولید\",\"crowdId\":\"3641dc64057b8af37043aebd526b1c3d\",\"zoom\":19.0,\"location\":{\"x\":50.90581257286361,\"y\":35.86768302383933,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9860016,
+     35.8478893
+    ]
+   },
+   "properties": {
+    "name": "تک ترسیم(نقشه برداری) مهندس فرهنگی",
+    "address": "البرز، کرج، بلوار نبوت، سید الشهدا، یاسر 8",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "+989125461763",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9fe/4760253_19221695_Thumbnail.jpeg"
+    ],
+    "hash_id": "9fe0cf7eb76bd6420c7d5908534b3124",
+    "poi_id": "poi_8660119",
+    "neshan_url": "https://neshan.org/maps/places/9fe0cf7eb76bd6420c7d5908534b3124",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8660119",
+     "title": "تک ترسیم(نقشه برداری) مهندس فرهنگی",
+     "subtitle": "البرز، کرج، بلوار نبوت، سید الشهدا، یاسر 8",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 50.98600164294492,
+      "y": 35.84788929973568
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "9fe0cf7eb76bd6420c7d5908534b3124",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9fe/4760253_19221695_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"تک ترسیم(نقشه برداری) مهندس فرهنگی\",\"crowdId\":\"9fe0cf7eb76bd6420c7d5908534b3124\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.98600164294492,\"y\":35.84788929973568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989125461763\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://taktarsim.com\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تک ترسیم(نقشه برداری) مهندس فرهنگی\",\"location\":{\"x\":50.98600164294492,\"y\":35.84788929973568,\"valid\":true},\"crowdId\":\"9fe0cf7eb76bd6420c7d5908534b3124\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تک ترسیم(نقشه برداری) مهندس فرهنگی\",\"crowdId\":\"9fe0cf7eb76bd6420c7d5908534b3124\",\"zoom\":20.0,\"location\":{\"x\":50.98600164294492,\"y\":35.84788929973568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0002303,
+     35.8151336
+    ]
+   },
+   "properties": {
+    "name": "مرکز تعمیر دستگاه های مخابراتی",
+    "address": "البرز، کرج، شهید بهشتی، محقق (محله اصفهانی ها)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "تعمیرات لوازم الکترونیک",
+    "category_id": "electronics_repair_shop",
+    "category_group": "place",
+    "phone": "02632249171",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.8,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fcc/1611028_6623457_Thumbnail.jpeg"
+    ],
+    "hash_id": "fcc8daf6bc4fbe9598c32a872fdb4737",
+    "poi_id": "poi_270454",
+    "neshan_url": "https://neshan.org/maps/places/fcc8daf6bc4fbe9598c32a872fdb4737",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_270454",
+     "title": "مرکز تعمیر دستگاه های مخابراتی",
+     "subtitle": "البرز، کرج، شهید بهشتی، محقق (محله اصفهانی ها)",
+     "category": "place",
+     "type": "electronics_repair_shop",
+     "location": {
+      "x": 51.0002303,
+      "y": 35.81513359999999
+     },
+     "zoom": 19,
+     "iconUri": "64/repair.png",
+     "typeTitle": "تعمیرات لوازم الکترونیک",
+     "crowdId": "fcc8daf6bc4fbe9598c32a872fdb4737",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.8,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fcc/1611028_6623457_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مرکز تعمیر دستگاه های مخابراتی\",\"crowdId\":\"fcc8daf6bc4fbe9598c32a872fdb4737\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.0002303,\"y\":35.81513359999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02632249171\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تعمیر دستگاه های مخابراتی\",\"location\":{\"x\":51.0002303,\"y\":35.81513359999999,\"valid\":true},\"crowdId\":\"fcc8daf6bc4fbe9598c32a872fdb4737\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تعمیر دستگاه های مخابراتی\",\"crowdId\":\"fcc8daf6bc4fbe9598c32a872fdb4737\",\"zoom\":19.0,\"location\":{\"x\":51.0002303,\"y\":35.81513359999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8714461,
+     35.8612085
+    ]
+   },
+   "properties": {
+    "name": "سیستم های حفاظتی مخابراتی فرخی",
+    "address": "البرز، کمال شهر، امام خمینی، میلاد 10",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "متفرقه",
+    "category_id": "misc",
+    "category_group": "place",
+    "phone": "09120923924",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "8174f22ff548bbc60c7e20452877b9bc",
+    "poi_id": "poi_237763",
+    "neshan_url": "https://neshan.org/maps/places/8174f22ff548bbc60c7e20452877b9bc",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_237763",
+     "title": "سیستم های حفاظتی مخابراتی فرخی",
+     "subtitle": "البرز، کمال شهر، امام خمینی، میلاد 10",
+     "category": "place",
+     "type": "misc",
+     "location": {
+      "x": 50.87144610000001,
+      "y": 35.86120849999999
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "متفرقه",
+     "crowdId": "8174f22ff548bbc60c7e20452877b9bc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سیستم های حفاظتی مخابراتی فرخی\",\"crowdId\":\"8174f22ff548bbc60c7e20452877b9bc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.87144610000001,\"y\":35.86120849999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09120923924\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سیستم های حفاظتی مخابراتی فرخی\",\"location\":{\"x\":50.87144610000001,\"y\":35.86120849999999,\"valid\":true},\"crowdId\":\"8174f22ff548bbc60c7e20452877b9bc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سیستم های حفاظتی مخابراتی فرخی\",\"crowdId\":\"8174f22ff548bbc60c7e20452877b9bc\",\"zoom\":18.0,\"location\":{\"x\":50.87144610000001,\"y\":35.86120849999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9997852,
+     35.8138008
+    ]
+   },
+   "properties": {
+    "name": "تلفن سانترال پاناسونیک",
+    "address": "البرز، کرج، بلوار مهدیه، اول (محله اصفهانی ها)",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.8,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "81e11154be14674685ef19a245b324b4",
+    "poi_id": "poi_6982537",
+    "neshan_url": "https://neshan.org/maps/places/81e11154be14674685ef19a245b324b4",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6982537",
+     "title": "تلفن سانترال پاناسونیک",
+     "subtitle": "البرز، کرج، بلوار مهدیه، اول (محله اصفهانی ها)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 50.99978519160499,
+      "y": 35.81380078996692
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "81e11154be14674685ef19a245b324b4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.8,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تلفن سانترال پاناسونیک\",\"crowdId\":\"81e11154be14674685ef19a245b324b4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.99978519160499,\"y\":35.81380078996692,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تلفن سانترال پاناسونیک\",\"location\":{\"x\":50.99978519160499,\"y\":35.81380078996692,\"valid\":true},\"crowdId\":\"81e11154be14674685ef19a245b324b4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تلفن سانترال پاناسونیک\",\"crowdId\":\"81e11154be14674685ef19a245b324b4\",\"zoom\":19.0,\"location\":{\"x\":50.99978519160499,\"y\":35.81380078996692,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0611881,
+     35.7676694
+    ]
+   },
+   "properties": {
+    "name": "شرکت خدمات مخابراتی ارگ جدید",
+    "address": "البرز، شهرستان کرج، بزرگراه لشگری، شهدای منابع طبیعی",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/70c/315714_757041_Thumbnail.jpeg"
+    ],
+    "hash_id": "70cb3fa4d550ff0754f2355c8adffbd9",
+    "poi_id": "poi_1239365",
+    "neshan_url": "https://neshan.org/maps/places/70cb3fa4d550ff0754f2355c8adffbd9",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1239365",
+     "title": "شرکت خدمات مخابراتی ارگ جدید",
+     "subtitle": "البرز، شهرستان کرج، بزرگراه لشگری، شهدای منابع طبیعی",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.061188132634115,
+      "y": 35.76766935206987
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "70cb3fa4d550ff0754f2355c8adffbd9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/70c/315714_757041_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"crowdId\":\"70cb3fa4d550ff0754f2355c8adffbd9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.061188132634115,\"y\":35.76766935206987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"location\":{\"x\":51.061188132634115,\"y\":35.76766935206987,\"valid\":true},\"crowdId\":\"70cb3fa4d550ff0754f2355c8adffbd9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"crowdId\":\"70cb3fa4d550ff0754f2355c8adffbd9\",\"zoom\":20.0,\"location\":{\"x\":51.061188132634115,\"y\":35.76766935206987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0587575,
+     35.7645872
+    ]
+   },
+   "properties": {
+    "name": "درب ورودی مرکز مخابراتی",
+    "address": "البرز، شهرستان کرج، بزرگراه لشگری، شهدای منابع طبیعی",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "درب ورودی",
+    "category_id": "entrance",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "dd56a20535040aa7b5812d487f0e2c99",
+    "poi_id": "poi_7389075",
+    "neshan_url": "https://neshan.org/maps/places/dd56a20535040aa7b5812d487f0e2c99",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7389075",
+     "title": "درب ورودی مرکز مخابراتی",
+     "subtitle": "البرز، شهرستان کرج، بزرگراه لشگری، شهدای منابع طبیعی",
+     "category": "place",
+     "type": "entrance",
+     "location": {
+      "x": 51.058757518584294,
+      "y": 35.76458715902489
+     },
+     "zoom": 19,
+     "iconUri": "64/entrance.png",
+     "typeTitle": "درب ورودی",
+     "crowdId": "dd56a20535040aa7b5812d487f0e2c99",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/entrance.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"درب ورودی مرکز مخابراتی\",\"crowdId\":\"dd56a20535040aa7b5812d487f0e2c99\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.058757518584294,\"y\":35.76458715902489,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"درب ورودی مرکز مخابراتی\",\"location\":{\"x\":51.058757518584294,\"y\":35.76458715902489,\"valid\":true},\"crowdId\":\"dd56a20535040aa7b5812d487f0e2c99\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"درب ورودی مرکز مخابراتی\",\"crowdId\":\"dd56a20535040aa7b5812d487f0e2c99\",\"zoom\":19.0,\"location\":{\"x\":51.058757518584294,\"y\":35.76458715902489,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9957367,
+     35.8217333
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه جهان ارتباط",
+    "address": "البرز، کرج، شرع پسند، حافظ",
+    "address_city": null,
+    "county": "Karaj",
+    "province": "البرز",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "+989192650983",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "edafeccf00dc8b36eed78be25019710c",
+    "poi_id": "poi_826280",
+    "neshan_url": "https://neshan.org/maps/places/edafeccf00dc8b36eed78be25019710c",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_826280",
+     "title": "فروشگاه جهان ارتباط",
+     "subtitle": "البرز، کرج، شرع پسند، حافظ",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 50.99573667486845,
+      "y": 35.82173325653266
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "edafeccf00dc8b36eed78be25019710c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه جهان ارتباط\",\"crowdId\":\"edafeccf00dc8b36eed78be25019710c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.99573667486845,\"y\":35.82173325653266,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989192650983\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه جهان ارتباط\",\"location\":{\"x\":50.99573667486845,\"y\":35.82173325653266,\"valid\":true},\"crowdId\":\"edafeccf00dc8b36eed78be25019710c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه جهان ارتباط\",\"crowdId\":\"edafeccf00dc8b36eed78be25019710c\",\"zoom\":19.0,\"location\":{\"x\":50.99573667486845,\"y\":35.82173325653266,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

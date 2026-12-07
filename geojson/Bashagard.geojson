@@ -1,0 +1,348 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bashagard",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.833Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.8721152,
+     26.5875495
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پاهتک",
+    "address": "هرمزگان، شهرستان بشاگرد، بخش گوهران، جاده سردشت - گوهران",
+    "address_city": null,
+    "county": "Bashagard",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d14ff836a68db5eb2d2f239db917e1aa",
+    "poi_id": "poi_6745114",
+    "neshan_url": "https://neshan.org/maps/places/d14ff836a68db5eb2d2f239db917e1aa",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6745114",
+     "title": "مخابرات پاهتک",
+     "subtitle": "هرمزگان، شهرستان بشاگرد، بخش گوهران، جاده سردشت - گوهران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.87211516284002,
+      "y": 26.587549537968474
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d14ff836a68db5eb2d2f239db917e1aa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پاهتک\",\"crowdId\":\"d14ff836a68db5eb2d2f239db917e1aa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.87211516284002,\"y\":26.587549537968474}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات پاهتک\",\"location\":{\"x\":57.87211516284002,\"y\":26.587549537968474},\"crowdId\":\"d14ff836a68db5eb2d2f239db917e1aa\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پاهتک\",\"crowdId\":\"d14ff836a68db5eb2d2f239db917e1aa\",\"zoom\":18.0,\"location\":{\"x\":57.87211516284002,\"y\":26.587549537968474}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7995756,
+     26.5726178
+    ]
+   },
+   "properties": {
+    "name": "مخابرات رینن بزرگ (بالا)",
+    "address": "هرمزگان، شهرستان بشاگرد",
+    "address_city": null,
+    "county": "Bashagard",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "341bcf99644aebc884513652874e9c7f",
+    "poi_id": "poi_6855347",
+    "neshan_url": "https://neshan.org/maps/places/341bcf99644aebc884513652874e9c7f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6855347",
+     "title": "مخابرات رینن بزرگ (بالا)",
+     "subtitle": "هرمزگان، شهرستان بشاگرد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.799575577254316,
+      "y": 26.572617806182823
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "341bcf99644aebc884513652874e9c7f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات رینن بزرگ (بالا)\",\"crowdId\":\"341bcf99644aebc884513652874e9c7f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.799575577254316,\"y\":26.572617806182823}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات رینن بزرگ (بالا)\",\"crowdId\":\"341bcf99644aebc884513652874e9c7f\",\"zoom\":18.0,\"location\":{\"x\":57.799575577254316,\"y\":26.572617806182823}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.8991514,
+     26.4556442
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بشاگرد",
+    "address": "هرمزگان، سردست بشاگرد، 9 دی",
+    "address_city": null,
+    "county": "Bashagard",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c94a8e4c5166f05fb3f41823d9c70531",
+    "poi_id": "poi_6728858",
+    "neshan_url": "https://neshan.org/maps/places/c94a8e4c5166f05fb3f41823d9c70531",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6728858",
+     "title": "اداره مخابرات شهرستان بشاگرد",
+     "subtitle": "هرمزگان، سردست بشاگرد، 9 دی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.899151350467484,
+      "y": 26.45564419470564
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c94a8e4c5166f05fb3f41823d9c70531",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بشاگرد\",\"crowdId\":\"c94a8e4c5166f05fb3f41823d9c70531\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.899151350467484,\"y\":26.45564419470564,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بشاگرد\",\"location\":{\"x\":57.899151350467484,\"y\":26.45564419470564,\"valid\":true},\"crowdId\":\"c94a8e4c5166f05fb3f41823d9c70531\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بشاگرد\",\"crowdId\":\"c94a8e4c5166f05fb3f41823d9c70531\",\"zoom\":18.0,\"location\":{\"x\":57.899151350467484,\"y\":26.45564419470564,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "type": "FeatureCollection",
+ "name": "Jowayin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.834Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.4191227,
+     36.7064284
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات جوین",
+    "address": "خراسان رضوی، نقاب، بلوار امام رضا، امام خمینی",
+    "address_city": null,
+    "county": "Jowayin",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "083d59ac796e714fb871547081e1819a",
+    "poi_id": "poi_6951332",
+    "neshan_url": "https://neshan.org/maps/places/083d59ac796e714fb871547081e1819a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6951332",
+     "title": "اداره مخابرات جوین",
+     "subtitle": "خراسان رضوی، نقاب، بلوار امام رضا، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.41912266192129,
+      "y": 36.70642840465184
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "083d59ac796e714fb871547081e1819a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات جوین\",\"crowdId\":\"083d59ac796e714fb871547081e1819a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.41912266192129,\"y\":36.70642840465184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات جوین\",\"location\":{\"x\":57.41912266192129,\"y\":36.70642840465184,\"valid\":true},\"crowdId\":\"083d59ac796e714fb871547081e1819a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات جوین\",\"crowdId\":\"083d59ac796e714fb871547081e1819a\",\"zoom\":18.0,\"location\":{\"x\":57.41912266192129,\"y\":36.70642840465184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.5993638,
+     36.6303164
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "خراسان رضوی، حکم اباد، عطا ملک جوینی، ازادی",
+    "address_city": null,
+    "county": "Jowayin",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "686deea966367f380a9344c4653495e7",
+    "poi_id": "poi_1347375",
+    "neshan_url": "https://neshan.org/maps/places/686deea966367f380a9344c4653495e7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1347375",
+     "title": "مرکز مخابرات",
+     "subtitle": "خراسان رضوی، حکم اباد، عطا ملک جوینی، ازادی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.599363809906244,
+      "y": 36.63031636938542
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "686deea966367f380a9344c4653495e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"686deea966367f380a9344c4653495e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.599363809906244,\"y\":36.63031636938542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":57.599363809906244,\"y\":36.63031636938542,\"valid\":true},\"crowdId\":\"686deea966367f380a9344c4653495e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"686deea966367f380a9344c4653495e7\",\"zoom\":18.0,\"location\":{\"x\":57.599363809906244,\"y\":36.63031636938542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7806364,
+     36.5554601
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کریم‌آباد",
+    "address": "خراسان رضوی، شهرستان جوین، بخش عطاملک، جاده حکم آباد - رحمت آباد",
+    "address_city": null,
+    "county": "Jowayin",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "347be6da3cb3b72ac587dcf7899916f3",
+    "poi_id": "poi_5784499",
+    "neshan_url": "https://neshan.org/maps/places/347be6da3cb3b72ac587dcf7899916f3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5784499",
+     "title": "مخابرات کریم‌آباد",
+     "subtitle": "خراسان رضوی، شهرستان جوین، بخش عطاملک، جاده حکم آباد - رحمت آباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.78063639019053,
+      "y": 36.555460051774645
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "347be6da3cb3b72ac587dcf7899916f3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کریم‌آباد\",\"crowdId\":\"347be6da3cb3b72ac587dcf7899916f3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.78063639019053,\"y\":36.555460051774645}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کریم‌آباد\",\"location\":{\"x\":57.78063639019053,\"y\":36.555460051774645},\"crowdId\":\"347be6da3cb3b72ac587dcf7899916f3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کریم‌آباد\",\"crowdId\":\"347be6da3cb3b72ac587dcf7899916f3\",\"zoom\":18.0,\"location\":{\"x\":57.78063639019053,\"y\":36.555460051774645}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

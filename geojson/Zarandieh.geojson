@@ -1,0 +1,949 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zarandieh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.789Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5286008,
+     35.352111
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، شهرستان زرندیه، تهران - ساوه، امام حسین",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2b03151cf055e24b96bb2f1e24926c4c",
+    "poi_id": "poi_6876378",
+    "neshan_url": "https://neshan.org/maps/places/2b03151cf055e24b96bb2f1e24926c4c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6876378",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، شهرستان زرندیه، تهران - ساوه، امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.52860079312475,
+      "y": 35.35211100328419
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2b03151cf055e24b96bb2f1e24926c4c",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"2b03151cf055e24b96bb2f1e24926c4c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.52860079312475,\"y\":35.35211100328419,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.52860079312475,\"y\":35.35211100328419,\"valid\":true},\"crowdId\":\"2b03151cf055e24b96bb2f1e24926c4c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"2b03151cf055e24b96bb2f1e24926c4c\",\"zoom\":18.0,\"location\":{\"x\":50.52860079312475,\"y\":35.35211100328419,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6783719,
+     35.36221
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات، شهید قاسم سلیمانی",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a5e885cd8aca235455baef95a0b9fdd6",
+    "poi_id": "poi_6293889",
+    "neshan_url": "https://neshan.org/maps/places/a5e885cd8aca235455baef95a0b9fdd6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6293889",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات، شهید قاسم سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.6783718656211,
+      "y": 35.36221003593333
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a5e885cd8aca235455baef95a0b9fdd6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"a5e885cd8aca235455baef95a0b9fdd6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.6783718656211,\"y\":35.36221003593333,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.6783718656211,\"y\":35.36221003593333,\"valid\":true},\"crowdId\":\"a5e885cd8aca235455baef95a0b9fdd6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"a5e885cd8aca235455baef95a0b9fdd6\",\"zoom\":18.0,\"location\":{\"x\":50.6783718656211,\"y\":35.36221003593333,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5707256,
+     35.3816431
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زاویه",
+    "address": "مرکزی، زاویه، بلوار سردار سلیمانی، معلم، بلوار رسالت",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bb580007781773e303f538400c58e6c1",
+    "poi_id": "poi_1246553",
+    "neshan_url": "https://neshan.org/maps/places/bb580007781773e303f538400c58e6c1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1246553",
+     "title": "مخابرات زاویه",
+     "subtitle": "مرکزی، زاویه، بلوار سردار سلیمانی، معلم، بلوار رسالت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.570725639925584,
+      "y": 35.38164306585165
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bb580007781773e303f538400c58e6c1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زاویه\",\"crowdId\":\"bb580007781773e303f538400c58e6c1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.570725639925584,\"y\":35.38164306585165,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زاویه\",\"location\":{\"x\":50.570725639925584,\"y\":35.38164306585165,\"valid\":true},\"crowdId\":\"bb580007781773e303f538400c58e6c1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زاویه\",\"crowdId\":\"bb580007781773e303f538400c58e6c1\",\"zoom\":18.0,\"location\":{\"x\":50.570725639925584,\"y\":35.38164306585165,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6788462,
+     35.3620207
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56799962_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56799962_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.67884625,
+      "y": 35.36202075
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.67884625,\"y\":35.36202075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.67884625,\"y\":35.36202075,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.67884625,\"y\":35.36202075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5074119,
+     35.3009768
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "مرکزی، مامونیه، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988645227070",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bcff9afa67ccc4013485098c9ed5f923",
+    "poi_id": "poi_6715594",
+    "neshan_url": "https://neshan.org/maps/places/bcff9afa67ccc4013485098c9ed5f923",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6715594",
+     "title": "اداره مخابرات",
+     "subtitle": "مرکزی، مامونیه، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.5074118563509,
+      "y": 35.30097680677887
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bcff9afa67ccc4013485098c9ed5f923",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"bcff9afa67ccc4013485098c9ed5f923\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.5074118563509,\"y\":35.30097680677887,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988645227070\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":50.5074118563509,\"y\":35.30097680677887,\"valid\":true},\"crowdId\":\"bcff9afa67ccc4013485098c9ed5f923\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"bcff9afa67ccc4013485098c9ed5f923\",\"zoom\":18.0,\"location\":{\"x\":50.5074118563509,\"y\":35.30097680677887,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6797471,
+     35.3611743
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه تصفیه آب",
+    "address": "تهران - ساوه، خیابان جمهوری اسلامی، خیابان شهرداری",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "فروشگاه تجهیزات تصفیه آب",
+    "category_id": "water_filter_shop",
+    "category_group": "place",
+    "phone": "09190528266",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/6db/601432_1833189_Thumbnail.jpeg"
+    ],
+    "hash_id": "6db88a9bfc081b8d883f1bf30d0cdf38",
+    "poi_id": "poi_6398710",
+    "neshan_url": "https://neshan.org/maps/places/6db88a9bfc081b8d883f1bf30d0cdf38",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6398710",
+     "title": "فروشگاه تصفیه آب",
+     "subtitle": "تهران - ساوه، خیابان جمهوری اسلامی، خیابان شهرداری",
+     "category": "place",
+     "type": "water_filter_shop",
+     "location": {
+      "x": 50.67974706232315,
+      "y": 35.36117431035218
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه تجهیزات تصفیه آب",
+     "crowdId": "6db88a9bfc081b8d883f1bf30d0cdf38",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6db/601432_1833189_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه تصفیه آب\",\"crowdId\":\"6db88a9bfc081b8d883f1bf30d0cdf38\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.67974706232315,\"y\":35.36117431035218,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09190528266\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه تصفیه آب\",\"location\":{\"x\":50.67974706232315,\"y\":35.36117431035218,\"valid\":true},\"crowdId\":\"6db88a9bfc081b8d883f1bf30d0cdf38\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه تصفیه آب\",\"crowdId\":\"6db88a9bfc081b8d883f1bf30d0cdf38\",\"zoom\":19.0,\"location\":{\"x\":50.67974706232315,\"y\":35.36117431035218,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6795666,
+     35.361289
+    ]
+   },
+   "properties": {
+    "name": "مرکز چاپ غدیر",
+    "address": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات، شهید قاسم سلیمانی",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "خدمات چاپ",
+    "category_id": "printing",
+    "category_group": "place",
+    "phone": "09373271493",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fe298ca0b0511cd640124594a1ae8e43",
+    "poi_id": "poi_5931272",
+    "neshan_url": "https://neshan.org/maps/places/fe298ca0b0511cd640124594a1ae8e43",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5931272",
+     "title": "مرکز چاپ غدیر",
+     "subtitle": "مرکزی، پرندک، ساوه - تهران، جمهوری اسلامی، مخابرات، شهید قاسم سلیمانی",
+     "category": "place",
+     "type": "printing",
+     "location": {
+      "x": 50.6795666,
+      "y": 35.361289
+     },
+     "zoom": 19,
+     "iconUri": "64/print.png",
+     "typeTitle": "خدمات چاپ",
+     "crowdId": "fe298ca0b0511cd640124594a1ae8e43",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/print.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مرکز چاپ غدیر\",\"crowdId\":\"fe298ca0b0511cd640124594a1ae8e43\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.6795666,\"y\":35.361289,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09373271493\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز چاپ غدیر\",\"location\":{\"x\":50.6795666,\"y\":35.361289,\"valid\":true},\"crowdId\":\"fe298ca0b0511cd640124594a1ae8e43\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز چاپ غدیر\",\"crowdId\":\"fe298ca0b0511cd640124594a1ae8e43\",\"zoom\":19.0,\"location\":{\"x\":50.6795666,\"y\":35.361289,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.801927,
+     35.4269278
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، شهرستان زرندیه، بخش خرقان، خیابان مخابرات",
+    "address_city": null,
+    "county": "Zarandieh",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56528550",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56528550",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، شهرستان زرندیه، بخش خرقان، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.801927000647694,
+      "y": 35.426927791625936
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.801927000647694,\"y\":35.426927791625936}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.801927000647694,\"y\":35.426927791625936}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":49.801927000647694,\"y\":35.426927791625936}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

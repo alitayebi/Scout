@@ -1,0 +1,495 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dashti",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.825Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5263845,
+     28.3432809
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان بوشهر، کاکی، بلوار ولیعصر، دانش اموز",
+    "address_city": null,
+    "county": "Dashti",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "354387a418a0ff91525f412f80078356",
+    "poi_id": "poi_6429277",
+    "neshan_url": "https://neshan.org/maps/places/354387a418a0ff91525f412f80078356",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6429277",
+     "title": "اداره مخابرات",
+     "subtitle": "استان بوشهر، کاکی، بلوار ولیعصر، دانش اموز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.52638445284516,
+      "y": 28.34328089390686
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "354387a418a0ff91525f412f80078356",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"354387a418a0ff91525f412f80078356\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.52638445284516,\"y\":28.34328089390686,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":51.52638445284516,\"y\":28.34328089390686,\"valid\":true},\"crowdId\":\"354387a418a0ff91525f412f80078356\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"354387a418a0ff91525f412f80078356\",\"zoom\":18.0,\"location\":{\"x\":51.52638445284516,\"y\":28.34328089390686,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.2710148,
+     28.2484561
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابراتی دریایی بندر لاور",
+    "address": "استان بوشهر، شهرستان دشتی، بخش کاکی، جاده بوشهر - دیر",
+    "address_city": null,
+    "county": "Dashti",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c7d/351938_847238_Thumbnail.jpeg"
+    ],
+    "hash_id": "c7d349ab466b6aefa6cd0d4920a890a0",
+    "poi_id": "poi_6131953",
+    "neshan_url": "https://neshan.org/maps/places/c7d349ab466b6aefa6cd0d4920a890a0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6131953",
+     "title": "ایستگاه مخابراتی دریایی بندر لاور",
+     "subtitle": "استان بوشهر، شهرستان دشتی، بخش کاکی، جاده بوشهر - دیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.27101477268457,
+      "y": 28.248456120920476
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c7d349ab466b6aefa6cd0d4920a890a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c7d/351938_847238_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابراتی دریایی بندر لاور\",\"crowdId\":\"c7d349ab466b6aefa6cd0d4920a890a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.27101477268457,\"y\":28.248456120920476,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی دریایی بندر لاور\",\"location\":{\"x\":51.27101477268457,\"y\":28.248456120920476,\"valid\":true},\"crowdId\":\"c7d349ab466b6aefa6cd0d4920a890a0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی دریایی بندر لاور\",\"crowdId\":\"c7d349ab466b6aefa6cd0d4920a890a0\",\"zoom\":18.0,\"location\":{\"x\":51.27101477268457,\"y\":28.248456120920476,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3760085,
+     28.656255
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان بوشهر، خورموج، شهید مطهری",
+    "address_city": null,
+    "county": "Dashti",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "83787a5f1f438b3ef0fc242324db97a1",
+    "poi_id": "poi_1235005",
+    "neshan_url": "https://neshan.org/maps/places/83787a5f1f438b3ef0fc242324db97a1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1235005",
+     "title": "مخابرات",
+     "subtitle": "استان بوشهر، خورموج، شهید مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.376008468332486,
+      "y": 28.656254957291996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "83787a5f1f438b3ef0fc242324db97a1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"83787a5f1f438b3ef0fc242324db97a1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.376008468332486,\"y\":28.656254957291996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.376008468332486,\"y\":28.656254957291996,\"valid\":true},\"crowdId\":\"83787a5f1f438b3ef0fc242324db97a1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"83787a5f1f438b3ef0fc242324db97a1\",\"zoom\":18.0,\"location\":{\"x\":51.376008468332486,\"y\":28.656254957291996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3722977,
+     28.6091627
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان بوشهر، شهرستان دشتی، خورموج - کنگان، شهید عابدی",
+    "address_city": null,
+    "county": "Dashti",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1a4e6320f30324d4cfa9963df2efaf5c",
+    "poi_id": "poi_6726997",
+    "neshan_url": "https://neshan.org/maps/places/1a4e6320f30324d4cfa9963df2efaf5c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6726997",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان بوشهر، شهرستان دشتی، خورموج - کنگان، شهید عابدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.372297657285685,
+      "y": 28.60916266458649
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1a4e6320f30324d4cfa9963df2efaf5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"1a4e6320f30324d4cfa9963df2efaf5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.372297657285685,\"y\":28.60916266458649,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":51.372297657285685,\"y\":28.60916266458649,\"valid\":true},\"crowdId\":\"1a4e6320f30324d4cfa9963df2efaf5c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"1a4e6320f30324d4cfa9963df2efaf5c\",\"zoom\":18.0,\"location\":{\"x\":51.372297657285685,\"y\":28.60916266458649,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

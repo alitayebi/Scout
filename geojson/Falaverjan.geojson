@@ -1,0 +1,1836 @@
+{
+ "type": "FeatureCollection",
+ "name": "Falaverjan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.771Z",
+  "feature_count": 15
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4904329,
+     32.5039213
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات زفره",
+    "address": "استان اصفهان، شهرستان فلاورجان، ازاد راه ذوب اهن، شهید سلیمانی",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f1b/746231_2557983_Thumbnail.jpeg"
+    ],
+    "hash_id": "f1b0a3495deaad5f84dd41190953e701",
+    "poi_id": "poi_1740195",
+    "neshan_url": "https://neshan.org/maps/places/f1b0a3495deaad5f84dd41190953e701",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1740195",
+     "title": "مرکز مخابرات زفره",
+     "subtitle": "استان اصفهان، شهرستان فلاورجان، ازاد راه ذوب اهن، شهید سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.490432874354326,
+      "y": 32.5039213232742
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1b0a3495deaad5f84dd41190953e701",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f1b/746231_2557983_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات زفره\",\"crowdId\":\"f1b0a3495deaad5f84dd41190953e701\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.490432874354326,\"y\":32.5039213232742,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات زفره\",\"location\":{\"x\":51.490432874354326,\"y\":32.5039213232742,\"valid\":true},\"crowdId\":\"f1b0a3495deaad5f84dd41190953e701\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات زفره\",\"crowdId\":\"f1b0a3495deaad5f84dd41190953e701\",\"zoom\":18.0,\"location\":{\"x\":51.490432874354326,\"y\":32.5039213232742,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4357181,
+     32.4928226
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": null,
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57035192_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57035192_0",
+     "title": "خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.435718066831825,
+      "y": 32.4928226124019
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.435718066831825,\"y\":32.4928226124019,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.435718066831825,\"y\":32.4928226124019,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.435718066831825,\"y\":32.4928226124019,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4980138,
+     32.6027609
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زازران",
+    "address": "استان اصفهان، زازران، بلوار امام خمینی، ابراهیم سعیدی 15",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "21b707695b716a00b42de879de88c9a5",
+    "poi_id": "poi_1714155",
+    "neshan_url": "https://neshan.org/maps/places/21b707695b716a00b42de879de88c9a5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1714155",
+     "title": "مخابرات زازران",
+     "subtitle": "استان اصفهان، زازران، بلوار امام خمینی، ابراهیم سعیدی 15",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.498013797868786,
+      "y": 32.60276090397746
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "21b707695b716a00b42de879de88c9a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "باز است",
+      "color": "#218C5E",
+      "balloonDetails": [
+       {
+        "description": "باز است"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زازران\",\"crowdId\":\"21b707695b716a00b42de879de88c9a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.498013797868786,\"y\":32.60276090397746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زازران\",\"location\":{\"x\":51.498013797868786,\"y\":32.60276090397746,\"valid\":true},\"crowdId\":\"21b707695b716a00b42de879de88c9a5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زازران\",\"crowdId\":\"21b707695b716a00b42de879de88c9a5\",\"zoom\":18.0,\"location\":{\"x\":51.498013797868786,\"y\":32.60276090397746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5739193,
+     32.5853839
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، ابریشم، الغدیر، مخابرات (محله یزد اباد -غرب)",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56737279_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56737279_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، ابریشم، الغدیر، مخابرات (محله یزد اباد -غرب)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.57391925210975,
+      "y": 32.58538392298983
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.57391925210975,\"y\":32.58538392298983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.57391925210975,\"y\":32.58538392298983,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.57391925210975,\"y\":32.58538392298983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5740942,
+     32.5744304
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ابریشم",
+    "address": "استان اصفهان، ابریشم، الغدیر، ازادگان (محله حسن اباد شرقی)",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7ef2c3eee296d48bd658fd5c6d484bf7",
+    "poi_id": "poi_1452130",
+    "neshan_url": "https://neshan.org/maps/places/7ef2c3eee296d48bd658fd5c6d484bf7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1452130",
+     "title": "مخابرات ابریشم",
+     "subtitle": "استان اصفهان، ابریشم، الغدیر، ازادگان (محله حسن اباد شرقی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.57409419815356,
+      "y": 32.5744304214176
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7ef2c3eee296d48bd658fd5c6d484bf7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ابریشم\",\"crowdId\":\"7ef2c3eee296d48bd658fd5c6d484bf7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.57409419815356,\"y\":32.5744304214176,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ابریشم\",\"location\":{\"x\":51.57409419815356,\"y\":32.5744304214176,\"valid\":true},\"crowdId\":\"7ef2c3eee296d48bd658fd5c6d484bf7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ابریشم\",\"crowdId\":\"7ef2c3eee296d48bd658fd5c6d484bf7\",\"zoom\":18.0,\"location\":{\"x\":51.57409419815356,\"y\":32.5744304214176,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5104624,
+     32.5509325
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان فلاورجان",
+    "address": "استان اصفهان، فلاورجان، بلوار طالقانی، مالیات",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/602/447418_1144698_Thumbnail.jpeg"
+    ],
+    "hash_id": "60219f3d5060f8c58d6feb188015de47",
+    "poi_id": "poi_6241338",
+    "neshan_url": "https://neshan.org/maps/places/60219f3d5060f8c58d6feb188015de47",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6241338",
+     "title": "اداره مخابرات شهرستان فلاورجان",
+     "subtitle": "استان اصفهان، فلاورجان، بلوار طالقانی، مالیات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.51046240047329,
+      "y": 32.55093249860717
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60219f3d5060f8c58d6feb188015de47",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/602/447418_1144698_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان فلاورجان\",\"crowdId\":\"60219f3d5060f8c58d6feb188015de47\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.51046240047329,\"y\":32.55093249860717,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فلاورجان\",\"location\":{\"x\":51.51046240047329,\"y\":32.55093249860717,\"valid\":true},\"crowdId\":\"60219f3d5060f8c58d6feb188015de47\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فلاورجان\",\"crowdId\":\"60219f3d5060f8c58d6feb188015de47\",\"zoom\":18.0,\"location\":{\"x\":51.51046240047329,\"y\":32.55093249860717,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5109834,
+     32.5530289
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات فلاورجان",
+    "address": "استان اصفهان، فلاورجان، بلوار طالقانی، شریعتی",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983137418553",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b217ffc89e95583e1c1eeba42a7a99a3",
+    "poi_id": "poi_289818",
+    "neshan_url": "https://neshan.org/maps/places/b217ffc89e95583e1c1eeba42a7a99a3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_289818",
+     "title": "اداره مخابرات فلاورجان",
+     "subtitle": "استان اصفهان، فلاورجان، بلوار طالقانی، شریعتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.51098340000001,
+      "y": 32.553028899999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b217ffc89e95583e1c1eeba42a7a99a3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات فلاورجان\",\"crowdId\":\"b217ffc89e95583e1c1eeba42a7a99a3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.51098340000001,\"y\":32.553028899999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983137418553\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات فلاورجان\",\"location\":{\"x\":51.51098340000001,\"y\":32.553028899999994,\"valid\":true},\"crowdId\":\"b217ffc89e95583e1c1eeba42a7a99a3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات فلاورجان\",\"crowdId\":\"b217ffc89e95583e1c1eeba42a7a99a3\",\"zoom\":18.0,\"location\":{\"x\":51.51098340000001,\"y\":32.553028899999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5246641,
+     32.4500864
+    ]
+   },
+   "properties": {
+    "name": "مخابرات طادوونهر",
+    "address": "بلوار امام خمینی، عباسعلی جعفری",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/ea0/742655_2541759_Thumbnail.jpeg"
+    ],
+    "hash_id": "ea0d574d11b2c69772088a641cc84a73",
+    "poi_id": "poi_6498288",
+    "neshan_url": "https://neshan.org/maps/places/ea0d574d11b2c69772088a641cc84a73",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6498288",
+     "title": "مخابرات طادوونهر",
+     "subtitle": "بلوار امام خمینی، عباسعلی جعفری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.52466405776457,
+      "y": 32.45008640330389
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ea0d574d11b2c69772088a641cc84a73",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ea0/742655_2541759_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات طادوونهر\",\"crowdId\":\"ea0d574d11b2c69772088a641cc84a73\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.52466405776457,\"y\":32.45008640330389,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات طادوونهر\",\"location\":{\"x\":51.52466405776457,\"y\":32.45008640330389,\"valid\":true},\"crowdId\":\"ea0d574d11b2c69772088a641cc84a73\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات طادوونهر\",\"crowdId\":\"ea0d574d11b2c69772088a641cc84a73\",\"zoom\":18.0,\"location\":{\"x\":51.52466405776457,\"y\":32.45008640330389,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5302047,
+     32.5467814
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید قندی",
+    "address": "استان اصفهان، کلیشاد و سودرجان، مطهری",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d41f98cc49f6f3f2db77385f08a50123",
+    "poi_id": "poi_575550",
+    "neshan_url": "https://neshan.org/maps/places/d41f98cc49f6f3f2db77385f08a50123",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_575550",
+     "title": "مخابرات شهید قندی",
+     "subtitle": "استان اصفهان، کلیشاد و سودرجان، مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.53020465123184,
+      "y": 32.546781351186596
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d41f98cc49f6f3f2db77385f08a50123",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید قندی\",\"crowdId\":\"d41f98cc49f6f3f2db77385f08a50123\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.53020465123184,\"y\":32.546781351186596,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید قندی\",\"location\":{\"x\":51.53020465123184,\"y\":32.546781351186596,\"valid\":true},\"crowdId\":\"d41f98cc49f6f3f2db77385f08a50123\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید قندی\",\"crowdId\":\"d41f98cc49f6f3f2db77385f08a50123\",\"zoom\":18.0,\"location\":{\"x\":51.53020465123184,\"y\":32.546781351186596,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4356021,
+     32.4924242
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مینادشت",
+    "address": "استان اصفهان، مینا دشت، اتوبان نجف اباد - فولاد شهر، سردار رحیمی، گلستان 2، باهنر",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/418/452148_1164611_Thumbnail.jpeg"
+    ],
+    "hash_id": "536f9e61af0c7734093ee70ec4a17f8d",
+    "poi_id": "poi_1155082",
+    "neshan_url": "https://neshan.org/maps/places/536f9e61af0c7734093ee70ec4a17f8d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1155082",
+     "title": "مرکز مخابرات مینادشت",
+     "subtitle": "استان اصفهان، مینا دشت، اتوبان نجف اباد - فولاد شهر، سردار رحیمی، گلستان 2، باهنر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.43560213295758,
+      "y": 32.49242421178696
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "536f9e61af0c7734093ee70ec4a17f8d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/418/452148_1164611_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مینادشت\",\"crowdId\":\"536f9e61af0c7734093ee70ec4a17f8d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.43560213295758,\"y\":32.49242421178696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مینادشت\",\"location\":{\"x\":51.43560213295758,\"y\":32.49242421178696,\"valid\":true},\"crowdId\":\"536f9e61af0c7734093ee70ec4a17f8d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مینادشت\",\"crowdId\":\"536f9e61af0c7734093ee70ec4a17f8d\",\"zoom\":18.0,\"location\":{\"x\":51.43560213295758,\"y\":32.49242421178696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5326444,
+     32.4555173
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سهروفیروزان",
+    "address": "استان اصفهان، شهرستان فلاورجان، بخش پیربکران، حافظ، امام خمینی",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e7c9f8999037a961d115ae37f134c4e2",
+    "poi_id": "poi_5645684",
+    "neshan_url": "https://neshan.org/maps/places/e7c9f8999037a961d115ae37f134c4e2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5645684",
+     "title": "مخابرات سهروفیروزان",
+     "subtitle": "استان اصفهان، شهرستان فلاورجان، بخش پیربکران، حافظ، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.53264441111725,
+      "y": 32.455517336228645
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e7c9f8999037a961d115ae37f134c4e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سهروفیروزان\",\"crowdId\":\"e7c9f8999037a961d115ae37f134c4e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.53264441111725,\"y\":32.455517336228645,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سهروفیروزان\",\"location\":{\"x\":51.53264441111725,\"y\":32.455517336228645,\"valid\":true},\"crowdId\":\"e7c9f8999037a961d115ae37f134c4e2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سهروفیروزان\",\"crowdId\":\"e7c9f8999037a961d115ae37f134c4e2\",\"zoom\":18.0,\"location\":{\"x\":51.53264441111725,\"y\":32.455517336228645,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5721957,
+     32.5553237
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات باغ ابریشم",
+    "address": "استان اصفهان، ابریشم، الغدیر، یاسین 117",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d160a96566b50c197bb01522df42ad92",
+    "poi_id": "poi_5826332",
+    "neshan_url": "https://neshan.org/maps/places/d160a96566b50c197bb01522df42ad92",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5826332",
+     "title": "اداره مخابرات باغ ابریشم",
+     "subtitle": "استان اصفهان، ابریشم، الغدیر، یاسین 117",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.572195683917535,
+      "y": 32.55532370319904
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d160a96566b50c197bb01522df42ad92",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات باغ ابریشم\",\"crowdId\":\"d160a96566b50c197bb01522df42ad92\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.572195683917535,\"y\":32.55532370319904,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات باغ ابریشم\",\"location\":{\"x\":51.572195683917535,\"y\":32.55532370319904,\"valid\":true},\"crowdId\":\"d160a96566b50c197bb01522df42ad92\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات باغ ابریشم\",\"crowdId\":\"d160a96566b50c197bb01522df42ad92\",\"zoom\":18.0,\"location\":{\"x\":51.572195683917535,\"y\":32.55532370319904,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5495854,
+     32.5798955
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات حسین آباد جولرستان",
+    "address": "استان اصفهان، شهرستان فلاورجان، شمالی ذوب اهن، عمار یاسر، مطهری، مطهری 11",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/d5b/2449124_10940997_Thumbnail.jpeg"
+    ],
+    "hash_id": "d5b0c0540e54532d2c75c2c7cf821012",
+    "poi_id": "poi_1918025",
+    "neshan_url": "https://neshan.org/maps/places/d5b0c0540e54532d2c75c2c7cf821012",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1918025",
+     "title": "شرکت مخابرات حسین آباد جولرستان",
+     "subtitle": "استان اصفهان، شهرستان فلاورجان، شمالی ذوب اهن، عمار یاسر، مطهری، مطهری 11",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.54958539303108,
+      "y": 32.57989552886214
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d5b0c0540e54532d2c75c2c7cf821012",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d5b/2449124_10940997_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات حسین آباد جولرستان\",\"crowdId\":\"d5b0c0540e54532d2c75c2c7cf821012\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.54958539303108,\"y\":32.57989552886214,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات حسین آباد جولرستان\",\"location\":{\"x\":51.54958539303108,\"y\":32.57989552886214,\"valid\":true},\"crowdId\":\"d5b0c0540e54532d2c75c2c7cf821012\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات حسین آباد جولرستان\",\"crowdId\":\"d5b0c0540e54532d2c75c2c7cf821012\",\"zoom\":18.0,\"location\":{\"x\":51.54958539303108,\"y\":32.57989552886214,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4357181,
+     32.4930789
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه مواد غذایی شهروند",
+    "address": "استان اصفهان، مینا دشت، اتوبان نجف اباد - فولاد شهر، جمهوری اسلامی، مخابرات",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": "09133940249",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a6791f7290fd4b1248c94b2a2f664257",
+    "poi_id": "poi_378447",
+    "neshan_url": "https://neshan.org/maps/places/a6791f7290fd4b1248c94b2a2f664257",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_378447",
+     "title": "فروشگاه مواد غذایی شهروند",
+     "subtitle": "استان اصفهان، مینا دشت، اتوبان نجف اباد - فولاد شهر، جمهوری اسلامی، مخابرات",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 51.435718099999995,
+      "y": 32.4930789
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "a6791f7290fd4b1248c94b2a2f664257",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه مواد غذایی شهروند\",\"crowdId\":\"a6791f7290fd4b1248c94b2a2f664257\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.435718099999995,\"y\":32.4930789,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09133940249\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه مواد غذایی شهروند\",\"location\":{\"x\":51.435718099999995,\"y\":32.4930789,\"valid\":true},\"crowdId\":\"a6791f7290fd4b1248c94b2a2f664257\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه مواد غذایی شهروند\",\"crowdId\":\"a6791f7290fd4b1248c94b2a2f664257\",\"zoom\":18.0,\"location\":{\"x\":51.435718099999995,\"y\":32.4930789,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.528211,
+     32.549341
+    ]
+   },
+   "properties": {
+    "name": "دفتر فنی مهندسی ساختمان 2839 نقشینه",
+    "address": "استان اصفهان، کلیشاد و سودرجان، مطهری",
+    "address_city": null,
+    "county": "Falaverjan",
+    "province": "اصفهان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09134064474",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "4f6dffd681a880f2aa6f478e280f666d",
+    "poi_id": "poi_8707969",
+    "neshan_url": "https://neshan.org/maps/places/4f6dffd681a880f2aa6f478e280f666d",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8707969",
+     "title": "دفتر فنی مهندسی ساختمان 2839 نقشینه",
+     "subtitle": "استان اصفهان، کلیشاد و سودرجان، مطهری",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.528211,
+      "y": 32.549341
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "4f6dffd681a880f2aa6f478e280f666d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دفتر فنی مهندسی ساختمان 2839 نقشینه\",\"crowdId\":\"4f6dffd681a880f2aa6f478e280f666d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.528211,\"y\":32.549341,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09134064474\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر فنی مهندسی ساختمان 2839 نقشینه\",\"location\":{\"x\":51.528211,\"y\":32.549341,\"valid\":true},\"crowdId\":\"4f6dffd681a880f2aa6f478e280f666d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر فنی مهندسی ساختمان 2839 نقشینه\",\"crowdId\":\"4f6dffd681a880f2aa6f478e280f666d\",\"zoom\":20.0,\"location\":{\"x\":51.528211,\"y\":32.549341,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

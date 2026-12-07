@@ -1,0 +1,810 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kuhdasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.796Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.2346841,
+     33.4721333
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، گراب اینه وند، رهبری، جاده باباگردعلی- کوهنانی",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b5b0ea018a2a6b4e131f04ba9c5a492a",
+    "poi_id": "poi_1177292",
+    "neshan_url": "https://neshan.org/maps/places/b5b0ea018a2a6b4e131f04ba9c5a492a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.687Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1177292",
+     "title": "مخابرات",
+     "subtitle": "لرستان، گراب اینه وند، رهبری، جاده باباگردعلی- کوهنانی",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 47.23468407327785,
+      "y": 33.47213325051964
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "b5b0ea018a2a6b4e131f04ba9c5a492a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"b5b0ea018a2a6b4e131f04ba9c5a492a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.23468407327785,\"y\":33.47213325051964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.23468407327785,\"y\":33.47213325051964,\"valid\":true},\"crowdId\":\"b5b0ea018a2a6b4e131f04ba9c5a492a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"b5b0ea018a2a6b4e131f04ba9c5a492a\",\"zoom\":18.0,\"location\":{\"x\":47.23468407327785,\"y\":33.47213325051964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3906478,
+     33.5050845
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "لرستان، شهرستان کوهدشت، بخش درب گنبد",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "97b83ca70fb497b7de0f215e36a5284c",
+    "poi_id": "poi_7291417",
+    "neshan_url": "https://neshan.org/maps/places/97b83ca70fb497b7de0f215e36a5284c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7291417",
+     "title": "اداره مخابرات",
+     "subtitle": "لرستان، شهرستان کوهدشت، بخش درب گنبد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.390647826739084,
+      "y": 33.50508450118511
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "97b83ca70fb497b7de0f215e36a5284c",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"97b83ca70fb497b7de0f215e36a5284c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.390647826739084,\"y\":33.50508450118511,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":47.390647826739084,\"y\":33.50508450118511,\"valid\":true},\"crowdId\":\"97b83ca70fb497b7de0f215e36a5284c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"97b83ca70fb497b7de0f215e36a5284c\",\"zoom\":18.0,\"location\":{\"x\":47.390647826739084,\"y\":33.50508450118511,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.61048,
+     33.5331961
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "لرستان، کوهدشت، امام",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986632624417",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "48132ff8d0047dca9b998171d18749c6",
+    "poi_id": "poi_5674551",
+    "neshan_url": "https://neshan.org/maps/places/48132ff8d0047dca9b998171d18749c6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5674551",
+     "title": "اداره مخابرات",
+     "subtitle": "لرستان، کوهدشت، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.610479999999995,
+      "y": 33.5331961
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "48132ff8d0047dca9b998171d18749c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"48132ff8d0047dca9b998171d18749c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.610479999999995,\"y\":33.5331961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986632624417\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":47.610479999999995,\"y\":33.5331961,\"valid\":true},\"crowdId\":\"48132ff8d0047dca9b998171d18749c6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"48132ff8d0047dca9b998171d18749c6\",\"zoom\":18.0,\"location\":{\"x\":47.610479999999995,\"y\":33.5331961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6103389,
+     33.530967
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه دیجیتال و مخابرات امام خمینی",
+    "address": "لرستان، کوهدشت، سپاه، شهید مروجی (مبلغی)",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06632640000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ac1e2aed8ef9a41b6e2bb72f1f955057",
+    "poi_id": "poi_171846",
+    "neshan_url": "https://neshan.org/maps/places/ac1e2aed8ef9a41b6e2bb72f1f955057",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_171846",
+     "title": "ایستگاه دیجیتال و مخابرات امام خمینی",
+     "subtitle": "لرستان، کوهدشت، سپاه، شهید مروجی (مبلغی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.610338899999995,
+      "y": 33.530967
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ac1e2aed8ef9a41b6e2bb72f1f955057",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه دیجیتال و مخابرات امام خمینی\",\"crowdId\":\"ac1e2aed8ef9a41b6e2bb72f1f955057\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.610338899999995,\"y\":33.530967,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06632640000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه دیجیتال و مخابرات امام خمینی\",\"location\":{\"x\":47.610338899999995,\"y\":33.530967,\"valid\":true},\"crowdId\":\"ac1e2aed8ef9a41b6e2bb72f1f955057\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه دیجیتال و مخابرات امام خمینی\",\"crowdId\":\"ac1e2aed8ef9a41b6e2bb72f1f955057\",\"zoom\":18.0,\"location\":{\"x\":47.610338899999995,\"y\":33.530967,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3703121,
+     33.4436285
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کتکن",
+    "address": "لرستان، شهرستان کوهدشت، بخش طرهان، جاده گراب",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3769ee2f2d2fca23e6086e662dbe9682",
+    "poi_id": "poi_1168372",
+    "neshan_url": "https://neshan.org/maps/places/3769ee2f2d2fca23e6086e662dbe9682",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1168372",
+     "title": "مرکز مخابرات کتکن",
+     "subtitle": "لرستان، شهرستان کوهدشت، بخش طرهان، جاده گراب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.370312056640074,
+      "y": 33.44362851999302
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3769ee2f2d2fca23e6086e662dbe9682",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کتکن\",\"crowdId\":\"3769ee2f2d2fca23e6086e662dbe9682\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.370312056640074,\"y\":33.44362851999302,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات کتکن\",\"location\":{\"x\":47.370312056640074,\"y\":33.44362851999302,\"valid\":true},\"crowdId\":\"3769ee2f2d2fca23e6086e662dbe9682\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کتکن\",\"crowdId\":\"3769ee2f2d2fca23e6086e662dbe9682\",\"zoom\":18.0,\"location\":{\"x\":47.370312056640074,\"y\":33.44362851999302,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3222543,
+     33.4011127
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کوهنانی",
+    "address": "لرستان، کونانی، رهبری",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "18c2a88953bc372b4fe9aae7f11ae28d",
+    "poi_id": "poi_6310700",
+    "neshan_url": "https://neshan.org/maps/places/18c2a88953bc372b4fe9aae7f11ae28d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6310700",
+     "title": "اداره مخابرات کوهنانی",
+     "subtitle": "لرستان، کونانی، رهبری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.32225428782836,
+      "y": 33.40111274888923
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "18c2a88953bc372b4fe9aae7f11ae28d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کوهنانی\",\"crowdId\":\"18c2a88953bc372b4fe9aae7f11ae28d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.32225428782836,\"y\":33.40111274888923,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات کوهنانی\",\"location\":{\"x\":47.32225428782836,\"y\":33.40111274888923,\"valid\":true},\"crowdId\":\"18c2a88953bc372b4fe9aae7f11ae28d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کوهنانی\",\"crowdId\":\"18c2a88953bc372b4fe9aae7f11ae28d\",\"zoom\":18.0,\"location\":{\"x\":47.32225428782836,\"y\":33.40111274888923,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7671559,
+     33.4326749
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، شهرستان کوهدشت",
+    "address_city": null,
+    "county": "Kuhdasht",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ea655934f02eb09a8532b460d39a5f4c",
+    "poi_id": "poi_6453499",
+    "neshan_url": "https://neshan.org/maps/places/ea655934f02eb09a8532b460d39a5f4c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6453499",
+     "title": "مخابرات",
+     "subtitle": "لرستان، شهرستان کوهدشت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.767155909787895,
+      "y": 33.43267492972665
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ea655934f02eb09a8532b460d39a5f4c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"ea655934f02eb09a8532b460d39a5f4c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.767155909787895,\"y\":33.43267492972665}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"ea655934f02eb09a8532b460d39a5f4c\",\"zoom\":18.0,\"location\":{\"x\":47.767155909787895,\"y\":33.43267492972665}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

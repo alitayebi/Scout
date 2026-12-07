@@ -1,0 +1,936 @@
+{
+ "type": "FeatureCollection",
+ "name": "Binalud",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.786Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3735848,
+     36.3097285
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات طرقبه",
+    "address": "خراسان رضوی، طرقبه، صاحب الزمان",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "33dbaf020f93dc2ee892f935db7e5db5",
+    "poi_id": "poi_1056820",
+    "neshan_url": "https://neshan.org/maps/places/33dbaf020f93dc2ee892f935db7e5db5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1056820",
+     "title": "اداره مخابرات طرقبه",
+     "subtitle": "خراسان رضوی، طرقبه، صاحب الزمان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.373584828918396,
+      "y": 36.30972846223943
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "33dbaf020f93dc2ee892f935db7e5db5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات طرقبه\",\"crowdId\":\"33dbaf020f93dc2ee892f935db7e5db5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.373584828918396,\"y\":36.30972846223943,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات طرقبه\",\"location\":{\"x\":59.373584828918396,\"y\":36.30972846223943,\"valid\":true},\"crowdId\":\"33dbaf020f93dc2ee892f935db7e5db5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات طرقبه\",\"crowdId\":\"33dbaf020f93dc2ee892f935db7e5db5\",\"zoom\":18.0,\"location\":{\"x\":59.373584828918396,\"y\":36.30972846223943,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.4040838,
+     36.2547929
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مایان سفلی",
+    "address": "خراسان رضوی، شهرستان بینالود، بخش طرقبه، جاده مایان وسطی، جاده مایان سفلی",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "45889b02ad577d5b30fb0228f56b64d1",
+    "poi_id": "poi_8011520",
+    "neshan_url": "https://neshan.org/maps/places/45889b02ad577d5b30fb0228f56b64d1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8011520",
+     "title": "مخابرات مایان سفلی",
+     "subtitle": "خراسان رضوی، شهرستان بینالود، بخش طرقبه، جاده مایان وسطی، جاده مایان سفلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.40408375713904,
+      "y": 36.25479288624575
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "45889b02ad577d5b30fb0228f56b64d1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مایان سفلی\",\"crowdId\":\"45889b02ad577d5b30fb0228f56b64d1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.40408375713904,\"y\":36.25479288624575,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مایان سفلی\",\"location\":{\"x\":59.40408375713904,\"y\":36.25479288624575,\"valid\":true},\"crowdId\":\"45889b02ad577d5b30fb0228f56b64d1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مایان سفلی\",\"crowdId\":\"45889b02ad577d5b30fb0228f56b64d1\",\"zoom\":18.0,\"location\":{\"x\":59.40408375713904,\"y\":36.25479288624575,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3783317,
+     36.1371448
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات روستای مغان",
+    "address": "خراسان رضوی، شهرستان بینالود، بخش طرقبه",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/cf5/2556750_11494179_Thumbnail.jpeg"
+    ],
+    "hash_id": "cf5e66570f1f0c65dcb009bc338a3827",
+    "poi_id": "poi_7863581",
+    "neshan_url": "https://neshan.org/maps/places/cf5e66570f1f0c65dcb009bc338a3827",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7863581",
+     "title": "شرکت مخابرات روستای مغان",
+     "subtitle": "خراسان رضوی، شهرستان بینالود، بخش طرقبه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.3783317,
+      "y": 36.13714480000001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cf5e66570f1f0c65dcb009bc338a3827",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/cf5/2556750_11494179_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات روستای مغان\",\"crowdId\":\"cf5e66570f1f0c65dcb009bc338a3827\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.3783317,\"y\":36.13714480000001,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات روستای مغان\",\"location\":{\"x\":59.3783317,\"y\":36.13714480000001,\"valid\":true},\"crowdId\":\"cf5e66570f1f0c65dcb009bc338a3827\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات روستای مغان\",\"crowdId\":\"cf5e66570f1f0c65dcb009bc338a3827\",\"zoom\":18.0,\"location\":{\"x\":59.3783317,\"y\":36.13714480000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3222739,
+     36.3142188
+    ]
+   },
+   "properties": {
+    "name": "مجتمع رفاهی تفریحی مخابرات جاغرق",
+    "address": "جاغرق، خیابان انقلاب، روبروی انقلاب ۱۷، پلاک ۹۲",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "تفریح و سرگرمی",
+    "category_id": "entertainment",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "bacfd9ce7c65ae60ed6094fb2f36985b",
+    "poi_id": "poi_7508320",
+    "neshan_url": "https://neshan.org/maps/places/bacfd9ce7c65ae60ed6094fb2f36985b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7508320",
+     "title": "مجتمع رفاهی تفریحی مخابرات جاغرق",
+     "subtitle": "جاغرق، خیابان انقلاب، روبروی انقلاب ۱۷، پلاک ۹۲",
+     "category": "place",
+     "type": "entertainment",
+     "location": {
+      "x": 59.3222739,
+      "y": 36.3142188
+     },
+     "zoom": 17,
+     "iconUri": "64/entertainment.png",
+     "typeTitle": "تفریح و سرگرمی",
+     "crowdId": "bacfd9ce7c65ae60ed6094fb2f36985b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/entertainment.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مجتمع رفاهی تفریحی مخابرات جاغرق\",\"crowdId\":\"bacfd9ce7c65ae60ed6094fb2f36985b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.3222739,\"y\":36.3142188,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع رفاهی تفریحی مخابرات جاغرق\",\"location\":{\"x\":59.3222739,\"y\":36.3142188,\"valid\":true},\"crowdId\":\"bacfd9ce7c65ae60ed6094fb2f36985b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع رفاهی تفریحی مخابرات جاغرق\",\"crowdId\":\"bacfd9ce7c65ae60ed6094fb2f36985b\",\"zoom\":17.0,\"location\":{\"x\":59.3222739,\"y\":36.3142188,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3161183,
+     36.1301714
+    ]
+   },
+   "properties": {
+    "name": "پایگاه مخابراتی دوم",
+    "address": "خراسان رضوی، شهرستان بینالود، بخش طرقبه",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "جاده",
+    "category_id": "track",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57013569_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57013569_0",
+     "title": "پایگاه مخابراتی دوم",
+     "subtitle": "خراسان رضوی، شهرستان بینالود، بخش طرقبه",
+     "category": "municipal",
+     "type": "track",
+     "location": {
+      "x": 59.316118342535106,
+      "y": 36.1301713774256
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "جاده",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"پایگاه مخابراتی دوم\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":59.316118342535106,\"y\":36.1301713774256,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پایگاه مخابراتی دوم\",\"location\":{\"x\":59.316118342535106,\"y\":36.1301713774256,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پایگاه مخابراتی دوم\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":59.316118342535106,\"y\":36.1301713774256,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3412914,
+     36.4085256
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حصار سرخ",
+    "address": "خراسان رضوی، شهرستان بینالود، بخش شاندیز، بلوار امام رضا، بلوار شهدای حصار سرخ، شهدای حصار سرخ 1",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2eb6641ce80506394151357bf7da887d",
+    "poi_id": "poi_6270417",
+    "neshan_url": "https://neshan.org/maps/places/2eb6641ce80506394151357bf7da887d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6270417",
+     "title": "مخابرات حصار سرخ",
+     "subtitle": "خراسان رضوی، شهرستان بینالود، بخش شاندیز، بلوار امام رضا، بلوار شهدای حصار سرخ، شهدای حصار سرخ 1",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.3412914143518,
+      "y": 36.40852561625193
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2eb6641ce80506394151357bf7da887d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حصار سرخ\",\"crowdId\":\"2eb6641ce80506394151357bf7da887d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.3412914143518,\"y\":36.40852561625193,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات حصار سرخ\",\"location\":{\"x\":59.3412914143518,\"y\":36.40852561625193,\"valid\":true},\"crowdId\":\"2eb6641ce80506394151357bf7da887d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حصار سرخ\",\"crowdId\":\"2eb6641ce80506394151357bf7da887d\",\"zoom\":18.0,\"location\":{\"x\":59.3412914143518,\"y\":36.40852561625193,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2762198,
+     36.3969963
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات",
+    "address": "خراسان رضوی، شهرستان بینالود، بخش شاندیز، بلوار شهدای ابرده، ابرده 3، فردوسی، جاده ابرده - کلاته ابراهیم اباد",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/46c/4518305_17832428_Thumbnail.jpeg"
+    ],
+    "hash_id": "46c37007f0dcf060fd2d92fc1da277c7",
+    "poi_id": "poi_8500039",
+    "neshan_url": "https://neshan.org/maps/places/46c37007f0dcf060fd2d92fc1da277c7",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8500039",
+     "title": "دکل مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان بینالود، بخش شاندیز، بلوار شهدای ابرده، ابرده 3، فردوسی، جاده ابرده - کلاته ابراهیم اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.2762198004349,
+      "y": 36.39699633479983
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "46c37007f0dcf060fd2d92fc1da277c7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/46c/4518305_17832428_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات\",\"crowdId\":\"46c37007f0dcf060fd2d92fc1da277c7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.2762198004349,\"y\":36.39699633479983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"location\":{\"x\":59.2762198004349,\"y\":36.39699633479983,\"valid\":true},\"crowdId\":\"46c37007f0dcf060fd2d92fc1da277c7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"crowdId\":\"46c37007f0dcf060fd2d92fc1da277c7\",\"zoom\":18.0,\"location\":{\"x\":59.2762198004349,\"y\":36.39699633479983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2937499,
+     36.3953261
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شاندیز",
+    "address": "خراسان رضوی، شاندیز، امام خمینی، میدان ولی عصر",
+    "address_city": null,
+    "county": "Binalud",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985134282222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "97133421eef15547ecf600c793ae86cb",
+    "poi_id": "poi_1036655",
+    "neshan_url": "https://neshan.org/maps/places/97133421eef15547ecf600c793ae86cb",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1036655",
+     "title": "اداره مخابرات شاندیز",
+     "subtitle": "خراسان رضوی، شاندیز، امام خمینی، میدان ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.29374989128314,
+      "y": 36.39532606037305
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "97133421eef15547ecf600c793ae86cb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شاندیز\",\"crowdId\":\"97133421eef15547ecf600c793ae86cb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.29374989128314,\"y\":36.39532606037305,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985134282222\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شاندیز\",\"location\":{\"x\":59.29374989128314,\"y\":36.39532606037305,\"valid\":true},\"crowdId\":\"97133421eef15547ecf600c793ae86cb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شاندیز\",\"crowdId\":\"97133421eef15547ecf600c793ae86cb\",\"zoom\":18.0,\"location\":{\"x\":59.29374989128314,\"y\":36.39532606037305,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

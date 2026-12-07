@@ -1,0 +1,4732 @@
+{
+ "type": "FeatureCollection",
+ "name": "Borujerd",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.752Z",
+  "feature_count": 40
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7696894,
+     33.8915048
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، شانزده متری حدادی پور (محله امام حسین)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986642448885",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "1d0ab106e2071e9b924dd2b74b0b0e3e",
+    "poi_id": "poi_1158491",
+    "neshan_url": "https://neshan.org/maps/places/1d0ab106e2071e9b924dd2b74b0b0e3e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1158491",
+     "title": "مخابرات",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، شانزده متری حدادی پور (محله امام حسین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.76968942730603,
+      "y": 33.891504795136065
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1d0ab106e2071e9b924dd2b74b0b0e3e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"1d0ab106e2071e9b924dd2b74b0b0e3e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76968942730603,\"y\":33.891504795136065,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986642448885\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.76968942730603,\"y\":33.891504795136065,\"valid\":true},\"crowdId\":\"1d0ab106e2071e9b924dd2b74b0b0e3e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"1d0ab106e2071e9b924dd2b74b0b0e3e\",\"zoom\":18.0,\"location\":{\"x\":48.76968942730603,\"y\":33.891504795136065,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7096496,
+     33.8983779
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "لرستان، شهرستان بروجرد، شهدای فیال، بوستان ابوالفضل، مخابرات",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56969835_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56969835_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "لرستان، شهرستان بروجرد، شهدای فیال، بوستان ابوالفضل، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.70964959049311,
+      "y": 33.89837787073533
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.70964959049311,\"y\":33.89837787073533,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":48.70964959049311,\"y\":33.89837787073533,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.70964959049311,\"y\":33.89837787073533,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7415626,
+     33.9013338
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بروجرد",
+    "address": "لرستان، بروجرد، بلوار تختی (محله پدافند)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986642506524",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a77/158228_359667_Thumbnail.jpeg"
+    ],
+    "hash_id": "a777d0cfadc70d866081e9890ee40ce0",
+    "poi_id": "poi_152191",
+    "neshan_url": "https://neshan.org/maps/places/a777d0cfadc70d866081e9890ee40ce0",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_152191",
+     "title": "اداره مخابرات شهرستان بروجرد",
+     "subtitle": "لرستان، بروجرد، بلوار تختی (محله پدافند)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.74156260817703,
+      "y": 33.90133375387446
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a777d0cfadc70d866081e9890ee40ce0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a77/158228_359667_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بروجرد\",\"crowdId\":\"a777d0cfadc70d866081e9890ee40ce0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.74156260817703,\"y\":33.90133375387446,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986642506524\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بروجرد\",\"location\":{\"x\":48.74156260817703,\"y\":33.90133375387446,\"valid\":true},\"crowdId\":\"a777d0cfadc70d866081e9890ee40ce0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بروجرد\",\"crowdId\":\"a777d0cfadc70d866081e9890ee40ce0\",\"zoom\":18.0,\"location\":{\"x\":48.74156260817703,\"y\":33.90133375387446,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6715447,
+     33.9534601
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای کرکیخان",
+    "address": "لرستان، شهرستان بروجرد، بخش اشترینان، جاده قدیم بروجرد - ملایر",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "09dd2dc54cee78871fa2400b004937dc",
+    "poi_id": "poi_7914696",
+    "neshan_url": "https://neshan.org/maps/places/09dd2dc54cee78871fa2400b004937dc",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7914696",
+     "title": "مخابرات روستای کرکیخان",
+     "subtitle": "لرستان، شهرستان بروجرد، بخش اشترینان، جاده قدیم بروجرد - ملایر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.671544733279816,
+      "y": 33.95346006731177
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "09dd2dc54cee78871fa2400b004937dc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای کرکیخان\",\"crowdId\":\"09dd2dc54cee78871fa2400b004937dc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.671544733279816,\"y\":33.95346006731177,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای کرکیخان\",\"location\":{\"x\":48.671544733279816,\"y\":33.95346006731177,\"valid\":true},\"crowdId\":\"09dd2dc54cee78871fa2400b004937dc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای کرکیخان\",\"crowdId\":\"09dd2dc54cee78871fa2400b004937dc\",\"zoom\":18.0,\"location\":{\"x\":48.671544733279816,\"y\":33.95346006731177,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6364056,
+     33.9711431
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، شهرستان بروجرد، بخش اشترینان، جاده کفش گران، جاده بن دیزه، شهید رضا گودرزی، امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56561141_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56561141_0",
+     "title": "مخابرات",
+     "subtitle": "لرستان، شهرستان بروجرد، بخش اشترینان، جاده کفش گران، جاده بن دیزه، شهید رضا گودرزی، امام خمینی، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 48.63640560681616,
+      "y": 33.97114309508761
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.63640560681616,\"y\":33.97114309508761,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.63640560681616,\"y\":33.97114309508761,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.63640560681616,\"y\":33.97114309508761,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7322025,
+     33.9196763
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "لرستان، بروجرد، استان لرستان، بروجرد",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "14374782da77146559e512bf038a316e",
+    "poi_id": "poi_5758184",
+    "neshan_url": "https://neshan.org/maps/places/14374782da77146559e512bf038a316e",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5758184",
+     "title": "شهرک مخابرات",
+     "subtitle": "لرستان، بروجرد، استان لرستان، بروجرد",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 48.73220249321643,
+      "y": 33.919676295830634
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "14374782da77146559e512bf038a316e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"14374782da77146559e512bf038a316e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.73220249321643,\"y\":33.919676295830634,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"location\":{\"x\":48.73220249321643,\"y\":33.919676295830634,\"valid\":true},\"crowdId\":\"14374782da77146559e512bf038a316e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"14374782da77146559e512bf038a316e\",\"zoom\":15.0,\"location\":{\"x\":48.73220249321643,\"y\":33.919676295830634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7678148,
+     33.8878884
+    ]
+   },
+   "properties": {
+    "name": "محله ۱۶ متری مخابرات",
+    "address": "لرستان، بروجرد، استان لرستان، بروجرد",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "797597c7e2a2cf6a3776bf42db69f65b",
+    "poi_id": "poi_5765968",
+    "neshan_url": "https://neshan.org/maps/places/797597c7e2a2cf6a3776bf42db69f65b",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5765968",
+     "title": "محله ۱۶ متری مخابرات",
+     "subtitle": "لرستان، بروجرد، استان لرستان، بروجرد",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 48.76781479321146,
+      "y": 33.88788839583353
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "797597c7e2a2cf6a3776bf42db69f65b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"محله ۱۶ متری مخابرات\",\"crowdId\":\"797597c7e2a2cf6a3776bf42db69f65b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76781479321146,\"y\":33.88788839583353,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"محله ۱۶ متری مخابرات\",\"location\":{\"x\":48.76781479321146,\"y\":33.88788839583353,\"valid\":true},\"crowdId\":\"797597c7e2a2cf6a3776bf42db69f65b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"محله ۱۶ متری مخابرات\",\"crowdId\":\"797597c7e2a2cf6a3776bf42db69f65b\",\"zoom\":15.0,\"location\":{\"x\":48.76781479321146,\"y\":33.88788839583353,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7439901,
+     33.9235811
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "لرستان، بروجرد، بلوار شهید ترابی (شهرک زیبا)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تقاطع",
+    "category_id": "intersection",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57211304_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57211304_0",
+     "title": "چهارراه مخابرات",
+     "subtitle": "لرستان، بروجرد، بلوار شهید ترابی (شهرک زیبا)",
+     "category": "municipal",
+     "type": "intersection",
+     "location": {
+      "x": 48.7439901,
+      "y": 33.9235811
+     },
+     "zoom": 16,
+     "iconUri": "64/municipal_intersection.png",
+     "typeTitle": "تقاطع",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_intersection.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":null,\"title\":\"چهارراه مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.7439901,\"y\":33.9235811,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":48.7439901,\"y\":33.9235811,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":null,\"zoom\":16.0,\"location\":{\"x\":48.7439901,\"y\":33.9235811,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7439901,
+     33.9235811
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "لرستان، بروجرد، بلوار شهید ترابی (شهرک زیبا)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "301fe09ac7ea80f987c3ca0887b4039a",
+    "poi_id": "poi_5856732",
+    "neshan_url": "https://neshan.org/maps/places/301fe09ac7ea80f987c3ca0887b4039a",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5856732",
+     "title": "چهارراه مخابرات",
+     "subtitle": "لرستان، بروجرد، بلوار شهید ترابی (شهرک زیبا)",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 48.743990093214784,
+      "y": 33.92358109583031
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "301fe09ac7ea80f987c3ca0887b4039a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"301fe09ac7ea80f987c3ca0887b4039a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.743990093214784,\"y\":33.92358109583031,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":48.743990093214784,\"y\":33.92358109583031,\"valid\":true},\"crowdId\":\"301fe09ac7ea80f987c3ca0887b4039a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"301fe09ac7ea80f987c3ca0887b4039a\",\"zoom\":18.0,\"location\":{\"x\":48.743990093214784,\"y\":33.92358109583031,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7340566,
+     33.9213618
+    ]
+   },
+   "properties": {
+    "name": "پایگاه فوریت های پزشکی اندیشه بروجرد",
+    "address": "لرستان، بروجرد، بزرگراه کمربندی بروجرد، لاله ها (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "اورژانس",
+    "category_id": "ems",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/93d/1998823_8565391_Thumbnail.jpeg"
+    ],
+    "hash_id": "93d18d73653f69f38cb8024cc90af05c",
+    "poi_id": "poi_825940",
+    "neshan_url": "https://neshan.org/maps/places/93d18d73653f69f38cb8024cc90af05c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_825940",
+     "title": "پایگاه فوریت های پزشکی اندیشه بروجرد",
+     "subtitle": "لرستان، بروجرد، بزرگراه کمربندی بروجرد، لاله ها (شهرک مخابرات)",
+     "category": "place",
+     "type": "ems",
+     "location": {
+      "x": 48.73405660342446,
+      "y": 33.92136177860962
+     },
+     "zoom": 17.5,
+     "iconUri": "64/ems.png",
+     "typeTitle": "اورژانس",
+     "crowdId": "93d18d73653f69f38cb8024cc90af05c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/ems.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/93d/1998823_8565391_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"پایگاه فوریت های پزشکی اندیشه بروجرد\",\"crowdId\":\"93d18d73653f69f38cb8024cc90af05c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.73405660342446,\"y\":33.92136177860962,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پایگاه فوریت های پزشکی اندیشه بروجرد\",\"location\":{\"x\":48.73405660342446,\"y\":33.92136177860962,\"valid\":true},\"crowdId\":\"93d18d73653f69f38cb8024cc90af05c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پایگاه فوریت های پزشکی اندیشه بروجرد\",\"crowdId\":\"93d18d73653f69f38cb8024cc90af05c\",\"zoom\":17.5,\"location\":{\"x\":48.73405660342446,\"y\":33.92136177860962,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7677539,
+     33.8909752
+    ]
+   },
+   "properties": {
+    "name": "ارغوان",
+    "address": "لرستان، بروجرد، بلوار امام حسین، ارغوان (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56968279_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56968279_0",
+     "title": "ارغوان",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین، ارغوان (محله 16 متری مخابرات)",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 48.7677539,
+      "y": 33.89097515
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"ارغوان\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.7677539,\"y\":33.89097515,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ارغوان\",\"location\":{\"x\":48.7677539,\"y\":33.89097515,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ارغوان\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.7677539,\"y\":33.89097515,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.769365,
+     33.892141
+    ]
+   },
+   "properties": {
+    "name": "خدمات کامپیوتری پرشیا",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "سالن نمایش و آمفی تئاتر",
+    "category_id": "movie_theater",
+    "category_group": "place",
+    "phone": "06612354698",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "585ca208b955a87b7c466c7b2cd434f4",
+    "poi_id": "poi_106467",
+    "neshan_url": "https://neshan.org/maps/places/585ca208b955a87b7c466c7b2cd434f4",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_106467",
+     "title": "خدمات کامپیوتری پرشیا",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "movie_theater",
+     "location": {
+      "x": 48.769365,
+      "y": 33.89214099999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/movie_theater.png",
+     "typeTitle": "سالن نمایش و آمفی تئاتر",
+     "crowdId": "585ca208b955a87b7c466c7b2cd434f4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/movie_theater.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خدمات کامپیوتری پرشیا\",\"crowdId\":\"585ca208b955a87b7c466c7b2cd434f4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.769365,\"y\":33.89214099999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06612354698\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات کامپیوتری پرشیا\",\"location\":{\"x\":48.769365,\"y\":33.89214099999999,\"valid\":true},\"crowdId\":\"585ca208b955a87b7c466c7b2cd434f4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات کامپیوتری پرشیا\",\"crowdId\":\"585ca208b955a87b7c466c7b2cd434f4\",\"zoom\":17.5,\"location\":{\"x\":48.769365,\"y\":33.89214099999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7689807,
+     33.8922686
+    ]
+   },
+   "properties": {
+    "name": "افشین کاوه",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09308526552",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "7ccadcc4c2ae7bf13d2f2cca0e2f276a",
+    "poi_id": "poi_1249003",
+    "neshan_url": "https://neshan.org/maps/places/7ccadcc4c2ae7bf13d2f2cca0e2f276a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1249003",
+     "title": "افشین کاوه",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.76898067213314,
+      "y": 33.892268624493326
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "7ccadcc4c2ae7bf13d2f2cca0e2f276a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"افشین کاوه\",\"crowdId\":\"7ccadcc4c2ae7bf13d2f2cca0e2f276a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76898067213314,\"y\":33.892268624493326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09308526552\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"افشین کاوه\",\"location\":{\"x\":48.76898067213314,\"y\":33.892268624493326,\"valid\":true},\"crowdId\":\"7ccadcc4c2ae7bf13d2f2cca0e2f276a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"افشین کاوه\",\"crowdId\":\"7ccadcc4c2ae7bf13d2f2cca0e2f276a\",\"zoom\":19.0,\"location\":{\"x\":48.76898067213314,\"y\":33.892268624493326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.767451,
+     33.891352
+    ]
+   },
+   "properties": {
+    "name": "خدمات لوکس بیرو",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خدمات زیبایی خودرو",
+    "category_id": "car_detailing",
+    "category_group": "place",
+    "phone": "09168886873",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/bed/4631117_18472242_Thumbnail.jpeg"
+    ],
+    "hash_id": "bedf8c1acc6ac8e5bc50a0f5fcbf8844",
+    "poi_id": "poi_8570758",
+    "neshan_url": "https://neshan.org/maps/places/bedf8c1acc6ac8e5bc50a0f5fcbf8844",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8570758",
+     "title": "خدمات لوکس بیرو",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_detailing",
+     "location": {
+      "x": 48.767450993211526,
+      "y": 33.89135199583319
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "خدمات زیبایی خودرو",
+     "crowdId": "bedf8c1acc6ac8e5bc50a0f5fcbf8844",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bed/4631117_18472242_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خدمات لوکس بیرو\",\"crowdId\":\"bedf8c1acc6ac8e5bc50a0f5fcbf8844\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767450993211526,\"y\":33.89135199583319,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09168886873\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات لوکس بیرو\",\"location\":{\"x\":48.767450993211526,\"y\":33.89135199583319,\"valid\":true},\"crowdId\":\"bedf8c1acc6ac8e5bc50a0f5fcbf8844\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات لوکس بیرو\",\"crowdId\":\"bedf8c1acc6ac8e5bc50a0f5fcbf8844\",\"zoom\":19.0,\"location\":{\"x\":48.767450993211526,\"y\":33.89135199583319,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7685641,
+     33.8919974
+    ]
+   },
+   "properties": {
+    "name": "موبایل بایاس",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b53dbee7e3233f8ae741d2b0d40ebc8c",
+    "poi_id": "poi_171507",
+    "neshan_url": "https://neshan.org/maps/places/b53dbee7e3233f8ae741d2b0d40ebc8c",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_171507",
+     "title": "موبایل بایاس",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 48.76856409999999,
+      "y": 33.89199740000001
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "b53dbee7e3233f8ae741d2b0d40ebc8c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"موبایل بایاس\",\"crowdId\":\"b53dbee7e3233f8ae741d2b0d40ebc8c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76856409999999,\"y\":33.89199740000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موبایل بایاس\",\"location\":{\"x\":48.76856409999999,\"y\":33.89199740000001,\"valid\":true},\"crowdId\":\"b53dbee7e3233f8ae741d2b0d40ebc8c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موبایل بایاس\",\"crowdId\":\"b53dbee7e3233f8ae741d2b0d40ebc8c\",\"zoom\":19.0,\"location\":{\"x\":48.76856409999999,\"y\":33.89199740000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.768026,
+     33.8916998
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه دخانیات سبزعلی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه دخانیات",
+    "category_id": "tobacco_shop",
+    "category_group": "place",
+    "phone": "09027795436",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4bec989c5f9157c9f82a48eefd3e40b9",
+    "poi_id": "poi_7047397",
+    "neshan_url": "https://neshan.org/maps/places/4bec989c5f9157c9f82a48eefd3e40b9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7047397",
+     "title": "فروشگاه دخانیات سبزعلی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "tobacco_shop",
+     "location": {
+      "x": 48.768026001513,
+      "y": 33.89169983348356
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه دخانیات",
+     "crowdId": "4bec989c5f9157c9f82a48eefd3e40b9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه دخانیات سبزعلی\",\"crowdId\":\"4bec989c5f9157c9f82a48eefd3e40b9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.768026001513,\"y\":33.89169983348356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09027795436\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه دخانیات سبزعلی\",\"location\":{\"x\":48.768026001513,\"y\":33.89169983348356,\"valid\":true},\"crowdId\":\"4bec989c5f9157c9f82a48eefd3e40b9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه دخانیات سبزعلی\",\"crowdId\":\"4bec989c5f9157c9f82a48eefd3e40b9\",\"zoom\":19.0,\"location\":{\"x\":48.768026001513,\"y\":33.89169983348356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7683179,
+     33.8917587
+    ]
+   },
+   "properties": {
+    "name": "اگزوزسازی عالیپور",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیر اگزوز",
+    "category_id": "car_exhaust_repair",
+    "category_group": "place",
+    "phone": "09375112133",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/01f/1291688_5100828_Thumbnail.jpeg"
+    ],
+    "hash_id": "01fba8fb34f6056588499fbc6f38846d",
+    "poi_id": "poi_6737645",
+    "neshan_url": "https://neshan.org/maps/places/01fba8fb34f6056588499fbc6f38846d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6737645",
+     "title": "اگزوزسازی عالیپور",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_exhaust_repair",
+     "location": {
+      "x": 48.76831789820825,
+      "y": 33.89175874013053
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیر اگزوز",
+     "crowdId": "01fba8fb34f6056588499fbc6f38846d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/01f/1291688_5100828_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"اگزوزسازی عالیپور\",\"crowdId\":\"01fba8fb34f6056588499fbc6f38846d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76831789820825,\"y\":33.89175874013053,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09375112133\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اگزوزسازی عالیپور\",\"location\":{\"x\":48.76831789820825,\"y\":33.89175874013053,\"valid\":true},\"crowdId\":\"01fba8fb34f6056588499fbc6f38846d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اگزوزسازی عالیپور\",\"crowdId\":\"01fba8fb34f6056588499fbc6f38846d\",\"zoom\":19.0,\"location\":{\"x\":48.76831789820825,\"y\":33.89175874013053,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7670107,
+     33.8911275
+    ]
+   },
+   "properties": {
+    "name": "مکانیکی و جلوبندی پارس",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/7a3/4107796_15432528_Thumbnail.jpeg"
+    ],
+    "hash_id": "7a36813403ffe0f6d3be28aed21c6f64",
+    "poi_id": "poi_8231659",
+    "neshan_url": "https://neshan.org/maps/places/7a36813403ffe0f6d3be28aed21c6f64",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8231659",
+     "title": "مکانیکی و جلوبندی پارس",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.76701065258669,
+      "y": 33.89112750350708
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "7a36813403ffe0f6d3be28aed21c6f64",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7a3/4107796_15432528_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مکانیکی و جلوبندی پارس\",\"crowdId\":\"7a36813403ffe0f6d3be28aed21c6f64\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76701065258669,\"y\":33.89112750350708,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مکانیکی و جلوبندی پارس\",\"location\":{\"x\":48.76701065258669,\"y\":33.89112750350708,\"valid\":true},\"crowdId\":\"7a36813403ffe0f6d3be28aed21c6f64\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مکانیکی و جلوبندی پارس\",\"crowdId\":\"7a36813403ffe0f6d3be28aed21c6f64\",\"zoom\":19.0,\"location\":{\"x\":48.76701065258669,\"y\":33.89112750350708,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7695887,
+     33.8887692
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه سادات",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09167128464",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f9a/2304925_10187920_Thumbnail.jpeg"
+    ],
+    "hash_id": "f9a68f46c799dcd227250a9947916483",
+    "poi_id": "poi_7685594",
+    "neshan_url": "https://neshan.org/maps/places/f9a68f46c799dcd227250a9947916483",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7685594",
+     "title": "فروشگاه سادات",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.769588666273755,
+      "y": 33.88876921714493
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "f9a68f46c799dcd227250a9947916483",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f9a/2304925_10187920_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه سادات\",\"crowdId\":\"f9a68f46c799dcd227250a9947916483\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.769588666273755,\"y\":33.88876921714493,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09167128464\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه سادات\",\"location\":{\"x\":48.769588666273755,\"y\":33.88876921714493,\"valid\":true},\"crowdId\":\"f9a68f46c799dcd227250a9947916483\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه سادات\",\"crowdId\":\"f9a68f46c799dcd227250a9947916483\",\"zoom\":19.0,\"location\":{\"x\":48.769588666273755,\"y\":33.88876921714493,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7677215,
+     33.8914821
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه محله",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": "06642444022",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e8b/1053292_3943627_Thumbnail.jpeg"
+    ],
+    "hash_id": "e8b463ae0f0f40f859be00a83f3a6ef1",
+    "poi_id": "poi_605288",
+    "neshan_url": "https://neshan.org/maps/places/e8b463ae0f0f40f859be00a83f3a6ef1",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_605288",
+     "title": "فروشگاه محله",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.7677215,
+      "y": 33.8914821
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "e8b463ae0f0f40f859be00a83f3a6ef1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e8b/1053292_3943627_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه محله\",\"crowdId\":\"e8b463ae0f0f40f859be00a83f3a6ef1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.7677215,\"y\":33.8914821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06642444022\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه محله\",\"location\":{\"x\":48.7677215,\"y\":33.8914821,\"valid\":true},\"crowdId\":\"e8b463ae0f0f40f859be00a83f3a6ef1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه محله\",\"crowdId\":\"e8b463ae0f0f40f859be00a83f3a6ef1\",\"zoom\":18.0,\"location\":{\"x\":48.7677215,\"y\":33.8914821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7689038,
+     33.889969
+    ]
+   },
+   "properties": {
+    "name": "مکانیکی",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، گودرزی (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "315ac2fd1bf065204f7daedc6139d830",
+    "poi_id": "poi_7770860",
+    "neshan_url": "https://neshan.org/maps/places/315ac2fd1bf065204f7daedc6139d830",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7770860",
+     "title": "مکانیکی",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، گودرزی (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.768903802262685,
+      "y": 33.88996896895964
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "315ac2fd1bf065204f7daedc6139d830",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مکانیکی\",\"crowdId\":\"315ac2fd1bf065204f7daedc6139d830\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.768903802262685,\"y\":33.88996896895964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مکانیکی\",\"location\":{\"x\":48.768903802262685,\"y\":33.88996896895964,\"valid\":true},\"crowdId\":\"315ac2fd1bf065204f7daedc6139d830\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مکانیکی\",\"crowdId\":\"315ac2fd1bf065204f7daedc6139d830\",\"zoom\":19.0,\"location\":{\"x\":48.768903802262685,\"y\":33.88996896895964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7674202,
+     33.8912664
+    ]
+   },
+   "properties": {
+    "name": "چاپ و تابلو شهر",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خدمات چاپ",
+    "category_id": "printing",
+    "category_group": "place",
+    "phone": "09361993792",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e25/3812522_13847448_Thumbnail.jpeg"
+    ],
+    "hash_id": "e251158162af904a26fb05f062e5d4b9",
+    "poi_id": "poi_8032828",
+    "neshan_url": "https://neshan.org/maps/places/e251158162af904a26fb05f062e5d4b9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8032828",
+     "title": "چاپ و تابلو شهر",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "printing",
+     "location": {
+      "x": 48.767420245319265,
+      "y": 33.89126637512036
+     },
+     "zoom": 19,
+     "iconUri": "64/print.png",
+     "typeTitle": "خدمات چاپ",
+     "crowdId": "e251158162af904a26fb05f062e5d4b9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/print.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e25/3812522_13847448_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"چاپ و تابلو شهر\",\"crowdId\":\"e251158162af904a26fb05f062e5d4b9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767420245319265,\"y\":33.89126637512036,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09361993792\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چاپ و تابلو شهر\",\"location\":{\"x\":48.767420245319265,\"y\":33.89126637512036,\"valid\":true},\"crowdId\":\"e251158162af904a26fb05f062e5d4b9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چاپ و تابلو شهر\",\"crowdId\":\"e251158162af904a26fb05f062e5d4b9\",\"zoom\":19.0,\"location\":{\"x\":48.767420245319265,\"y\":33.89126637512036,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7689157,
+     33.8924562
+    ]
+   },
+   "properties": {
+    "name": "لوازم یدکی اشکانیان",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "لوازم یدکی خودرو",
+    "category_id": "auto_spare_parts_store",
+    "category_group": "place",
+    "phone": "09166599630",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "10498587ea1d258c8d4e86e4a94775ca",
+    "poi_id": "poi_249053",
+    "neshan_url": "https://neshan.org/maps/places/10498587ea1d258c8d4e86e4a94775ca",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_249053",
+     "title": "لوازم یدکی اشکانیان",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "auto_spare_parts_store",
+     "location": {
+      "x": 48.768915699999994,
+      "y": 33.89245619999999
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "لوازم یدکی خودرو",
+     "crowdId": "10498587ea1d258c8d4e86e4a94775ca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم یدکی اشکانیان\",\"crowdId\":\"10498587ea1d258c8d4e86e4a94775ca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.768915699999994,\"y\":33.89245619999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09166599630\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم یدکی اشکانیان\",\"location\":{\"x\":48.768915699999994,\"y\":33.89245619999999,\"valid\":true},\"crowdId\":\"10498587ea1d258c8d4e86e4a94775ca\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم یدکی اشکانیان\",\"crowdId\":\"10498587ea1d258c8d4e86e4a94775ca\",\"zoom\":19.0,\"location\":{\"x\":48.768915699999994,\"y\":33.89245619999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7677393,
+     33.8914921
+    ]
+   },
+   "properties": {
+    "name": "خودپرداز بانک دی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "خودپرداز",
+    "category_id": "atm",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/6e6/1639195_6761524_Thumbnail.jpeg"
+    ],
+    "hash_id": "6ada0741a92f43396352044cf90583e7",
+    "poi_id": "poi_7041606",
+    "neshan_url": "https://neshan.org/maps/places/6ada0741a92f43396352044cf90583e7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7041606",
+     "title": "خودپرداز بانک دی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "atm",
+     "location": {
+      "x": 48.76773929757662,
+      "y": 33.89149213906263
+     },
+     "zoom": 17.5,
+     "iconUri": "64/atm.png",
+     "typeTitle": "خودپرداز",
+     "crowdId": "6ada0741a92f43396352044cf90583e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/atm.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6e6/1639195_6761524_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خودپرداز بانک دی\",\"crowdId\":\"6ada0741a92f43396352044cf90583e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76773929757662,\"y\":33.89149213906263,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خودپرداز بانک دی\",\"location\":{\"x\":48.76773929757662,\"y\":33.89149213906263,\"valid\":true},\"crowdId\":\"6ada0741a92f43396352044cf90583e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خودپرداز بانک دی\",\"crowdId\":\"6ada0741a92f43396352044cf90583e7\",\"zoom\":17.5,\"location\":{\"x\":48.76773929757662,\"y\":33.89149213906263,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7685167,
+     33.8919343
+    ]
+   },
+   "properties": {
+    "name": "نان بربری رضا مومنی",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "54031e81d9104b3df2522f49118ef501",
+    "poi_id": "poi_6978405",
+    "neshan_url": "https://neshan.org/maps/places/54031e81d9104b3df2522f49118ef501",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6978405",
+     "title": "نان بربری رضا مومنی",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.76851666626594,
+      "y": 33.8919342971248
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "54031e81d9104b3df2522f49118ef501",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نان بربری رضا مومنی\",\"crowdId\":\"54031e81d9104b3df2522f49118ef501\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76851666626594,\"y\":33.8919342971248,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نان بربری رضا مومنی\",\"location\":{\"x\":48.76851666626594,\"y\":33.8919342971248,\"valid\":true},\"crowdId\":\"54031e81d9104b3df2522f49118ef501\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نان بربری رضا مومنی\",\"crowdId\":\"54031e81d9104b3df2522f49118ef501\",\"zoom\":17.5,\"location\":{\"x\":48.76851666626594,\"y\":33.8919342971248,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7688012,
+     33.8924201
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه قطعات امیر",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "لوازم یدکی خودرو",
+    "category_id": "auto_spare_parts_store",
+    "category_group": "place",
+    "phone": "09106607101",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/aac/986361_3639616_Thumbnail.jpeg"
+    ],
+    "hash_id": "aac7af1b364ade45983b405810000b07",
+    "poi_id": "poi_6680812",
+    "neshan_url": "https://neshan.org/maps/places/aac7af1b364ade45983b405810000b07",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6680812",
+     "title": "فروشگاه قطعات امیر",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "auto_spare_parts_store",
+     "location": {
+      "x": 48.76880120348917,
+      "y": 33.892420132209075
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "لوازم یدکی خودرو",
+     "crowdId": "aac7af1b364ade45983b405810000b07",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/aac/986361_3639616_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه قطعات امیر\",\"crowdId\":\"aac7af1b364ade45983b405810000b07\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76880120348917,\"y\":33.892420132209075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09106607101\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه قطعات امیر\",\"location\":{\"x\":48.76880120348917,\"y\":33.892420132209075,\"valid\":true},\"crowdId\":\"aac7af1b364ade45983b405810000b07\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه قطعات امیر\",\"crowdId\":\"aac7af1b364ade45983b405810000b07\",\"zoom\":19.0,\"location\":{\"x\":48.76880120348917,\"y\":33.892420132209075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7683,
+     33.8918
+    ]
+   },
+   "properties": {
+    "name": "تعویض روغنی لرستانی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعویض روغن و اتوسرویس",
+    "category_id": "oil_change_service",
+    "category_group": "place",
+    "phone": "09104732685",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/833/4479619_17614316_Thumbnail.jpeg"
+    ],
+    "hash_id": "8335e7270deab5196c8cb021262a8f11",
+    "poi_id": "poi_8274405",
+    "neshan_url": "https://neshan.org/maps/places/8335e7270deab5196c8cb021262a8f11",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8274405",
+     "title": "تعویض روغنی لرستانی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "oil_change_service",
+     "location": {
+      "x": 48.7682999932114,
+      "y": 33.89179999583316
+     },
+     "zoom": 19,
+     "iconUri": "64/car_oil.png",
+     "typeTitle": "تعویض روغن و اتوسرویس",
+     "crowdId": "8335e7270deab5196c8cb021262a8f11",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_oil.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/833/4479619_17614316_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعویض روغنی لرستانی\",\"crowdId\":\"8335e7270deab5196c8cb021262a8f11\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.7682999932114,\"y\":33.89179999583316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09104732685\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعویض روغنی لرستانی\",\"location\":{\"x\":48.7682999932114,\"y\":33.89179999583316,\"valid\":true},\"crowdId\":\"8335e7270deab5196c8cb021262a8f11\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعویض روغنی لرستانی\",\"crowdId\":\"8335e7270deab5196c8cb021262a8f11\",\"zoom\":19.0,\"location\":{\"x\":48.7682999932114,\"y\":33.89179999583316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.76676,
+     33.8909488
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه نیکوکار",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6fd49f838246135826e3b9e865b6d3c8",
+    "poi_id": "poi_7534647",
+    "neshan_url": "https://neshan.org/maps/places/6fd49f838246135826e3b9e865b6d3c8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7534647",
+     "title": "فروشگاه نیکوکار",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.76675999760978,
+      "y": 33.89094881758756
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "6fd49f838246135826e3b9e865b6d3c8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه نیکوکار\",\"crowdId\":\"6fd49f838246135826e3b9e865b6d3c8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76675999760978,\"y\":33.89094881758756,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه نیکوکار\",\"location\":{\"x\":48.76675999760978,\"y\":33.89094881758756,\"valid\":true},\"crowdId\":\"6fd49f838246135826e3b9e865b6d3c8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه نیکوکار\",\"crowdId\":\"6fd49f838246135826e3b9e865b6d3c8\",\"zoom\":19.0,\"location\":{\"x\":48.76675999760978,\"y\":33.89094881758756,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7674548,
+     33.891319
+    ]
+   },
+   "properties": {
+    "name": "هیدرولیک و اوربیترول گودرزی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09034759289",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/a23/1568276_6412796_Thumbnail.jpeg"
+    ],
+    "hash_id": "a238894e817872b0fb31f7ad60f3de95",
+    "poi_id": "poi_7100474",
+    "neshan_url": "https://neshan.org/maps/places/a238894e817872b0fb31f7ad60f3de95",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7100474",
+     "title": "هیدرولیک و اوربیترول گودرزی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.76745480103817,
+      "y": 33.89131896331537
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "a238894e817872b0fb31f7ad60f3de95",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a23/1568276_6412796_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"هیدرولیک و اوربیترول گودرزی\",\"crowdId\":\"a238894e817872b0fb31f7ad60f3de95\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76745480103817,\"y\":33.89131896331537,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09034759289\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هیدرولیک و اوربیترول گودرزی\",\"location\":{\"x\":48.76745480103817,\"y\":33.89131896331537,\"valid\":true},\"crowdId\":\"a238894e817872b0fb31f7ad60f3de95\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هیدرولیک و اوربیترول گودرزی\",\"crowdId\":\"a238894e817872b0fb31f7ad60f3de95\",\"zoom\":19.0,\"location\":{\"x\":48.76745480103817,\"y\":33.89131896331537,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7670217,
+     33.8909955
+    ]
+   },
+   "properties": {
+    "name": "تعمیرگاه تخصصی هیوندا فردین",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09035829405",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f98e50867f58158c639711f842b99677",
+    "poi_id": "poi_8095597",
+    "neshan_url": "https://neshan.org/maps/places/f98e50867f58158c639711f842b99677",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8095597",
+     "title": "تعمیرگاه تخصصی هیوندا فردین",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.767021672712765,
+      "y": 33.8909954562954
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "f98e50867f58158c639711f842b99677",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعمیرگاه تخصصی هیوندا فردین\",\"crowdId\":\"f98e50867f58158c639711f842b99677\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767021672712765,\"y\":33.8909954562954,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09035829405\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعمیرگاه تخصصی هیوندا فردین\",\"location\":{\"x\":48.767021672712765,\"y\":33.8909954562954,\"valid\":true},\"crowdId\":\"f98e50867f58158c639711f842b99677\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعمیرگاه تخصصی هیوندا فردین\",\"crowdId\":\"f98e50867f58158c639711f842b99677\",\"zoom\":19.0,\"location\":{\"x\":48.767021672712765,\"y\":33.8909954562954,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7691658,
+     33.8882769
+    ]
+   },
+   "properties": {
+    "name": "نانوایی لواشی",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f31387ad983164629fe486cedab2c7fa",
+    "poi_id": "poi_5885820",
+    "neshan_url": "https://neshan.org/maps/places/f31387ad983164629fe486cedab2c7fa",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5885820",
+     "title": "نانوایی لواشی",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.76916581122393,
+      "y": 33.88827685359978
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "f31387ad983164629fe486cedab2c7fa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی لواشی\",\"crowdId\":\"f31387ad983164629fe486cedab2c7fa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76916581122393,\"y\":33.88827685359978,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی لواشی\",\"location\":{\"x\":48.76916581122393,\"y\":33.88827685359978,\"valid\":true},\"crowdId\":\"f31387ad983164629fe486cedab2c7fa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی لواشی\",\"crowdId\":\"f31387ad983164629fe486cedab2c7fa\",\"zoom\":17.5,\"location\":{\"x\":48.76916581122393,\"y\":33.88827685359978,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7679318,
+     33.8891011
+    ]
+   },
+   "properties": {
+    "name": "قصابی پاپی",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، گلشن، گلشن دوم (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7450a71df14f59deb9861bce4739a259",
+    "poi_id": "poi_5885816",
+    "neshan_url": "https://neshan.org/maps/places/7450a71df14f59deb9861bce4739a259",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5885816",
+     "title": "قصابی پاپی",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، گلشن، گلشن دوم (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 48.767931803245204,
+      "y": 33.88910107845616
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "7450a71df14f59deb9861bce4739a259",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"قصابی پاپی\",\"crowdId\":\"7450a71df14f59deb9861bce4739a259\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767931803245204,\"y\":33.88910107845616,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قصابی پاپی\",\"location\":{\"x\":48.767931803245204,\"y\":33.88910107845616,\"valid\":true},\"crowdId\":\"7450a71df14f59deb9861bce4739a259\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قصابی پاپی\",\"crowdId\":\"7450a71df14f59deb9861bce4739a259\",\"zoom\":18.0,\"location\":{\"x\":48.767931803245204,\"y\":33.88910107845616,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7687431,
+     33.8879729
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه موادغذایی رحیمی",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه مواد غذایی",
+    "category_id": "convenience_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6f94bb92962825b8517f69e74f75aa26",
+    "poi_id": "poi_5885819",
+    "neshan_url": "https://neshan.org/maps/places/6f94bb92962825b8517f69e74f75aa26",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5885819",
+     "title": "فروشگاه موادغذایی رحیمی",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی، 15 متری احسان (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "convenience_store",
+     "location": {
+      "x": 48.76874306961443,
+      "y": 33.88797287514316
+     },
+     "zoom": 18,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه مواد غذایی",
+     "crowdId": "6f94bb92962825b8517f69e74f75aa26",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه موادغذایی رحیمی\",\"crowdId\":\"6f94bb92962825b8517f69e74f75aa26\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76874306961443,\"y\":33.88797287514316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه موادغذایی رحیمی\",\"location\":{\"x\":48.76874306961443,\"y\":33.88797287514316,\"valid\":true},\"crowdId\":\"6f94bb92962825b8517f69e74f75aa26\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه موادغذایی رحیمی\",\"crowdId\":\"6f94bb92962825b8517f69e74f75aa26\",\"zoom\":18.0,\"location\":{\"x\":48.76874306961443,\"y\":33.88797287514316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7674231,
+     33.8912857
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه مواد غذایی کوهستانی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه مواد غذایی",
+    "category_id": "convenience_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "645d8d6e230fb4b989fe42f38f558124",
+    "poi_id": "poi_154507",
+    "neshan_url": "https://neshan.org/maps/places/645d8d6e230fb4b989fe42f38f558124",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_154507",
+     "title": "فروشگاه مواد غذایی کوهستانی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "convenience_store",
+     "location": {
+      "x": 48.7674231,
+      "y": 33.89128569999999
+     },
+     "zoom": 18,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه مواد غذایی",
+     "crowdId": "645d8d6e230fb4b989fe42f38f558124",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه مواد غذایی کوهستانی\",\"crowdId\":\"645d8d6e230fb4b989fe42f38f558124\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.7674231,\"y\":33.89128569999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه مواد غذایی کوهستانی\",\"location\":{\"x\":48.7674231,\"y\":33.89128569999999,\"valid\":true},\"crowdId\":\"645d8d6e230fb4b989fe42f38f558124\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه مواد غذایی کوهستانی\",\"crowdId\":\"645d8d6e230fb4b989fe42f38f558124\",\"zoom\":18.0,\"location\":{\"x\":48.7674231,\"y\":33.89128569999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7694628,
+     33.8889895
+    ]
+   },
+   "properties": {
+    "name": "تعمیرات لوازم خانگی علی آجرلو",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "تعمیرگاه لوازم خانگی",
+    "category_id": "home_appliances_repair",
+    "category_group": "place",
+    "phone": "+989399977464",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/68a/2350275_10419045_Thumbnail.jpeg"
+    ],
+    "hash_id": "68a321e13624e130b4e908a16c1bcb0b",
+    "poi_id": "poi_7710382",
+    "neshan_url": "https://neshan.org/maps/places/68a321e13624e130b4e908a16c1bcb0b",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7710382",
+     "title": "تعمیرات لوازم خانگی علی آجرلو",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "home_appliances_repair",
+     "location": {
+      "x": 48.76946281762946,
+      "y": 33.88898952937295
+     },
+     "zoom": 19,
+     "iconUri": "64/home_appliances_service.png",
+     "typeTitle": "تعمیرگاه لوازم خانگی",
+     "crowdId": "68a321e13624e130b4e908a16c1bcb0b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/home_appliances_service.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/68a/2350275_10419045_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعمیرات لوازم خانگی علی آجرلو\",\"crowdId\":\"68a321e13624e130b4e908a16c1bcb0b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76946281762946,\"y\":33.88898952937295,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989399977464\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعمیرات لوازم خانگی علی آجرلو\",\"location\":{\"x\":48.76946281762946,\"y\":33.88898952937295,\"valid\":true},\"crowdId\":\"68a321e13624e130b4e908a16c1bcb0b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعمیرات لوازم خانگی علی آجرلو\",\"crowdId\":\"68a321e13624e130b4e908a16c1bcb0b\",\"zoom\":19.0,\"location\":{\"x\":48.76946281762946,\"y\":33.88898952937295,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7670131,
+     33.8911105
+    ]
+   },
+   "properties": {
+    "name": "لوازم یدکی خدایی",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "لوازم یدکی خودرو",
+    "category_id": "auto_spare_parts_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9f2d0337078f4ae8472ea457b79bd759",
+    "poi_id": "poi_5885862",
+    "neshan_url": "https://neshan.org/maps/places/9f2d0337078f4ae8472ea457b79bd759",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5885862",
+     "title": "لوازم یدکی خدایی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "auto_spare_parts_store",
+     "location": {
+      "x": 48.76701312984218,
+      "y": 33.8911105032688
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "لوازم یدکی خودرو",
+     "crowdId": "9f2d0337078f4ae8472ea457b79bd759",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم یدکی خدایی\",\"crowdId\":\"9f2d0337078f4ae8472ea457b79bd759\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.76701312984218,\"y\":33.8911105032688,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم یدکی خدایی\",\"location\":{\"x\":48.76701312984218,\"y\":33.8911105032688,\"valid\":true},\"crowdId\":\"9f2d0337078f4ae8472ea457b79bd759\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم یدکی خدایی\",\"crowdId\":\"9f2d0337078f4ae8472ea457b79bd759\",\"zoom\":19.0,\"location\":{\"x\":48.76701312984218,\"y\":33.8911105032688,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.767561,
+     33.891423
+    ]
+   },
+   "properties": {
+    "name": "کفش ارغوان",
+    "address": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "فروشگاه کیف و کفش",
+    "category_id": "shoe_store",
+    "category_group": "place",
+    "phone": "+986642449339",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "521d28077a0f1234cd8a247b3c3ca895",
+    "poi_id": "poi_7219094",
+    "neshan_url": "https://neshan.org/maps/places/521d28077a0f1234cd8a247b3c3ca895",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7219094",
+     "title": "کفش ارغوان",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "shoe_store",
+     "location": {
+      "x": 48.767561040531746,
+      "y": 33.891423029548335
+     },
+     "zoom": 18.5,
+     "iconUri": "64/shoe.png",
+     "typeTitle": "فروشگاه کیف و کفش",
+     "crowdId": "521d28077a0f1234cd8a247b3c3ca895",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shoe.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.5,\"uri\":\"/i\",\"title\":\"کفش ارغوان\",\"crowdId\":\"521d28077a0f1234cd8a247b3c3ca895\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767561040531746,\"y\":33.891423029548335,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986642449339\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کفش ارغوان\",\"location\":{\"x\":48.767561040531746,\"y\":33.891423029548335,\"valid\":true},\"crowdId\":\"521d28077a0f1234cd8a247b3c3ca895\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کفش ارغوان\",\"crowdId\":\"521d28077a0f1234cd8a247b3c3ca895\",\"zoom\":18.5,\"location\":{\"x\":48.767561040531746,\"y\":33.891423029548335,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7696417,
+     33.8890694
+    ]
+   },
+   "properties": {
+    "name": "آرایشگاه مردانه",
+    "address": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "آرایشگاه",
+    "category_id": "hair_care",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bc548794bf7c59c96f247088bf0a6141",
+    "poi_id": "poi_7218014",
+    "neshan_url": "https://neshan.org/maps/places/bc548794bf7c59c96f247088bf0a6141",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7218014",
+     "title": "آرایشگاه مردانه",
+     "subtitle": "لرستان، بروجرد، اشرفی اصفهانی (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "hair_care",
+     "location": {
+      "x": 48.769641699599056,
+      "y": 33.88906937922368
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "آرایشگاه",
+     "crowdId": "bc548794bf7c59c96f247088bf0a6141",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"آرایشگاه مردانه\",\"crowdId\":\"bc548794bf7c59c96f247088bf0a6141\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.769641699599056,\"y\":33.88906937922368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آرایشگاه مردانه\",\"location\":{\"x\":48.769641699599056,\"y\":33.88906937922368,\"valid\":true},\"crowdId\":\"bc548794bf7c59c96f247088bf0a6141\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آرایشگاه مردانه\",\"crowdId\":\"bc548794bf7c59c96f247088bf0a6141\",\"zoom\":19.0,\"location\":{\"x\":48.769641699599056,\"y\":33.88906937922368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7672211,
+     33.8910514
+    ]
+   },
+   "properties": {
+    "name": "نانوایی سنگکی",
+    "address": "لرستان، بروجرد، بلوار امام حسین، نادعلی پور (محله 16 متری مخابرات)",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b6b6e59b8c3e0eaed88c5b7073f47a06",
+    "poi_id": "poi_6070196",
+    "neshan_url": "https://neshan.org/maps/places/b6b6e59b8c3e0eaed88c5b7073f47a06",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6070196",
+     "title": "نانوایی سنگکی",
+     "subtitle": "لرستان، بروجرد، بلوار امام حسین، نادعلی پور (محله 16 متری مخابرات)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.767221126821305,
+      "y": 33.8910513930292
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "b6b6e59b8c3e0eaed88c5b7073f47a06",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی سنگکی\",\"crowdId\":\"b6b6e59b8c3e0eaed88c5b7073f47a06\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.767221126821305,\"y\":33.8910513930292,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"location\":{\"x\":48.767221126821305,\"y\":33.8910513930292,\"valid\":true},\"crowdId\":\"b6b6e59b8c3e0eaed88c5b7073f47a06\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"crowdId\":\"b6b6e59b8c3e0eaed88c5b7073f47a06\",\"zoom\":17.5,\"location\":{\"x\":48.767221126821305,\"y\":33.8910513930292,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5924901,
+     34.0007492
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شادروان محمد گودرزی",
+    "address": "لرستان، شهرستان بروجرد، بخش اشترینان",
+    "address_city": null,
+    "county": "Borujerd",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3a065d26674ae42c7a7e1d28c9d1fb5f",
+    "poi_id": "poi_6401799",
+    "neshan_url": "https://neshan.org/maps/places/3a065d26674ae42c7a7e1d28c9d1fb5f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6401799",
+     "title": "مرکز مخابرات شادروان محمد گودرزی",
+     "subtitle": "لرستان، شهرستان بروجرد، بخش اشترینان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.59249005879601,
+      "y": 34.00074918009778
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3a065d26674ae42c7a7e1d28c9d1fb5f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شادروان محمد گودرزی\",\"crowdId\":\"3a065d26674ae42c7a7e1d28c9d1fb5f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.59249005879601,\"y\":34.00074918009778}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شادروان محمد گودرزی\",\"crowdId\":\"3a065d26674ae42c7a7e1d28c9d1fb5f\",\"zoom\":18.0,\"location\":{\"x\":48.59249005879601,\"y\":34.00074918009778}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

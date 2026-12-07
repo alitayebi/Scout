@@ -1,0 +1,134 @@
+{
+ "type": "FeatureCollection",
+ "name": "Salas-e Babajani",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.890Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1539593,
+     34.7372861
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمانشاه، تازه اباد، امام خمینی",
+    "address_city": null,
+    "county": "Salas-e Babajani",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "08aca14b5121a4c94d70ce98a2883a84",
+    "poi_id": "poi_6202651",
+    "neshan_url": "https://neshan.org/maps/places/08aca14b5121a4c94d70ce98a2883a84",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6202651",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمانشاه، تازه اباد، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.153959323038215,
+      "y": 34.737286053258195
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "08aca14b5121a4c94d70ce98a2883a84",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"08aca14b5121a4c94d70ce98a2883a84\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.153959323038215,\"y\":34.737286053258195,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":46.153959323038215,\"y\":34.737286053258195,\"valid\":true},\"crowdId\":\"08aca14b5121a4c94d70ce98a2883a84\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"08aca14b5121a4c94d70ce98a2883a84\",\"zoom\":18.0,\"location\":{\"x\":46.153959323038215,\"y\":34.737286053258195,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

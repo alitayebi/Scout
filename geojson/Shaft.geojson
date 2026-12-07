@@ -1,0 +1,143 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shaft",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.877Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4026169,
+     37.1725239
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان شفت ",
+    "address": "گیلان، شفت، جاده ملاسرا - شفت، بلوار 17 شهریور",
+    "address_city": null,
+    "county": "Shaft",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01334782017",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "89809baa959060657ac88c2ac9712676",
+    "poi_id": "poi_5672891",
+    "neshan_url": "https://neshan.org/maps/places/89809baa959060657ac88c2ac9712676",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5672891",
+     "title": "مخابرات شهرستان شفت ",
+     "subtitle": "گیلان، شفت، جاده ملاسرا - شفت، بلوار 17 شهریور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.40261687484871,
+      "y": 37.1725239029034
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "89809baa959060657ac88c2ac9712676",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان شفت \",\"crowdId\":\"89809baa959060657ac88c2ac9712676\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.40261687484871,\"y\":37.1725239029034}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01334782017\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان شفت \",\"location\":{\"x\":49.40261687484871,\"y\":37.1725239029034},\"crowdId\":\"89809baa959060657ac88c2ac9712676\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان شفت \",\"crowdId\":\"89809baa959060657ac88c2ac9712676\",\"zoom\":18.0,\"location\":{\"x\":49.40261687484871,\"y\":37.1725239029034}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

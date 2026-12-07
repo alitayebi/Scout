@@ -1,0 +1,6176 @@
+{
+ "type": "FeatureCollection",
+ "name": "Talesh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.741Z",
+  "feature_count": 51
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9074133,
+     37.8006143
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات تالش",
+    "address": "گیلان، تالش، امام خمینی، خرمشهر، مویدی",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01344222000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9d70a753951f53a81dad58678fe27131",
+    "poi_id": "poi_6250869",
+    "neshan_url": "https://neshan.org/maps/places/9d70a753951f53a81dad58678fe27131",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6250869",
+     "title": "مرکز مخابرات تالش",
+     "subtitle": "گیلان، تالش، امام خمینی، خرمشهر، مویدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.90741330000001,
+      "y": 37.8006143
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9d70a753951f53a81dad58678fe27131",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات تالش\",\"crowdId\":\"9d70a753951f53a81dad58678fe27131\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90741330000001,\"y\":37.8006143,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344222000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://guilan.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات تالش\",\"location\":{\"x\":48.90741330000001,\"y\":37.8006143,\"valid\":true},\"crowdId\":\"9d70a753951f53a81dad58678fe27131\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات تالش\",\"crowdId\":\"9d70a753951f53a81dad58678fe27131\",\"zoom\":18.0,\"location\":{\"x\":48.90741330000001,\"y\":37.8006143,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9041249,
+     37.7869596
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "گیلان، تالش، استان گیلان، تالش",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "47d2be145e154bae7c49b633c4a8d691",
+    "poi_id": "poi_5764055",
+    "neshan_url": "https://neshan.org/maps/places/47d2be145e154bae7c49b633c4a8d691",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5764055",
+     "title": "شهرک مخابرات",
+     "subtitle": "گیلان، تالش، استان گیلان، تالش",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 48.904124893192495,
+      "y": 37.78695959550416
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "47d2be145e154bae7c49b633c4a8d691",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"47d2be145e154bae7c49b633c4a8d691\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.904124893192495,\"y\":37.78695959550416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"location\":{\"x\":48.904124893192495,\"y\":37.78695959550416,\"valid\":true},\"crowdId\":\"47d2be145e154bae7c49b633c4a8d691\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"47d2be145e154bae7c49b633c4a8d691\",\"zoom\":15.0,\"location\":{\"x\":48.904124893192495,\"y\":37.78695959550416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.88757,
+     38.1779083
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات چوبر",
+    "address": "گیلان، چوبر، استارا - رشت، بلوار شهید قاسم سلیمانی، بالا محله چوبر",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fbce82c890a72e1cf1d0b7add8e3ddb8",
+    "poi_id": "poi_5790323",
+    "neshan_url": "https://neshan.org/maps/places/fbce82c890a72e1cf1d0b7add8e3ddb8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5790323",
+     "title": "مرکز مخابرات چوبر",
+     "subtitle": "گیلان، چوبر، استارا - رشت، بلوار شهید قاسم سلیمانی، بالا محله چوبر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.88757001708778,
+      "y": 38.17790825558129
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fbce82c890a72e1cf1d0b7add8e3ddb8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات چوبر\",\"crowdId\":\"fbce82c890a72e1cf1d0b7add8e3ddb8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.88757001708778,\"y\":38.17790825558129,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات چوبر\",\"location\":{\"x\":48.88757001708778,\"y\":38.17790825558129,\"valid\":true},\"crowdId\":\"fbce82c890a72e1cf1d0b7add8e3ddb8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات چوبر\",\"crowdId\":\"fbce82c890a72e1cf1d0b7add8e3ddb8\",\"zoom\":18.0,\"location\":{\"x\":48.88757001708778,\"y\":38.17790825558129,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9360753,
+     37.8827732
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه گاز",
+    "address": "گیلان، شهرستان طوالش",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "cf389d44c36d3c1d6ec93fba1c19384d",
+    "poi_id": "poi_2080955",
+    "neshan_url": "https://neshan.org/maps/places/cf389d44c36d3c1d6ec93fba1c19384d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2080955",
+     "title": "ایستگاه گاز",
+     "subtitle": "گیلان، شهرستان طوالش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.93607533895142,
+      "y": 37.88277322079225
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cf389d44c36d3c1d6ec93fba1c19384d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه گاز\",\"crowdId\":\"cf389d44c36d3c1d6ec93fba1c19384d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.93607533895142,\"y\":37.88277322079225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه گاز\",\"location\":{\"x\":48.93607533895142,\"y\":37.88277322079225,\"valid\":true},\"crowdId\":\"cf389d44c36d3c1d6ec93fba1c19384d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه گاز\",\"crowdId\":\"cf389d44c36d3c1d6ec93fba1c19384d\",\"zoom\":18.0,\"location\":{\"x\":48.93607533895142,\"y\":37.88277322079225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9080147,
+     37.7856238
+    ]
+   },
+   "properties": {
+    "name": "تعویض روغنی و آپارات آقا محمد",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعویض روغن و اتوسرویس",
+    "category_id": "oil_change_service",
+    "category_group": "place",
+    "phone": "09111858867",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "fcd1259f19ba097edc9eb528a32ccf08",
+    "poi_id": "poi_108023",
+    "neshan_url": "https://neshan.org/maps/places/fcd1259f19ba097edc9eb528a32ccf08",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_108023",
+     "title": "تعویض روغنی و آپارات آقا محمد",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "oil_change_service",
+     "location": {
+      "x": 48.9080147,
+      "y": 37.785623799999996
+     },
+     "zoom": 19,
+     "iconUri": "64/car_oil.png",
+     "typeTitle": "تعویض روغن و اتوسرویس",
+     "crowdId": "fcd1259f19ba097edc9eb528a32ccf08",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_oil.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعویض روغنی و آپارات آقا محمد\",\"crowdId\":\"fcd1259f19ba097edc9eb528a32ccf08\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9080147,\"y\":37.785623799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09111858867\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعویض روغنی و آپارات آقا محمد\",\"location\":{\"x\":48.9080147,\"y\":37.785623799999996,\"valid\":true},\"crowdId\":\"fcd1259f19ba097edc9eb528a32ccf08\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعویض روغنی و آپارات آقا محمد\",\"crowdId\":\"fcd1259f19ba097edc9eb528a32ccf08\",\"zoom\":19.0,\"location\":{\"x\":48.9080147,\"y\":37.785623799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.906298,
+     37.7868308
+    ]
+   },
+   "properties": {
+    "name": "لبنیات سنتی محمدی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "لبنیاتی",
+    "category_id": "dairy_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e27b80cbd986e813528216e008c4af19",
+    "poi_id": "poi_6721536",
+    "neshan_url": "https://neshan.org/maps/places/e27b80cbd986e813528216e008c4af19",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6721536",
+     "title": "لبنیات سنتی محمدی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "dairy_store",
+     "location": {
+      "x": 48.906297990679064,
+      "y": 37.78683082185374
+     },
+     "zoom": 18,
+     "iconUri": "64/dairy_store.png",
+     "typeTitle": "لبنیاتی",
+     "crowdId": "e27b80cbd986e813528216e008c4af19",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/dairy_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"لبنیات سنتی محمدی\",\"crowdId\":\"e27b80cbd986e813528216e008c4af19\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.906297990679064,\"y\":37.78683082185374,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لبنیات سنتی محمدی\",\"location\":{\"x\":48.906297990679064,\"y\":37.78683082185374,\"valid\":true},\"crowdId\":\"e27b80cbd986e813528216e008c4af19\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لبنیات سنتی محمدی\",\"crowdId\":\"e27b80cbd986e813528216e008c4af19\",\"zoom\":18.0,\"location\":{\"x\":48.906297990679064,\"y\":37.78683082185374,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9058105,
+     37.7870738
+    ]
+   },
+   "properties": {
+    "name": "سوپرمارکت نسیم سحر",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f432962d132e0d8b6a7159315b83da97",
+    "poi_id": "poi_2190620",
+    "neshan_url": "https://neshan.org/maps/places/f432962d132e0d8b6a7159315b83da97",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2190620",
+     "title": "سوپرمارکت نسیم سحر",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.90581048686274,
+      "y": 37.787073825603024
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "f432962d132e0d8b6a7159315b83da97",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپرمارکت نسیم سحر\",\"crowdId\":\"f432962d132e0d8b6a7159315b83da97\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90581048686274,\"y\":37.787073825603024,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپرمارکت نسیم سحر\",\"location\":{\"x\":48.90581048686274,\"y\":37.787073825603024,\"valid\":true},\"crowdId\":\"f432962d132e0d8b6a7159315b83da97\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپرمارکت نسیم سحر\",\"crowdId\":\"f432962d132e0d8b6a7159315b83da97\",\"zoom\":18.0,\"location\":{\"x\":48.90581048686274,\"y\":37.787073825603024,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9073468,
+     37.7868663
+    ]
+   },
+   "properties": {
+    "name": "بورس برنج حاضری",
+    "address": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه مواد غذایی",
+    "category_id": "convenience_store",
+    "category_group": "place",
+    "phone": "09115052041",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "fbded93fa534f244a8007e6894bfd476",
+    "poi_id": "poi_5861007",
+    "neshan_url": "https://neshan.org/maps/places/fbded93fa534f244a8007e6894bfd476",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5861007",
+     "title": "بورس برنج حاضری",
+     "subtitle": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+     "category": "place",
+     "type": "convenience_store",
+     "location": {
+      "x": 48.90734679148863,
+      "y": 37.78686631265239
+     },
+     "zoom": 18,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه مواد غذایی",
+     "crowdId": "fbded93fa534f244a8007e6894bfd476",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"بورس برنج حاضری\",\"crowdId\":\"fbded93fa534f244a8007e6894bfd476\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90734679148863,\"y\":37.78686631265239,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09115052041\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بورس برنج حاضری\",\"location\":{\"x\":48.90734679148863,\"y\":37.78686631265239,\"valid\":true},\"crowdId\":\"fbded93fa534f244a8007e6894bfd476\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بورس برنج حاضری\",\"crowdId\":\"fbded93fa534f244a8007e6894bfd476\",\"zoom\":18.0,\"location\":{\"x\":48.90734679148863,\"y\":37.78686631265239,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9061633,
+     37.7870146
+    ]
+   },
+   "properties": {
+    "name": "خودپرداز بانک سینا",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خودپرداز",
+    "category_id": "atm",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ca180ec2d16ac6d7f7cbf87344aa40a7",
+    "poi_id": "poi_7407670",
+    "neshan_url": "https://neshan.org/maps/places/ca180ec2d16ac6d7f7cbf87344aa40a7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7407670",
+     "title": "خودپرداز بانک سینا",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "atm",
+     "location": {
+      "x": 48.90616328843451,
+      "y": 37.78701464072035
+     },
+     "zoom": 17.5,
+     "iconUri": "64/atm.png",
+     "typeTitle": "خودپرداز",
+     "crowdId": "ca180ec2d16ac6d7f7cbf87344aa40a7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/atm.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خودپرداز بانک سینا\",\"crowdId\":\"ca180ec2d16ac6d7f7cbf87344aa40a7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90616328843451,\"y\":37.78701464072035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خودپرداز بانک سینا\",\"location\":{\"x\":48.90616328843451,\"y\":37.78701464072035,\"valid\":true},\"crowdId\":\"ca180ec2d16ac6d7f7cbf87344aa40a7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خودپرداز بانک سینا\",\"crowdId\":\"ca180ec2d16ac6d7f7cbf87344aa40a7\",\"zoom\":17.5,\"location\":{\"x\":48.90616328843451,\"y\":37.78701464072035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9067583,
+     37.7871871
+    ]
+   },
+   "properties": {
+    "name": "داروخانه دکتر عاقبتی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "داروخانه",
+    "category_id": "pharmacy",
+    "category_group": "place",
+    "phone": "01344246641",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/74e/293397_701576_Thumbnail.jpeg"
+    ],
+    "hash_id": "74e111df04b9cd4d4e40ef7919fa6972",
+    "poi_id": "poi_6002625",
+    "neshan_url": "https://neshan.org/maps/places/74e111df04b9cd4d4e40ef7919fa6972",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6002625",
+     "title": "داروخانه دکتر عاقبتی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "pharmacy",
+     "location": {
+      "x": 48.9067583086825,
+      "y": 37.78718711321566
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pharmacy.png",
+     "typeTitle": "داروخانه",
+     "crowdId": "74e111df04b9cd4d4e40ef7919fa6972",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pharmacy.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/74e/293397_701576_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"داروخانه دکتر عاقبتی\",\"crowdId\":\"74e111df04b9cd4d4e40ef7919fa6972\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9067583086825,\"y\":37.78718711321566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344246641\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"داروخانه دکتر عاقبتی\",\"location\":{\"x\":48.9067583086825,\"y\":37.78718711321566,\"valid\":true},\"crowdId\":\"74e111df04b9cd4d4e40ef7919fa6972\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"داروخانه دکتر عاقبتی\",\"crowdId\":\"74e111df04b9cd4d4e40ef7919fa6972\",\"zoom\":17.5,\"location\":{\"x\":48.9067583086825,\"y\":37.78718711321566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9056144,
+     37.7863508
+    ]
+   },
+   "properties": {
+    "name": "آژانس پرشیا",
+    "address": "بلوار ولیعصر، شهید مصطفی خمینی، چمران",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تاکسی تلفنی",
+    "category_id": "taxi_service",
+    "category_group": "place",
+    "phone": "01344223000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "44e1d691273032702645edaff8a0ad03",
+    "poi_id": "poi_186568",
+    "neshan_url": "https://neshan.org/maps/places/44e1d691273032702645edaff8a0ad03",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_186568",
+     "title": "آژانس پرشیا",
+     "subtitle": "بلوار ولیعصر، شهید مصطفی خمینی، چمران",
+     "category": "place",
+     "type": "taxi_service",
+     "location": {
+      "x": 48.90561437994173,
+      "y": 37.786350838789936
+     },
+     "zoom": 20,
+     "iconUri": "64/taxi_service.png",
+     "typeTitle": "تاکسی تلفنی",
+     "crowdId": "44e1d691273032702645edaff8a0ad03",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/taxi_service.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"آژانس پرشیا\",\"crowdId\":\"44e1d691273032702645edaff8a0ad03\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90561437994173,\"y\":37.786350838789936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344223000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آژانس پرشیا\",\"location\":{\"x\":48.90561437994173,\"y\":37.786350838789936,\"valid\":true},\"crowdId\":\"44e1d691273032702645edaff8a0ad03\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آژانس پرشیا\",\"crowdId\":\"44e1d691273032702645edaff8a0ad03\",\"zoom\":20.0,\"location\":{\"x\":48.90561437994173,\"y\":37.786350838789936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9074577,
+     37.7866355
+    ]
+   },
+   "properties": {
+    "name": "پرنده فروشی حمید",
+    "address": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه پرندگان و لوازم پرندگان",
+    "category_id": "bird_supplies_shop",
+    "category_group": "place",
+    "phone": "09115080467",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/17e/4366906_16921495_Thumbnail.jpeg"
+    ],
+    "hash_id": "17e5db910771a36a1640390c8797f273",
+    "poi_id": "poi_8399809",
+    "neshan_url": "https://neshan.org/maps/places/17e5db910771a36a1640390c8797f273",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8399809",
+     "title": "پرنده فروشی حمید",
+     "subtitle": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+     "category": "place",
+     "type": "bird_supplies_shop",
+     "location": {
+      "x": 48.90745774757867,
+      "y": 37.78663554345624
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه پرندگان و لوازم پرندگان",
+     "crowdId": "17e5db910771a36a1640390c8797f273",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/17e/4366906_16921495_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"پرنده فروشی حمید\",\"crowdId\":\"17e5db910771a36a1640390c8797f273\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90745774757867,\"y\":37.78663554345624,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09115080467\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پرنده فروشی حمید\",\"location\":{\"x\":48.90745774757867,\"y\":37.78663554345624,\"valid\":true},\"crowdId\":\"17e5db910771a36a1640390c8797f273\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پرنده فروشی حمید\",\"crowdId\":\"17e5db910771a36a1640390c8797f273\",\"zoom\":19.0,\"location\":{\"x\":48.90745774757867,\"y\":37.78663554345624,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9076013,
+     37.7862415
+    ]
+   },
+   "properties": {
+    "name": "ابزار یراق بخشی",
+    "address": "گیلان، تالش، بلوار تالشان، کوشش 1 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": "01344230984",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "80fa1c5ce1e1922e6b1669f870b92fd1",
+    "poi_id": "poi_230391",
+    "neshan_url": "https://neshan.org/maps/places/80fa1c5ce1e1922e6b1669f870b92fd1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_230391",
+     "title": "ابزار یراق بخشی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کوشش 1 (شهرک مخابرات)",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 48.907601299999996,
+      "y": 37.78624149999999
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "80fa1c5ce1e1922e6b1669f870b92fd1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ابزار یراق بخشی\",\"crowdId\":\"80fa1c5ce1e1922e6b1669f870b92fd1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.907601299999996,\"y\":37.78624149999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344230984\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.atbtools.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزار یراق بخشی\",\"location\":{\"x\":48.907601299999996,\"y\":37.78624149999999,\"valid\":true},\"crowdId\":\"80fa1c5ce1e1922e6b1669f870b92fd1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزار یراق بخشی\",\"crowdId\":\"80fa1c5ce1e1922e6b1669f870b92fd1\",\"zoom\":18.0,\"location\":{\"x\":48.907601299999996,\"y\":37.78624149999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9062844,
+     37.7870208
+    ]
+   },
+   "properties": {
+    "name": "کلیدسازی دیانسایی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "قفل و کلید سازی",
+    "category_id": "locksmith",
+    "category_group": "place",
+    "phone": "09385625171",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "990a5150e6e13c41529e333df516c1f6",
+    "poi_id": "poi_6781187",
+    "neshan_url": "https://neshan.org/maps/places/990a5150e6e13c41529e333df516c1f6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6781187",
+     "title": "کلیدسازی دیانسایی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "locksmith",
+     "location": {
+      "x": 48.90628444076811,
+      "y": 37.78702077976944
+     },
+     "zoom": 18,
+     "iconUri": "64/lock.png",
+     "typeTitle": "قفل و کلید سازی",
+     "crowdId": "990a5150e6e13c41529e333df516c1f6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lock.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کلیدسازی دیانسایی\",\"crowdId\":\"990a5150e6e13c41529e333df516c1f6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90628444076811,\"y\":37.78702077976944,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09385625171\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کلیدسازی دیانسایی\",\"location\":{\"x\":48.90628444076811,\"y\":37.78702077976944,\"valid\":true},\"crowdId\":\"990a5150e6e13c41529e333df516c1f6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کلیدسازی دیانسایی\",\"crowdId\":\"990a5150e6e13c41529e333df516c1f6\",\"zoom\":18.0,\"location\":{\"x\":48.90628444076811,\"y\":37.78702077976944,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9053573,
+     37.7873975
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه لوازم خانگی های هوم",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه لوازم خانگی",
+    "category_id": "home_goods_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/ade/4739193_19099478_Thumbnail.jpeg"
+    ],
+    "hash_id": "ade823eb8efe9814f163fff7819e4f1f",
+    "poi_id": "poi_8648186",
+    "neshan_url": "https://neshan.org/maps/places/ade823eb8efe9814f163fff7819e4f1f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8648186",
+     "title": "فروشگاه لوازم خانگی های هوم",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "home_goods_store",
+     "location": {
+      "x": 48.905357345546236,
+      "y": 37.787397521536334
+     },
+     "zoom": 19,
+     "iconUri": "64/home_goods_store.png",
+     "typeTitle": "فروشگاه لوازم خانگی",
+     "crowdId": "ade823eb8efe9814f163fff7819e4f1f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/home_goods_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ade/4739193_19099478_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه لوازم خانگی های هوم\",\"crowdId\":\"ade823eb8efe9814f163fff7819e4f1f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.905357345546236,\"y\":37.787397521536334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه لوازم خانگی های هوم\",\"location\":{\"x\":48.905357345546236,\"y\":37.787397521536334,\"valid\":true},\"crowdId\":\"ade823eb8efe9814f163fff7819e4f1f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه لوازم خانگی های هوم\",\"crowdId\":\"ade823eb8efe9814f163fff7819e4f1f\",\"zoom\":19.0,\"location\":{\"x\":48.905357345546236,\"y\":37.787397521536334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9069719,
+     37.7871345
+    ]
+   },
+   "properties": {
+    "name": "خودپرداز بانک دی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خودپرداز",
+    "category_id": "atm",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7d2306e48bc56695e742a39ca81b3c89",
+    "poi_id": "poi_7407673",
+    "neshan_url": "https://neshan.org/maps/places/7d2306e48bc56695e742a39ca81b3c89",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7407673",
+     "title": "خودپرداز بانک دی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "atm",
+     "location": {
+      "x": 48.906971854230925,
+      "y": 37.78713447620758
+     },
+     "zoom": 17.5,
+     "iconUri": "64/atm.png",
+     "typeTitle": "خودپرداز",
+     "crowdId": "7d2306e48bc56695e742a39ca81b3c89",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/atm.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خودپرداز بانک دی\",\"crowdId\":\"7d2306e48bc56695e742a39ca81b3c89\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.906971854230925,\"y\":37.78713447620758,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خودپرداز بانک دی\",\"location\":{\"x\":48.906971854230925,\"y\":37.78713447620758,\"valid\":true},\"crowdId\":\"7d2306e48bc56695e742a39ca81b3c89\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خودپرداز بانک دی\",\"crowdId\":\"7d2306e48bc56695e742a39ca81b3c89\",\"zoom\":17.5,\"location\":{\"x\":48.906971854230925,\"y\":37.78713447620758,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9066698,
+     37.7871233
+    ]
+   },
+   "properties": {
+    "name": "ابزارهای مردوانی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/b82/2687243_12174821_Thumbnail.jpeg"
+    ],
+    "hash_id": "b82c7408395f14aed5d9d4dd23cfa712",
+    "poi_id": "poi_7948892",
+    "neshan_url": "https://neshan.org/maps/places/b82c7408395f14aed5d9d4dd23cfa712",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7948892",
+     "title": "ابزارهای مردوانی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 48.90666984769284,
+      "y": 37.78712332005845
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "b82c7408395f14aed5d9d4dd23cfa712",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b82/2687243_12174821_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ابزارهای مردوانی\",\"crowdId\":\"b82c7408395f14aed5d9d4dd23cfa712\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90666984769284,\"y\":37.78712332005845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزارهای مردوانی\",\"location\":{\"x\":48.90666984769284,\"y\":37.78712332005845,\"valid\":true},\"crowdId\":\"b82c7408395f14aed5d9d4dd23cfa712\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزارهای مردوانی\",\"crowdId\":\"b82c7408395f14aed5d9d4dd23cfa712\",\"zoom\":18.0,\"location\":{\"x\":48.90666984769284,\"y\":37.78712332005845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9067396,
+     37.7871648
+    ]
+   },
+   "properties": {
+    "name": "Mehdi Sovqat مهدی سوغات",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "آبمیوه و بستنی",
+    "category_id": "juice_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ba5e2459973935048601193e1e6efddc",
+    "poi_id": "poi_1214039",
+    "neshan_url": "https://neshan.org/maps/places/ba5e2459973935048601193e1e6efddc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1214039",
+     "title": "Mehdi Sovqat مهدی سوغات",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "juice_shop",
+     "location": {
+      "x": 48.9067396,
+      "y": 37.787164800000006
+     },
+     "zoom": 17.5,
+     "iconUri": "64/juice.png",
+     "typeTitle": "آبمیوه و بستنی",
+     "crowdId": "ba5e2459973935048601193e1e6efddc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/juice.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"Mehdi Sovqat مهدی سوغات\",\"crowdId\":\"ba5e2459973935048601193e1e6efddc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9067396,\"y\":37.787164800000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"Mehdi Sovqat مهدی سوغات\",\"location\":{\"x\":48.9067396,\"y\":37.787164800000006,\"valid\":true},\"crowdId\":\"ba5e2459973935048601193e1e6efddc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"Mehdi Sovqat مهدی سوغات\",\"crowdId\":\"ba5e2459973935048601193e1e6efddc\",\"zoom\":17.5,\"location\":{\"x\":48.9067396,\"y\":37.787164800000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9067746,
+     37.7861532
+    ]
+   },
+   "properties": {
+    "name": "دفتر وکالت عزیز پورعزیزی",
+    "address": "گیلان، تالش، بلوار تالشان، کوشش 1 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "دفتر وکالت و مشاوره حقوقی",
+    "category_id": "lawyer",
+    "category_group": "place",
+    "phone": "01344224041",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6136cc522687fa75e3a8c07ef2a19642",
+    "poi_id": "poi_689335",
+    "neshan_url": "https://neshan.org/maps/places/6136cc522687fa75e3a8c07ef2a19642",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_689335",
+     "title": "دفتر وکالت عزیز پورعزیزی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کوشش 1 (شهرک مخابرات)",
+     "category": "place",
+     "type": "lawyer",
+     "location": {
+      "x": 48.90677458599771,
+      "y": 37.786153205771505
+     },
+     "zoom": 20,
+     "iconUri": "64/lawyer.png",
+     "typeTitle": "دفتر وکالت و مشاوره حقوقی",
+     "crowdId": "6136cc522687fa75e3a8c07ef2a19642",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lawyer.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دفتر وکالت عزیز پورعزیزی\",\"crowdId\":\"6136cc522687fa75e3a8c07ef2a19642\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90677458599771,\"y\":37.786153205771505,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344224041\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر وکالت عزیز پورعزیزی\",\"location\":{\"x\":48.90677458599771,\"y\":37.786153205771505,\"valid\":true},\"crowdId\":\"6136cc522687fa75e3a8c07ef2a19642\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر وکالت عزیز پورعزیزی\",\"crowdId\":\"6136cc522687fa75e3a8c07ef2a19642\",\"zoom\":20.0,\"location\":{\"x\":48.90677458599771,\"y\":37.786153205771505,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9059689,
+     37.7868005
+    ]
+   },
+   "properties": {
+    "name": "خیابان چمران",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57049575_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57049575_0",
+     "title": "خیابان چمران",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.90596885,
+      "y": 37.786800549999995
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان چمران\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.90596885,\"y\":37.786800549999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان چمران\",\"location\":{\"x\":48.90596885,\"y\":37.786800549999995,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان چمران\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.90596885,\"y\":37.786800549999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9053788,
+     37.7863201
+    ]
+   },
+   "properties": {
+    "name": "لوازم خانگی دشتیاری",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه لوازم خانگی",
+    "category_id": "home_goods_store",
+    "category_group": "place",
+    "phone": "01344231414",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fbda33200cd97eaf8ff7575d0462d4ff",
+    "poi_id": "poi_6673298",
+    "neshan_url": "https://neshan.org/maps/places/fbda33200cd97eaf8ff7575d0462d4ff",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6673298",
+     "title": "لوازم خانگی دشتیاری",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+     "category": "place",
+     "type": "home_goods_store",
+     "location": {
+      "x": 48.90537877458721,
+      "y": 37.786320125129286
+     },
+     "zoom": 19,
+     "iconUri": "64/home_goods_store.png",
+     "typeTitle": "فروشگاه لوازم خانگی",
+     "crowdId": "fbda33200cd97eaf8ff7575d0462d4ff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/home_goods_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم خانگی دشتیاری\",\"crowdId\":\"fbda33200cd97eaf8ff7575d0462d4ff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90537877458721,\"y\":37.786320125129286,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344231414\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم خانگی دشتیاری\",\"location\":{\"x\":48.90537877458721,\"y\":37.786320125129286,\"valid\":true},\"crowdId\":\"fbda33200cd97eaf8ff7575d0462d4ff\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم خانگی دشتیاری\",\"crowdId\":\"fbda33200cd97eaf8ff7575d0462d4ff\",\"zoom\":19.0,\"location\":{\"x\":48.90537877458721,\"y\":37.786320125129286,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9055642,
+     37.7866047
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه گجتلند",
+    "address": "گیلان، تالش، بلوار تالشان، کوشش 1، کوشش 2 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "01344238008",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7528392524d3333ab33e96aea47cb26a",
+    "poi_id": "poi_181344",
+    "neshan_url": "https://neshan.org/maps/places/7528392524d3333ab33e96aea47cb26a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_181344",
+     "title": "فروشگاه گجتلند",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کوشش 1، کوشش 2 (شهرک مخابرات)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.90556420000001,
+      "y": 37.7866047
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "7528392524d3333ab33e96aea47cb26a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه گجتلند\",\"crowdId\":\"7528392524d3333ab33e96aea47cb26a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90556420000001,\"y\":37.7866047,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344238008\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه گجتلند\",\"location\":{\"x\":48.90556420000001,\"y\":37.7866047,\"valid\":true},\"crowdId\":\"7528392524d3333ab33e96aea47cb26a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه گجتلند\",\"crowdId\":\"7528392524d3333ab33e96aea47cb26a\",\"zoom\":19.0,\"location\":{\"x\":48.90556420000001,\"y\":37.7866047,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9052153,
+     37.7874382
+    ]
+   },
+   "properties": {
+    "name": "لنت سنتر پارسیان",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "لوازم یدکی خودرو",
+    "category_id": "auto_spare_parts_store",
+    "category_group": "place",
+    "phone": "09358581714",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/1a1/3847229_14030246_Thumbnail.jpeg"
+    ],
+    "hash_id": "1a1c36a77924f3a865907135cb9cb75a",
+    "poi_id": "poi_8054887",
+    "neshan_url": "https://neshan.org/maps/places/1a1c36a77924f3a865907135cb9cb75a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8054887",
+     "title": "لنت سنتر پارسیان",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "auto_spare_parts_store",
+     "location": {
+      "x": 48.90521532466447,
+      "y": 37.787438172227596
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "لوازم یدکی خودرو",
+     "crowdId": "1a1c36a77924f3a865907135cb9cb75a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1a1/3847229_14030246_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لنت سنتر پارسیان\",\"crowdId\":\"1a1c36a77924f3a865907135cb9cb75a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90521532466447,\"y\":37.787438172227596,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09358581714\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لنت سنتر پارسیان\",\"location\":{\"x\":48.90521532466447,\"y\":37.787438172227596,\"valid\":true},\"crowdId\":\"1a1c36a77924f3a865907135cb9cb75a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لنت سنتر پارسیان\",\"crowdId\":\"1a1c36a77924f3a865907135cb9cb75a\",\"zoom\":19.0,\"location\":{\"x\":48.90521532466447,\"y\":37.787438172227596,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9073032,
+     37.7869634
+    ]
+   },
+   "properties": {
+    "name": "کالای خواب شادی",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "کالای خواب",
+    "category_id": "sleep_products_store",
+    "category_group": "place",
+    "phone": "09111859199",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/233/1635841_6745664_Thumbnail.jpeg"
+    ],
+    "hash_id": "233460e1ad35ff194a7da5057270ca70",
+    "poi_id": "poi_7152471",
+    "neshan_url": "https://neshan.org/maps/places/233460e1ad35ff194a7da5057270ca70",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7152471",
+     "title": "کالای خواب شادی",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "sleep_products_store",
+     "location": {
+      "x": 48.90730320909393,
+      "y": 37.786963386071484
+     },
+     "zoom": 18,
+     "iconUri": "64/sleep_products_store.png",
+     "typeTitle": "کالای خواب",
+     "crowdId": "233460e1ad35ff194a7da5057270ca70",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/sleep_products_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/233/1635841_6745664_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کالای خواب شادی\",\"crowdId\":\"233460e1ad35ff194a7da5057270ca70\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90730320909393,\"y\":37.786963386071484,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09111859199\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کالای خواب شادی\",\"location\":{\"x\":48.90730320909393,\"y\":37.786963386071484,\"valid\":true},\"crowdId\":\"233460e1ad35ff194a7da5057270ca70\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کالای خواب شادی\",\"crowdId\":\"233460e1ad35ff194a7da5057270ca70\",\"zoom\":18.0,\"location\":{\"x\":48.90730320909393,\"y\":37.786963386071484,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9045172,
+     37.7853771
+    ]
+   },
+   "properties": {
+    "name": "خیابان 4 کوشش",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران، 4 کوشش (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57027901_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57027901_0",
+     "title": "خیابان 4 کوشش",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران، 4 کوشش (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.90451725,
+      "y": 37.7853771
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان 4 کوشش\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.90451725,\"y\":37.7853771,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان 4 کوشش\",\"location\":{\"x\":48.90451725,\"y\":37.7853771,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 4 کوشش\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.90451725,\"y\":37.7853771,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.907226,
+     37.7842971
+    ]
+   },
+   "properties": {
+    "name": "خیابان کاوس محمد پور",
+    "address": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57187438_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57187438_0",
+     "title": "خیابان کاوس محمد پور",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.907225950634356,
+      "y": 37.78429708662544
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان کاوس محمد پور\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.907225950634356,\"y\":37.78429708662544,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان کاوس محمد پور\",\"location\":{\"x\":48.907225950634356,\"y\":37.78429708662544,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان کاوس محمد پور\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.907225950634356,\"y\":37.78429708662544,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.908684,
+     37.7832611
+    ]
+   },
+   "properties": {
+    "name": "خیابان جوان",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57027893_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57027893_0",
+     "title": "خیابان جوان",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.908684022100495,
+      "y": 37.78326110337566
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان جوان\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.908684022100495,\"y\":37.78326110337566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان جوان\",\"location\":{\"x\":48.908684022100495,\"y\":37.78326110337566,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان جوان\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.908684022100495,\"y\":37.78326110337566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9073895,
+     37.786813
+    ]
+   },
+   "properties": {
+    "name": "چلوکبابی تک توحید",
+    "address": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": "+989354925956",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/127/1304571_5159985_Thumbnail.jpeg"
+    ],
+    "hash_id": "1273f3b45e255739a61adae4f9cd7b71",
+    "poi_id": "poi_6910104",
+    "neshan_url": "https://neshan.org/maps/places/1273f3b45e255739a61adae4f9cd7b71",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6910104",
+     "title": "چلوکبابی تک توحید",
+     "subtitle": "گیلان، تالش، بلوار تالشان، بن بست عبادت (شهرک مخابرات)",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 48.907389453858706,
+      "y": 37.78681304725726
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "1273f3b45e255739a61adae4f9cd7b71",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/127/1304571_5159985_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"چلوکبابی تک توحید\",\"crowdId\":\"1273f3b45e255739a61adae4f9cd7b71\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.907389453858706,\"y\":37.78681304725726,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989354925956\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چلوکبابی تک توحید\",\"location\":{\"x\":48.907389453858706,\"y\":37.78681304725726,\"valid\":true},\"crowdId\":\"1273f3b45e255739a61adae4f9cd7b71\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چلوکبابی تک توحید\",\"crowdId\":\"1273f3b45e255739a61adae4f9cd7b71\",\"zoom\":17.5,\"location\":{\"x\":48.907389453858706,\"y\":37.78681304725726,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.907791,
+     37.7829412
+    ]
+   },
+   "properties": {
+    "name": "خیابان جوان یک",
+    "address": "گیلان، تالش، بلوار تالشان، جوان، جوان یک (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57027885_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57027885_0",
+     "title": "خیابان جوان یک",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان، جوان یک (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.907791,
+      "y": 37.782941199999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان جوان یک\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.907791,\"y\":37.782941199999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان جوان یک\",\"location\":{\"x\":48.907791,\"y\":37.782941199999996,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان جوان یک\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.907791,\"y\":37.782941199999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9081118,
+     37.7853089
+    ]
+   },
+   "properties": {
+    "name": "تعویض روغن عسگر هشتپر",
+    "address": "گیلان، تالش، بلوار ولیعصر، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعویض روغن و اتوسرویس",
+    "category_id": "oil_change_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8e59e5b696b3ac0e40a266310a79ed57",
+    "poi_id": "poi_8324992",
+    "neshan_url": "https://neshan.org/maps/places/8e59e5b696b3ac0e40a266310a79ed57",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8324992",
+     "title": "تعویض روغن عسگر هشتپر",
+     "subtitle": "گیلان، تالش، بلوار ولیعصر، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "oil_change_service",
+     "location": {
+      "x": 48.90811180074116,
+      "y": 37.78530890840457
+     },
+     "zoom": 19,
+     "iconUri": "64/car_oil.png",
+     "typeTitle": "تعویض روغن و اتوسرویس",
+     "crowdId": "8e59e5b696b3ac0e40a266310a79ed57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_oil.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعویض روغن عسگر هشتپر\",\"crowdId\":\"8e59e5b696b3ac0e40a266310a79ed57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90811180074116,\"y\":37.78530890840457,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعویض روغن عسگر هشتپر\",\"location\":{\"x\":48.90811180074116,\"y\":37.78530890840457,\"valid\":true},\"crowdId\":\"8e59e5b696b3ac0e40a266310a79ed57\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعویض روغن عسگر هشتپر\",\"crowdId\":\"8e59e5b696b3ac0e40a266310a79ed57\",\"zoom\":19.0,\"location\":{\"x\":48.90811180074116,\"y\":37.78530890840457,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9053445,
+     37.787344
+    ]
+   },
+   "properties": {
+    "name": "گالری پروایی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه لباس",
+    "category_id": "clothing_store",
+    "category_group": "place",
+    "phone": "09331453485",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c70bf6d66814c6b3b18e34c54b68d007",
+    "poi_id": "poi_6843921",
+    "neshan_url": "https://neshan.org/maps/places/c70bf6d66814c6b3b18e34c54b68d007",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6843921",
+     "title": "گالری پروایی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "clothing_store",
+     "location": {
+      "x": 48.9053445073728,
+      "y": 37.78734404325499
+     },
+     "zoom": 18,
+     "iconUri": "64/clothes.png",
+     "typeTitle": "فروشگاه لباس",
+     "crowdId": "c70bf6d66814c6b3b18e34c54b68d007",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/clothes.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"گالری پروایی\",\"crowdId\":\"c70bf6d66814c6b3b18e34c54b68d007\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9053445073728,\"y\":37.78734404325499,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09331453485\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گالری پروایی\",\"location\":{\"x\":48.9053445073728,\"y\":37.78734404325499,\"valid\":true},\"crowdId\":\"c70bf6d66814c6b3b18e34c54b68d007\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گالری پروایی\",\"crowdId\":\"c70bf6d66814c6b3b18e34c54b68d007\",\"zoom\":18.0,\"location\":{\"x\":48.9053445073728,\"y\":37.78734404325499,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9053265,
+     37.7873672
+    ]
+   },
+   "properties": {
+    "name": "میوه فروشی",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "میوه و سبزی فروشی",
+    "category_id": "greengrocer",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a7a3da00e96c85b2f0ee20ffc5b0eb0a",
+    "poi_id": "poi_6843922",
+    "neshan_url": "https://neshan.org/maps/places/a7a3da00e96c85b2f0ee20ffc5b0eb0a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6843922",
+     "title": "میوه فروشی",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "greengrocer",
+     "location": {
+      "x": 48.905326463924034,
+      "y": 37.78736721531828
+     },
+     "zoom": 19,
+     "iconUri": "64/greengrocer.png",
+     "typeTitle": "میوه و سبزی فروشی",
+     "crowdId": "a7a3da00e96c85b2f0ee20ffc5b0eb0a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/greengrocer.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"میوه فروشی\",\"crowdId\":\"a7a3da00e96c85b2f0ee20ffc5b0eb0a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.905326463924034,\"y\":37.78736721531828,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میوه فروشی\",\"location\":{\"x\":48.905326463924034,\"y\":37.78736721531828,\"valid\":true},\"crowdId\":\"a7a3da00e96c85b2f0ee20ffc5b0eb0a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میوه فروشی\",\"crowdId\":\"a7a3da00e96c85b2f0ee20ffc5b0eb0a\",\"zoom\":19.0,\"location\":{\"x\":48.905326463924034,\"y\":37.78736721531828,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9048007,
+     37.7862929
+    ]
+   },
+   "properties": {
+    "name": "ساختمان کی سان",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "01748fab6a8bde36c214282646daa71e",
+    "poi_id": "poi_7501375",
+    "neshan_url": "https://neshan.org/maps/places/01748fab6a8bde36c214282646daa71e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7501375",
+     "title": "ساختمان کی سان",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 48.90480067808831,
+      "y": 37.78629288534357
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "01748fab6a8bde36c214282646daa71e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان کی سان\",\"crowdId\":\"01748fab6a8bde36c214282646daa71e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90480067808831,\"y\":37.78629288534357,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان کی سان\",\"location\":{\"x\":48.90480067808831,\"y\":37.78629288534357,\"valid\":true},\"crowdId\":\"01748fab6a8bde36c214282646daa71e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان کی سان\",\"crowdId\":\"01748fab6a8bde36c214282646daa71e\",\"zoom\":18.0,\"location\":{\"x\":48.90480067808831,\"y\":37.78629288534357,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9063343,
+     37.7870101
+    ]
+   },
+   "properties": {
+    "name": "کافه دوپیو",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "کافی‌شاپ",
+    "category_id": "cafe",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a707abf6ade98690314796c01eed8eae",
+    "poi_id": "poi_8585134",
+    "neshan_url": "https://neshan.org/maps/places/a707abf6ade98690314796c01eed8eae",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8585134",
+     "title": "کافه دوپیو",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "cafe",
+     "location": {
+      "x": 48.90633427459497,
+      "y": 37.78701008633441
+     },
+     "zoom": 17,
+     "iconUri": "64/cafe.png",
+     "typeTitle": "کافی‌شاپ",
+     "crowdId": "a707abf6ade98690314796c01eed8eae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cafe.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"کافه دوپیو\",\"crowdId\":\"a707abf6ade98690314796c01eed8eae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90633427459497,\"y\":37.78701008633441,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کافه دوپیو\",\"location\":{\"x\":48.90633427459497,\"y\":37.78701008633441,\"valid\":true},\"crowdId\":\"a707abf6ade98690314796c01eed8eae\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کافه دوپیو\",\"crowdId\":\"a707abf6ade98690314796c01eed8eae\",\"zoom\":17.0,\"location\":{\"x\":48.90633427459497,\"y\":37.78701008633441,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9075072,
+     37.7865597
+    ]
+   },
+   "properties": {
+    "name": "عروس سراي ساراي",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "سالن آرایش و زیبایی",
+    "category_id": "beauty_salon",
+    "category_group": "place",
+    "phone": "01344228799",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "415304fed3e3b0bf3a5dde254f05763d",
+    "poi_id": "poi_8469332",
+    "neshan_url": "https://neshan.org/maps/places/415304fed3e3b0bf3a5dde254f05763d",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8469332",
+     "title": "عروس سراي ساراي",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "beauty_salon",
+     "location": {
+      "x": 48.907507152439955,
+      "y": 37.78655965933082
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "سالن آرایش و زیبایی",
+     "crowdId": "415304fed3e3b0bf3a5dde254f05763d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"عروس سراي ساراي\",\"crowdId\":\"415304fed3e3b0bf3a5dde254f05763d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.907507152439955,\"y\":37.78655965933082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344228799\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"عروس سراي ساراي\",\"location\":{\"x\":48.907507152439955,\"y\":37.78655965933082,\"valid\":true},\"crowdId\":\"415304fed3e3b0bf3a5dde254f05763d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"عروس سراي ساراي\",\"crowdId\":\"415304fed3e3b0bf3a5dde254f05763d\",\"zoom\":19.0,\"location\":{\"x\":48.907507152439955,\"y\":37.78655965933082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9087345,
+     37.7841261
+    ]
+   },
+   "properties": {
+    "name": "صنعت برق هوشمند آکسان",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه کالای برق",
+    "category_id": "electrician",
+    "category_group": "place",
+    "phone": "09118326099",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "4b221c152647cc154799ab170612cb32",
+    "poi_id": "poi_6801094",
+    "neshan_url": "https://neshan.org/maps/places/4b221c152647cc154799ab170612cb32",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6801094",
+     "title": "صنعت برق هوشمند آکسان",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "electrician",
+     "location": {
+      "x": 48.90873453460252,
+      "y": 37.78412608659069
+     },
+     "zoom": 20,
+     "iconUri": "64/repair.png",
+     "typeTitle": "فروشگاه کالای برق",
+     "crowdId": "4b221c152647cc154799ab170612cb32",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"صنعت برق هوشمند آکسان\",\"crowdId\":\"4b221c152647cc154799ab170612cb32\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90873453460252,\"y\":37.78412608659069,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09118326099\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"صنعت برق هوشمند آکسان\",\"location\":{\"x\":48.90873453460252,\"y\":37.78412608659069,\"valid\":true},\"crowdId\":\"4b221c152647cc154799ab170612cb32\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"صنعت برق هوشمند آکسان\",\"crowdId\":\"4b221c152647cc154799ab170612cb32\",\"zoom\":20.0,\"location\":{\"x\":48.90873453460252,\"y\":37.78412608659069,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9088212,
+     37.7834257
+    ]
+   },
+   "properties": {
+    "name": "اتوسرویس مرکزی شهر آریش",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعویض روغن و اتوسرویس",
+    "category_id": "oil_change_service",
+    "category_group": "place",
+    "phone": "+989112812653",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "030335e83f5b477ff86eaa8f9d9b1d06",
+    "poi_id": "poi_109886",
+    "neshan_url": "https://neshan.org/maps/places/030335e83f5b477ff86eaa8f9d9b1d06",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_109886",
+     "title": "اتوسرویس مرکزی شهر آریش",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "place",
+     "type": "oil_change_service",
+     "location": {
+      "x": 48.908821212415404,
+      "y": 37.78342565615733
+     },
+     "zoom": 19,
+     "iconUri": "64/car_oil.png",
+     "typeTitle": "تعویض روغن و اتوسرویس",
+     "crowdId": "030335e83f5b477ff86eaa8f9d9b1d06",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_oil.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"اتوسرویس مرکزی شهر آریش\",\"crowdId\":\"030335e83f5b477ff86eaa8f9d9b1d06\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.908821212415404,\"y\":37.78342565615733,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989112812653\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اتوسرویس مرکزی شهر آریش\",\"location\":{\"x\":48.908821212415404,\"y\":37.78342565615733,\"valid\":true},\"crowdId\":\"030335e83f5b477ff86eaa8f9d9b1d06\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اتوسرویس مرکزی شهر آریش\",\"crowdId\":\"030335e83f5b477ff86eaa8f9d9b1d06\",\"zoom\":19.0,\"location\":{\"x\":48.908821212415404,\"y\":37.78342565615733,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9087593,
+     37.7834894
+    ]
+   },
+   "properties": {
+    "name": "نان لواشی اسکندری",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": "09119815300",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3371ada370d9f73a078775979eb9a1ed",
+    "poi_id": "poi_384284",
+    "neshan_url": "https://neshan.org/maps/places/3371ada370d9f73a078775979eb9a1ed",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_384284",
+     "title": "نان لواشی اسکندری",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.9087593,
+      "y": 37.78348939999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "3371ada370d9f73a078775979eb9a1ed",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نان لواشی اسکندری\",\"crowdId\":\"3371ada370d9f73a078775979eb9a1ed\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9087593,\"y\":37.78348939999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09119815300\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نان لواشی اسکندری\",\"location\":{\"x\":48.9087593,\"y\":37.78348939999999,\"valid\":true},\"crowdId\":\"3371ada370d9f73a078775979eb9a1ed\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نان لواشی اسکندری\",\"crowdId\":\"3371ada370d9f73a078775979eb9a1ed\",\"zoom\":17.5,\"location\":{\"x\":48.9087593,\"y\":37.78348939999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9088732,
+     37.783126
+    ]
+   },
+   "properties": {
+    "name": "اداره اوقاف و امور خیریه",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b0c616694c855968da932e3fa1ac67fa",
+    "poi_id": "poi_1234668",
+    "neshan_url": "https://neshan.org/maps/places/b0c616694c855968da932e3fa1ac67fa",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1234668",
+     "title": "اداره اوقاف و امور خیریه",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.908873169389175,
+      "y": 37.7831260361466
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b0c616694c855968da932e3fa1ac67fa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره اوقاف و امور خیریه\",\"crowdId\":\"b0c616694c855968da932e3fa1ac67fa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.908873169389175,\"y\":37.7831260361466,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره اوقاف و امور خیریه\",\"location\":{\"x\":48.908873169389175,\"y\":37.7831260361466,\"valid\":true},\"crowdId\":\"b0c616694c855968da932e3fa1ac67fa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره اوقاف و امور خیریه\",\"crowdId\":\"b0c616694c855968da932e3fa1ac67fa\",\"zoom\":18.0,\"location\":{\"x\":48.908873169389175,\"y\":37.7831260361466,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9083381,
+     37.784797
+    ]
+   },
+   "properties": {
+    "name": "نانوایی لواش خجسته",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": "09116576185",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/7f9/3955415_14610938_Thumbnail.jpeg"
+    ],
+    "hash_id": "27fbd60da36cc037668fb47f54cd3ee8",
+    "poi_id": "poi_8130874",
+    "neshan_url": "https://neshan.org/maps/places/27fbd60da36cc037668fb47f54cd3ee8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8130874",
+     "title": "نانوایی لواش خجسته",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.90833813198995,
+      "y": 37.78479700529165
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "27fbd60da36cc037668fb47f54cd3ee8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7f9/3955415_14610938_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی لواش خجسته\",\"crowdId\":\"27fbd60da36cc037668fb47f54cd3ee8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90833813198995,\"y\":37.78479700529165,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09116576185\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی لواش خجسته\",\"location\":{\"x\":48.90833813198995,\"y\":37.78479700529165,\"valid\":true},\"crowdId\":\"27fbd60da36cc037668fb47f54cd3ee8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی لواش خجسته\",\"crowdId\":\"27fbd60da36cc037668fb47f54cd3ee8\",\"zoom\":17.5,\"location\":{\"x\":48.90833813198995,\"y\":37.78479700529165,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9088923,
+     37.7836854
+    ]
+   },
+   "properties": {
+    "name": "اتو مکانیکی تخصصی استاندارد",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/762/1695669_7033658_Thumbnail.jpeg"
+    ],
+    "hash_id": "76229d9d64921abbdcf7a80fb7cab7ba",
+    "poi_id": "poi_7223825",
+    "neshan_url": "https://neshan.org/maps/places/76229d9d64921abbdcf7a80fb7cab7ba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7223825",
+     "title": "اتو مکانیکی تخصصی استاندارد",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.908892282166725,
+      "y": 37.783685420813626
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "76229d9d64921abbdcf7a80fb7cab7ba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/762/1695669_7033658_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"اتو مکانیکی تخصصی استاندارد\",\"crowdId\":\"76229d9d64921abbdcf7a80fb7cab7ba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.908892282166725,\"y\":37.783685420813626,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اتو مکانیکی تخصصی استاندارد\",\"location\":{\"x\":48.908892282166725,\"y\":37.783685420813626,\"valid\":true},\"crowdId\":\"76229d9d64921abbdcf7a80fb7cab7ba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اتو مکانیکی تخصصی استاندارد\",\"crowdId\":\"76229d9d64921abbdcf7a80fb7cab7ba\",\"zoom\":19.0,\"location\":{\"x\":48.908892282166725,\"y\":37.783685420813626,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9085696,
+     37.7836166
+    ]
+   },
+   "properties": {
+    "name": "رستوران آق اولر",
+    "address": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": "01344234419",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.1,
+    "votes": "103 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d05/1701300_7059240_Thumbnail.jpeg"
+    ],
+    "hash_id": "07510ef7d0817aefca61a472ba0a72ae",
+    "poi_id": "poi_48854",
+    "neshan_url": "https://neshan.org/maps/places/07510ef7d0817aefca61a472ba0a72ae",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_48854",
+     "title": "رستوران آق اولر",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 48.90856959999999,
+      "y": 37.7836166
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "07510ef7d0817aefca61a472ba0a72ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.1,
+      "vote": "103 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d05/1701300_7059240_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"رستوران آق اولر\",\"crowdId\":\"07510ef7d0817aefca61a472ba0a72ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90856959999999,\"y\":37.7836166,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344234419\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.zmat.ir/13114402\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رستوران آق اولر\",\"location\":{\"x\":48.90856959999999,\"y\":37.7836166,\"valid\":true},\"crowdId\":\"07510ef7d0817aefca61a472ba0a72ae\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رستوران آق اولر\",\"crowdId\":\"07510ef7d0817aefca61a472ba0a72ae\",\"zoom\":17.5,\"location\":{\"x\":48.90856959999999,\"y\":37.7836166,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9085948,
+     37.7835469
+    ]
+   },
+   "properties": {
+    "name": "لوازم بهداشتی و ساختمانی همساز",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "مرتبط با صنعت ساختمان",
+    "category_id": "building_materials",
+    "category_group": "place",
+    "phone": "09112815892",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6682c577221760768d7000558c8a8858",
+    "poi_id": "poi_130280",
+    "neshan_url": "https://neshan.org/maps/places/6682c577221760768d7000558c8a8858",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_130280",
+     "title": "لوازم بهداشتی و ساختمانی همساز",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "place",
+     "type": "building_materials",
+     "location": {
+      "x": 48.90859479999999,
+      "y": 37.7835469
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "مرتبط با صنعت ساختمان",
+     "crowdId": "6682c577221760768d7000558c8a8858",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم بهداشتی و ساختمانی همساز\",\"crowdId\":\"6682c577221760768d7000558c8a8858\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90859479999999,\"y\":37.7835469,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09112815892\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم بهداشتی و ساختمانی همساز\",\"location\":{\"x\":48.90859479999999,\"y\":37.7835469,\"valid\":true},\"crowdId\":\"6682c577221760768d7000558c8a8858\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم بهداشتی و ساختمانی همساز\",\"crowdId\":\"6682c577221760768d7000558c8a8858\",\"zoom\":19.0,\"location\":{\"x\":48.90859479999999,\"y\":37.7835469,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9081293,
+     37.7851135
+    ]
+   },
+   "properties": {
+    "name": "ابزار فروشی اکرامی",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": "01344252692",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "101a963caaedd8d764a44ae6221b4cc0",
+    "poi_id": "poi_154692",
+    "neshan_url": "https://neshan.org/maps/places/101a963caaedd8d764a44ae6221b4cc0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_154692",
+     "title": "ابزار فروشی اکرامی",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 48.9081293,
+      "y": 37.7851135
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "101a963caaedd8d764a44ae6221b4cc0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ابزار فروشی اکرامی\",\"crowdId\":\"101a963caaedd8d764a44ae6221b4cc0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.9081293,\"y\":37.7851135,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344252692\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزار فروشی اکرامی\",\"location\":{\"x\":48.9081293,\"y\":37.7851135,\"valid\":true},\"crowdId\":\"101a963caaedd8d764a44ae6221b4cc0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزار فروشی اکرامی\",\"crowdId\":\"101a963caaedd8d764a44ae6221b4cc0\",\"zoom\":18.0,\"location\":{\"x\":48.9081293,\"y\":37.7851135,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.908496,
+     37.784435
+    ]
+   },
+   "properties": {
+    "name": "کلینیک تخصصی نیایش",
+    "address": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09113859973",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "d856d22139552e1e857d5919d5b498e5",
+    "poi_id": "poi_8562742",
+    "neshan_url": "https://neshan.org/maps/places/d856d22139552e1e857d5919d5b498e5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8562742",
+     "title": "کلینیک تخصصی نیایش",
+     "subtitle": "گیلان، تالش، بلوار تالشان، کاوس محمد پور (شهرک مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.908495993191885,
+      "y": 37.78443499550436
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "d856d22139552e1e857d5919d5b498e5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کلینیک تخصصی نیایش\",\"crowdId\":\"d856d22139552e1e857d5919d5b498e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.908495993191885,\"y\":37.78443499550436,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09113859973\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کلینیک تخصصی نیایش\",\"location\":{\"x\":48.908495993191885,\"y\":37.78443499550436,\"valid\":true},\"crowdId\":\"d856d22139552e1e857d5919d5b498e5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کلینیک تخصصی نیایش\",\"crowdId\":\"d856d22139552e1e857d5919d5b498e5\",\"zoom\":19.0,\"location\":{\"x\":48.908495993191885,\"y\":37.78443499550436,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9090859,
+     37.7824556
+    ]
+   },
+   "properties": {
+    "name": "قبرستان ترشابر",
+    "address": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "آرامستان",
+    "category_id": "cemetery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "ed2d56ecb9735efe0724e0099c53bdae",
+    "poi_id": "poi_520622",
+    "neshan_url": "https://neshan.org/maps/places/ed2d56ecb9735efe0724e0099c53bdae",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_520622",
+     "title": "قبرستان ترشابر",
+     "subtitle": "گیلان، تالش، بلوار تالشان (شهرک مخابرات)",
+     "category": "place",
+     "type": "cemetery",
+     "location": {
+      "x": 48.90908588962579,
+      "y": 37.782455578454694
+     },
+     "zoom": 15,
+     "iconUri": "64/cemetery.png",
+     "typeTitle": "آرامستان",
+     "crowdId": "ed2d56ecb9735efe0724e0099c53bdae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cemetery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"قبرستان ترشابر\",\"crowdId\":\"ed2d56ecb9735efe0724e0099c53bdae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90908588962579,\"y\":37.782455578454694,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قبرستان ترشابر\",\"location\":{\"x\":48.90908588962579,\"y\":37.782455578454694,\"valid\":true},\"crowdId\":\"ed2d56ecb9735efe0724e0099c53bdae\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قبرستان ترشابر\",\"crowdId\":\"ed2d56ecb9735efe0724e0099c53bdae\",\"zoom\":15.0,\"location\":{\"x\":48.90908588962579,\"y\":37.782455578454694,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9081502,
+     37.7830075
+    ]
+   },
+   "properties": {
+    "name": "مرکز تخصصی کربن زدایی خودرو",
+    "address": "گیلان، تالش، بلوار تالشان، جوان، جوان یک (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09107860275",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e32/1316704_5215476_Thumbnail.jpeg"
+    ],
+    "hash_id": "e32c499a66ea01b1a12c51865e324653",
+    "poi_id": "poi_6282002",
+    "neshan_url": "https://neshan.org/maps/places/e32c499a66ea01b1a12c51865e324653",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6282002",
+     "title": "مرکز تخصصی کربن زدایی خودرو",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان، جوان یک (شهرک مخابرات)",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 48.90815019607544,
+      "y": 37.783007514935875
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "e32c499a66ea01b1a12c51865e324653",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e32/1316704_5215476_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مرکز تخصصی کربن زدایی خودرو\",\"crowdId\":\"e32c499a66ea01b1a12c51865e324653\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90815019607544,\"y\":37.783007514935875,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09107860275\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تخصصی کربن زدایی خودرو\",\"location\":{\"x\":48.90815019607544,\"y\":37.783007514935875,\"valid\":true},\"crowdId\":\"e32c499a66ea01b1a12c51865e324653\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تخصصی کربن زدایی خودرو\",\"crowdId\":\"e32c499a66ea01b1a12c51865e324653\",\"zoom\":19.0,\"location\":{\"x\":48.90815019607544,\"y\":37.783007514935875,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9042731,
+     37.7861065
+    ]
+   },
+   "properties": {
+    "name": "دبستان غیردولتی اقبال تالش",
+    "address": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": "01344233173",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a16/980294_3608733_Thumbnail.jpeg"
+    ],
+    "hash_id": "a16a507eff847be8cedad1fcaf6b742a",
+    "poi_id": "poi_6675927",
+    "neshan_url": "https://neshan.org/maps/places/a16a507eff847be8cedad1fcaf6b742a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6675927",
+     "title": "دبستان غیردولتی اقبال تالش",
+     "subtitle": "گیلان، تالش، بلوار تالشان، شهید مصطفی خمینی، چمران (شهرک مخابرات)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 48.90427314285086,
+      "y": 37.786106511858584
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "a16a507eff847be8cedad1fcaf6b742a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a16/980294_3608733_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبستان غیردولتی اقبال تالش\",\"crowdId\":\"a16a507eff847be8cedad1fcaf6b742a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90427314285086,\"y\":37.786106511858584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344233173\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبستان غیردولتی اقبال تالش\",\"location\":{\"x\":48.90427314285086,\"y\":37.786106511858584,\"valid\":true},\"crowdId\":\"a16a507eff847be8cedad1fcaf6b742a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبستان غیردولتی اقبال تالش\",\"crowdId\":\"a16a507eff847be8cedad1fcaf6b742a\",\"zoom\":19.0,\"location\":{\"x\":48.90427314285086,\"y\":37.786106511858584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9084094,
+     37.783199
+    ]
+   },
+   "properties": {
+    "name": "آموزشگاه خیاطی و طراحی لباس حمراء مد",
+    "address": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیاطی",
+    "category_id": "tailor",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "db2362c58a6d55581ff167308bf56771",
+    "poi_id": "poi_8253203",
+    "neshan_url": "https://neshan.org/maps/places/db2362c58a6d55581ff167308bf56771",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8253203",
+     "title": "آموزشگاه خیاطی و طراحی لباس حمراء مد",
+     "subtitle": "گیلان، تالش، بلوار تالشان، جوان (شهرک مخابرات)",
+     "category": "place",
+     "type": "tailor",
+     "location": {
+      "x": 48.90840940287499,
+      "y": 37.783199036679584
+     },
+     "zoom": 18,
+     "iconUri": "64/tailor.png",
+     "typeTitle": "خیاطی",
+     "crowdId": "db2362c58a6d55581ff167308bf56771",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tailor.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"آموزشگاه خیاطی و طراحی لباس حمراء مد\",\"crowdId\":\"db2362c58a6d55581ff167308bf56771\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.90840940287499,\"y\":37.783199036679584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آموزشگاه خیاطی و طراحی لباس حمراء مد\",\"location\":{\"x\":48.90840940287499,\"y\":37.783199036679584,\"valid\":true},\"crowdId\":\"db2362c58a6d55581ff167308bf56771\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آموزشگاه خیاطی و طراحی لباس حمراء مد\",\"crowdId\":\"db2362c58a6d55581ff167308bf56771\",\"zoom\":18.0,\"location\":{\"x\":48.90840940287499,\"y\":37.783199036679584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9016055,
+     37.7923715
+    ]
+   },
+   "properties": {
+    "name": "شهید مصطفی خمینی",
+    "address": "گیلان، تالش، شهید مصطفی خمینی",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57049634",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57049634",
+     "title": "شهید مصطفی خمینی",
+     "subtitle": "گیلان، تالش، شهید مصطفی خمینی",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 48.90160551075849,
+      "y": 37.79237146888824
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"title\":\"شهید مصطفی خمینی\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.90160551075849,\"y\":37.79237146888824}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهید مصطفی خمینی\",\"location\":{\"x\":48.90160551075849,\"y\":37.79237146888824}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهید مصطفی خمینی\",\"zoom\":15.0,\"location\":{\"x\":48.90160551075849,\"y\":37.79237146888824}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9075356,
+     37.7841131
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهید کاووس محمدپور",
+    "address": "گیلان، تالش، خیابان شهید کاووس محمدپور (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Talesh",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57141971",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57141971",
+     "title": "خیابان شهید کاووس محمدپور",
+     "subtitle": "گیلان، تالش، خیابان شهید کاووس محمدپور (شهرک مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.907535550000006,
+      "y": 37.78411305
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان شهید کاووس محمدپور\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.907535550000006,\"y\":37.78411305}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهید کاووس محمدپور\",\"location\":{\"x\":48.907535550000006,\"y\":37.78411305}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهید کاووس محمدپور\",\"zoom\":17.0,\"location\":{\"x\":48.907535550000006,\"y\":37.78411305}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

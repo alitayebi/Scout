@@ -1,0 +1,137 @@
+{
+ "type": "FeatureCollection",
+ "name": "Narmashir",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.894Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.6577713,
+     28.9161028
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهیدچمن ",
+    "address": "نرماشیر، روستای شهید چمن، خیابان پنجم دیماه، جنب حسینیه فاطمه الزهرا",
+    "address_city": null,
+    "county": "Narmashir",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03444279012",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/a0f/1027818_3827699_Thumbnail.jpeg"
+    ],
+    "hash_id": "a0f5f0cf6db8ce1823c96d1c69de062e",
+    "poi_id": "poi_6710380",
+    "neshan_url": "https://neshan.org/maps/places/a0f5f0cf6db8ce1823c96d1c69de062e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6710380",
+     "title": "مخابرات شهیدچمن ",
+     "subtitle": "نرماشیر، روستای شهید چمن، خیابان پنجم دیماه، جنب حسینیه فاطمه الزهرا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.657771346050666,
+      "y": 28.91610283355723
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a0f5f0cf6db8ce1823c96d1c69de062e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a0f/1027818_3827699_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهیدچمن \",\"crowdId\":\"a0f5f0cf6db8ce1823c96d1c69de062e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.657771346050666,\"y\":28.91610283355723}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"03444279012\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهیدچمن \",\"crowdId\":\"a0f5f0cf6db8ce1823c96d1c69de062e\",\"zoom\":18.0,\"location\":{\"x\":58.657771346050666,\"y\":28.91610283355723}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

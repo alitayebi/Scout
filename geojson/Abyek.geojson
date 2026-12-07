@@ -1,0 +1,124 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abyek",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.888Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1148881,
+     36.1369817
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حسن آباد کلج",
+    "address": "استان قزوین، شهرستان البرز",
+    "address_city": null,
+    "county": "Abyek",
+    "province": "قزوین",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e5cc370557afd66c934dc595d4cada5b",
+    "poi_id": "poi_6900011",
+    "neshan_url": "https://neshan.org/maps/places/e5cc370557afd66c934dc595d4cada5b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.696Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6900011",
+     "title": "مخابرات حسن آباد کلج",
+     "subtitle": "استان قزوین، شهرستان البرز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.114888081484075,
+      "y": 36.13698166848735
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e5cc370557afd66c934dc595d4cada5b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حسن آباد کلج\",\"crowdId\":\"e5cc370557afd66c934dc595d4cada5b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.114888081484075,\"y\":36.13698166848735}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات حسن آباد کلج\",\"location\":{\"x\":50.114888081484075,\"y\":36.13698166848735},\"crowdId\":\"e5cc370557afd66c934dc595d4cada5b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حسن آباد کلج\",\"crowdId\":\"e5cc370557afd66c934dc595d4cada5b\",\"zoom\":18.0,\"location\":{\"x\":50.114888081484075,\"y\":36.13698166848735}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

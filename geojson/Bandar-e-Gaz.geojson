@@ -1,0 +1,705 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bandar-e-Gaz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.807Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9460756,
+     36.7782519
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات سابق",
+    "address": "گلستان، بندرگز، بلوار امام خمینی، فرشاد رحمانی انقلاب 59، مخابرات سابق",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56730186_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56730186_0",
+     "title": "خیابان مخابرات سابق",
+     "subtitle": "گلستان، بندرگز، بلوار امام خمینی، فرشاد رحمانی انقلاب 59، مخابرات سابق",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 53.94607563204482,
+      "y": 36.77825188716659
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات سابق\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":53.94607563204482,\"y\":36.77825188716659,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات سابق\",\"location\":{\"x\":53.94607563204482,\"y\":36.77825188716659,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات سابق\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":53.94607563204482,\"y\":36.77825188716659,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9493897,
+     36.7703202
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بندرگز",
+    "address": "گلستان، بندرگز، امام خمینی",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a67/799114_2800648_Thumbnail.jpeg"
+    ],
+    "hash_id": "a6769a09fc20145a473744deaa1dccb3",
+    "poi_id": "poi_592746",
+    "neshan_url": "https://neshan.org/maps/places/a6769a09fc20145a473744deaa1dccb3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_592746",
+     "title": "اداره مخابرات بندرگز",
+     "subtitle": "گلستان، بندرگز، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.949389668675586,
+      "y": 36.770320228811386
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a6769a09fc20145a473744deaa1dccb3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a67/799114_2800648_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بندرگز\",\"crowdId\":\"a6769a09fc20145a473744deaa1dccb3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.949389668675586,\"y\":36.770320228811386,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات بندرگز\",\"location\":{\"x\":53.949389668675586,\"y\":36.770320228811386,\"valid\":true},\"crowdId\":\"a6769a09fc20145a473744deaa1dccb3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بندرگز\",\"crowdId\":\"a6769a09fc20145a473744deaa1dccb3\",\"zoom\":18.0,\"location\":{\"x\":53.949389668675586,\"y\":36.770320228811386,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.949359,
+     36.7702696
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید کرد افشار بندرگز",
+    "address": "گلستان، بندرگز، امام خمینی",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "98ac97db71f45aaf0def77f8b9d193e6",
+    "poi_id": "poi_580927",
+    "neshan_url": "https://neshan.org/maps/places/98ac97db71f45aaf0def77f8b9d193e6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_580927",
+     "title": "مرکز مخابرات شهید کرد افشار بندرگز",
+     "subtitle": "گلستان، بندرگز، امام خمینی",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 53.9493589887545,
+      "y": 36.770269557907184
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "98ac97db71f45aaf0def77f8b9d193e6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید کرد افشار بندرگز\",\"crowdId\":\"98ac97db71f45aaf0def77f8b9d193e6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.9493589887545,\"y\":36.770269557907184,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید کرد افشار بندرگز\",\"location\":{\"x\":53.9493589887545,\"y\":36.770269557907184,\"valid\":true},\"crowdId\":\"98ac97db71f45aaf0def77f8b9d193e6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید کرد افشار بندرگز\",\"crowdId\":\"98ac97db71f45aaf0def77f8b9d193e6\",\"zoom\":18.0,\"location\":{\"x\":53.9493589887545,\"y\":36.770269557907184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9462474,
+     36.7773076
+    ]
+   },
+   "properties": {
+    "name": "نانوایی نان تافتون مازنی",
+    "address": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e7b79315508410cf66811710af692810",
+    "poi_id": "poi_5996113",
+    "neshan_url": "https://neshan.org/maps/places/e7b79315508410cf66811710af692810",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5996113",
+     "title": "نانوایی نان تافتون مازنی",
+     "subtitle": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 53.94624742359236,
+      "y": 36.77730762478032
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "e7b79315508410cf66811710af692810",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی نان تافتون مازنی\",\"crowdId\":\"e7b79315508410cf66811710af692810\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.94624742359236,\"y\":36.77730762478032,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی نان تافتون مازنی\",\"location\":{\"x\":53.94624742359236,\"y\":36.77730762478032,\"valid\":true},\"crowdId\":\"e7b79315508410cf66811710af692810\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی نان تافتون مازنی\",\"crowdId\":\"e7b79315508410cf66811710af692810\",\"zoom\":17.5,\"location\":{\"x\":53.94624742359236,\"y\":36.77730762478032,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9461783,
+     36.777409
+    ]
+   },
+   "properties": {
+    "name": "نانوایی بربری",
+    "address": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3dff35d8957b48f5ab5f288ff74b533d",
+    "poi_id": "poi_6003763",
+    "neshan_url": "https://neshan.org/maps/places/3dff35d8957b48f5ab5f288ff74b533d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6003763",
+     "title": "نانوایی بربری",
+     "subtitle": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 53.94617826673034,
+      "y": 36.77740897229263
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "3dff35d8957b48f5ab5f288ff74b533d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی بربری\",\"crowdId\":\"3dff35d8957b48f5ab5f288ff74b533d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.94617826673034,\"y\":36.77740897229263,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی بربری\",\"location\":{\"x\":53.94617826673034,\"y\":36.77740897229263,\"valid\":true},\"crowdId\":\"3dff35d8957b48f5ab5f288ff74b533d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی بربری\",\"crowdId\":\"3dff35d8957b48f5ab5f288ff74b533d\",\"zoom\":17.5,\"location\":{\"x\":53.94617826673034,\"y\":36.77740897229263,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9459208,
+     36.7779865
+    ]
+   },
+   "properties": {
+    "name": "کوچه عدالت 1",
+    "address": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق، عدالت 1",
+    "address_city": null,
+    "county": "Bandar-e-Gaz",
+    "province": "گلستان",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56528087_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56528087_0",
+     "title": "کوچه عدالت 1",
+     "subtitle": "گلستان، بندرگز، بلوار امام خمینی، پاسداران غربی، مخابرات سابق، عدالت 1",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 53.945920799999996,
+      "y": 36.77798645
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه عدالت 1\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":53.945920799999996,\"y\":36.77798645,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه عدالت 1\",\"location\":{\"x\":53.945920799999996,\"y\":36.77798645,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه عدالت 1\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":53.945920799999996,\"y\":36.77798645,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

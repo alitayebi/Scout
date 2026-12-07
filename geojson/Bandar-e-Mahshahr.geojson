@@ -1,0 +1,569 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bandar-e-Mahshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.818Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0493498,
+     30.5570681
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خوزستان، بندر امام خمینی، بلوار ایت الله خامنه ای",
+    "address_city": null,
+    "county": "Bandar-e-Mahshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "ce8cbf7d696e49fda114dd83f11e3cd6",
+    "poi_id": "poi_1414770",
+    "neshan_url": "https://neshan.org/maps/places/ce8cbf7d696e49fda114dd83f11e3cd6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1414770",
+     "title": "اداره مخابرات",
+     "subtitle": "خوزستان، بندر امام خمینی، بلوار ایت الله خامنه ای",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.049349781270664,
+      "y": 30.557068054218806
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ce8cbf7d696e49fda114dd83f11e3cd6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"ce8cbf7d696e49fda114dd83f11e3cd6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.049349781270664,\"y\":30.557068054218806,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":49.049349781270664,\"y\":30.557068054218806,\"valid\":true},\"crowdId\":\"ce8cbf7d696e49fda114dd83f11e3cd6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"ce8cbf7d696e49fda114dd83f11e3cd6\",\"zoom\":18.0,\"location\":{\"x\":49.049349781270664,\"y\":30.557068054218806,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0543279,
+     30.5557089
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "خوزستان، بندر امام خمینی، امام خمینی، بلوار کلانتری 18، 17 شهریور",
+    "address_city": null,
+    "county": "Bandar-e-Mahshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "440889fca1298b48fc0cfe9384e01e51",
+    "poi_id": "poi_1715505",
+    "neshan_url": "https://neshan.org/maps/places/440889fca1298b48fc0cfe9384e01e51",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1715505",
+     "title": "مرکز مخابرات",
+     "subtitle": "خوزستان، بندر امام خمینی، امام خمینی، بلوار کلانتری 18، 17 شهریور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.054327946635986,
+      "y": 30.555708878742156
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "440889fca1298b48fc0cfe9384e01e51",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"440889fca1298b48fc0cfe9384e01e51\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.054327946635986,\"y\":30.555708878742156,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":49.054327946635986,\"y\":30.555708878742156,\"valid\":true},\"crowdId\":\"440889fca1298b48fc0cfe9384e01e51\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"440889fca1298b48fc0cfe9384e01e51\",\"zoom\":18.0,\"location\":{\"x\":49.054327946635986,\"y\":30.555708878742156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1882209,
+     30.5539301
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی",
+    "address": "خوزستان، بندر ماهشهر، بلوار ایت الله طالقانی، بلوار مصلی",
+    "address_city": null,
+    "county": "Bandar-e-Mahshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e3774de606a1467251cb3fa8fe756442",
+    "poi_id": "poi_1938225",
+    "neshan_url": "https://neshan.org/maps/places/e3774de606a1467251cb3fa8fe756442",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1938225",
+     "title": "مخابرات مرکزی",
+     "subtitle": "خوزستان، بندر ماهشهر، بلوار ایت الله طالقانی، بلوار مصلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.18822091958038,
+      "y": 30.553930121057903
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e3774de606a1467251cb3fa8fe756442",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی\",\"crowdId\":\"e3774de606a1467251cb3fa8fe756442\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.18822091958038,\"y\":30.553930121057903,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزی\",\"location\":{\"x\":49.18822091958038,\"y\":30.553930121057903,\"valid\":true},\"crowdId\":\"e3774de606a1467251cb3fa8fe756442\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی\",\"crowdId\":\"e3774de606a1467251cb3fa8fe756442\",\"zoom\":18.0,\"location\":{\"x\":49.18822091958038,\"y\":30.553930121057903,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1726777,
+     30.5416138
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات تاسیسات بندری",
+    "address": "خوزستان، بندر ماهشهر، صنایع پتروشیمی",
+    "address_city": null,
+    "county": "Bandar-e-Mahshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f8174ddbc561be11ff9e4e43cb6eb7e7",
+    "poi_id": "poi_2050035",
+    "neshan_url": "https://neshan.org/maps/places/f8174ddbc561be11ff9e4e43cb6eb7e7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2050035",
+     "title": "اداره مخابرات تاسیسات بندری",
+     "subtitle": "خوزستان، بندر ماهشهر، صنایع پتروشیمی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.17267773787405,
+      "y": 30.54161379400722
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f8174ddbc561be11ff9e4e43cb6eb7e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات تاسیسات بندری\",\"crowdId\":\"f8174ddbc561be11ff9e4e43cb6eb7e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.17267773787405,\"y\":30.54161379400722,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات تاسیسات بندری\",\"location\":{\"x\":49.17267773787405,\"y\":30.54161379400722,\"valid\":true},\"crowdId\":\"f8174ddbc561be11ff9e4e43cb6eb7e7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات تاسیسات بندری\",\"crowdId\":\"f8174ddbc561be11ff9e4e43cb6eb7e7\",\"zoom\":18.0,\"location\":{\"x\":49.17267773787405,\"y\":30.54161379400722,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1752441,
+     30.7078998
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خوزستان، شهید چمران، بلوار ولیعصر",
+    "address_city": null,
+    "county": "Bandar-e-Mahshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "42a94a74828d4a665161b1319f39b0bd",
+    "poi_id": "poi_6281061",
+    "neshan_url": "https://neshan.org/maps/places/42a94a74828d4a665161b1319f39b0bd",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6281061",
+     "title": "اداره مخابرات",
+     "subtitle": "خوزستان، شهید چمران، بلوار ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.17524405994746,
+      "y": 30.707899810431716
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "42a94a74828d4a665161b1319f39b0bd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"42a94a74828d4a665161b1319f39b0bd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.17524405994746,\"y\":30.707899810431716}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"42a94a74828d4a665161b1319f39b0bd\",\"zoom\":18.0,\"location\":{\"x\":49.17524405994746,\"y\":30.707899810431716}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

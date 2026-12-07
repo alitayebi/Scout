@@ -1,0 +1,3338 @@
+{
+ "type": "FeatureCollection",
+ "name": "Malayer",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.757Z",
+  "feature_count": 29
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0380733,
+     34.176718
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان ملایر، بخش زند، احمدیه - گلپراباد",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7223b6f2a824d30af04c714354624138",
+    "poi_id": "poi_6315844",
+    "neshan_url": "https://neshan.org/maps/places/7223b6f2a824d30af04c714354624138",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6315844",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش زند، احمدیه - گلپراباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.03807333568128,
+      "y": 34.176718005194004
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7223b6f2a824d30af04c714354624138",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"7223b6f2a824d30af04c714354624138\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.03807333568128,\"y\":34.176718005194004,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.03807333568128,\"y\":34.176718005194004,\"valid\":true},\"crowdId\":\"7223b6f2a824d30af04c714354624138\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"7223b6f2a824d30af04c714354624138\",\"zoom\":18.0,\"location\":{\"x\":49.03807333568128,\"y\":34.176718005194004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8284885,
+     34.298051
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان همدان، ملایر، بلوار سیف الدوله (محله شهید رجایی)",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ca6/1397151_5599858_Thumbnail.jpeg"
+    ],
+    "hash_id": "ca6a3029b4344549216c1237b0edcc44",
+    "poi_id": "poi_592108",
+    "neshan_url": "https://neshan.org/maps/places/ca6a3029b4344549216c1237b0edcc44",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_592108",
+     "title": "اداره مخابرات",
+     "subtitle": "استان همدان، ملایر، بلوار سیف الدوله (محله شهید رجایی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.82848852673727,
+      "y": 34.298051021347824
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ca6a3029b4344549216c1237b0edcc44",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ca6/1397151_5599858_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"ca6a3029b4344549216c1237b0edcc44\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.82848852673727,\"y\":34.298051021347824,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":48.82848852673727,\"y\":34.298051021347824,\"valid\":true},\"crowdId\":\"ca6a3029b4344549216c1237b0edcc44\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"ca6a3029b4344549216c1237b0edcc44\",\"zoom\":18.0,\"location\":{\"x\":48.82848852673727,\"y\":34.298051021347824,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7033482,
+     34.2094805
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر سامن",
+    "address": "استان همدان، سامن، بلوار شهدا، امام، شهید مطهری",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "c00eede43d364633d2d3970ac3724445",
+    "poi_id": "poi_8007607",
+    "neshan_url": "https://neshan.org/maps/places/c00eede43d364633d2d3970ac3724445",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8007607",
+     "title": "مخابرات شهر سامن",
+     "subtitle": "استان همدان، سامن، بلوار شهدا، امام، شهید مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.70334817946534,
+      "y": 34.20948047663475
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c00eede43d364633d2d3970ac3724445",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر سامن\",\"crowdId\":\"c00eede43d364633d2d3970ac3724445\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.70334817946534,\"y\":34.20948047663475,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر سامن\",\"location\":{\"x\":48.70334817946534,\"y\":34.20948047663475,\"valid\":true},\"crowdId\":\"c00eede43d364633d2d3970ac3724445\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر سامن\",\"crowdId\":\"c00eede43d364633d2d3970ac3724445\",\"zoom\":18.0,\"location\":{\"x\":48.70334817946534,\"y\":34.20948047663475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6616386,
+     34.1440495
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان همدان، شهرستان ملایر، بخش سامن، صاحب الزمان، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56907605_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56907605_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش سامن، صاحب الزمان، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.66163857225779,
+      "y": 34.144049483263544
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.66163857225779,\"y\":34.144049483263544,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":48.66163857225779,\"y\":34.144049483263544,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.66163857225779,\"y\":34.144049483263544,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.832489,
+     34.3046245
+    ]
+   },
+   "properties": {
+    "name": "خیابان بن‌بست حامد (مخابرات)",
+    "address": "استان همدان، ملایر، بلوار مطهری، ازناوی، بن بست حامد (محله پشت سپاه)",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56679659_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56679659_1",
+     "title": "خیابان بن‌بست حامد (مخابرات)",
+     "subtitle": "استان همدان، ملایر، بلوار مطهری، ازناوی، بن بست حامد (محله پشت سپاه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.83248900380109,
+      "y": 34.30462445783233
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان بن‌بست حامد (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.83248900380109,\"y\":34.30462445783233,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان بن‌بست حامد (مخابرات)\",\"location\":{\"x\":48.83248900380109,\"y\":34.30462445783233,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان بن‌بست حامد (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.83248900380109,\"y\":34.30462445783233,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8314995,
+     34.3049248
+    ]
+   },
+   "properties": {
+    "name": "خیابان حامد (مخابرات)",
+    "address": "استان همدان، ملایر، شهید موسوی، خیابان 16 متری شکوفه، حامد (محله پشت سپاه)",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56781183_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56781183_1",
+     "title": "خیابان حامد (مخابرات)",
+     "subtitle": "استان همدان، ملایر، شهید موسوی، خیابان 16 متری شکوفه، حامد (محله پشت سپاه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.83149945363381,
+      "y": 34.3049248132884
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان حامد (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.83149945363381,\"y\":34.3049248132884,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان حامد (مخابرات)\",\"location\":{\"x\":48.83149945363381,\"y\":34.3049248132884,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان حامد (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.83149945363381,\"y\":34.3049248132884,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8158285,
+     34.3099177
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ولیعصر",
+    "address": "استان همدان، ملایر، مهدیه شمالی، ایمان (محله ایمان)",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988133344111",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "86b8d476d78208e73043c889f90d2934",
+    "poi_id": "poi_391959",
+    "neshan_url": "https://neshan.org/maps/places/86b8d476d78208e73043c889f90d2934",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_391959",
+     "title": "مخابرات ولیعصر",
+     "subtitle": "استان همدان، ملایر، مهدیه شمالی، ایمان (محله ایمان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.815828499999995,
+      "y": 34.30991770000001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "86b8d476d78208e73043c889f90d2934",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ولیعصر\",\"crowdId\":\"86b8d476d78208e73043c889f90d2934\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.815828499999995,\"y\":34.30991770000001,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988133344111\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ولیعصر\",\"location\":{\"x\":48.815828499999995,\"y\":34.30991770000001,\"valid\":true},\"crowdId\":\"86b8d476d78208e73043c889f90d2934\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ولیعصر\",\"crowdId\":\"86b8d476d78208e73043c889f90d2934\",\"zoom\":18.0,\"location\":{\"x\":48.815828499999995,\"y\":34.30991770000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8242789,
+     34.2949295
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید مدنی",
+    "address": "استان همدان، ملایر، فخریه (محله امیر کبیر)",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/da8/609335_1869440_Thumbnail.jpeg"
+    ],
+    "hash_id": "da82d4f69f34ccc9b9c75b372fcb4111",
+    "poi_id": "poi_322778",
+    "neshan_url": "https://neshan.org/maps/places/da82d4f69f34ccc9b9c75b372fcb4111",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_322778",
+     "title": "مرکز مخابرات شهید مدنی",
+     "subtitle": "استان همدان، ملایر، فخریه (محله امیر کبیر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.824278899999996,
+      "y": 34.29492949999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "da82d4f69f34ccc9b9c75b372fcb4111",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/da8/609335_1869440_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید مدنی\",\"crowdId\":\"da82d4f69f34ccc9b9c75b372fcb4111\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.824278899999996,\"y\":34.29492949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://malayer118.blogfa.com\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مدنی\",\"location\":{\"x\":48.824278899999996,\"y\":34.29492949999999,\"valid\":true},\"crowdId\":\"da82d4f69f34ccc9b9c75b372fcb4111\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مدنی\",\"crowdId\":\"da82d4f69f34ccc9b9c75b372fcb4111\",\"zoom\":18.0,\"location\":{\"x\":48.824278899999996,\"y\":34.29492949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.66202,
+     34.1442777
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان همدان، شهرستان ملایر، بخش سامن، صاحب الزمان، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08132357333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "06f21848ba39e85de46f964554107a86",
+    "poi_id": "poi_8178009",
+    "neshan_url": "https://neshan.org/maps/places/06f21848ba39e85de46f964554107a86",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8178009",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش سامن، صاحب الزمان، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.66202001717425,
+      "y": 34.14427766578469
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "06f21848ba39e85de46f964554107a86",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"06f21848ba39e85de46f964554107a86\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.66202001717425,\"y\":34.14427766578469,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132357333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":48.66202001717425,\"y\":34.14427766578469,\"valid\":true},\"crowdId\":\"06f21848ba39e85de46f964554107a86\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"06f21848ba39e85de46f964554107a86\",\"zoom\":18.0,\"location\":{\"x\":48.66202001717425,\"y\":34.14427766578469,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6486629,
+     34.3128405
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان ملایر، بخش سامن، شهرک دامداران، جاده ملایر - نهاوند",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8f564553fabc684a23b6219519aeb3cf",
+    "poi_id": "poi_6743826",
+    "neshan_url": "https://neshan.org/maps/places/8f564553fabc684a23b6219519aeb3cf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6743826",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش سامن، شهرک دامداران، جاده ملایر - نهاوند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.64866285970388,
+      "y": 34.31284050737801
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8f564553fabc684a23b6219519aeb3cf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8f564553fabc684a23b6219519aeb3cf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.64866285970388,\"y\":34.31284050737801,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.64866285970388,\"y\":34.31284050737801,\"valid\":true},\"crowdId\":\"8f564553fabc684a23b6219519aeb3cf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8f564553fabc684a23b6219519aeb3cf\",\"zoom\":18.0,\"location\":{\"x\":48.64866285970388,\"y\":34.31284050737801,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0836873,
+     34.2339081
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهدای گماسا",
+    "address": "استان همدان، شهرستان ملایر، جاده گماسا",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9e42c209f076eb169c444588c253881e",
+    "poi_id": "poi_6996373",
+    "neshan_url": "https://neshan.org/maps/places/9e42c209f076eb169c444588c253881e",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6996373",
+     "title": "مخابرات شهدای گماسا",
+     "subtitle": "استان همدان، شهرستان ملایر، جاده گماسا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.08368728301808,
+      "y": 34.23390805946904
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9e42c209f076eb169c444588c253881e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهدای گماسا\",\"crowdId\":\"9e42c209f076eb169c444588c253881e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.08368728301808,\"y\":34.23390805946904,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهدای گماسا\",\"location\":{\"x\":49.08368728301808,\"y\":34.23390805946904,\"valid\":true},\"crowdId\":\"9e42c209f076eb169c444588c253881e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهدای گماسا\",\"crowdId\":\"9e42c209f076eb169c444588c253881e\",\"zoom\":18.0,\"location\":{\"x\":49.08368728301808,\"y\":34.23390805946904,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5848621,
+     34.0886
+    ]
+   },
+   "properties": {
+    "name": "دفتر مخابرات",
+    "address": "استان همدان، شهرستان ملایر، بخش سامن، بروجرد - نهاوند، جاده رحمان آباد، امام حسین",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "05bed98c468420336925fcf10e48c64e",
+    "poi_id": "poi_6183313",
+    "neshan_url": "https://neshan.org/maps/places/05bed98c468420336925fcf10e48c64e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6183313",
+     "title": "دفتر مخابرات",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش سامن، بروجرد - نهاوند، جاده رحمان آباد، امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.58486208399316,
+      "y": 34.08859998991165
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "05bed98c468420336925fcf10e48c64e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مخابرات\",\"crowdId\":\"05bed98c468420336925fcf10e48c64e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.58486208399316,\"y\":34.08859998991165}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مخابرات\",\"crowdId\":\"05bed98c468420336925fcf10e48c64e\",\"zoom\":18.0,\"location\":{\"x\":48.58486208399316,\"y\":34.08859998991165}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6048122,
+     34.5315246
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57194326_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57194326_0",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 48.604812228838846,
+      "y": 34.53152455755856
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.604812228838846,\"y\":34.53152455755856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":48.604812228838846,\"y\":34.53152455755856,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6061168,
+     34.2993516
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان همدان، حسین اباد ناظم، جاده ملایر - نهاوند، بلوار فدک، رسالت، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56930253_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56930253_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان همدان، حسین اباد ناظم، جاده ملایر - نهاوند، بلوار فدک، رسالت، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.60611676306861,
+      "y": 34.29935158316179
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.60611676306861,\"y\":34.29935158316179,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.60611676306861,\"y\":34.29935158316179,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6639674,
+     34.5518876
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات عشاق",
+    "address": "استان همدان، شهرستان ملایر، بخش جوکار",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b99cd1a5a7e8887a2d1181a75c2544e7",
+    "poi_id": "poi_6854087",
+    "neshan_url": "https://neshan.org/maps/places/b99cd1a5a7e8887a2d1181a75c2544e7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6854087",
+     "title": "اداره مخابرات عشاق",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش جوکار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.66396737107965,
+      "y": 34.55188764743769
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b99cd1a5a7e8887a2d1181a75c2544e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات عشاق\",\"crowdId\":\"b99cd1a5a7e8887a2d1181a75c2544e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.66396737107965,\"y\":34.55188764743769,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات عشاق\",\"location\":{\"x\":48.66396737107965,\"y\":34.55188764743769,\"valid\":true},\"crowdId\":\"b99cd1a5a7e8887a2d1181a75c2544e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات عشاق\",\"crowdId\":\"b99cd1a5a7e8887a2d1181a75c2544e7\",\"zoom\":18.0,\"location\":{\"x\":48.66396737107965,\"y\":34.55188764743769,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7891216,
+     34.5595202
+    ]
+   },
+   "properties": {
+    "name": "مخابرات طاسبندی",
+    "address": "استان همدان، شهرستان ملایر، بخش جوکار، جاده طاسبندی",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "49c42da56870cb2c09c27cf34f6d8261",
+    "poi_id": "poi_6165645",
+    "neshan_url": "https://neshan.org/maps/places/49c42da56870cb2c09c27cf34f6d8261",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6165645",
+     "title": "مخابرات طاسبندی",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش جوکار، جاده طاسبندی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.78912161874986,
+      "y": 34.55952019359394
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "49c42da56870cb2c09c27cf34f6d8261",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات طاسبندی\",\"crowdId\":\"49c42da56870cb2c09c27cf34f6d8261\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.78912161874986,\"y\":34.55952019359394,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات طاسبندی\",\"location\":{\"x\":48.78912161874986,\"y\":34.55952019359394,\"valid\":true},\"crowdId\":\"49c42da56870cb2c09c27cf34f6d8261\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات طاسبندی\",\"crowdId\":\"49c42da56870cb2c09c27cf34f6d8261\",\"zoom\":18.0,\"location\":{\"x\":48.78912161874986,\"y\":34.55952019359394,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6050431,
+     34.5314426
+    ]
+   },
+   "properties": {
+    "name": "دفتر شورای اسلامی روستا",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08132143200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "76d6f828d7b2ff782a0338d33263c3b6",
+    "poi_id": "poi_107775",
+    "neshan_url": "https://neshan.org/maps/places/76d6f828d7b2ff782a0338d33263c3b6",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_107775",
+     "title": "دفتر شورای اسلامی روستا",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.6050431,
+      "y": 34.531442600000005
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "76d6f828d7b2ff782a0338d33263c3b6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر شورای اسلامی روستا\",\"crowdId\":\"76d6f828d7b2ff782a0338d33263c3b6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6050431,\"y\":34.531442600000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132143200\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر شورای اسلامی روستا\",\"location\":{\"x\":48.6050431,\"y\":34.531442600000005,\"valid\":true},\"crowdId\":\"76d6f828d7b2ff782a0338d33263c3b6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر شورای اسلامی روستا\",\"crowdId\":\"76d6f828d7b2ff782a0338d33263c3b6\",\"zoom\":18.0,\"location\":{\"x\":48.6050431,\"y\":34.531442600000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6060593,
+     34.5312605
+    ]
+   },
+   "properties": {
+    "name": "موبایل آرمان",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "08132143002",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f77/554081_1617588_Thumbnail.jpeg"
+    ],
+    "hash_id": "f77f482ae866fd1482f596611e60b4f3",
+    "poi_id": "poi_6358951",
+    "neshan_url": "https://neshan.org/maps/places/f77f482ae866fd1482f596611e60b4f3",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6358951",
+     "title": "موبایل آرمان",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 48.6060593,
+      "y": 34.53126050000001
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "f77f482ae866fd1482f596611e60b4f3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f77/554081_1617588_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"موبایل آرمان\",\"crowdId\":\"f77f482ae866fd1482f596611e60b4f3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6060593,\"y\":34.53126050000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132143002\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موبایل آرمان\",\"location\":{\"x\":48.6060593,\"y\":34.53126050000001,\"valid\":true},\"crowdId\":\"f77f482ae866fd1482f596611e60b4f3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موبایل آرمان\",\"crowdId\":\"f77f482ae866fd1482f596611e60b4f3\",\"zoom\":19.0,\"location\":{\"x\":48.6060593,\"y\":34.53126050000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6063481,
+     34.5295988
+    ]
+   },
+   "properties": {
+    "name": "پست بانک",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "08132143333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8c1056fea73c63abbd5db741cd47a00e",
+    "poi_id": "poi_337627",
+    "neshan_url": "https://neshan.org/maps/places/8c1056fea73c63abbd5db741cd47a00e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_337627",
+     "title": "پست بانک",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 48.606348100000005,
+      "y": 34.5295988
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "8c1056fea73c63abbd5db741cd47a00e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک\",\"crowdId\":\"8c1056fea73c63abbd5db741cd47a00e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.606348100000005,\"y\":34.5295988,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132143333\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک\",\"location\":{\"x\":48.606348100000005,\"y\":34.5295988,\"valid\":true},\"crowdId\":\"8c1056fea73c63abbd5db741cd47a00e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک\",\"crowdId\":\"8c1056fea73c63abbd5db741cd47a00e\",\"zoom\":18.0,\"location\":{\"x\":48.606348100000005,\"y\":34.5295988,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.602986,
+     34.533316
+    ]
+   },
+   "properties": {
+    "name": "کتابخانه آیت الله سید محمد میرشاهولد",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "کتابخانه",
+    "category_id": "library",
+    "category_group": "place",
+    "phone": "6578161319",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "13837a85738339c92a17d38c20b866c7",
+    "poi_id": "poi_5797603",
+    "neshan_url": "https://neshan.org/maps/places/13837a85738339c92a17d38c20b866c7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5797603",
+     "title": "کتابخانه آیت الله سید محمد میرشاهولد",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "library",
+     "location": {
+      "x": 48.60298600000001,
+      "y": 34.53331599999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/library.png",
+     "typeTitle": "کتابخانه",
+     "crowdId": "13837a85738339c92a17d38c20b866c7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/library.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"کتابخانه آیت الله سید محمد میرشاهولد\",\"crowdId\":\"13837a85738339c92a17d38c20b866c7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.60298600000001,\"y\":34.53331599999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"6578161319\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کتابخانه آیت الله سید محمد میرشاهولد\",\"location\":{\"x\":48.60298600000001,\"y\":34.53331599999999,\"valid\":true},\"crowdId\":\"13837a85738339c92a17d38c20b866c7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کتابخانه آیت الله سید محمد میرشاهولد\",\"crowdId\":\"13837a85738339c92a17d38c20b866c7\",\"zoom\":17.5,\"location\":{\"x\":48.60298600000001,\"y\":34.53331599999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4794374,
+     34.2585236
+    ]
+   },
+   "properties": {
+    "name": "مخابرات و پست بانک آبدر",
+    "address": "استان همدان، شهرستان ملایر، بخش سامن، جاده ملایر - نهاوند، جاده روستای ابدر، ازادی",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "08132176222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "50462db473f26200e1fc543c83b4fde5",
+    "poi_id": "poi_50263",
+    "neshan_url": "https://neshan.org/maps/places/50462db473f26200e1fc543c83b4fde5",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_50263",
+     "title": "مخابرات و پست بانک آبدر",
+     "subtitle": "استان همدان، شهرستان ملایر، بخش سامن، جاده ملایر - نهاوند، جاده روستای ابدر، ازادی",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 48.4794374,
+      "y": 34.25852359999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "50462db473f26200e1fc543c83b4fde5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات و پست بانک آبدر\",\"crowdId\":\"50462db473f26200e1fc543c83b4fde5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4794374,\"y\":34.25852359999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132176222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات و پست بانک آبدر\",\"location\":{\"x\":48.4794374,\"y\":34.25852359999999,\"valid\":true},\"crowdId\":\"50462db473f26200e1fc543c83b4fde5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات و پست بانک آبدر\",\"crowdId\":\"50462db473f26200e1fc543c83b4fde5\",\"zoom\":18.0,\"location\":{\"x\":48.4794374,\"y\":34.25852359999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6060131,
+     34.531713
+    ]
+   },
+   "properties": {
+    "name": "مرغ و گوشت",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": "09189515695",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2581aec85dc19bd42bdc662a19bef0e7",
+    "poi_id": "poi_118455",
+    "neshan_url": "https://neshan.org/maps/places/2581aec85dc19bd42bdc662a19bef0e7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_118455",
+     "title": "مرغ و گوشت",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 48.606013100000006,
+      "y": 34.531712999999996
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "2581aec85dc19bd42bdc662a19bef0e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرغ و گوشت\",\"crowdId\":\"2581aec85dc19bd42bdc662a19bef0e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.606013100000006,\"y\":34.531712999999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09189515695\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرغ و گوشت\",\"location\":{\"x\":48.606013100000006,\"y\":34.531712999999996,\"valid\":true},\"crowdId\":\"2581aec85dc19bd42bdc662a19bef0e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرغ و گوشت\",\"crowdId\":\"2581aec85dc19bd42bdc662a19bef0e7\",\"zoom\":18.0,\"location\":{\"x\":48.606013100000006,\"y\":34.531712999999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6059092,
+     34.5296066
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه خشک بار گنجی",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "فروشگاه آجیل و خشکبار",
+    "category_id": "nuts_store",
+    "category_group": "place",
+    "phone": "09197438426",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bae2f4f18d9a51ab026a4de177eadcb7",
+    "poi_id": "poi_606571",
+    "neshan_url": "https://neshan.org/maps/places/bae2f4f18d9a51ab026a4de177eadcb7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_606571",
+     "title": "فروشگاه خشک بار گنجی",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "nuts_store",
+     "location": {
+      "x": 48.60590919999999,
+      "y": 34.529606599999994
+     },
+     "zoom": 17,
+     "iconUri": "64/nuts_store.png",
+     "typeTitle": "فروشگاه آجیل و خشکبار",
+     "crowdId": "bae2f4f18d9a51ab026a4de177eadcb7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/nuts_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"فروشگاه خشک بار گنجی\",\"crowdId\":\"bae2f4f18d9a51ab026a4de177eadcb7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.60590919999999,\"y\":34.529606599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09197438426\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه خشک بار گنجی\",\"location\":{\"x\":48.60590919999999,\"y\":34.529606599999994,\"valid\":true},\"crowdId\":\"bae2f4f18d9a51ab026a4de177eadcb7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه خشک بار گنجی\",\"crowdId\":\"bae2f4f18d9a51ab026a4de177eadcb7\",\"zoom\":17.0,\"location\":{\"x\":48.60590919999999,\"y\":34.529606599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6080904,
+     34.5317854
+    ]
+   },
+   "properties": {
+    "name": "دهیاری علی آباد دمق",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "07e48030aa2c2b1ccc1b237122fce252",
+    "poi_id": "poi_7871354",
+    "neshan_url": "https://neshan.org/maps/places/07e48030aa2c2b1ccc1b237122fce252",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7871354",
+     "title": "دهیاری علی آباد دمق",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.608090439380426,
+      "y": 34.531785420896156
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "07e48030aa2c2b1ccc1b237122fce252",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دهیاری علی آباد دمق\",\"crowdId\":\"07e48030aa2c2b1ccc1b237122fce252\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.608090439380426,\"y\":34.531785420896156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دهیاری علی آباد دمق\",\"location\":{\"x\":48.608090439380426,\"y\":34.531785420896156,\"valid\":true},\"crowdId\":\"07e48030aa2c2b1ccc1b237122fce252\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دهیاری علی آباد دمق\",\"crowdId\":\"07e48030aa2c2b1ccc1b237122fce252\",\"zoom\":18.0,\"location\":{\"x\":48.608090439380426,\"y\":34.531785420896156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6036172,
+     34.5325211
+    ]
+   },
+   "properties": {
+    "name": "مسجد امام حسن (ع)",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5912d9a3ebf622395503e1563da9c8ae",
+    "poi_id": "poi_244229",
+    "neshan_url": "https://neshan.org/maps/places/5912d9a3ebf622395503e1563da9c8ae",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_244229",
+     "title": "مسجد امام حسن (ع)",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 48.603617199999995,
+      "y": 34.53252109999999
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "5912d9a3ebf622395503e1563da9c8ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد امام حسن (ع)\",\"crowdId\":\"5912d9a3ebf622395503e1563da9c8ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.603617199999995,\"y\":34.53252109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد امام حسن (ع)\",\"location\":{\"x\":48.603617199999995,\"y\":34.53252109999999,\"valid\":true},\"crowdId\":\"5912d9a3ebf622395503e1563da9c8ae\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد امام حسن (ع)\",\"crowdId\":\"5912d9a3ebf622395503e1563da9c8ae\",\"zoom\":17.0,\"location\":{\"x\":48.603617199999995,\"y\":34.53252109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6048534,
+     34.5318652
+    ]
+   },
+   "properties": {
+    "name": "خوشکبار فروشی اهورا",
+    "address": "استان همدان، علی اباد دمق، مخابرات، غلام حسن سروش",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "فروشگاه آجیل و خشکبار",
+    "category_id": "nuts_store",
+    "category_group": "place",
+    "phone": "08132143401",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2ee158f5c390e4ff3696aca66749c1e5",
+    "poi_id": "poi_184999",
+    "neshan_url": "https://neshan.org/maps/places/2ee158f5c390e4ff3696aca66749c1e5",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_184999",
+     "title": "خوشکبار فروشی اهورا",
+     "subtitle": "استان همدان، علی اباد دمق، مخابرات، غلام حسن سروش",
+     "category": "place",
+     "type": "nuts_store",
+     "location": {
+      "x": 48.6048534,
+      "y": 34.5318652
+     },
+     "zoom": 17,
+     "iconUri": "64/nuts_store.png",
+     "typeTitle": "فروشگاه آجیل و خشکبار",
+     "crowdId": "2ee158f5c390e4ff3696aca66749c1e5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/nuts_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"خوشکبار فروشی اهورا\",\"crowdId\":\"2ee158f5c390e4ff3696aca66749c1e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6048534,\"y\":34.5318652,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08132143401\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خوشکبار فروشی اهورا\",\"location\":{\"x\":48.6048534,\"y\":34.5318652,\"valid\":true},\"crowdId\":\"2ee158f5c390e4ff3696aca66749c1e5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خوشکبار فروشی اهورا\",\"crowdId\":\"2ee158f5c390e4ff3696aca66749c1e5\",\"zoom\":17.0,\"location\":{\"x\":48.6048534,\"y\":34.5318652,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6072458,
+     34.5317098
+    ]
+   },
+   "properties": {
+    "name": "سوپر خشکبار محسنی",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "فروشگاه آجیل و خشکبار",
+    "category_id": "nuts_store",
+    "category_group": "place",
+    "phone": "09101219954",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "002ba1dae4f2ae516f19d03f78d05d96",
+    "poi_id": "poi_6436705",
+    "neshan_url": "https://neshan.org/maps/places/002ba1dae4f2ae516f19d03f78d05d96",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6436705",
+     "title": "سوپر خشکبار محسنی",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "nuts_store",
+     "location": {
+      "x": 48.6072458,
+      "y": 34.53170979999999
+     },
+     "zoom": 17,
+     "iconUri": "64/nuts_store.png",
+     "typeTitle": "فروشگاه آجیل و خشکبار",
+     "crowdId": "002ba1dae4f2ae516f19d03f78d05d96",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/nuts_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"سوپر خشکبار محسنی\",\"crowdId\":\"002ba1dae4f2ae516f19d03f78d05d96\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6072458,\"y\":34.53170979999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09101219954\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر خشکبار محسنی\",\"location\":{\"x\":48.6072458,\"y\":34.53170979999999,\"valid\":true},\"crowdId\":\"002ba1dae4f2ae516f19d03f78d05d96\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر خشکبار محسنی\",\"crowdId\":\"002ba1dae4f2ae516f19d03f78d05d96\",\"zoom\":17.0,\"location\":{\"x\":48.6072458,\"y\":34.53170979999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6052608,
+     34.5313298
+    ]
+   },
+   "properties": {
+    "name": "مسجد صاحب الزمان",
+    "address": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dea96d0b8772ce0478f42cd77b58d278",
+    "poi_id": "poi_242999",
+    "neshan_url": "https://neshan.org/maps/places/dea96d0b8772ce0478f42cd77b58d278",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_242999",
+     "title": "مسجد صاحب الزمان",
+     "subtitle": "استان همدان، علی اباد دمق، ولیعصر، مخابرات",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 48.605260799999996,
+      "y": 34.5313298
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "dea96d0b8772ce0478f42cd77b58d278",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد صاحب الزمان\",\"crowdId\":\"dea96d0b8772ce0478f42cd77b58d278\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.605260799999996,\"y\":34.5313298,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد صاحب الزمان\",\"location\":{\"x\":48.605260799999996,\"y\":34.5313298,\"valid\":true},\"crowdId\":\"dea96d0b8772ce0478f42cd77b58d278\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد صاحب الزمان\",\"crowdId\":\"dea96d0b8772ce0478f42cd77b58d278\",\"zoom\":17.0,\"location\":{\"x\":48.605260799999996,\"y\":34.5313298,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9902619,
+     34.5574075
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان همدان، اسلامشهر آق گل، خیابان مخابرات",
+    "address_city": null,
+    "county": "Malayer",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57076532",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57076532",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان همدان، اسلامشهر آق گل، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.99026189474588,
+      "y": 34.5574074808634
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.99026189474588,\"y\":34.5574074808634}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":48.99026189474588,\"y\":34.5574074808634}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":48.99026189474588,\"y\":34.5574074808634}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

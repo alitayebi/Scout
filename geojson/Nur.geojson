@@ -1,0 +1,722 @@
+{
+ "type": "FeatureCollection",
+ "name": "Nur",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.797Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9563891,
+     36.5585637
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات تاشکوه",
+    "address": "مازندران، شهرستان نور، بلوار شهدا، البرز 2",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ecc4a498946a68f935b57256cd135806",
+    "poi_id": "poi_6624443",
+    "neshan_url": "https://neshan.org/maps/places/ecc4a498946a68f935b57256cd135806",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6624443",
+     "title": "مرکز مخابرات تاشکوه",
+     "subtitle": "مازندران، شهرستان نور، بلوار شهدا، البرز 2",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.95638912531593,
+      "y": 36.55856370239869
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ecc4a498946a68f935b57256cd135806",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات تاشکوه\",\"crowdId\":\"ecc4a498946a68f935b57256cd135806\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.95638912531593,\"y\":36.55856370239869}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات تاشکوه\",\"crowdId\":\"ecc4a498946a68f935b57256cd135806\",\"zoom\":18.0,\"location\":{\"x\":51.95638912531593,\"y\":36.55856370239869}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9563622,
+     36.5697633
+    ]
+   },
+   "properties": {
+    "name": "مخابرات رویان ",
+    "address": "مازندران، رویان، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "50cbb3da2c1993ba464fa00cc7ee4edc",
+    "poi_id": "poi_6184300",
+    "neshan_url": "https://neshan.org/maps/places/50cbb3da2c1993ba464fa00cc7ee4edc",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6184300",
+     "title": "مخابرات رویان ",
+     "subtitle": "مازندران، رویان، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.956362173561246,
+      "y": 36.56976326714947
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "50cbb3da2c1993ba464fa00cc7ee4edc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات رویان \",\"crowdId\":\"50cbb3da2c1993ba464fa00cc7ee4edc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.956362173561246,\"y\":36.56976326714947}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات رویان \",\"crowdId\":\"50cbb3da2c1993ba464fa00cc7ee4edc\",\"zoom\":18.0,\"location\":{\"x\":51.956362173561246,\"y\":36.56976326714947}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9564026,
+     36.5698557
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات رویان ",
+    "address": "مازندران، رویان، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "bb07a0cf3d5769e51083d0d383a52dde",
+    "poi_id": "poi_6530088",
+    "neshan_url": "https://neshan.org/maps/places/bb07a0cf3d5769e51083d0d383a52dde",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6530088",
+     "title": "مهمانسرای مخابرات رویان ",
+     "subtitle": "مازندران، رویان، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.956402581373425,
+      "y": 36.56985571400143
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bb07a0cf3d5769e51083d0d383a52dde",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات رویان \",\"crowdId\":\"bb07a0cf3d5769e51083d0d383a52dde\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.956402581373425,\"y\":36.56985571400143}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات رویان \",\"crowdId\":\"bb07a0cf3d5769e51083d0d383a52dde\",\"zoom\":18.0,\"location\":{\"x\":51.956402581373425,\"y\":36.56985571400143}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0067112,
+     36.5732698
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی",
+    "address": "مازندران، نور، امام خمینی، فردوسی، طوس 3",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01144524001",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/7a2/371961_894870_Thumbnail.jpeg"
+    ],
+    "hash_id": "7a2cba36f1597c4fc9b308e5cfeba5e5",
+    "poi_id": "poi_6154642",
+    "neshan_url": "https://neshan.org/maps/places/7a2cba36f1597c4fc9b308e5cfeba5e5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6154642",
+     "title": "مرکز مخابرات شهید قندی",
+     "subtitle": "مازندران، نور، امام خمینی، فردوسی، طوس 3",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.00671116180476,
+      "y": 36.57326981472531
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7a2cba36f1597c4fc9b308e5cfeba5e5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7a2/371961_894870_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"7a2cba36f1597c4fc9b308e5cfeba5e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.00671116180476,\"y\":36.57326981472531}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01144524001\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"7a2cba36f1597c4fc9b308e5cfeba5e5\",\"zoom\":18.0,\"location\":{\"x\":52.00671116180476,\"y\":36.57326981472531}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0127534,
+     36.5776568
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان نور",
+    "address": "مازندران، نور، امام خمینی، پاسداران",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.9,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/694/280310_668268_Thumbnail.jpeg"
+    ],
+    "hash_id": "c865521ebb163ebdd44142874860d990",
+    "poi_id": "poi_5877545",
+    "neshan_url": "https://neshan.org/maps/places/c865521ebb163ebdd44142874860d990",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5877545",
+     "title": "اداره مخابرات شهرستان نور",
+     "subtitle": "مازندران، نور، امام خمینی، پاسداران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.012753433864006,
+      "y": 36.57765680742907
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c865521ebb163ebdd44142874860d990",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.9,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/694/280310_668268_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان نور\",\"crowdId\":\"c865521ebb163ebdd44142874860d990\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.012753433864006,\"y\":36.57765680742907}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان نور\",\"crowdId\":\"c865521ebb163ebdd44142874860d990\",\"zoom\":18.0,\"location\":{\"x\":52.012753433864006,\"y\":36.57765680742907}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0239429,
+     36.5785451
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات نور مرکز دانشگاه",
+    "address": "مازندران، نور، بلوار امام رضا",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0ef83eea01d2a58dd5d1800e18cfc8c3",
+    "poi_id": "poi_1198370",
+    "neshan_url": "https://neshan.org/maps/places/0ef83eea01d2a58dd5d1800e18cfc8c3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1198370",
+     "title": "اداره مخابرات نور مرکز دانشگاه",
+     "subtitle": "مازندران، نور، بلوار امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.02394289067799,
+      "y": 36.57854505962213
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0ef83eea01d2a58dd5d1800e18cfc8c3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات نور مرکز دانشگاه\",\"crowdId\":\"0ef83eea01d2a58dd5d1800e18cfc8c3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.02394289067799,\"y\":36.57854505962213}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات نور مرکز دانشگاه\",\"crowdId\":\"0ef83eea01d2a58dd5d1800e18cfc8c3\",\"zoom\":18.0,\"location\":{\"x\":52.02394289067799,\"y\":36.57854505962213}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.138682,
+     36.5996229
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات ایزدشهر",
+    "address": "مازندران، ایزدشهر، جاده جنگلی چمسستان، ایزده بالا، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Nur",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7a3eab531c319e9ba69c31378486a837",
+    "poi_id": "poi_5955446",
+    "neshan_url": "https://neshan.org/maps/places/7a3eab531c319e9ba69c31378486a837",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5955446",
+     "title": "اداره مخابرات ایزدشهر",
+     "subtitle": "مازندران، ایزدشهر، جاده جنگلی چمسستان، ایزده بالا، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.13868203204139,
+      "y": 36.59962293699602
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7a3eab531c319e9ba69c31378486a837",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات ایزدشهر\",\"crowdId\":\"7a3eab531c319e9ba69c31378486a837\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.13868203204139,\"y\":36.59962293699602}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات ایزدشهر\",\"crowdId\":\"7a3eab531c319e9ba69c31378486a837\",\"zoom\":18.0,\"location\":{\"x\":52.13868203204139,\"y\":36.59962293699602}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

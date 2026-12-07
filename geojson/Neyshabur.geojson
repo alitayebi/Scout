@@ -1,0 +1,2205 @@
+{
+ "type": "FeatureCollection",
+ "name": "Neyshabur",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.764Z",
+  "feature_count": 19
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1140024,
+     36.1360134
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، درود، امام خمینی، طالقانی، طالقانی 2",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f97a071dd5ca72408d2cbe7221dc17df",
+    "poi_id": "poi_5777989",
+    "neshan_url": "https://neshan.org/maps/places/f97a071dd5ca72408d2cbe7221dc17df",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5777989",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، درود، امام خمینی، طالقانی، طالقانی 2",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.114002426826,
+      "y": 36.13601337287872
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f97a071dd5ca72408d2cbe7221dc17df",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"f97a071dd5ca72408d2cbe7221dc17df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.114002426826,\"y\":36.13601337287872,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":59.114002426826,\"y\":36.13601337287872,\"valid\":true},\"crowdId\":\"f97a071dd5ca72408d2cbe7221dc17df\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"f97a071dd5ca72408d2cbe7221dc17df\",\"zoom\":18.0,\"location\":{\"x\":59.114002426826,\"y\":36.13601337287872,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.0596629,
+     36.1052896
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زبرخان",
+    "address": "خراسان رضوی، قدمگاه، قدمگاه - اسحاق اباد",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ac87b6ae33d3658ac13c9d1c3befba81",
+    "poi_id": "poi_5806459",
+    "neshan_url": "https://neshan.org/maps/places/ac87b6ae33d3658ac13c9d1c3befba81",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5806459",
+     "title": "مخابرات زبرخان",
+     "subtitle": "خراسان رضوی، قدمگاه، قدمگاه - اسحاق اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.05966288893188,
+      "y": 36.105289629802556
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ac87b6ae33d3658ac13c9d1c3befba81",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زبرخان\",\"crowdId\":\"ac87b6ae33d3658ac13c9d1c3befba81\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.05966288893188,\"y\":36.105289629802556,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زبرخان\",\"location\":{\"x\":59.05966288893188,\"y\":36.105289629802556,\"valid\":true},\"crowdId\":\"ac87b6ae33d3658ac13c9d1c3befba81\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زبرخان\",\"crowdId\":\"ac87b6ae33d3658ac13c9d1c3befba81\",\"zoom\":18.0,\"location\":{\"x\":59.05966288893188,\"y\":36.105289629802556,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.0768402,
+     36.0832032
+    ]
+   },
+   "properties": {
+    "name": "مخابرات حاجی آباد",
+    "address": "خراسان رضوی، شهرستان زبرخان، نیشابور - مشهد، ولی عصر",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985143253333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/333/4451896_17448996_Thumbnail.jpeg"
+    ],
+    "hash_id": "333f8cae743cdd800adc6494de7a09c4",
+    "poi_id": "poi_6868852",
+    "neshan_url": "https://neshan.org/maps/places/333f8cae743cdd800adc6494de7a09c4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6868852",
+     "title": "مخابرات حاجی آباد",
+     "subtitle": "خراسان رضوی، شهرستان زبرخان، نیشابور - مشهد، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.07684021662988,
+      "y": 36.083203215201614
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "333f8cae743cdd800adc6494de7a09c4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/333/4451896_17448996_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات حاجی آباد\",\"crowdId\":\"333f8cae743cdd800adc6494de7a09c4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.07684021662988,\"y\":36.083203215201614,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985143253333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات حاجی آباد\",\"location\":{\"x\":59.07684021662988,\"y\":36.083203215201614,\"valid\":true},\"crowdId\":\"333f8cae743cdd800adc6494de7a09c4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات حاجی آباد\",\"crowdId\":\"333f8cae743cdd800adc6494de7a09c4\",\"zoom\":18.0,\"location\":{\"x\":59.07684021662988,\"y\":36.083203215201614,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8080723,
+     36.2370464
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان نیشابور (مرکز تلفن قدس)",
+    "address": "خراسان رضوی، نیشابور، بلوار دانشگاه، بلوار قدس غربی (شهرک دانشگاه)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985142629090",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "1c6d0e7662f9464f290718aea7867166",
+    "poi_id": "poi_637568",
+    "neshan_url": "https://neshan.org/maps/places/1c6d0e7662f9464f290718aea7867166",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_637568",
+     "title": "مدیریت مخابرات شهرستان نیشابور (مرکز تلفن قدس)",
+     "subtitle": "خراسان رضوی، نیشابور، بلوار دانشگاه، بلوار قدس غربی (شهرک دانشگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.80807229909695,
+      "y": 36.237046357383946
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1c6d0e7662f9464f290718aea7867166",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان نیشابور (مرکز تلفن قدس)\",\"crowdId\":\"1c6d0e7662f9464f290718aea7867166\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.80807229909695,\"y\":36.237046357383946,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985142629090\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان نیشابور (مرکز تلفن قدس)\",\"location\":{\"x\":58.80807229909695,\"y\":36.237046357383946,\"valid\":true},\"crowdId\":\"1c6d0e7662f9464f290718aea7867166\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان نیشابور (مرکز تلفن قدس)\",\"crowdId\":\"1c6d0e7662f9464f290718aea7867166\",\"zoom\":18.0,\"location\":{\"x\":58.80807229909695,\"y\":36.237046357383946,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.9713123,
+     36.144062
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "خراسان رضوی، شهرستان زبرخان، مخابرات",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56535817_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56535817_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان زبرخان، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 58.971312311799856,
+      "y": 36.14406199726859
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":58.971312311799856,\"y\":36.14406199726859,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":58.971312311799856,\"y\":36.14406199726859,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":58.971312311799856,\"y\":36.14406199726859,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.001976,
+     36.0305609
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اسحاق آباد",
+    "address": "خراسان رضوی، شهرستان زبرخان، بخش اسحاق اباد، امام رضا، امام رضا 7، دانش",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e24a15e6659b5f98e3d4991372ebcd78",
+    "poi_id": "poi_6800986",
+    "neshan_url": "https://neshan.org/maps/places/e24a15e6659b5f98e3d4991372ebcd78",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6800986",
+     "title": "مخابرات اسحاق آباد",
+     "subtitle": "خراسان رضوی، شهرستان زبرخان، بخش اسحاق اباد، امام رضا، امام رضا 7، دانش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.00197604715205,
+      "y": 36.030560921354336
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e24a15e6659b5f98e3d4991372ebcd78",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اسحاق آباد\",\"crowdId\":\"e24a15e6659b5f98e3d4991372ebcd78\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.00197604715205,\"y\":36.030560921354336,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اسحاق آباد\",\"location\":{\"x\":59.00197604715205,\"y\":36.030560921354336,\"valid\":true},\"crowdId\":\"e24a15e6659b5f98e3d4991372ebcd78\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اسحاق آباد\",\"crowdId\":\"e24a15e6659b5f98e3d4991372ebcd78\",\"zoom\":18.0,\"location\":{\"x\":59.00197604715205,\"y\":36.030560921354336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8001816,
+     36.2015459
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "خراسان رضوی، نیشابور، اسد ابادی شمالی، مخابرات (محله بلوار فردوسی شمالی)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57049796_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57049796_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "خراسان رضوی، نیشابور، اسد ابادی شمالی، مخابرات (محله بلوار فردوسی شمالی)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 58.800181560597906,
+      "y": 36.201545914799944
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":58.800181560597906,\"y\":36.201545914799944,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":58.800181560597906,\"y\":36.201545914799944,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":58.800181560597906,\"y\":36.201545914799944,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.784203,
+     36.2155116
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دهقان",
+    "address": "خراسان رضوی، نیشابور، امام خمینی",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985143330202",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "682949d824e757ebb181ab5e063ee002",
+    "poi_id": "poi_6192780",
+    "neshan_url": "https://neshan.org/maps/places/682949d824e757ebb181ab5e063ee002",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6192780",
+     "title": "مرکز مخابرات دهقان",
+     "subtitle": "خراسان رضوی، نیشابور، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.78420302636464,
+      "y": 36.21551158144568
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "682949d824e757ebb181ab5e063ee002",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دهقان\",\"crowdId\":\"682949d824e757ebb181ab5e063ee002\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.78420302636464,\"y\":36.21551158144568,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985143330202\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دهقان\",\"location\":{\"x\":58.78420302636464,\"y\":36.21551158144568,\"valid\":true},\"crowdId\":\"682949d824e757ebb181ab5e063ee002\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دهقان\",\"crowdId\":\"682949d824e757ebb181ab5e063ee002\",\"zoom\":18.0,\"location\":{\"x\":58.78420302636464,\"y\":36.21551158144568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8051976,
+     36.2074281
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات نیشابور",
+    "address": "خراسان رضوی، نیشابور، فردوسی شمالی (محله بلوار فردوسی شمالی)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985142222417",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "65b34c1a204a7182e1925451c6c5520b",
+    "poi_id": "poi_169947",
+    "neshan_url": "https://neshan.org/maps/places/65b34c1a204a7182e1925451c6c5520b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_169947",
+     "title": "مدیریت مخابرات نیشابور",
+     "subtitle": "خراسان رضوی، نیشابور، فردوسی شمالی (محله بلوار فردوسی شمالی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.8051976,
+      "y": 36.207428099999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "65b34c1a204a7182e1925451c6c5520b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات نیشابور\",\"crowdId\":\"65b34c1a204a7182e1925451c6c5520b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.8051976,\"y\":36.207428099999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985142222417\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات نیشابور\",\"location\":{\"x\":58.8051976,\"y\":36.207428099999994,\"valid\":true},\"crowdId\":\"65b34c1a204a7182e1925451c6c5520b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات نیشابور\",\"crowdId\":\"65b34c1a204a7182e1925451c6c5520b\",\"zoom\":18.0,\"location\":{\"x\":58.8051976,\"y\":36.207428099999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8390089,
+     36.281693
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای صومعه",
+    "address": "خراسان رضوی، شهرستان نیشابور، بلوار پژوهش، جاده روستای صومعه",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2a85d556ceb7953e7358834db8c468ec",
+    "poi_id": "poi_6160009",
+    "neshan_url": "https://neshan.org/maps/places/2a85d556ceb7953e7358834db8c468ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6160009",
+     "title": "مخابرات روستای صومعه",
+     "subtitle": "خراسان رضوی، شهرستان نیشابور، بلوار پژوهش، جاده روستای صومعه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.83900885298012,
+      "y": 36.28169304987672
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2a85d556ceb7953e7358834db8c468ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای صومعه\",\"crowdId\":\"2a85d556ceb7953e7358834db8c468ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.83900885298012,\"y\":36.28169304987672,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای صومعه\",\"location\":{\"x\":58.83900885298012,\"y\":36.28169304987672,\"valid\":true},\"crowdId\":\"2a85d556ceb7953e7358834db8c468ec\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای صومعه\",\"crowdId\":\"2a85d556ceb7953e7358834db8c468ec\",\"zoom\":18.0,\"location\":{\"x\":58.83900885298012,\"y\":36.28169304987672,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.7880728,
+     36.2070522
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "خراسان رضوی، نیشابور، دکتر شریعتی، جلال ال احمد (محله شریعتی)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "8571b551a56d47a96bca9edfb1ad65fe",
+    "poi_id": "poi_298339",
+    "neshan_url": "https://neshan.org/maps/places/8571b551a56d47a96bca9edfb1ad65fe",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_298339",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "خراسان رضوی، نیشابور، دکتر شریعتی، جلال ال احمد (محله شریعتی)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 58.7880728,
+      "y": 36.20705219999999
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "8571b551a56d47a96bca9edfb1ad65fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"8571b551a56d47a96bca9edfb1ad65fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.7880728,\"y\":36.20705219999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":58.7880728,\"y\":36.20705219999999,\"valid\":true},\"crowdId\":\"8571b551a56d47a96bca9edfb1ad65fe\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"8571b551a56d47a96bca9edfb1ad65fe\",\"zoom\":19.0,\"location\":{\"x\":58.7880728,\"y\":36.20705219999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.791,
+     36.2199
+    ]
+   },
+   "properties": {
+    "name": "سالن مخابرات",
+    "address": "خراسان رضوی، نیشابور، بلوار امیرکبیر، 17 شهریور 22 (محله زمین شهری)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "0330214c676ac87ec54d5a7d428ffcfb",
+    "poi_id": "poi_8339631",
+    "neshan_url": "https://neshan.org/maps/places/0330214c676ac87ec54d5a7d428ffcfb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8339631",
+     "title": "سالن مخابرات",
+     "subtitle": "خراسان رضوی، نیشابور، بلوار امیرکبیر، 17 شهریور 22 (محله زمین شهری)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 58.79099999181622,
+      "y": 36.21989999563088
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "0330214c676ac87ec54d5a7d428ffcfb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن مخابرات\",\"crowdId\":\"0330214c676ac87ec54d5a7d428ffcfb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.79099999181622,\"y\":36.21989999563088,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن مخابرات\",\"location\":{\"x\":58.79099999181622,\"y\":36.21989999563088,\"valid\":true},\"crowdId\":\"0330214c676ac87ec54d5a7d428ffcfb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن مخابرات\",\"crowdId\":\"0330214c676ac87ec54d5a7d428ffcfb\",\"zoom\":17.5,\"location\":{\"x\":58.79099999181622,\"y\":36.21989999563088,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.7760403,
+     36.2178325
+    ]
+   },
+   "properties": {
+    "name": "تایپ و تکثیر ونمایندگی اینترنت مخابرات",
+    "address": "خراسان رضوی، نیشابور، بلوار شهید بهشتی",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "خدمات چاپ",
+    "category_id": "printing",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4529211f7129f624a229a5ed2548c3c0",
+    "poi_id": "poi_8288665",
+    "neshan_url": "https://neshan.org/maps/places/4529211f7129f624a229a5ed2548c3c0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8288665",
+     "title": "تایپ و تکثیر ونمایندگی اینترنت مخابرات",
+     "subtitle": "خراسان رضوی، نیشابور، بلوار شهید بهشتی",
+     "category": "place",
+     "type": "printing",
+     "location": {
+      "x": 58.77604033155346,
+      "y": 36.217832540160174
+     },
+     "zoom": 19,
+     "iconUri": "64/print.png",
+     "typeTitle": "خدمات چاپ",
+     "crowdId": "4529211f7129f624a229a5ed2548c3c0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/print.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تایپ و تکثیر ونمایندگی اینترنت مخابرات\",\"crowdId\":\"4529211f7129f624a229a5ed2548c3c0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.77604033155346,\"y\":36.217832540160174,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تایپ و تکثیر ونمایندگی اینترنت مخابرات\",\"location\":{\"x\":58.77604033155346,\"y\":36.217832540160174,\"valid\":true},\"crowdId\":\"4529211f7129f624a229a5ed2548c3c0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تایپ و تکثیر ونمایندگی اینترنت مخابرات\",\"crowdId\":\"4529211f7129f624a229a5ed2548c3c0\",\"zoom\":19.0,\"location\":{\"x\":58.77604033155346,\"y\":36.217832540160174,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8057348,
+     36.2034353
+    ]
+   },
+   "properties": {
+    "name": "دفتر مرکزی اینترنت مخابرات (2020)",
+    "address": "خراسان رضوی، نیشابور، بلوار بعثت",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "05142222416",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "ded71c4d3fc1f209ded6c5cec073953a",
+    "poi_id": "poi_6170543",
+    "neshan_url": "https://neshan.org/maps/places/ded71c4d3fc1f209ded6c5cec073953a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6170543",
+     "title": "دفتر مرکزی اینترنت مخابرات (2020)",
+     "subtitle": "خراسان رضوی، نیشابور، بلوار بعثت",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 58.80573478203829,
+      "y": 36.20343532873693
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "ded71c4d3fc1f209ded6c5cec073953a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مرکزی اینترنت مخابرات (2020)\",\"crowdId\":\"ded71c4d3fc1f209ded6c5cec073953a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.80573478203829,\"y\":36.20343532873693,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05142222416\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر مرکزی اینترنت مخابرات (2020)\",\"location\":{\"x\":58.80573478203829,\"y\":36.20343532873693,\"valid\":true},\"crowdId\":\"ded71c4d3fc1f209ded6c5cec073953a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مرکزی اینترنت مخابرات (2020)\",\"crowdId\":\"ded71c4d3fc1f209ded6c5cec073953a\",\"zoom\":18.0,\"location\":{\"x\":58.80573478203829,\"y\":36.20343532873693,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8004047,
+     36.2014872
+    ]
+   },
+   "properties": {
+    "name": "دبستان دخترانه موسوی راد",
+    "address": "خراسان رضوی، نیشابور، اسد ابادی شمالی، مخابرات (محله بلوار فردوسی شمالی)",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": "05142223083",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0312ec3bc41418cbd0b6fb142568365b",
+    "poi_id": "poi_6823601",
+    "neshan_url": "https://neshan.org/maps/places/0312ec3bc41418cbd0b6fb142568365b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6823601",
+     "title": "دبستان دخترانه موسوی راد",
+     "subtitle": "خراسان رضوی، نیشابور، اسد ابادی شمالی، مخابرات (محله بلوار فردوسی شمالی)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 58.80040470160909,
+      "y": 36.201487172730644
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "0312ec3bc41418cbd0b6fb142568365b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبستان دخترانه موسوی راد\",\"crowdId\":\"0312ec3bc41418cbd0b6fb142568365b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.80040470160909,\"y\":36.201487172730644,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05142223083\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبستان دخترانه موسوی راد\",\"location\":{\"x\":58.80040470160909,\"y\":36.201487172730644,\"valid\":true},\"crowdId\":\"0312ec3bc41418cbd0b6fb142568365b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبستان دخترانه موسوی راد\",\"crowdId\":\"0312ec3bc41418cbd0b6fb142568365b\",\"zoom\":19.0,\"location\":{\"x\":58.80040470160909,\"y\":36.201487172730644,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.8361206,
+     35.8377113
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اسلام اباد",
+    "address": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d5e6330a34d47af1e2a503debd3de59e",
+    "poi_id": "poi_7650152",
+    "neshan_url": "https://neshan.org/maps/places/d5e6330a34d47af1e2a503debd3de59e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7650152",
+     "title": "مخابرات اسلام اباد",
+     "subtitle": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 58.83612060546875,
+      "y": 35.8377113342285
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "d5e6330a34d47af1e2a503debd3de59e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مخابرات اسلام اباد\",\"crowdId\":\"d5e6330a34d47af1e2a503debd3de59e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.83612060546875,\"y\":35.8377113342285}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اسلام اباد\",\"crowdId\":\"d5e6330a34d47af1e2a503debd3de59e\",\"zoom\":19.0,\"location\":{\"x\":58.83612060546875,\"y\":35.8377113342285}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5427975,
+     36.0316296
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای اردمه",
+    "address": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "29f1cb884dc248c27b4a9e7e34a37a03",
+    "poi_id": "poi_7050257",
+    "neshan_url": "https://neshan.org/maps/places/29f1cb884dc248c27b4a9e7e34a37a03",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7050257",
+     "title": "مخابرات روستای اردمه",
+     "subtitle": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.542797500000006,
+      "y": 36.03162960000001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "29f1cb884dc248c27b4a9e7e34a37a03",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای اردمه\",\"crowdId\":\"29f1cb884dc248c27b4a9e7e34a37a03\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.542797500000006,\"y\":36.03162960000001}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای اردمه\",\"crowdId\":\"29f1cb884dc248c27b4a9e7e34a37a03\",\"zoom\":18.0,\"location\":{\"x\":58.542797500000006,\"y\":36.03162960000001}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3484412,
+     35.9210169
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0cb730b3fc5bdcf2df284e04c8dadf40",
+    "poi_id": "poi_6262487",
+    "neshan_url": "https://neshan.org/maps/places/0cb730b3fc5bdcf2df284e04c8dadf40",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6262487",
+     "title": "مرکز مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان نیشابور، بخش میان جلگه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.34844115091133,
+      "y": 35.92101685622917
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0cb730b3fc5bdcf2df284e04c8dadf40",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"0cb730b3fc5bdcf2df284e04c8dadf40\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.34844115091133,\"y\":35.92101685622917}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":58.34844115091133,\"y\":35.92101685622917},\"crowdId\":\"0cb730b3fc5bdcf2df284e04c8dadf40\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"0cb730b3fc5bdcf2df284e04c8dadf40\",\"zoom\":18.0,\"location\":{\"x\":58.34844115091133,\"y\":35.92101685622917}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5043216,
+     36.8191015
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چکنه",
+    "address": "خراسان رضوی، چکنه، شهدا",
+    "address_city": null,
+    "county": "Neyshabur",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "d71fb660767b4dec849d26f9ce87f473",
+    "poi_id": "poi_6138223",
+    "neshan_url": "https://neshan.org/maps/places/d71fb660767b4dec849d26f9ce87f473",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6138223",
+     "title": "مخابرات چکنه",
+     "subtitle": "خراسان رضوی، چکنه، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.50432164230644,
+      "y": 36.8191014551065
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d71fb660767b4dec849d26f9ce87f473",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چکنه\",\"crowdId\":\"d71fb660767b4dec849d26f9ce87f473\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.50432164230644,\"y\":36.8191014551065,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات چکنه\",\"location\":{\"x\":58.50432164230644,\"y\":36.8191014551065,\"valid\":true},\"crowdId\":\"d71fb660767b4dec849d26f9ce87f473\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چکنه\",\"crowdId\":\"d71fb660767b4dec849d26f9ce87f473\",\"zoom\":18.0,\"location\":{\"x\":58.50432164230644,\"y\":36.8191014551065,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

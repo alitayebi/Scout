@@ -1,0 +1,237 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bardsir",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.851Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.8149434,
+     29.5215935
+    ]
+   },
+   "properties": {
+    "name": "مخابرات لاله زار",
+    "address": "استان کرمان، لاله زار",
+    "address_city": null,
+    "county": "Bardsir",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "40b2dc0a1fcd8011d3779339e1d2c516",
+    "poi_id": "poi_7115048",
+    "neshan_url": "https://neshan.org/maps/places/40b2dc0a1fcd8011d3779339e1d2c516",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7115048",
+     "title": "مخابرات لاله زار",
+     "subtitle": "استان کرمان، لاله زار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.814943430223565,
+      "y": 29.521593479242757
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "40b2dc0a1fcd8011d3779339e1d2c516",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات لاله زار\",\"crowdId\":\"40b2dc0a1fcd8011d3779339e1d2c516\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.814943430223565,\"y\":29.521593479242757}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات لاله زار\",\"location\":{\"x\":56.814943430223565,\"y\":29.521593479242757},\"crowdId\":\"40b2dc0a1fcd8011d3779339e1d2c516\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات لاله زار\",\"crowdId\":\"40b2dc0a1fcd8011d3779339e1d2c516\",\"zoom\":18.0,\"location\":{\"x\":56.814943430223565,\"y\":29.521593479242757}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.6666222,
+     29.5284454
+    ]
+   },
+   "properties": {
+    "name": "دفتر مخابرات قلعه عسکر",
+    "address": "استان کرمان، شهرستان بردسیر، بخش لاله زار",
+    "address_city": null,
+    "county": "Bardsir",
+    "province": "کرمان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "96029c0f4e923bd62fc6331e4a59fcd6",
+    "poi_id": "poi_307483",
+    "neshan_url": "https://neshan.org/maps/places/96029c0f4e923bd62fc6331e4a59fcd6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_307483",
+     "title": "دفتر مخابرات قلعه عسکر",
+     "subtitle": "استان کرمان، شهرستان بردسیر، بخش لاله زار",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 56.666622200000006,
+      "y": 29.528445399999995
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "96029c0f4e923bd62fc6331e4a59fcd6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مخابرات قلعه عسکر\",\"crowdId\":\"96029c0f4e923bd62fc6331e4a59fcd6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.666622200000006,\"y\":29.528445399999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر مخابرات قلعه عسکر\",\"location\":{\"x\":56.666622200000006,\"y\":29.528445399999995,\"valid\":true},\"crowdId\":\"96029c0f4e923bd62fc6331e4a59fcd6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مخابرات قلعه عسکر\",\"crowdId\":\"96029c0f4e923bd62fc6331e4a59fcd6\",\"zoom\":18.0,\"location\":{\"x\":56.666622200000006,\"y\":29.528445399999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

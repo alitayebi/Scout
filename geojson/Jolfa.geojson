@@ -1,0 +1,233 @@
+{
+ "type": "FeatureCollection",
+ "name": "Jolfa",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.862Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.621297,
+     38.9353148
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات جلفا و مهمان سرای کارکنان مخابرت",
+    "address": "آذربایجان شرقی، جلفا، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Jolfa",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "fea20fef38d2443510dd6aaf97b7a52e",
+    "poi_id": "poi_7211905",
+    "neshan_url": "https://neshan.org/maps/places/fea20fef38d2443510dd6aaf97b7a52e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7211905",
+     "title": "مرکز مخابرات جلفا و مهمان سرای کارکنان مخابرت",
+     "subtitle": "آذربایجان شرقی، جلفا، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.6212970012833,
+      "y": 38.93531476478868
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fea20fef38d2443510dd6aaf97b7a52e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات جلفا و مهمان سرای کارکنان مخابرت\",\"crowdId\":\"fea20fef38d2443510dd6aaf97b7a52e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.6212970012833,\"y\":38.93531476478868}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات جلفا و مهمان سرای کارکنان مخابرت\",\"location\":{\"x\":45.6212970012833,\"y\":38.93531476478868},\"crowdId\":\"fea20fef38d2443510dd6aaf97b7a52e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات جلفا و مهمان سرای کارکنان مخابرت\",\"crowdId\":\"fea20fef38d2443510dd6aaf97b7a52e\",\"zoom\":18.0,\"location\":{\"x\":45.6212970012833,\"y\":38.93531476478868}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.6407796,
+     38.8998556
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "آذربایجان شرقی، شهرستان جلفا، منطقه شکار ممنوع یکانات",
+    "address_city": null,
+    "county": "Jolfa",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56735507",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56735507",
+     "title": "خیابان مخابرات",
+     "subtitle": "آذربایجان شرقی، شهرستان جلفا، منطقه شکار ممنوع یکانات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.64077957333022,
+      "y": 38.89985556891847
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.64077957333022,\"y\":38.89985556891847}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":45.64077957333022,\"y\":38.89985556891847}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":45.64077957333022,\"y\":38.89985556891847}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

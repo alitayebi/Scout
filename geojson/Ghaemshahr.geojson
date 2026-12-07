@@ -1,0 +1,532 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ghaemshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.814Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8559661,
+     36.4603442
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "مازندران، قائمشهر، صالحی مازندرانی، البرز 5 - محمدیه (بربری محله)",
+    "address_city": null,
+    "county": "Ghaemshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4a51a6b87a75e89977360f12f9fb4590",
+    "poi_id": "poi_900535",
+    "neshan_url": "https://neshan.org/maps/places/4a51a6b87a75e89977360f12f9fb4590",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_900535",
+     "title": "اداره مخابرات",
+     "subtitle": "مازندران، قائمشهر، صالحی مازندرانی، البرز 5 - محمدیه (بربری محله)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.855966099999996,
+      "y": 36.460344199999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4a51a6b87a75e89977360f12f9fb4590",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"4a51a6b87a75e89977360f12f9fb4590\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.855966099999996,\"y\":36.460344199999994}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"4a51a6b87a75e89977360f12f9fb4590\",\"zoom\":18.0,\"location\":{\"x\":52.855966099999996,\"y\":36.460344199999994}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8797516,
+     36.4731306
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر",
+    "address": "مازندران، قائمشهر، بلوار کارگر غربی (محله شاهد)",
+    "address_city": null,
+    "county": "Ghaemshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "52d654c0bcbf0bcfdfdc4200f75ee6fd",
+    "poi_id": "poi_6078113",
+    "neshan_url": "https://neshan.org/maps/places/52d654c0bcbf0bcfdfdc4200f75ee6fd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6078113",
+     "title": "مرکز مخابرات ولیعصر",
+     "subtitle": "مازندران، قائمشهر، بلوار کارگر غربی (محله شاهد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.87975158607575,
+      "y": 36.47313062256749
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "52d654c0bcbf0bcfdfdc4200f75ee6fd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"52d654c0bcbf0bcfdfdc4200f75ee6fd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.87975158607575,\"y\":36.47313062256749}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"52d654c0bcbf0bcfdfdc4200f75ee6fd\",\"zoom\":18.0,\"location\":{\"x\":52.87975158607575,\"y\":36.47313062256749}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8421331,
+     36.4680064
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان قائمشهر ",
+    "address": "مازندران، قائمشهر، امام خمینی (شهرک جوانان)",
+    "address_city": null,
+    "county": "Ghaemshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.8,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/654/94252_209269_Thumbnail.jpeg"
+    ],
+    "hash_id": "6548651a153eb9ce667cd5e3dcd87535",
+    "poi_id": "poi_5653694",
+    "neshan_url": "https://neshan.org/maps/places/6548651a153eb9ce667cd5e3dcd87535",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5653694",
+     "title": "اداره مخابرات شهرستان قائمشهر ",
+     "subtitle": "مازندران، قائمشهر، امام خمینی (شهرک جوانان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.84213313732185,
+      "y": 36.4680064426898
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6548651a153eb9ce667cd5e3dcd87535",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.8,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/654/94252_209269_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان قائمشهر \",\"crowdId\":\"6548651a153eb9ce667cd5e3dcd87535\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.84213313732185,\"y\":36.4680064426898}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان قائمشهر \",\"crowdId\":\"6548651a153eb9ce667cd5e3dcd87535\",\"zoom\":18.0,\"location\":{\"x\":52.84213313732185,\"y\":36.4680064426898}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7888285,
+     36.4563571
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قراخیل",
+    "address": "مازندران، شهرستان قائم شهر",
+    "address_city": null,
+    "county": "Ghaemshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "9d067024a4a785b7805b4dcd04c0d525",
+    "poi_id": "poi_1631430",
+    "neshan_url": "https://neshan.org/maps/places/9d067024a4a785b7805b4dcd04c0d525",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1631430",
+     "title": "مخابرات قراخیل",
+     "subtitle": "مازندران، شهرستان قائم شهر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.78882854349671,
+      "y": 36.456357139288606
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9d067024a4a785b7805b4dcd04c0d525",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قراخیل\",\"crowdId\":\"9d067024a4a785b7805b4dcd04c0d525\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.78882854349671,\"y\":36.456357139288606}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قراخیل\",\"crowdId\":\"9d067024a4a785b7805b4dcd04c0d525\",\"zoom\":18.0,\"location\":{\"x\":52.78882854349671,\"y\":36.456357139288606}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8078969,
+     36.4702752
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بالاتجن (جنید)",
+    "address": "مازندران، شهرستان قائم شهر، جاده نظامی",
+    "address_city": null,
+    "county": "Ghaemshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01142292020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/333/676554_2220820_Thumbnail.jpeg"
+    ],
+    "hash_id": "33330bf0e4dc7a47a472182610157049",
+    "poi_id": "poi_6449235",
+    "neshan_url": "https://neshan.org/maps/places/33330bf0e4dc7a47a472182610157049",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6449235",
+     "title": "مرکز مخابرات بالاتجن (جنید)",
+     "subtitle": "مازندران، شهرستان قائم شهر، جاده نظامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.80789687129183,
+      "y": 36.4702752012995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "33330bf0e4dc7a47a472182610157049",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/333/676554_2220820_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بالاتجن (جنید)\",\"crowdId\":\"33330bf0e4dc7a47a472182610157049\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.80789687129183,\"y\":36.4702752012995}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01142292020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بالاتجن (جنید)\",\"crowdId\":\"33330bf0e4dc7a47a472182610157049\",\"zoom\":18.0,\"location\":{\"x\":52.80789687129183,\"y\":36.4702752012995}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

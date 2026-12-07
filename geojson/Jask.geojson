@@ -1,0 +1,142 @@
+{
+ "type": "FeatureCollection",
+ "name": "Jask",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.881Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7776037,
+     25.6462711
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان جاسک",
+    "address": "هرمزگان، جاسک، جاده بندر جاسک",
+    "address_city": null,
+    "county": "Jask",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fe9004bcb8c940aca8880f47d3d0b558",
+    "poi_id": "poi_5804603",
+    "neshan_url": "https://neshan.org/maps/places/fe9004bcb8c940aca8880f47d3d0b558",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5804603",
+     "title": "اداره مخابرات شهرستان جاسک",
+     "subtitle": "هرمزگان، جاسک، جاده بندر جاسک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.77760370005407,
+      "y": 25.646271136328288
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fe9004bcb8c940aca8880f47d3d0b558",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان جاسک\",\"crowdId\":\"fe9004bcb8c940aca8880f47d3d0b558\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.77760370005407,\"y\":25.646271136328288,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان جاسک\",\"location\":{\"x\":57.77760370005407,\"y\":25.646271136328288,\"valid\":true},\"crowdId\":\"fe9004bcb8c940aca8880f47d3d0b558\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان جاسک\",\"crowdId\":\"fe9004bcb8c940aca8880f47d3d0b558\",\"zoom\":18.0,\"location\":{\"x\":57.77760370005407,\"y\":25.646271136328288,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

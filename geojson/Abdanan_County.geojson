@@ -1,0 +1,276 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abdanan County",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.860Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.4187697,
+     32.9950572
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان ایلام، ابدانان، امام خمینی",
+    "address_city": null,
+    "county": "Abdanan County",
+    "province": "ایلام",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988433622121",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "27e09b050034bbf4c790d438f4c4a1df",
+    "poi_id": "poi_7395179",
+    "neshan_url": "https://neshan.org/maps/places/27e09b050034bbf4c790d438f4c4a1df",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7395179",
+     "title": "مخابرات",
+     "subtitle": "استان ایلام، ابدانان، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.418769671518426,
+      "y": 32.995057166736075
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "27e09b050034bbf4c790d438f4c4a1df",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"27e09b050034bbf4c790d438f4c4a1df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.418769671518426,\"y\":32.995057166736075,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988433622121\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.418769671518426,\"y\":32.995057166736075,\"valid\":true},\"crowdId\":\"27e09b050034bbf4c790d438f4c4a1df\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"27e09b050034bbf4c790d438f4c4a1df\",\"zoom\":18.0,\"location\":{\"x\":47.418769671518426,\"y\":32.995057166736075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.4179802,
+     32.9950485
+    ]
+   },
+   "properties": {
+    "name": "افق کوروش (مخابرات)",
+    "address": "استان ایلام، ابدانان، امام خمینی",
+    "address_city": null,
+    "county": "Abdanan County",
+    "province": "ایلام",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "16e259a9a38a97b0a422e6568cdadc00",
+    "poi_id": "poi_7304281",
+    "neshan_url": "https://neshan.org/maps/places/16e259a9a38a97b0a422e6568cdadc00",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7304281",
+     "title": "افق کوروش (مخابرات)",
+     "subtitle": "استان ایلام، ابدانان، امام خمینی",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 47.4179801940918,
+      "y": 32.99504852294922
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "16e259a9a38a97b0a422e6568cdadc00",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"افق کوروش (مخابرات)\",\"crowdId\":\"16e259a9a38a97b0a422e6568cdadc00\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.4179801940918,\"y\":32.99504852294922,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://okcs.com\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"افق کوروش (مخابرات)\",\"location\":{\"x\":47.4179801940918,\"y\":32.99504852294922,\"valid\":true},\"crowdId\":\"16e259a9a38a97b0a422e6568cdadc00\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"افق کوروش (مخابرات)\",\"crowdId\":\"16e259a9a38a97b0a422e6568cdadc00\",\"zoom\":18.0,\"location\":{\"x\":47.4179801940918,\"y\":32.99504852294922,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

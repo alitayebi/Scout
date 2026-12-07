@@ -1,0 +1,252 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mehran County",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.862Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1685147,
+     33.121976
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان مهران",
+    "address": "استان ایلام، مهران، بلوار سیدحسن، بلوار پاسداران",
+    "address_city": null,
+    "county": "Mehran County",
+    "province": "ایلام",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "975d5099145447058ff83921fef266ab",
+    "poi_id": "poi_6047434",
+    "neshan_url": "https://neshan.org/maps/places/975d5099145447058ff83921fef266ab",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.687Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6047434",
+     "title": "اداره مخابرات شهرستان مهران",
+     "subtitle": "استان ایلام، مهران، بلوار سیدحسن، بلوار پاسداران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.16851473175503,
+      "y": 33.12197597260366
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "975d5099145447058ff83921fef266ab",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان مهران\",\"crowdId\":\"975d5099145447058ff83921fef266ab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.16851473175503,\"y\":33.12197597260366,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهران\",\"location\":{\"x\":46.16851473175503,\"y\":33.12197597260366,\"valid\":true},\"crowdId\":\"975d5099145447058ff83921fef266ab\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهران\",\"crowdId\":\"975d5099145447058ff83921fef266ab\",\"zoom\":18.0,\"location\":{\"x\":46.16851473175503,\"y\":33.12197597260366,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.175089,
+     33.119922
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ مهران",
+    "address": "استان ایلام، مهران، بلوار سید حسن، ارتش",
+    "address_city": null,
+    "county": "Mehran County",
+    "province": "ایلام",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/483/1610707_6621800_Thumbnail.jpeg"
+    ],
+    "hash_id": "4831f2e62468653e2bc60bf98c29b5e2",
+    "poi_id": "poi_143425",
+    "neshan_url": "https://neshan.org/maps/places/4831f2e62468653e2bc60bf98c29b5e2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.687Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_143425",
+     "title": "پارکینگ مهران",
+     "subtitle": "استان ایلام، مهران، بلوار سید حسن، ارتش",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 46.17508899999999,
+      "y": 33.119922
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "4831f2e62468653e2bc60bf98c29b5e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/483/1610707_6621800_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ مهران\",\"crowdId\":\"4831f2e62468653e2bc60bf98c29b5e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.17508899999999,\"y\":33.119922,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارکینگ مهران\",\"location\":{\"x\":46.17508899999999,\"y\":33.119922,\"valid\":true},\"crowdId\":\"4831f2e62468653e2bc60bf98c29b5e2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ مهران\",\"crowdId\":\"4831f2e62468653e2bc60bf98c29b5e2\",\"zoom\":18.0,\"location\":{\"x\":46.17508899999999,\"y\":33.119922,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

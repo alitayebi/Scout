@@ -1,0 +1,224 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dehaqan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.866Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6468445,
+     31.9363482
+    ]
+   },
+   "properties": {
+    "name": "اداره ارتباطات و مخابرات",
+    "address": "استان اصفهان، دهاقان، انقلاب",
+    "address_city": null,
+    "county": "Dehaqan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bfd884347a8faa6f003173aa7808e5b3",
+    "poi_id": "poi_1232815",
+    "neshan_url": "https://neshan.org/maps/places/bfd884347a8faa6f003173aa7808e5b3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1232815",
+     "title": "اداره ارتباطات و مخابرات",
+     "subtitle": "استان اصفهان، دهاقان، انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.64684446803785,
+      "y": 31.936348167796204
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bfd884347a8faa6f003173aa7808e5b3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره ارتباطات و مخابرات\",\"crowdId\":\"bfd884347a8faa6f003173aa7808e5b3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.64684446803785,\"y\":31.936348167796204,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره ارتباطات و مخابرات\",\"location\":{\"x\":51.64684446803785,\"y\":31.936348167796204,\"valid\":true},\"crowdId\":\"bfd884347a8faa6f003173aa7808e5b3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره ارتباطات و مخابرات\",\"crowdId\":\"bfd884347a8faa6f003173aa7808e5b3\",\"zoom\":18.0,\"location\":{\"x\":51.64684446803785,\"y\":31.936348167796204,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.468067,
+     32.0484934
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قمیشلو",
+    "address": "استان اصفهان، شهرستان دهاقان",
+    "address_city": null,
+    "county": "Dehaqan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "34880766f6a0f01c43d5ff385f0128b7",
+    "poi_id": "poi_7866301",
+    "neshan_url": "https://neshan.org/maps/places/34880766f6a0f01c43d5ff385f0128b7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7866301",
+     "title": "مخابرات قمیشلو",
+     "subtitle": "استان اصفهان، شهرستان دهاقان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.468066992238164,
+      "y": 32.048493437469
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "34880766f6a0f01c43d5ff385f0128b7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قمیشلو\",\"crowdId\":\"34880766f6a0f01c43d5ff385f0128b7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.468066992238164,\"y\":32.048493437469}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قمیشلو\",\"crowdId\":\"34880766f6a0f01c43d5ff385f0128b7\",\"zoom\":18.0,\"location\":{\"x\":51.468066992238164,\"y\":32.048493437469}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

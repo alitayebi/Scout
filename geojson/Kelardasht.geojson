@@ -1,0 +1,207 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kelardasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.865Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1600256,
+     36.5047686
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات",
+    "address": "مازندران، کلاردشت، بلوار امام خمینی، بن بست مخابرات",
+    "address_city": null,
+    "county": "Kelardasht",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b0ba3814de2809b2674b1943922efaf6",
+    "poi_id": "poi_1147508",
+    "neshan_url": "https://neshan.org/maps/places/b0ba3814de2809b2674b1943922efaf6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1147508",
+     "title": "شرکت مخابرات",
+     "subtitle": "مازندران، کلاردشت، بلوار امام خمینی، بن بست مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.160025573411424,
+      "y": 36.50476855485282
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b0ba3814de2809b2674b1943922efaf6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات\",\"crowdId\":\"b0ba3814de2809b2674b1943922efaf6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.160025573411424,\"y\":36.50476855485282}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"crowdId\":\"b0ba3814de2809b2674b1943922efaf6\",\"zoom\":18.0,\"location\":{\"x\":51.160025573411424,\"y\":36.50476855485282}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1595293,
+     36.5053199
+    ]
+   },
+   "properties": {
+    "name": "خیابان بن‌بست مخابرات",
+    "address": "مازندران، کلاردشت، بن بست مخابرات",
+    "address_city": null,
+    "county": "Kelardasht",
+    "province": "مازندران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57013341",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57013341",
+     "title": "خیابان بن‌بست مخابرات",
+     "subtitle": "مازندران، کلاردشت، بن بست مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.159529266189594,
+      "y": 36.50531989358216
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان بن‌بست مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.159529266189594,\"y\":36.50531989358216}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان بن‌بست مخابرات\",\"zoom\":17.0,\"location\":{\"x\":51.159529266189594,\"y\":36.50531989358216}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

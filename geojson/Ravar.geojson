@@ -1,0 +1,141 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ravar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.882Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.8012431,
+     31.2632578
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان",
+    "address": "استان کرمان، راور، امام خمینی، بلوار اربعین شرقی",
+    "address_city": null,
+    "county": "Ravar",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03433722020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2f4456c0f2fd4c1a1df12224df56aecc",
+    "poi_id": "poi_5877074",
+    "neshan_url": "https://neshan.org/maps/places/2f4456c0f2fd4c1a1df12224df56aecc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5877074",
+     "title": "مخابرات شهرستان",
+     "subtitle": "استان کرمان، راور، امام خمینی، بلوار اربعین شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.801243075920866,
+      "y": 31.263257831421324
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2f4456c0f2fd4c1a1df12224df56aecc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان\",\"crowdId\":\"2f4456c0f2fd4c1a1df12224df56aecc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.801243075920866,\"y\":31.263257831421324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03433722020\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان\",\"location\":{\"x\":56.801243075920866,\"y\":31.263257831421324,\"valid\":true},\"crowdId\":\"2f4456c0f2fd4c1a1df12224df56aecc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان\",\"crowdId\":\"2f4456c0f2fd4c1a1df12224df56aecc\",\"zoom\":18.0,\"location\":{\"x\":56.801243075920866,\"y\":31.263257831421324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

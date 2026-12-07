@@ -1,0 +1,235 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sarbisheh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.854Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8005096,
+     32.5775089
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان جنوبی، سربیشه، مطهری، بلوار مصطفی خمینی (محله مسکن مهر)",
+    "address_city": null,
+    "county": "Sarbisheh",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "07b6ea0711327f50bf70ade9973318df",
+    "poi_id": "poi_553608",
+    "neshan_url": "https://neshan.org/maps/places/07b6ea0711327f50bf70ade9973318df",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_553608",
+     "title": "مخابرات",
+     "subtitle": "خراسان جنوبی، سربیشه، مطهری، بلوار مصطفی خمینی (محله مسکن مهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.80050961075334,
+      "y": 32.57750890207639
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "07b6ea0711327f50bf70ade9973318df",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"07b6ea0711327f50bf70ade9973318df\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.80050961075334,\"y\":32.57750890207639,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":59.80050961075334,\"y\":32.57750890207639,\"valid\":true},\"crowdId\":\"07b6ea0711327f50bf70ade9973318df\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"07b6ea0711327f50bf70ade9973318df\",\"zoom\":18.0,\"location\":{\"x\":59.80050961075334,\"y\":32.57750890207639,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.5250485,
+     32.7068553
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مود",
+    "address": "خراسان جنوبی، مود، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Sarbisheh",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "747293e4b8f0f8ce03321930cd686076",
+    "poi_id": "poi_7127375",
+    "neshan_url": "https://neshan.org/maps/places/747293e4b8f0f8ce03321930cd686076",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7127375",
+     "title": "مخابرات مود",
+     "subtitle": "خراسان جنوبی، مود، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.52504849534674,
+      "y": 32.70685527527615
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "747293e4b8f0f8ce03321930cd686076",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مود\",\"crowdId\":\"747293e4b8f0f8ce03321930cd686076\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.52504849534674,\"y\":32.70685527527615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مود\",\"location\":{\"x\":59.52504849534674,\"y\":32.70685527527615,\"valid\":true},\"crowdId\":\"747293e4b8f0f8ce03321930cd686076\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مود\",\"crowdId\":\"747293e4b8f0f8ce03321930cd686076\",\"zoom\":18.0,\"location\":{\"x\":59.52504849534674,\"y\":32.70685527527615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

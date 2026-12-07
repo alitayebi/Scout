@@ -1,0 +1,834 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bastak",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.789Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.8973044,
+     27.0624961
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "هرمزگان، کمشک",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dcbf183d1282e8087e4b26248802020a",
+    "poi_id": "poi_8271743",
+    "neshan_url": "https://neshan.org/maps/places/dcbf183d1282e8087e4b26248802020a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8271743",
+     "title": "مخابرات",
+     "subtitle": "هرمزگان، کمشک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.89730441979088,
+      "y": 27.062496072615467
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dcbf183d1282e8087e4b26248802020a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"dcbf183d1282e8087e4b26248802020a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.89730441979088,\"y\":27.062496072615467}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"dcbf183d1282e8087e4b26248802020a\",\"zoom\":18.0,\"location\":{\"x\":53.89730441979088,\"y\":27.062496072615467}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4979608,
+     27.0837076
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کوخرد",
+    "address": "هرمزگان، کوخردهرنگ، امام خمینی",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8a740d1398f8bf9f01608ae102fe6bc7",
+    "poi_id": "poi_7102918",
+    "neshan_url": "https://neshan.org/maps/places/8a740d1398f8bf9f01608ae102fe6bc7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7102918",
+     "title": "مرکز مخابرات کوخرد",
+     "subtitle": "هرمزگان، کوخردهرنگ، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.4979607810324,
+      "y": 27.083707605469762
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8a740d1398f8bf9f01608ae102fe6bc7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کوخرد\",\"crowdId\":\"8a740d1398f8bf9f01608ae102fe6bc7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.4979607810324,\"y\":27.083707605469762}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کوخرد\",\"crowdId\":\"8a740d1398f8bf9f01608ae102fe6bc7\",\"zoom\":18.0,\"location\":{\"x\":54.4979607810324,\"y\":27.083707605469762}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4536556,
+     27.106532
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "هرمزگان، کوخردهرنگ، بندر لنگه - بستک",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0688ed90c17ad9abff4e7a619f29ee30",
+    "poi_id": "poi_6834054",
+    "neshan_url": "https://neshan.org/maps/places/0688ed90c17ad9abff4e7a619f29ee30",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6834054",
+     "title": "مخابرات",
+     "subtitle": "هرمزگان، کوخردهرنگ، بندر لنگه - بستک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.45365563400038,
+      "y": 27.106532030201244
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0688ed90c17ad9abff4e7a619f29ee30",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0688ed90c17ad9abff4e7a619f29ee30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.45365563400038,\"y\":27.106532030201244}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0688ed90c17ad9abff4e7a619f29ee30\",\"zoom\":18.0,\"location\":{\"x\":54.45365563400038,\"y\":27.106532030201244}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.282092,
+     27.3933602
+    ]
+   },
+   "properties": {
+    "name": "مخابرات و پست بانک انوه",
+    "address": "هرمزگان، شهرستان بستک، لار - بندر لنگه",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fd5c3275462d1b8bfdb9f9d622d00139",
+    "poi_id": "poi_6657485",
+    "neshan_url": "https://neshan.org/maps/places/fd5c3275462d1b8bfdb9f9d622d00139",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6657485",
+     "title": "مخابرات و پست بانک انوه",
+     "subtitle": "هرمزگان، شهرستان بستک، لار - بندر لنگه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.28209203126268,
+      "y": 27.393360173024305
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fd5c3275462d1b8bfdb9f9d622d00139",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات و پست بانک انوه\",\"crowdId\":\"fd5c3275462d1b8bfdb9f9d622d00139\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.28209203126268,\"y\":27.393360173024305}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات و پست بانک انوه\",\"crowdId\":\"fd5c3275462d1b8bfdb9f9d622d00139\",\"zoom\":18.0,\"location\":{\"x\":54.28209203126268,\"y\":27.393360173024305}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0031407,
+     27.0683017
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات هنگویه",
+    "address": "هرمزگان، شهرستان بستک، بخش جناح",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8c5e34f0dd0934225dde13cdb337f8f5",
+    "poi_id": "poi_2145450",
+    "neshan_url": "https://neshan.org/maps/places/8c5e34f0dd0934225dde13cdb337f8f5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2145450",
+     "title": "مرکز مخابرات هنگویه",
+     "subtitle": "هرمزگان، شهرستان بستک، بخش جناح",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.003140657222986,
+      "y": 27.06830173534831
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8c5e34f0dd0934225dde13cdb337f8f5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات هنگویه\",\"crowdId\":\"8c5e34f0dd0934225dde13cdb337f8f5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.003140657222986,\"y\":27.06830173534831}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات هنگویه\",\"crowdId\":\"8c5e34f0dd0934225dde13cdb337f8f5\",\"zoom\":18.0,\"location\":{\"x\":54.003140657222986,\"y\":27.06830173534831}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3707293,
+     27.1919404
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "هرمزگان، بستک، امام شافعی، امام شافعی 11",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "10f1b73984ad1c2c058ffc1a5df903b0",
+    "poi_id": "poi_1923975",
+    "neshan_url": "https://neshan.org/maps/places/10f1b73984ad1c2c058ffc1a5df903b0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1923975",
+     "title": "اداره مخابرات",
+     "subtitle": "هرمزگان، بستک، امام شافعی، امام شافعی 11",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.37072929110332,
+      "y": 27.191940367471123
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "10f1b73984ad1c2c058ffc1a5df903b0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"10f1b73984ad1c2c058ffc1a5df903b0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.37072929110332,\"y\":27.191940367471123,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":54.37072929110332,\"y\":27.191940367471123,\"valid\":true},\"crowdId\":\"10f1b73984ad1c2c058ffc1a5df903b0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"10f1b73984ad1c2c058ffc1a5df903b0\",\"zoom\":18.0,\"location\":{\"x\":54.37072929110332,\"y\":27.191940367471123,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4680458,
+     27.3295587
+    ]
+   },
+   "properties": {
+    "name": "پست بانک و مخابرات",
+    "address": "هرمزگان، شهرستان بستک، لار - بندر لنگه، مردنو",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "07644330000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "d6f838d53984f2ff4a4fc4b0f49f9f46",
+    "poi_id": "poi_356502",
+    "neshan_url": "https://neshan.org/maps/places/d6f838d53984f2ff4a4fc4b0f49f9f46",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_356502",
+     "title": "پست بانک و مخابرات",
+     "subtitle": "هرمزگان، شهرستان بستک، لار - بندر لنگه، مردنو",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 54.46804582273328,
+      "y": 27.329558730033554
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "d6f838d53984f2ff4a4fc4b0f49f9f46",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک و مخابرات\",\"crowdId\":\"d6f838d53984f2ff4a4fc4b0f49f9f46\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.46804582273328,\"y\":27.329558730033554,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07644330000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک و مخابرات\",\"location\":{\"x\":54.46804582273328,\"y\":27.329558730033554,\"valid\":true},\"crowdId\":\"d6f838d53984f2ff4a4fc4b0f49f9f46\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک و مخابرات\",\"crowdId\":\"d6f838d53984f2ff4a4fc4b0f49f9f46\",\"zoom\":18.0,\"location\":{\"x\":54.46804582273328,\"y\":27.329558730033554,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.5279322,
+     27.085397
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گریند و چاله",
+    "address": "هرمزگان، شهرستان بستک، بخش کوخردهرنگ، روستای گریند، بندر لنگه - بستک",
+    "address_city": null,
+    "county": "Bastak",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/126/4702306_18879722_Thumbnail.jpeg"
+    ],
+    "hash_id": "126797052d72749e4c40c10148964ea0",
+    "poi_id": "poi_8178532",
+    "neshan_url": "https://neshan.org/maps/places/126797052d72749e4c40c10148964ea0",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8178532",
+     "title": "مخابرات گریند و چاله",
+     "subtitle": "هرمزگان، شهرستان بستک، بخش کوخردهرنگ، روستای گریند، بندر لنگه - بستک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.52793219052147,
+      "y": 27.08539703720698
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "126797052d72749e4c40c10148964ea0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/126/4702306_18879722_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گریند و چاله\",\"crowdId\":\"126797052d72749e4c40c10148964ea0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.52793219052147,\"y\":27.08539703720698}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گریند و چاله\",\"crowdId\":\"126797052d72749e4c40c10148964ea0\",\"zoom\":18.0,\"location\":{\"x\":54.52793219052147,\"y\":27.08539703720698}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

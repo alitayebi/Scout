@@ -1,0 +1,442 @@
+{
+ "type": "FeatureCollection",
+ "name": "Namin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.824Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.554635,
+     38.279669
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اردبیل، آبی بیگلو، شهید حضرت قلی وند، بلوار ولیعصر",
+    "address_city": null,
+    "county": "Namin",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "30126095208773c1128715763ab42357",
+    "poi_id": "poi_8571628",
+    "neshan_url": "https://neshan.org/maps/places/30126095208773c1128715763ab42357",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8571628",
+     "title": "مخابرات",
+     "subtitle": "استان اردبیل، آبی بیگلو، شهید حضرت قلی وند، بلوار ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.55463499324114,
+      "y": 38.27966899546593
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "30126095208773c1128715763ab42357",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"30126095208773c1128715763ab42357\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.55463499324114,\"y\":38.27966899546593}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.55463499324114,\"y\":38.27966899546593},\"crowdId\":\"30126095208773c1128715763ab42357\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"30126095208773c1128715763ab42357\",\"zoom\":18.0,\"location\":{\"x\":48.55463499324114,\"y\":38.27966899546593}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4356411,
+     38.405216
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سلوط",
+    "address": "استان اردبیل، شهرستان نمین، جاده سلوط، سلوط",
+    "address_city": null,
+    "county": "Namin",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "11362f7138a4e47d4ece0fd316cbda7b",
+    "poi_id": "poi_7775949",
+    "neshan_url": "https://neshan.org/maps/places/11362f7138a4e47d4ece0fd316cbda7b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.688Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7775949",
+     "title": "اداره مخابرات سلوط",
+     "subtitle": "استان اردبیل، شهرستان نمین، جاده سلوط، سلوط",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.435641125460016,
+      "y": 38.405216009501125
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "11362f7138a4e47d4ece0fd316cbda7b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سلوط\",\"crowdId\":\"11362f7138a4e47d4ece0fd316cbda7b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.435641125460016,\"y\":38.405216009501125}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سلوط\",\"crowdId\":\"11362f7138a4e47d4ece0fd316cbda7b\",\"zoom\":18.0,\"location\":{\"x\":48.435641125460016,\"y\":38.405216009501125}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5176612,
+     38.369332
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای ننه کران",
+    "address": "استان اردبیل، شهرستان نمین، ابی بیگ لو - نمین",
+    "address_city": null,
+    "county": "Namin",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "498099c01586868766aa4b0367866ba8",
+    "poi_id": "poi_7258319",
+    "neshan_url": "https://neshan.org/maps/places/498099c01586868766aa4b0367866ba8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7258319",
+     "title": "مخابرات روستای ننه کران",
+     "subtitle": "استان اردبیل، شهرستان نمین، ابی بیگ لو - نمین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.51766119083741,
+      "y": 38.36933204486066
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "498099c01586868766aa4b0367866ba8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای ننه کران\",\"crowdId\":\"498099c01586868766aa4b0367866ba8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.51766119083741,\"y\":38.36933204486066,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای ننه کران\",\"location\":{\"x\":48.51766119083741,\"y\":38.36933204486066,\"valid\":true},\"crowdId\":\"498099c01586868766aa4b0367866ba8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای ننه کران\",\"crowdId\":\"498099c01586868766aa4b0367866ba8\",\"zoom\":18.0,\"location\":{\"x\":48.51766119083741,\"y\":38.36933204486066,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4818624,
+     38.426048
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان نمین",
+    "address": "استان اردبیل، نمین، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Namin",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "12b642549bb36ce75599327ed2a7c9fb",
+    "poi_id": "poi_6646960",
+    "neshan_url": "https://neshan.org/maps/places/12b642549bb36ce75599327ed2a7c9fb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6646960",
+     "title": "اداره مخابرات شهرستان نمین",
+     "subtitle": "استان اردبیل، نمین، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4818624,
+      "y": 38.426048
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12b642549bb36ce75599327ed2a7c9fb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان نمین\",\"crowdId\":\"12b642549bb36ce75599327ed2a7c9fb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4818624,\"y\":38.426048,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان نمین\",\"location\":{\"x\":48.4818624,\"y\":38.426048,\"valid\":true},\"crowdId\":\"12b642549bb36ce75599327ed2a7c9fb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان نمین\",\"crowdId\":\"12b642549bb36ce75599327ed2a7c9fb\",\"zoom\":18.0,\"location\":{\"x\":48.4818624,\"y\":38.426048,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

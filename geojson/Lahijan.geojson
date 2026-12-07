@@ -1,0 +1,446 @@
+{
+ "type": "FeatureCollection",
+ "name": "Lahijan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.838Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.00897,
+     37.2571057
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات رودبنه",
+    "address": "گیلان، رودبنه، بلوار حشمت",
+    "address_city": null,
+    "county": "Lahijan",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981342442333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3f0/97950_216583_Thumbnail.jpeg"
+    ],
+    "hash_id": "3f0c36d2d4725dd15a097690fc228a8e",
+    "poi_id": "poi_5660669",
+    "neshan_url": "https://neshan.org/maps/places/3f0c36d2d4725dd15a097690fc228a8e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5660669",
+     "title": "اداره مخابرات رودبنه",
+     "subtitle": "گیلان، رودبنه، بلوار حشمت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.00897001553356,
+      "y": 37.25710569385592
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3f0c36d2d4725dd15a097690fc228a8e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3f0/97950_216583_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات رودبنه\",\"crowdId\":\"3f0c36d2d4725dd15a097690fc228a8e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.00897001553356,\"y\":37.25710569385592,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981342442333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات رودبنه\",\"location\":{\"x\":50.00897001553356,\"y\":37.25710569385592,\"valid\":true},\"crowdId\":\"3f0c36d2d4725dd15a097690fc228a8e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات رودبنه\",\"crowdId\":\"3f0c36d2d4725dd15a097690fc228a8e\",\"zoom\":18.0,\"location\":{\"x\":50.00897001553356,\"y\":37.25710569385592,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.0039453,
+     37.2042568
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات لاهیجان",
+    "address": "گیلان، لاهیجان، انقلاب، خیابان 22 ابان، 5 (محله کاشف شرقی)",
+    "address_city": null,
+    "county": "Lahijan",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01342235001",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.5,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "74bc737a28c206ae08b7623cf74b70f1",
+    "poi_id": "poi_145998",
+    "neshan_url": "https://neshan.org/maps/places/74bc737a28c206ae08b7623cf74b70f1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_145998",
+     "title": "اداره مخابرات لاهیجان",
+     "subtitle": "گیلان، لاهیجان، انقلاب، خیابان 22 ابان، 5 (محله کاشف شرقی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.0039453,
+      "y": 37.20425679999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "74bc737a28c206ae08b7623cf74b70f1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.5,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات لاهیجان\",\"crowdId\":\"74bc737a28c206ae08b7623cf74b70f1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.0039453,\"y\":37.20425679999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01342235001\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tcg.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات لاهیجان\",\"location\":{\"x\":50.0039453,\"y\":37.20425679999999,\"valid\":true},\"crowdId\":\"74bc737a28c206ae08b7623cf74b70f1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات لاهیجان\",\"crowdId\":\"74bc737a28c206ae08b7623cf74b70f1\",\"zoom\":18.0,\"location\":{\"x\":50.0039453,\"y\":37.20425679999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.0091287,
+     37.2130829
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "گیلان، لاهیجان، شهدا، فردوسی",
+    "address_city": null,
+    "county": "Lahijan",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981342330000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/697/662067_2148069_Thumbnail.png"
+    ],
+    "hash_id": "697c448f9c4a6dff5b121e35098c7557",
+    "poi_id": "poi_6439939",
+    "neshan_url": "https://neshan.org/maps/places/697c448f9c4a6dff5b121e35098c7557",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6439939",
+     "title": "مرکز مخابرات",
+     "subtitle": "گیلان، لاهیجان، شهدا، فردوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.00912874974919,
+      "y": 37.213082908546774
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "697c448f9c4a6dff5b121e35098c7557",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/697/662067_2148069_Thumbnail.png"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"697c448f9c4a6dff5b121e35098c7557\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.00912874974919,\"y\":37.213082908546774,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981342330000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":50.00912874974919,\"y\":37.213082908546774,\"valid\":true},\"crowdId\":\"697c448f9c4a6dff5b121e35098c7557\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"697c448f9c4a6dff5b121e35098c7557\",\"zoom\":18.0,\"location\":{\"x\":50.00912874974919,\"y\":37.213082908546774,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

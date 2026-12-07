@@ -1,0 +1,345 @@
+{
+ "type": "FeatureCollection",
+ "name": "Aran and Bidgol",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.835Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3630583,
+     34.0921107
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، شهرستان اران و بیدگل، شهید مهدی دهقان، بلوار شهدای یزدل، شهید جاوید الاثر محمود اهنگریان، امام خمینی",
+    "address_city": null,
+    "county": "Aran and Bidgol",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1bc398d534e2eb1ff9b5329d71b2ed0f",
+    "poi_id": "poi_5915805",
+    "neshan_url": "https://neshan.org/maps/places/1bc398d534e2eb1ff9b5329d71b2ed0f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5915805",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، شهرستان اران و بیدگل، شهید مهدی دهقان، بلوار شهدای یزدل، شهید جاوید الاثر محمود اهنگریان، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.363058288498166,
+      "y": 34.09211069377416
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1bc398d534e2eb1ff9b5329d71b2ed0f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"1bc398d534e2eb1ff9b5329d71b2ed0f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.363058288498166,\"y\":34.09211069377416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.363058288498166,\"y\":34.09211069377416,\"valid\":true},\"crowdId\":\"1bc398d534e2eb1ff9b5329d71b2ed0f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"1bc398d534e2eb1ff9b5329d71b2ed0f\",\"zoom\":18.0,\"location\":{\"x\":51.363058288498166,\"y\":34.09211069377416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4812601,
+     34.0596606
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آران و بیدگل",
+    "address": "استان اصفهان، اران و بیدگل، نظام وفا، 17 شهریور (محله اب پخش)",
+    "address_city": null,
+    "county": "Aran and Bidgol",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "53ac31b1ea0ddfd8d01ca57c2affb2ec",
+    "poi_id": "poi_2000160",
+    "neshan_url": "https://neshan.org/maps/places/53ac31b1ea0ddfd8d01ca57c2affb2ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2000160",
+     "title": "مرکز مخابرات آران و بیدگل",
+     "subtitle": "استان اصفهان، اران و بیدگل، نظام وفا، 17 شهریور (محله اب پخش)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.4812601,
+      "y": 34.05966059999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53ac31b1ea0ddfd8d01ca57c2affb2ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آران و بیدگل\",\"crowdId\":\"53ac31b1ea0ddfd8d01ca57c2affb2ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4812601,\"y\":34.05966059999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات آران و بیدگل\",\"location\":{\"x\":51.4812601,\"y\":34.05966059999999,\"valid\":true},\"crowdId\":\"53ac31b1ea0ddfd8d01ca57c2affb2ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آران و بیدگل\",\"crowdId\":\"53ac31b1ea0ddfd8d01ca57c2affb2ec\",\"zoom\":18.0,\"location\":{\"x\":51.4812601,\"y\":34.05966059999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4795142,
+     34.0546461
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات آران و بیدگل",
+    "address": "استان اصفهان، اران و بیدگل، جمهوری اسلامی، بهار 15 (محله قاسمیه)",
+    "address_city": null,
+    "county": "Aran and Bidgol",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "19ae8ac0829708f83b16d61fa4e67f93",
+    "poi_id": "poi_1805080",
+    "neshan_url": "https://neshan.org/maps/places/19ae8ac0829708f83b16d61fa4e67f93",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1805080",
+     "title": "اداره مخابرات آران و بیدگل",
+     "subtitle": "استان اصفهان، اران و بیدگل، جمهوری اسلامی، بهار 15 (محله قاسمیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.479514200000004,
+      "y": 34.054646099999985
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "19ae8ac0829708f83b16d61fa4e67f93",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات آران و بیدگل\",\"crowdId\":\"19ae8ac0829708f83b16d61fa4e67f93\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.479514200000004,\"y\":34.054646099999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات آران و بیدگل\",\"location\":{\"x\":51.479514200000004,\"y\":34.054646099999985,\"valid\":true},\"crowdId\":\"19ae8ac0829708f83b16d61fa4e67f93\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات آران و بیدگل\",\"crowdId\":\"19ae8ac0829708f83b16d61fa4e67f93\",\"zoom\":18.0,\"location\":{\"x\":51.479514200000004,\"y\":34.054646099999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

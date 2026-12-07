@@ -1,0 +1,944 @@
+{
+ "type": "FeatureCollection",
+ "name": "Quchan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.788Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4331494,
+     37.2141673
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان قوچان",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "511c2bb155fb7486909e807888a79f9a",
+    "poi_id": "poi_7399128",
+    "neshan_url": "https://neshan.org/maps/places/511c2bb155fb7486909e807888a79f9a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7399128",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان قوچان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.43314941921085,
+      "y": 37.21416731162331
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "511c2bb155fb7486909e807888a79f9a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"511c2bb155fb7486909e807888a79f9a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.43314941921085,\"y\":37.21416731162331}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":58.43314941921085,\"y\":37.21416731162331},\"crowdId\":\"511c2bb155fb7486909e807888a79f9a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"511c2bb155fb7486909e807888a79f9a\",\"zoom\":18.0,\"location\":{\"x\":58.43314941921085,\"y\":37.21416731162331}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3868509,
+     37.3590406
+    ]
+   },
+   "properties": {
+    "name": "مخابرات جوزان",
+    "address": "خراسان رضوی، شهرستان قوچان، بخش باجگیران",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d2cb33f55955e231637582367d0477f3",
+    "poi_id": "poi_6946547",
+    "neshan_url": "https://neshan.org/maps/places/d2cb33f55955e231637582367d0477f3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6946547",
+     "title": "مخابرات جوزان",
+     "subtitle": "خراسان رضوی، شهرستان قوچان، بخش باجگیران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.38685091348076,
+      "y": 37.359040572663865
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d2cb33f55955e231637582367d0477f3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات جوزان\",\"crowdId\":\"d2cb33f55955e231637582367d0477f3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.38685091348076,\"y\":37.359040572663865}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات جوزان\",\"location\":{\"x\":58.38685091348076,\"y\":37.359040572663865},\"crowdId\":\"d2cb33f55955e231637582367d0477f3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات جوزان\",\"crowdId\":\"d2cb33f55955e231637582367d0477f3\",\"zoom\":18.0,\"location\":{\"x\":58.38685091348076,\"y\":37.359040572663865}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5189173,
+     37.4032251
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات امامقلی",
+    "address": "خراسان رضوی، شهرستان قوچان، بخش باجگیران، قوچان - باجگیران، جاده امام قلی",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "05297a5633e9c9d0882a9648068d9dab",
+    "poi_id": "poi_8022387",
+    "neshan_url": "https://neshan.org/maps/places/05297a5633e9c9d0882a9648068d9dab",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8022387",
+     "title": "اداره مخابرات امامقلی",
+     "subtitle": "خراسان رضوی، شهرستان قوچان، بخش باجگیران، قوچان - باجگیران، جاده امام قلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.51891732854411,
+      "y": 37.4032250643613
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "05297a5633e9c9d0882a9648068d9dab",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات امامقلی\",\"crowdId\":\"05297a5633e9c9d0882a9648068d9dab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.51891732854411,\"y\":37.4032250643613,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات امامقلی\",\"location\":{\"x\":58.51891732854411,\"y\":37.4032250643613,\"valid\":true},\"crowdId\":\"05297a5633e9c9d0882a9648068d9dab\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات امامقلی\",\"crowdId\":\"05297a5633e9c9d0882a9648068d9dab\",\"zoom\":18.0,\"location\":{\"x\":58.51891732854411,\"y\":37.4032250643613,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5107319,
+     37.1065758
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات قوچان",
+    "address": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05147221113",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3ba/181309_423434_Thumbnail.jpeg"
+    ],
+    "hash_id": "3ba52cfe885e5dcdaac2298346cabdbf",
+    "poi_id": "poi_584376",
+    "neshan_url": "https://neshan.org/maps/places/3ba52cfe885e5dcdaac2298346cabdbf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_584376",
+     "title": "اداره مخابرات قوچان",
+     "subtitle": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.51073189049868,
+      "y": 37.10657584053797
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ba52cfe885e5dcdaac2298346cabdbf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3ba/181309_423434_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات قوچان\",\"crowdId\":\"3ba52cfe885e5dcdaac2298346cabdbf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.51073189049868,\"y\":37.10657584053797,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05147221113\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات قوچان\",\"location\":{\"x\":58.51073189049868,\"y\":37.10657584053797,\"valid\":true},\"crowdId\":\"3ba52cfe885e5dcdaac2298346cabdbf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات قوچان\",\"crowdId\":\"3ba52cfe885e5dcdaac2298346cabdbf\",\"zoom\":18.0,\"location\":{\"x\":58.51073189049868,\"y\":37.10657584053797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5107832,
+     37.106708
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان قوچان",
+    "address": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "bdc2a8b95b3b84249d5d591a068f8fb4",
+    "poi_id": "poi_5841360",
+    "neshan_url": "https://neshan.org/maps/places/bdc2a8b95b3b84249d5d591a068f8fb4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5841360",
+     "title": "اداره مخابرات شهرستان قوچان",
+     "subtitle": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.51078323762058,
+      "y": 37.10670796640331
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bdc2a8b95b3b84249d5d591a068f8fb4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان قوچان\",\"crowdId\":\"bdc2a8b95b3b84249d5d591a068f8fb4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.51078323762058,\"y\":37.10670796640331,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان قوچان\",\"location\":{\"x\":58.51078323762058,\"y\":37.10670796640331,\"valid\":true},\"crowdId\":\"bdc2a8b95b3b84249d5d591a068f8fb4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان قوچان\",\"crowdId\":\"bdc2a8b95b3b84249d5d591a068f8fb4\",\"zoom\":18.0,\"location\":{\"x\":58.51078323762058,\"y\":37.10670796640331,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4420086,
+     37.0789679
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گوجه",
+    "address": "خراسان رضوی، شهرستان قوچان",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1a81ce09849fba5ffe2850f3a7a70be5",
+    "poi_id": "poi_7412156",
+    "neshan_url": "https://neshan.org/maps/places/1a81ce09849fba5ffe2850f3a7a70be5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7412156",
+     "title": "مخابرات گوجه",
+     "subtitle": "خراسان رضوی، شهرستان قوچان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.44200856980216,
+      "y": 37.07896789930082
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1a81ce09849fba5ffe2850f3a7a70be5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گوجه\",\"crowdId\":\"1a81ce09849fba5ffe2850f3a7a70be5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.44200856980216,\"y\":37.07896789930082,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گوجه\",\"location\":{\"x\":58.44200856980216,\"y\":37.07896789930082,\"valid\":true},\"crowdId\":\"1a81ce09849fba5ffe2850f3a7a70be5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گوجه\",\"crowdId\":\"1a81ce09849fba5ffe2850f3a7a70be5\",\"zoom\":18.0,\"location\":{\"x\":58.44200856980216,\"y\":37.07896789930082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.511753,
+     37.106197
+    ]
+   },
+   "properties": {
+    "name": "باشگاه مخابرات",
+    "address": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "3cdc43d86bbcb2f1cbb09aec61328f63",
+    "poi_id": "poi_5950198",
+    "neshan_url": "https://neshan.org/maps/places/3cdc43d86bbcb2f1cbb09aec61328f63",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5950198",
+     "title": "باشگاه مخابرات",
+     "subtitle": "خراسان رضوی، قوچان، امام خمینی، ناصر خسرو",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 58.51175298846386,
+      "y": 37.1061970323795
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "3cdc43d86bbcb2f1cbb09aec61328f63",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"باشگاه مخابرات\",\"crowdId\":\"3cdc43d86bbcb2f1cbb09aec61328f63\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.51175298846386,\"y\":37.1061970323795,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باشگاه مخابرات\",\"location\":{\"x\":58.51175298846386,\"y\":37.1061970323795,\"valid\":true},\"crowdId\":\"3cdc43d86bbcb2f1cbb09aec61328f63\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باشگاه مخابرات\",\"crowdId\":\"3cdc43d86bbcb2f1cbb09aec61328f63\",\"zoom\":17.5,\"location\":{\"x\":58.51175298846386,\"y\":37.1061970323795,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5290915,
+     36.9806736
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آبگرگ",
+    "address": "خراسان رضوی، شهرستان قوچان، جاده هودانلو",
+    "address_city": null,
+    "county": "Quchan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bf10f2e8a2a85ba7f728745c6e9bce89",
+    "poi_id": "poi_8520514",
+    "neshan_url": "https://neshan.org/maps/places/bf10f2e8a2a85ba7f728745c6e9bce89",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8520514",
+     "title": "مرکز مخابرات آبگرگ",
+     "subtitle": "خراسان رضوی، شهرستان قوچان، جاده هودانلو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.529091488421464,
+      "y": 36.98067355406679
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf10f2e8a2a85ba7f728745c6e9bce89",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آبگرگ\",\"crowdId\":\"bf10f2e8a2a85ba7f728745c6e9bce89\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.529091488421464,\"y\":36.98067355406679,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات آبگرگ\",\"location\":{\"x\":58.529091488421464,\"y\":36.98067355406679,\"valid\":true},\"crowdId\":\"bf10f2e8a2a85ba7f728745c6e9bce89\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آبگرگ\",\"crowdId\":\"bf10f2e8a2a85ba7f728745c6e9bce89\",\"zoom\":18.0,\"location\":{\"x\":58.529091488421464,\"y\":36.98067355406679,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,620 @@
+{
+ "type": "FeatureCollection",
+ "name": "Natanz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.818Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9996506,
+     33.6941663
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بادرود",
+    "address": "استان اصفهان، بادرود، شهید مطهری، امام خمینی",
+    "address_city": null,
+    "county": "Natanz",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983154343000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b88/1721052_7153258_Thumbnail.jpeg"
+    ],
+    "hash_id": "b529c9f8803c1f708109b7fb8c3d4944",
+    "poi_id": "poi_6426767",
+    "neshan_url": "https://neshan.org/maps/places/b529c9f8803c1f708109b7fb8c3d4944",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6426767",
+     "title": "مخابرات بادرود",
+     "subtitle": "استان اصفهان، بادرود، شهید مطهری، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.999650604243755,
+      "y": 33.69416631288924
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b529c9f8803c1f708109b7fb8c3d4944",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b88/1721052_7153258_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بادرود\",\"crowdId\":\"b529c9f8803c1f708109b7fb8c3d4944\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.999650604243755,\"y\":33.69416631288924,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983154343000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بادرود\",\"location\":{\"x\":51.999650604243755,\"y\":33.69416631288924,\"valid\":true},\"crowdId\":\"b529c9f8803c1f708109b7fb8c3d4944\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بادرود\",\"crowdId\":\"b529c9f8803c1f708109b7fb8c3d4944\",\"zoom\":18.0,\"location\":{\"x\":51.999650604243755,\"y\":33.69416631288924,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9193798,
+     33.5112867
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نطنز",
+    "address": "استان اصفهان، نطنز، بلوار ایت الله طالقانی، 17 شهریور",
+    "address_city": null,
+    "county": "Natanz",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c5ba20c056d790da65d00d60b2b98f5b",
+    "poi_id": "poi_763805",
+    "neshan_url": "https://neshan.org/maps/places/c5ba20c056d790da65d00d60b2b98f5b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_763805",
+     "title": "مخابرات نطنز",
+     "subtitle": "استان اصفهان، نطنز، بلوار ایت الله طالقانی، 17 شهریور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.919379754469745,
+      "y": 33.51128670705917
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c5ba20c056d790da65d00d60b2b98f5b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نطنز\",\"crowdId\":\"c5ba20c056d790da65d00d60b2b98f5b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.919379754469745,\"y\":33.51128670705917,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات نطنز\",\"location\":{\"x\":51.919379754469745,\"y\":33.51128670705917,\"valid\":true},\"crowdId\":\"c5ba20c056d790da65d00d60b2b98f5b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نطنز\",\"crowdId\":\"c5ba20c056d790da65d00d60b2b98f5b\",\"zoom\":18.0,\"location\":{\"x\":51.919379754469745,\"y\":33.51128670705917,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7522533,
+     33.5535295
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات چیمه",
+    "address": "استان اصفهان، شهرستان نطنز، روستای چیمه",
+    "address_city": null,
+    "county": "Natanz",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ef8/605876_1853996_Thumbnail.jpeg"
+    ],
+    "hash_id": "ef84165929aede39ef16a4e302f498e8",
+    "poi_id": "poi_6166722",
+    "neshan_url": "https://neshan.org/maps/places/ef84165929aede39ef16a4e302f498e8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6166722",
+     "title": "مرکز مخابرات چیمه",
+     "subtitle": "استان اصفهان، شهرستان نطنز، روستای چیمه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.75225332676442,
+      "y": 33.55352947638752
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ef84165929aede39ef16a4e302f498e8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ef8/605876_1853996_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات چیمه\",\"crowdId\":\"ef84165929aede39ef16a4e302f498e8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.75225332676442,\"y\":33.55352947638752,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات چیمه\",\"location\":{\"x\":51.75225332676442,\"y\":33.55352947638752,\"valid\":true},\"crowdId\":\"ef84165929aede39ef16a4e302f498e8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات چیمه\",\"crowdId\":\"ef84165929aede39ef16a4e302f498e8\",\"zoom\":18.0,\"location\":{\"x\":51.75225332676442,\"y\":33.55352947638752,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6441304,
+     33.5846478
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات برز",
+    "address": "استان اصفهان، شهرستان نطنز",
+    "address_city": null,
+    "county": "Natanz",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/eea/2373725_10545768_Thumbnail.jpeg"
+    ],
+    "hash_id": "eea3deebe70d8718d0c2f92157401bfc",
+    "poi_id": "poi_7732679",
+    "neshan_url": "https://neshan.org/maps/places/eea3deebe70d8718d0c2f92157401bfc",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7732679",
+     "title": "مرکز مخابرات برز",
+     "subtitle": "استان اصفهان، شهرستان نطنز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.64413039081711,
+      "y": 33.584647847219536
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eea3deebe70d8718d0c2f92157401bfc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eea/2373725_10545768_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات برز\",\"crowdId\":\"eea3deebe70d8718d0c2f92157401bfc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.64413039081711,\"y\":33.584647847219536}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات برز\",\"crowdId\":\"eea3deebe70d8718d0c2f92157401bfc\",\"zoom\":18.0,\"location\":{\"x\":51.64413039081711,\"y\":33.584647847219536}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5886738,
+     33.5884468
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ابیانه",
+    "address": "استان اصفهان، شهرستان نطنز",
+    "address_city": null,
+    "county": "Natanz",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/7bb/2394944_10659384_Thumbnail.jpeg"
+    ],
+    "hash_id": "7bb6459462c9e686d9045ff2d80b1891",
+    "poi_id": "poi_6640312",
+    "neshan_url": "https://neshan.org/maps/places/7bb6459462c9e686d9045ff2d80b1891",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6640312",
+     "title": "مرکز مخابرات ابیانه",
+     "subtitle": "استان اصفهان، شهرستان نطنز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.58867382738145,
+      "y": 33.58844682276118
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7bb6459462c9e686d9045ff2d80b1891",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7bb/2394944_10659384_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ابیانه\",\"crowdId\":\"7bb6459462c9e686d9045ff2d80b1891\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.58867382738145,\"y\":33.58844682276118}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ابیانه\",\"crowdId\":\"7bb6459462c9e686d9045ff2d80b1891\",\"zoom\":18.0,\"location\":{\"x\":51.58867382738145,\"y\":33.58844682276118}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

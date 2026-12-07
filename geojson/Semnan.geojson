@@ -1,0 +1,634 @@
+{
+ "type": "FeatureCollection",
+ "name": "Semnan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.820Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3896548,
+     35.5865258
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مطهری",
+    "address": "استان سمنان، سمنان، ورزش، بلوار صادق (شهرک تعاون)",
+    "address_city": null,
+    "county": "Semnan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02333388226",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "cd5164163bff2e7058bb95f351b4414f",
+    "poi_id": "poi_18323",
+    "neshan_url": "https://neshan.org/maps/places/cd5164163bff2e7058bb95f351b4414f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_18323",
+     "title": "مرکز مخابرات مطهری",
+     "subtitle": "استان سمنان، سمنان، ورزش، بلوار صادق (شهرک تعاون)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.38965476666067,
+      "y": 35.586525753005965
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cd5164163bff2e7058bb95f351b4414f",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مطهری\",\"crowdId\":\"cd5164163bff2e7058bb95f351b4414f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.38965476666067,\"y\":35.586525753005965,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02333388226\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مطهری\",\"location\":{\"x\":53.38965476666067,\"y\":35.586525753005965,\"valid\":true},\"crowdId\":\"cd5164163bff2e7058bb95f351b4414f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مطهری\",\"crowdId\":\"cd5164163bff2e7058bb95f351b4414f\",\"zoom\":18.0,\"location\":{\"x\":53.38965476666067,\"y\":35.586525753005965,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.4006991,
+     35.5740485
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات استان سمنان",
+    "address": "استان سمنان، سمنان، میدان هفتم تیر (محله شاهجو)",
+    "address_city": null,
+    "county": "Semnan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982331818000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/287/259317_613043_Thumbnail.jpeg"
+    ],
+    "hash_id": "287a1766f5bad84adba561de3549261a",
+    "poi_id": "poi_18461",
+    "neshan_url": "https://neshan.org/maps/places/287a1766f5bad84adba561de3549261a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_18461",
+     "title": "اداره مخابرات استان سمنان",
+     "subtitle": "استان سمنان، سمنان، میدان هفتم تیر (محله شاهجو)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.40069913164892,
+      "y": 35.574048452228986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "287a1766f5bad84adba561de3549261a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/287/259317_613043_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات استان سمنان\",\"crowdId\":\"287a1766f5bad84adba561de3549261a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.40069913164892,\"y\":35.574048452228986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982331818000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات استان سمنان\",\"location\":{\"x\":53.40069913164892,\"y\":35.574048452228986,\"valid\":true},\"crowdId\":\"287a1766f5bad84adba561de3549261a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات استان سمنان\",\"crowdId\":\"287a1766f5bad84adba561de3549261a\",\"zoom\":18.0,\"location\":{\"x\":53.40069913164892,\"y\":35.574048452228986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3729236,
+     35.5758554
+    ]
+   },
+   "properties": {
+    "name": "مجموعه ورزشی مخابرات",
+    "address": "استان سمنان، سمنان، شهید مصطفی خمینی (محله قندی جنوبی)",
+    "address_city": null,
+    "county": "Semnan",
+    "province": "سمنان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "733875fb08a3b0360554c16e7eae65db",
+    "poi_id": "poi_6063476",
+    "neshan_url": "https://neshan.org/maps/places/733875fb08a3b0360554c16e7eae65db",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6063476",
+     "title": "مجموعه ورزشی مخابرات",
+     "subtitle": "استان سمنان، سمنان، شهید مصطفی خمینی (محله قندی جنوبی)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 53.37292356723446,
+      "y": 35.5758553687675
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "733875fb08a3b0360554c16e7eae65db",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مجموعه ورزشی مخابرات\",\"crowdId\":\"733875fb08a3b0360554c16e7eae65db\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.37292356723446,\"y\":35.5758553687675,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجموعه ورزشی مخابرات\",\"location\":{\"x\":53.37292356723446,\"y\":35.5758553687675,\"valid\":true},\"crowdId\":\"733875fb08a3b0360554c16e7eae65db\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجموعه ورزشی مخابرات\",\"crowdId\":\"733875fb08a3b0360554c16e7eae65db\",\"zoom\":17.5,\"location\":{\"x\":53.37292356723446,\"y\":35.5758553687675,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3896807,
+     35.5858159
+    ]
+   },
+   "properties": {
+    "name": "مامورسرای شرکت مخابرات سمنان",
+    "address": "استان سمنان، سمنان، بسیج، جلال طاهریان (شهرک تعاون)",
+    "address_city": null,
+    "county": "Semnan",
+    "province": "سمنان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a686d6aaee59b0f3acfa926417c690ec",
+    "poi_id": "poi_632207",
+    "neshan_url": "https://neshan.org/maps/places/a686d6aaee59b0f3acfa926417c690ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_632207",
+     "title": "مامورسرای شرکت مخابرات سمنان",
+     "subtitle": "استان سمنان، سمنان، بسیج، جلال طاهریان (شهرک تعاون)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 53.38968070000001,
+      "y": 35.5858159
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "a686d6aaee59b0f3acfa926417c690ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مامورسرای شرکت مخابرات سمنان\",\"crowdId\":\"a686d6aaee59b0f3acfa926417c690ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.38968070000001,\"y\":35.5858159,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مامورسرای شرکت مخابرات سمنان\",\"location\":{\"x\":53.38968070000001,\"y\":35.5858159,\"valid\":true},\"crowdId\":\"a686d6aaee59b0f3acfa926417c690ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مامورسرای شرکت مخابرات سمنان\",\"crowdId\":\"a686d6aaee59b0f3acfa926417c690ec\",\"zoom\":19.0,\"location\":{\"x\":53.38968070000001,\"y\":35.5858159,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.429292,
+     35.603604
+    ]
+   },
+   "properties": {
+    "name": "ضایعاتی مرتضی",
+    "address": "استان سمنان، سمنان، بلوار جوان، علم و صنعت",
+    "address_city": null,
+    "county": "Semnan",
+    "province": "سمنان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09127320540",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "cb2f4d905caa000ec16ef28f771ea2ac",
+    "poi_id": "poi_8656622",
+    "neshan_url": "https://neshan.org/maps/places/cb2f4d905caa000ec16ef28f771ea2ac",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8656622",
+     "title": "ضایعاتی مرتضی",
+     "subtitle": "استان سمنان، سمنان، بلوار جوان، علم و صنعت",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 53.429292,
+      "y": 35.603604
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "cb2f4d905caa000ec16ef28f771ea2ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"ضایعاتی مرتضی\",\"crowdId\":\"cb2f4d905caa000ec16ef28f771ea2ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.429292,\"y\":35.603604,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09127320540\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ضایعاتی مرتضی\",\"location\":{\"x\":53.429292,\"y\":35.603604,\"valid\":true},\"crowdId\":\"cb2f4d905caa000ec16ef28f771ea2ac\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ضایعاتی مرتضی\",\"crowdId\":\"cb2f4d905caa000ec16ef28f771ea2ac\",\"zoom\":20.0,\"location\":{\"x\":53.429292,\"y\":35.603604,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

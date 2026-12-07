@@ -1,0 +1,6680 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shiraz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.737Z",
+  "feature_count": 58
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5008546,
+     29.5276362
+    ]
+   },
+   "properties": {
+    "name": "خیابان 3 مخابرات",
+    "address": "فارس، شهرستان شیراز، ۳ مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56513270",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56513270",
+     "title": "خیابان 3 مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، ۳ مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.50085462675293,
+      "y": 29.527636187451776
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان 3 مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.50085462675293,\"y\":29.527636187451776}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 3 مخابرات\",\"zoom\":17.0,\"location\":{\"x\":52.50085462675293,\"y\":29.527636187451776}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7237297,
+     29.7725242
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، زرقان، بلوار امام خمینی، بهار 6",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "9b3f47743f4effa519bd70c698726a62",
+    "poi_id": "poi_1346490",
+    "neshan_url": "https://neshan.org/maps/places/9b3f47743f4effa519bd70c698726a62",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1346490",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، زرقان، بلوار امام خمینی، بهار 6",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.72372966639664,
+      "y": 29.772524180199312
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9b3f47743f4effa519bd70c698726a62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"9b3f47743f4effa519bd70c698726a62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.72372966639664,\"y\":29.772524180199312}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"9b3f47743f4effa519bd70c698726a62\",\"zoom\":18.0,\"location\":{\"x\":52.72372966639664,\"y\":29.772524180199312}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0200871,
+     29.6482642
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای مهریان",
+    "address": "فارس، شهرستان زرقان، بخش رحمت‌آباد، جاده رحمت آباد",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "922e0d74f4ac1896b956128bb0e705e6",
+    "poi_id": "poi_6086156",
+    "neshan_url": "https://neshan.org/maps/places/922e0d74f4ac1896b956128bb0e705e6",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6086156",
+     "title": "مخابرات روستای مهریان",
+     "subtitle": "فارس، شهرستان زرقان، بخش رحمت‌آباد، جاده رحمت آباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.02008708287141,
+      "y": 29.648264213696997
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "922e0d74f4ac1896b956128bb0e705e6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای مهریان\",\"crowdId\":\"922e0d74f4ac1896b956128bb0e705e6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.02008708287141,\"y\":29.648264213696997}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای مهریان\",\"crowdId\":\"922e0d74f4ac1896b956128bb0e705e6\",\"zoom\":18.0,\"location\":{\"x\":53.02008708287141,\"y\":29.648264213696997}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6507514,
+     29.8021039
+    ]
+   },
+   "properties": {
+    "name": "مخابرات لپویی",
+    "address": "فارس، لپویی، کمربندی لپویی، جانثاران",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2bf7d2cd8c800955c5654a3c0be5ce20",
+    "poi_id": "poi_1154148",
+    "neshan_url": "https://neshan.org/maps/places/2bf7d2cd8c800955c5654a3c0be5ce20",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1154148",
+     "title": "مخابرات لپویی",
+     "subtitle": "فارس، لپویی، کمربندی لپویی، جانثاران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.65075138778559,
+      "y": 29.80210392398976
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2bf7d2cd8c800955c5654a3c0be5ce20",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات لپویی\",\"crowdId\":\"2bf7d2cd8c800955c5654a3c0be5ce20\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.65075138778559,\"y\":29.80210392398976}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات لپویی\",\"crowdId\":\"2bf7d2cd8c800955c5654a3c0be5ce20\",\"zoom\":18.0,\"location\":{\"x\":52.65075138778559,\"y\":29.80210392398976}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5969643,
+     29.4518158
+    ]
+   },
+   "properties": {
+    "name": "بلوار مخابرات",
+    "address": "فارس، شهرستان شیراز، منطقه ویژه اقتصادی شیراز",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56709547",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56709547",
+     "title": "بلوار مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، منطقه ویژه اقتصادی شیراز",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 52.59696431220695,
+      "y": 29.451815757192737
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"بلوار مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.59696431220695,\"y\":29.451815757192737}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بلوار مخابرات\",\"zoom\":15.0,\"location\":{\"x\":52.59696431220695,\"y\":29.451815757192737}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5905098,
+     29.449318
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "فارس، شهرستان شیراز، منطقه ویژه اقتصادی شیراز",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56709551",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56709551",
+     "title": "میدان مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، منطقه ویژه اقتصادی شیراز",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 52.5905098086084,
+      "y": 29.449317952856568
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.5,\"title\":\"میدان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.5905098086084,\"y\":29.449317952856568}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"zoom\":16.5,\"location\":{\"x\":52.5905098086084,\"y\":29.449317952856568}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.468778,
+     29.5346073
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، شهرستان شیراز، بلوار شهدا، بهشتی، شهید نواز اله شاپورجانی، شهید شاپور جانی 9",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07137722222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bde9b9c47393150e8801b3c5ddfb21ab",
+    "poi_id": "poi_6286204",
+    "neshan_url": "https://neshan.org/maps/places/bde9b9c47393150e8801b3c5ddfb21ab",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6286204",
+     "title": "مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، بلوار شهدا، بهشتی، شهید نواز اله شاپورجانی، شهید شاپور جانی 9",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.46877804246402,
+      "y": 29.53460728086059
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bde9b9c47393150e8801b3c5ddfb21ab",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"bde9b9c47393150e8801b3c5ddfb21ab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.46877804246402,\"y\":29.53460728086059,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07137722222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.46877804246402,\"y\":29.53460728086059,\"valid\":true},\"crowdId\":\"bde9b9c47393150e8801b3c5ddfb21ab\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"bde9b9c47393150e8801b3c5ddfb21ab\",\"zoom\":18.0,\"location\":{\"x\":52.46877804246402,\"y\":29.53460728086059,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.503025,
+     29.5293512
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، شهرستان شیراز، خرمشهر",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "360b7f8bfc113756ac311750894b72b1",
+    "poi_id": "poi_837465",
+    "neshan_url": "https://neshan.org/maps/places/360b7f8bfc113756ac311750894b72b1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_837465",
+     "title": "مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.50302503753974,
+      "y": 29.529351219979322
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "360b7f8bfc113756ac311750894b72b1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"360b7f8bfc113756ac311750894b72b1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50302503753974,\"y\":29.529351219979322,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.50302503753974,\"y\":29.529351219979322,\"valid\":true},\"crowdId\":\"360b7f8bfc113756ac311750894b72b1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"360b7f8bfc113756ac311750894b72b1\",\"zoom\":18.0,\"location\":{\"x\":52.50302503753974,\"y\":29.529351219979322,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4995473,
+     29.5303549
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56710643_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56710643_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.499547304186315,
+      "y": 29.530354928279664
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.499547304186315,\"y\":29.530354928279664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.499547304186315,\"y\":29.530354928279664,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.499547304186315,\"y\":29.530354928279664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5078846,
+     29.5855936
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، شیراز، بلوار عدالت جنوبی، روی سازی (محله عادل اباد)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dac535a4e912b548b7fef97999bfac67",
+    "poi_id": "poi_8472177",
+    "neshan_url": "https://neshan.org/maps/places/dac535a4e912b548b7fef97999bfac67",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8472177",
+     "title": "مخابرات",
+     "subtitle": "فارس، شیراز، بلوار عدالت جنوبی، روی سازی (محله عادل اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.507884554543146,
+      "y": 29.58559356373984
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dac535a4e912b548b7fef97999bfac67",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"dac535a4e912b548b7fef97999bfac67\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.507884554543146,\"y\":29.58559356373984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.507884554543146,\"y\":29.58559356373984,\"valid\":true},\"crowdId\":\"dac535a4e912b548b7fef97999bfac67\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"dac535a4e912b548b7fef97999bfac67\",\"zoom\":18.0,\"location\":{\"x\":52.507884554543146,\"y\":29.58559356373984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5933081,
+     29.5656317
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مدرس",
+    "address": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6df9abd93bad4e5942f41f151437259d",
+    "poi_id": "poi_1351855",
+    "neshan_url": "https://neshan.org/maps/places/6df9abd93bad4e5942f41f151437259d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1351855",
+     "title": "مرکز مخابرات مدرس",
+     "subtitle": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.593308123915946,
+      "y": 29.565631731765045
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6df9abd93bad4e5942f41f151437259d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مدرس\",\"crowdId\":\"6df9abd93bad4e5942f41f151437259d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.593308123915946,\"y\":29.565631731765045,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مدرس\",\"location\":{\"x\":52.593308123915946,\"y\":29.565631731765045,\"valid\":true},\"crowdId\":\"6df9abd93bad4e5942f41f151437259d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مدرس\",\"crowdId\":\"6df9abd93bad4e5942f41f151437259d\",\"zoom\":18.0,\"location\":{\"x\":52.593308123915946,\"y\":29.565631731765045,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5268765,
+     29.555963
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات",
+    "address": "فارس، شیراز، بلوار شهدای مدافع حرم، مدافع حرم 24، 9 (محله حجت اباد)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dd1a532d232fbc974efe21d7b32680ec",
+    "poi_id": "poi_7735366",
+    "neshan_url": "https://neshan.org/maps/places/dd1a532d232fbc974efe21d7b32680ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7735366",
+     "title": "دکل مخابرات",
+     "subtitle": "فارس، شیراز، بلوار شهدای مدافع حرم، مدافع حرم 24، 9 (محله حجت اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.526876482420484,
+      "y": 29.555963006473267
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dd1a532d232fbc974efe21d7b32680ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات\",\"crowdId\":\"dd1a532d232fbc974efe21d7b32680ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.526876482420484,\"y\":29.555963006473267,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"location\":{\"x\":52.526876482420484,\"y\":29.555963006473267,\"valid\":true},\"crowdId\":\"dd1a532d232fbc974efe21d7b32680ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"crowdId\":\"dd1a532d232fbc974efe21d7b32680ec\",\"zoom\":18.0,\"location\":{\"x\":52.526876482420484,\"y\":29.555963006473267,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3960786,
+     29.8148076
+    ]
+   },
+   "properties": {
+    "name": "زیمنس (مخابرات)",
+    "address": "فارس، شهرستان شیراز، بلوار علوی، زیمنس (محله گویم)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57102359_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57102359_1",
+     "title": "زیمنس (مخابرات)",
+     "subtitle": "فارس، شهرستان شیراز، بلوار علوی، زیمنس (محله گویم)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 52.39607856148451,
+      "y": 29.81480763070594
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"زیمنس (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.39607856148451,\"y\":29.81480763070594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"زیمنس (مخابرات)\",\"location\":{\"x\":52.39607856148451,\"y\":29.81480763070594,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"زیمنس (مخابرات)\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":52.39607856148451,\"y\":29.81480763070594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5082041,
+     29.5902563
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آزادگان",
+    "address": "فارس، شیراز، بلوار عدالت جنوبی (محله بیست متری امام خمینی)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07138346666",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "2e0379bed80f0a9997db8b2e3c50d86b",
+    "poi_id": "poi_752615",
+    "neshan_url": "https://neshan.org/maps/places/2e0379bed80f0a9997db8b2e3c50d86b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_752615",
+     "title": "مرکز مخابرات آزادگان",
+     "subtitle": "فارس، شیراز، بلوار عدالت جنوبی (محله بیست متری امام خمینی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.50820408128383,
+      "y": 29.590256315439778
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2e0379bed80f0a9997db8b2e3c50d86b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آزادگان\",\"crowdId\":\"2e0379bed80f0a9997db8b2e3c50d86b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50820408128383,\"y\":29.590256315439778,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07138346666\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://fars.tci.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات آزادگان\",\"location\":{\"x\":52.50820408128383,\"y\":29.590256315439778,\"valid\":true},\"crowdId\":\"2e0379bed80f0a9997db8b2e3c50d86b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آزادگان\",\"crowdId\":\"2e0379bed80f0a9997db8b2e3c50d86b\",\"zoom\":18.0,\"location\":{\"x\":52.50820408128383,\"y\":29.590256315439778,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5057459,
+     29.6339356
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر",
+    "address": "فارس، شیراز، ولی عصر (محله ولی عصر)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/749/751198_2580093_Thumbnail.jpeg"
+    ],
+    "hash_id": "7493ca0dc5fdd7ecc6628fb3eb068520",
+    "poi_id": "poi_5852567",
+    "neshan_url": "https://neshan.org/maps/places/7493ca0dc5fdd7ecc6628fb3eb068520",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5852567",
+     "title": "مرکز مخابرات ولیعصر",
+     "subtitle": "فارس، شیراز، ولی عصر (محله ولی عصر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.50574593323297,
+      "y": 29.633935644454652
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7493ca0dc5fdd7ecc6628fb3eb068520",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/749/751198_2580093_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"7493ca0dc5fdd7ecc6628fb3eb068520\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50574593323297,\"y\":29.633935644454652,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"location\":{\"x\":52.50574593323297,\"y\":29.633935644454652,\"valid\":true},\"crowdId\":\"7493ca0dc5fdd7ecc6628fb3eb068520\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"7493ca0dc5fdd7ecc6628fb3eb068520\",\"zoom\":18.0,\"location\":{\"x\":52.50574593323297,\"y\":29.633935644454652,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4633215,
+     29.6159128
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امیرکبیر",
+    "address": "فارس، شیراز، بلوار امیرکبیر، امیر کبیر 35 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "8af5df90fb898ce07e2170564bf10959",
+    "poi_id": "poi_635510",
+    "neshan_url": "https://neshan.org/maps/places/8af5df90fb898ce07e2170564bf10959",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_635510",
+     "title": "مرکز مخابرات امیرکبیر",
+     "subtitle": "فارس، شیراز، بلوار امیرکبیر، امیر کبیر 35 (شهرک مخابرات)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.46332151694258,
+      "y": 29.61591284932098
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8af5df90fb898ce07e2170564bf10959",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امیرکبیر\",\"crowdId\":\"8af5df90fb898ce07e2170564bf10959\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.46332151694258,\"y\":29.61591284932098,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امیرکبیر\",\"location\":{\"x\":52.46332151694258,\"y\":29.61591284932098,\"valid\":true},\"crowdId\":\"8af5df90fb898ce07e2170564bf10959\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امیرکبیر\",\"crowdId\":\"8af5df90fb898ce07e2170564bf10959\",\"zoom\":18.0,\"location\":{\"x\":52.46332151694258,\"y\":29.61591284932098,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5123383,
+     29.6069655
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سلمان",
+    "address": "فارس، شیراز، بلوار شهید بهشتی (محله ابیاری)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "7138208181",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "3ffea50522cb439eccc3fb6b77b04a46",
+    "poi_id": "poi_764035",
+    "neshan_url": "https://neshan.org/maps/places/3ffea50522cb439eccc3fb6b77b04a46",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_764035",
+     "title": "مرکز مخابرات سلمان",
+     "subtitle": "فارس، شیراز، بلوار شهید بهشتی (محله ابیاری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.512338322906004,
+      "y": 29.60696548118655
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ffea50522cb439eccc3fb6b77b04a46",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سلمان\",\"crowdId\":\"3ffea50522cb439eccc3fb6b77b04a46\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.512338322906004,\"y\":29.60696548118655,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"7138208181\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سلمان\",\"location\":{\"x\":52.512338322906004,\"y\":29.60696548118655,\"valid\":true},\"crowdId\":\"3ffea50522cb439eccc3fb6b77b04a46\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سلمان\",\"crowdId\":\"3ffea50522cb439eccc3fb6b77b04a46\",\"zoom\":18.0,\"location\":{\"x\":52.512338322906004,\"y\":29.60696548118655,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5384579,
+     29.6015277
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات حضرتی",
+    "address": "فارس، شیراز، بلوار احمدی شمالی، احمدی شمالی 4 (محله دباغ خانه)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "726efae1e7eca07e8abbc84831d16928",
+    "poi_id": "poi_8206126",
+    "neshan_url": "https://neshan.org/maps/places/726efae1e7eca07e8abbc84831d16928",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8206126",
+     "title": "مرکز مخابرات حضرتی",
+     "subtitle": "فارس، شیراز، بلوار احمدی شمالی، احمدی شمالی 4 (محله دباغ خانه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.53845791340396,
+      "y": 29.601527680329895
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "726efae1e7eca07e8abbc84831d16928",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات حضرتی\",\"crowdId\":\"726efae1e7eca07e8abbc84831d16928\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.53845791340396,\"y\":29.601527680329895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات حضرتی\",\"location\":{\"x\":52.53845791340396,\"y\":29.601527680329895,\"valid\":true},\"crowdId\":\"726efae1e7eca07e8abbc84831d16928\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات حضرتی\",\"crowdId\":\"726efae1e7eca07e8abbc84831d16928\",\"zoom\":18.0,\"location\":{\"x\":52.53845791340396,\"y\":29.601527680329895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5066876,
+     29.6323659
+    ]
+   },
+   "properties": {
+    "name": "باشگاه پیام مخابرات",
+    "address": "فارس، شیراز، قصردشت، قصر دشت 59 (محله ولی عصر)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": "07136112500",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e15/2101630_9121947_Thumbnail.jpeg"
+    ],
+    "hash_id": "e1559278efc426079d129f1a9a3b403a",
+    "poi_id": "poi_626314",
+    "neshan_url": "https://neshan.org/maps/places/e1559278efc426079d129f1a9a3b403a",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_626314",
+     "title": "باشگاه پیام مخابرات",
+     "subtitle": "فارس، شیراز، قصردشت، قصر دشت 59 (محله ولی عصر)",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 52.5066876,
+      "y": 29.632365900000007
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "e1559278efc426079d129f1a9a3b403a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e15/2101630_9121947_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"باشگاه پیام مخابرات\",\"crowdId\":\"e1559278efc426079d129f1a9a3b403a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.5066876,\"y\":29.632365900000007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07136112500\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باشگاه پیام مخابرات\",\"location\":{\"x\":52.5066876,\"y\":29.632365900000007,\"valid\":true},\"crowdId\":\"e1559278efc426079d129f1a9a3b403a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باشگاه پیام مخابرات\",\"crowdId\":\"e1559278efc426079d129f1a9a3b403a\",\"zoom\":17.5,\"location\":{\"x\":52.5066876,\"y\":29.632365900000007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6119,
+     29.5663
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات ایران",
+    "address": "فارس، شیراز، بلوار شیرودی، شهید عباس دوران (محله سهل اباد)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "234d93e09be9817dd3aadeb83f72767a",
+    "poi_id": "poi_8379157",
+    "neshan_url": "https://neshan.org/maps/places/234d93e09be9817dd3aadeb83f72767a",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8379157",
+     "title": "شرکت مخابرات ایران",
+     "subtitle": "فارس، شیراز، بلوار شیرودی، شهید عباس دوران (محله سهل اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.61189999267636,
+      "y": 29.56629999624989
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "234d93e09be9817dd3aadeb83f72767a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات ایران\",\"crowdId\":\"234d93e09be9817dd3aadeb83f72767a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.61189999267636,\"y\":29.56629999624989,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات ایران\",\"location\":{\"x\":52.61189999267636,\"y\":29.56629999624989,\"valid\":true},\"crowdId\":\"234d93e09be9817dd3aadeb83f72767a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات ایران\",\"crowdId\":\"234d93e09be9817dd3aadeb83f72767a\",\"zoom\":18.0,\"location\":{\"x\":52.61189999267636,\"y\":29.56629999624989,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5284151,
+     29.622951
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ابوذر",
+    "address": "فارس، شیراز، جمال الدین اسد ابادی (محله صورتگر)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "32343130",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "623d3386750fe044483d4aeafa190b23",
+    "poi_id": "poi_6403662",
+    "neshan_url": "https://neshan.org/maps/places/623d3386750fe044483d4aeafa190b23",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6403662",
+     "title": "مرکز مخابرات ابوذر",
+     "subtitle": "فارس، شیراز، جمال الدین اسد ابادی (محله صورتگر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.52841505521725,
+      "y": 29.622950956885358
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "623d3386750fe044483d4aeafa190b23",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ابوذر\",\"crowdId\":\"623d3386750fe044483d4aeafa190b23\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.52841505521725,\"y\":29.622950956885358,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"32343130\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ابوذر\",\"location\":{\"x\":52.52841505521725,\"y\":29.622950956885358,\"valid\":true},\"crowdId\":\"623d3386750fe044483d4aeafa190b23\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ابوذر\",\"crowdId\":\"623d3386750fe044483d4aeafa190b23\",\"zoom\":18.0,\"location\":{\"x\":52.52841505521725,\"y\":29.622950956885358,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.495957,
+     29.5308438
+    ]
+   },
+   "properties": {
+    "name": "مخابرات 24",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 24",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57178325_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57178325_0",
+     "title": "مخابرات 24",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 24",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 52.495957,
+      "y": 29.5308438
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات 24\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.495957,\"y\":29.5308438,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات 24\",\"location\":{\"x\":52.495957,\"y\":29.5308438,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات 24\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.495957,\"y\":29.5308438,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4638366,
+     29.6127895
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "فارس، شیراز، استان فارس، شیراز",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "29dde3e8d1c467b9f84db3ca57c902b3",
+    "poi_id": "poi_5763577",
+    "neshan_url": "https://neshan.org/maps/places/29dde3e8d1c467b9f84db3ca57c902b3",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5763577",
+     "title": "شهرک مخابرات",
+     "subtitle": "فارس، شیراز، استان فارس، شیراز",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 52.46383659269697,
+      "y": 29.612789496245153
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "29dde3e8d1c467b9f84db3ca57c902b3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"29dde3e8d1c467b9f84db3ca57c902b3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.46383659269697,\"y\":29.612789496245153,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"location\":{\"x\":52.46383659269697,\"y\":29.612789496245153,\"valid\":true},\"crowdId\":\"29dde3e8d1c467b9f84db3ca57c902b3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"29dde3e8d1c467b9f84db3ca57c902b3\",\"zoom\":15.0,\"location\":{\"x\":52.46383659269697,\"y\":29.612789496245153,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5964331,
+     29.5677053
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید مدرس",
+    "address": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+987137201929",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ca7/180090_419271_Thumbnail.jpeg"
+    ],
+    "hash_id": "ca75e071078cf2610c741f4f9bff477c",
+    "poi_id": "poi_1491555",
+    "neshan_url": "https://neshan.org/maps/places/ca75e071078cf2610c741f4f9bff477c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1491555",
+     "title": "مرکز مخابرات شهید مدرس",
+     "subtitle": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.59643308835714,
+      "y": 29.567705272101698
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ca75e071078cf2610c741f4f9bff477c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ca7/180090_419271_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید مدرس\",\"crowdId\":\"ca75e071078cf2610c741f4f9bff477c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.59643308835714,\"y\":29.567705272101698,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+987137201929\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مدرس\",\"location\":{\"x\":52.59643308835714,\"y\":29.567705272101698,\"valid\":true},\"crowdId\":\"ca75e071078cf2610c741f4f9bff477c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مدرس\",\"crowdId\":\"ca75e071078cf2610c741f4f9bff477c\",\"zoom\":18.0,\"location\":{\"x\":52.59643308835714,\"y\":29.567705272101698,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5072831,
+     29.6317691
+    ]
+   },
+   "properties": {
+    "name": "استخر پیام مخابرات شیراز",
+    "address": "فارس، شیراز، قصردشت، قصر دشت 59 (محله ولی عصر)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "استخر شنا",
+    "category_id": "pool",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "37 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/6f5/4396384_17113890_Thumbnail.jpeg"
+    ],
+    "hash_id": "6f57943584ccb24c8519c078c130ec18",
+    "poi_id": "poi_342471",
+    "neshan_url": "https://neshan.org/maps/places/6f57943584ccb24c8519c078c130ec18",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_342471",
+     "title": "استخر پیام مخابرات شیراز",
+     "subtitle": "فارس، شیراز، قصردشت، قصر دشت 59 (محله ولی عصر)",
+     "category": "place",
+     "type": "pool",
+     "location": {
+      "x": 52.507283091545105,
+      "y": 29.631769065144972
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pool.png",
+     "typeTitle": "استخر شنا",
+     "crowdId": "6f57943584ccb24c8519c078c130ec18",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pool.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "37 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6f5/4396384_17113890_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"استخر پیام مخابرات شیراز\",\"crowdId\":\"6f57943584ccb24c8519c078c130ec18\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.507283091545105,\"y\":29.631769065144972,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر پیام مخابرات شیراز\",\"location\":{\"x\":52.507283091545105,\"y\":29.631769065144972,\"valid\":true},\"crowdId\":\"6f57943584ccb24c8519c078c130ec18\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر پیام مخابرات شیراز\",\"crowdId\":\"6f57943584ccb24c8519c078c130ec18\",\"zoom\":17.5,\"location\":{\"x\":52.507283091545105,\"y\":29.631769065144972,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4995428,
+     29.5302106
+    ]
+   },
+   "properties": {
+    "name": "کوچه مخابرات 14",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 14",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57173671_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57173671_0",
+     "title": "کوچه مخابرات 14",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 14",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 52.49954285,
+      "y": 29.5302106
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه مخابرات 14\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.49954285,\"y\":29.5302106,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه مخابرات 14\",\"location\":{\"x\":52.49954285,\"y\":29.5302106,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه مخابرات 14\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.49954285,\"y\":29.5302106,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4969584,
+     29.5303366
+    ]
+   },
+   "properties": {
+    "name": "کوچه مخابرات 22",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 22",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56560177_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56560177_0",
+     "title": "کوچه مخابرات 22",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 22",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 52.496958380890334,
+      "y": 29.530336553310672
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه مخابرات 22\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.496958380890334,\"y\":29.530336553310672,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه مخابرات 22\",\"location\":{\"x\":52.496958380890334,\"y\":29.530336553310672,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه مخابرات 22\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.496958380890334,\"y\":29.530336553310672,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3439278,
+     29.416182
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دارنگون",
+    "address": "فارس، شهرستان شیراز، جاده اسلام اباد - میشوان، شهید کریمی",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0b63cefa43a39432621303503f5181be",
+    "poi_id": "poi_6029218",
+    "neshan_url": "https://neshan.org/maps/places/0b63cefa43a39432621303503f5181be",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6029218",
+     "title": "مخابرات دارنگون",
+     "subtitle": "فارس، شهرستان شیراز، جاده اسلام اباد - میشوان، شهید کریمی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.343927752915484,
+      "y": 29.416181979175096
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0b63cefa43a39432621303503f5181be",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دارنگون\",\"crowdId\":\"0b63cefa43a39432621303503f5181be\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.343927752915484,\"y\":29.416181979175096,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دارنگون\",\"location\":{\"x\":52.343927752915484,\"y\":29.416181979175096,\"valid\":true},\"crowdId\":\"0b63cefa43a39432621303503f5181be\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دارنگون\",\"crowdId\":\"0b63cefa43a39432621303503f5181be\",\"zoom\":18.0,\"location\":{\"x\":52.343927752915484,\"y\":29.416181979175096,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.449838,
+     29.3501932
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای قلعه چوبی",
+    "address": "فارس، شهرستان شیراز، روستای قلعه چوبی سفلی",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "73342a15623585f1e6f0968b26546503",
+    "poi_id": "poi_6133372",
+    "neshan_url": "https://neshan.org/maps/places/73342a15623585f1e6f0968b26546503",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6133372",
+     "title": "مخابرات روستای قلعه چوبی",
+     "subtitle": "فارس، شهرستان شیراز، روستای قلعه چوبی سفلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.449837962137835,
+      "y": 29.350193174559916
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "73342a15623585f1e6f0968b26546503",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای قلعه چوبی\",\"crowdId\":\"73342a15623585f1e6f0968b26546503\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.449837962137835,\"y\":29.350193174559916,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای قلعه چوبی\",\"location\":{\"x\":52.449837962137835,\"y\":29.350193174559916,\"valid\":true},\"crowdId\":\"73342a15623585f1e6f0968b26546503\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای قلعه چوبی\",\"crowdId\":\"73342a15623585f1e6f0968b26546503\",\"zoom\":18.0,\"location\":{\"x\":52.449837962137835,\"y\":29.350193174559916,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5003042,
+     29.5297093
+    ]
+   },
+   "properties": {
+    "name": "کوچه مخابرات 10",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 10",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56513268_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56513268_0",
+     "title": "کوچه مخابرات 10",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 10",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 52.50030418486537,
+      "y": 29.52970928977059
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه مخابرات 10\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.50030418486537,\"y\":29.52970928977059,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه مخابرات 10\",\"location\":{\"x\":52.50030418486537,\"y\":29.52970928977059,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه مخابرات 10\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.50030418486537,\"y\":29.52970928977059,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4974709,
+     29.5302511
+    ]
+   },
+   "properties": {
+    "name": "کوچه مخابرات 18",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 18",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56546834_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56546834_0",
+     "title": "کوچه مخابرات 18",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 18",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 52.497470872393464,
+      "y": 29.53025105026014
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه مخابرات 18\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.497470872393464,\"y\":29.53025105026014,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه مخابرات 18\",\"location\":{\"x\":52.497470872393464,\"y\":29.53025105026014,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه مخابرات 18\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.497470872393464,\"y\":29.53025105026014,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4997071,
+     29.529739
+    ]
+   },
+   "properties": {
+    "name": "کوچه مخابرات 12",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 12",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57173672_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57173672_0",
+     "title": "کوچه مخابرات 12",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 12",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 52.49970708536462,
+      "y": 29.529738992537563
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه مخابرات 12\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.49970708536462,\"y\":29.529738992537563,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه مخابرات 12\",\"location\":{\"x\":52.49970708536462,\"y\":29.529738992537563,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه مخابرات 12\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.49970708536462,\"y\":29.529738992537563,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.562128,
+     29.5916208
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات فیاض‌بخش",
+    "address": "فارس، شیراز، بلوار ایت الله حقیقت شمالی (محله رازی)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "c12ee94ba7c50733df4fcb7bbb91dda7",
+    "poi_id": "poi_966500",
+    "neshan_url": "https://neshan.org/maps/places/c12ee94ba7c50733df4fcb7bbb91dda7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_966500",
+     "title": "مرکز مخابرات فیاض‌بخش",
+     "subtitle": "فارس، شیراز، بلوار ایت الله حقیقت شمالی (محله رازی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.562128,
+      "y": 29.591620799999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c12ee94ba7c50733df4fcb7bbb91dda7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات فیاض‌بخش\",\"crowdId\":\"c12ee94ba7c50733df4fcb7bbb91dda7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.562128,\"y\":29.591620799999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات فیاض‌بخش\",\"location\":{\"x\":52.562128,\"y\":29.591620799999994,\"valid\":true},\"crowdId\":\"c12ee94ba7c50733df4fcb7bbb91dda7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات فیاض‌بخش\",\"crowdId\":\"c12ee94ba7c50733df4fcb7bbb91dda7\",\"zoom\":18.0,\"location\":{\"x\":52.562128,\"y\":29.591620799999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4987868,
+     29.609363
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه فارس",
+    "address": "فارس، شیراز، بلوار سفیر شمالی، بلوار امیر کبیر (محله زرهی)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "070b11988ca49c7526d6b173346f44e7",
+    "poi_id": "poi_372135",
+    "neshan_url": "https://neshan.org/maps/places/070b11988ca49c7526d6b173346f44e7",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_372135",
+     "title": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه فارس",
+     "subtitle": "فارس، شیراز، بلوار سفیر شمالی، بلوار امیر کبیر (محله زرهی)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 52.49878676385072,
+      "y": 29.609362980181533
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "070b11988ca49c7526d6b173346f44e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه فارس\",\"crowdId\":\"070b11988ca49c7526d6b173346f44e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.49878676385072,\"y\":29.609362980181533,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه فارس\",\"location\":{\"x\":52.49878676385072,\"y\":29.609362980181533,\"valid\":true},\"crowdId\":\"070b11988ca49c7526d6b173346f44e7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه فارس\",\"crowdId\":\"070b11988ca49c7526d6b173346f44e7\",\"zoom\":20.0,\"location\":{\"x\":52.49878676385072,\"y\":29.609362980181533,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5962405,
+     29.5669906
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "فارس، شیراز، بلوار فرصت شیرازی (محله دوران)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d53e01d998c6c02b2a0866c0cab31e0",
+    "poi_id": "poi_568221",
+    "neshan_url": "https://neshan.org/maps/places/0d53e01d998c6c02b2a0866c0cab31e0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_568221",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "فارس، شیراز، بلوار فرصت شیرازی (محله دوران)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 52.596240458786404,
+      "y": 29.566990646377192
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "0d53e01d998c6c02b2a0866c0cab31e0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"0d53e01d998c6c02b2a0866c0cab31e0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.596240458786404,\"y\":29.566990646377192,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":52.596240458786404,\"y\":29.566990646377192,\"valid\":true},\"crowdId\":\"0d53e01d998c6c02b2a0866c0cab31e0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"0d53e01d998c6c02b2a0866c0cab31e0\",\"zoom\":18.0,\"location\":{\"x\":52.596240458786404,\"y\":29.566990646377192,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4648146,
+     29.6081698
+    ]
+   },
+   "properties": {
+    "name": "پمپ گاز CNG و بنزین جنت",
+    "address": "فارس، شیراز، بلوار میثم شمالی، بزرگراه امام خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "جایگاه گاز CNG",
+    "category_id": "gas_station",
+    "category_group": "place",
+    "phone": "07138450034",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "14 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/34c/1949214_8311388_Thumbnail.jpeg"
+    ],
+    "hash_id": "34c73eaa0417e9b13ebd7d03f877c023",
+    "poi_id": "poi_391852",
+    "neshan_url": "https://neshan.org/maps/places/34c73eaa0417e9b13ebd7d03f877c023",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_391852",
+     "title": "پمپ گاز CNG و بنزین جنت",
+     "subtitle": "فارس، شیراز، بلوار میثم شمالی، بزرگراه امام خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "gas_station",
+     "location": {
+      "x": 52.464814644190476,
+      "y": 29.608169785584007
+     },
+     "zoom": 15,
+     "iconUri": "64/gas_station.png",
+     "typeTitle": "جایگاه گاز CNG",
+     "crowdId": "34c73eaa0417e9b13ebd7d03f877c023",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gas_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "14 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/34c/1949214_8311388_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"پمپ گاز CNG و بنزین جنت\",\"crowdId\":\"34c73eaa0417e9b13ebd7d03f877c023\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.464814644190476,\"y\":29.608169785584007,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07138450034\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.cng.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پمپ گاز CNG و بنزین جنت\",\"location\":{\"x\":52.464814644190476,\"y\":29.608169785584007,\"valid\":true},\"crowdId\":\"34c73eaa0417e9b13ebd7d03f877c023\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پمپ گاز CNG و بنزین جنت\",\"crowdId\":\"34c73eaa0417e9b13ebd7d03f877c023\",\"zoom\":15.0,\"location\":{\"x\":52.464814644190476,\"y\":29.608169785584007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5963784,
+     29.5672326
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "35a56177af01dd4d6ad71bfc8ba33420",
+    "poi_id": "poi_568147",
+    "neshan_url": "https://neshan.org/maps/places/35a56177af01dd4d6ad71bfc8ba33420",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_568147",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "فارس، شیراز، بلوار فرصت شیرازی (محله جانبازان)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 52.596378447537,
+      "y": 29.567232619119892
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "35a56177af01dd4d6ad71bfc8ba33420",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"35a56177af01dd4d6ad71bfc8ba33420\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.596378447537,\"y\":29.567232619119892,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":52.596378447537,\"y\":29.567232619119892,\"valid\":true},\"crowdId\":\"35a56177af01dd4d6ad71bfc8ba33420\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"35a56177af01dd4d6ad71bfc8ba33420\",\"zoom\":18.0,\"location\":{\"x\":52.596378447537,\"y\":29.567232619119892,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4995507,
+     29.5302851
+    ]
+   },
+   "properties": {
+    "name": "آب تصفیه آذرخش",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 14",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "فروشگاه تجهیزات تصفیه آب",
+    "category_id": "water_filter_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "0fe9cfd28806c4ca4c4ea71920e2922f",
+    "poi_id": "poi_8396388",
+    "neshan_url": "https://neshan.org/maps/places/0fe9cfd28806c4ca4c4ea71920e2922f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8396388",
+     "title": "آب تصفیه آذرخش",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 14",
+     "category": "place",
+     "type": "water_filter_shop",
+     "location": {
+      "x": 52.499550680878016,
+      "y": 29.530285144185182
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه تجهیزات تصفیه آب",
+     "crowdId": "0fe9cfd28806c4ca4c4ea71920e2922f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"آب تصفیه آذرخش\",\"crowdId\":\"0fe9cfd28806c4ca4c4ea71920e2922f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.499550680878016,\"y\":29.530285144185182,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آب تصفیه آذرخش\",\"location\":{\"x\":52.499550680878016,\"y\":29.530285144185182,\"valid\":true},\"crowdId\":\"0fe9cfd28806c4ca4c4ea71920e2922f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آب تصفیه آذرخش\",\"crowdId\":\"0fe9cfd28806c4ca4c4ea71920e2922f\",\"zoom\":19.0,\"location\":{\"x\":52.499550680878016,\"y\":29.530285144185182,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5015655,
+     29.5300232
+    ]
+   },
+   "properties": {
+    "name": "نانو گیپسون",
+    "address": "فارس، شهرستان شیراز، بلوار خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "مرتبط با صنعت ساختمان",
+    "category_id": "building_materials",
+    "category_group": "place",
+    "phone": "09927718428",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/563/1517232_6169194_Thumbnail.jpeg"
+    ],
+    "hash_id": "5639062141123fb0ff4b5c229f752876",
+    "poi_id": "poi_7062156",
+    "neshan_url": "https://neshan.org/maps/places/5639062141123fb0ff4b5c229f752876",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7062156",
+     "title": "نانو گیپسون",
+     "subtitle": "فارس، شهرستان شیراز، بلوار خرمشهر، مخابرات",
+     "category": "place",
+     "type": "building_materials",
+     "location": {
+      "x": 52.501565525864955,
+      "y": 29.530023236188942
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "مرتبط با صنعت ساختمان",
+     "crowdId": "5639062141123fb0ff4b5c229f752876",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/563/1517232_6169194_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"نانو گیپسون\",\"crowdId\":\"5639062141123fb0ff4b5c229f752876\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.501565525864955,\"y\":29.530023236188942,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09927718428\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانو گیپسون\",\"location\":{\"x\":52.501565525864955,\"y\":29.530023236188942,\"valid\":true},\"crowdId\":\"5639062141123fb0ff4b5c229f752876\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانو گیپسون\",\"crowdId\":\"5639062141123fb0ff4b5c229f752876\",\"zoom\":19.0,\"location\":{\"x\":52.501565525864955,\"y\":29.530023236188942,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4992258,
+     29.5306112
+    ]
+   },
+   "properties": {
+    "name": "دفتر مهندسین مشاور نقشه برداری سامین",
+    "address": "فارس، شهرستان شیراز، بلوار خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09190787948",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8c1659b39117e3e29008cf5a8d3cb0d9",
+    "poi_id": "poi_7521481",
+    "neshan_url": "https://neshan.org/maps/places/8c1659b39117e3e29008cf5a8d3cb0d9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7521481",
+     "title": "دفتر مهندسین مشاور نقشه برداری سامین",
+     "subtitle": "فارس، شهرستان شیراز، بلوار خرمشهر، مخابرات",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 52.49922575705502,
+      "y": 29.530611183927068
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "8c1659b39117e3e29008cf5a8d3cb0d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دفتر مهندسین مشاور نقشه برداری سامین\",\"crowdId\":\"8c1659b39117e3e29008cf5a8d3cb0d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.49922575705502,\"y\":29.530611183927068,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09190787948\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر مهندسین مشاور نقشه برداری سامین\",\"location\":{\"x\":52.49922575705502,\"y\":29.530611183927068,\"valid\":true},\"crowdId\":\"8c1659b39117e3e29008cf5a8d3cb0d9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مهندسین مشاور نقشه برداری سامین\",\"crowdId\":\"8c1659b39117e3e29008cf5a8d3cb0d9\",\"zoom\":20.0,\"location\":{\"x\":52.49922575705502,\"y\":29.530611183927068,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5029966,
+     29.5296883
+    ]
+   },
+   "properties": {
+    "name": "گروه مشاورین املاک فراشبندی",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": "09171070532",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "14d13e8dc67ed26290fa3937e64b9fe8",
+    "poi_id": "poi_7133657",
+    "neshan_url": "https://neshan.org/maps/places/14d13e8dc67ed26290fa3937e64b9fe8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7133657",
+     "title": "گروه مشاورین املاک فراشبندی",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 52.502996597684024,
+      "y": 29.52968827803065
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "14d13e8dc67ed26290fa3937e64b9fe8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"گروه مشاورین املاک فراشبندی\",\"crowdId\":\"14d13e8dc67ed26290fa3937e64b9fe8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.502996597684024,\"y\":29.52968827803065,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09171070532\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گروه مشاورین املاک فراشبندی\",\"location\":{\"x\":52.502996597684024,\"y\":29.52968827803065,\"valid\":true},\"crowdId\":\"14d13e8dc67ed26290fa3937e64b9fe8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گروه مشاورین املاک فراشبندی\",\"crowdId\":\"14d13e8dc67ed26290fa3937e64b9fe8\",\"zoom\":19.0,\"location\":{\"x\":52.502996597684024,\"y\":29.52968827803065,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5021955,
+     29.529485
+    ]
+   },
+   "properties": {
+    "name": "نانوایی",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 2",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "65ecc85d60cd6c56197d7e596a4477ec",
+    "poi_id": "poi_5982489",
+    "neshan_url": "https://neshan.org/maps/places/65ecc85d60cd6c56197d7e596a4477ec",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5982489",
+     "title": "نانوایی",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 2",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 52.50219547532232,
+      "y": 29.52948497272096
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "65ecc85d60cd6c56197d7e596a4477ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی\",\"crowdId\":\"65ecc85d60cd6c56197d7e596a4477ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50219547532232,\"y\":29.52948497272096,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی\",\"location\":{\"x\":52.50219547532232,\"y\":29.52948497272096,\"valid\":true},\"crowdId\":\"65ecc85d60cd6c56197d7e596a4477ec\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی\",\"crowdId\":\"65ecc85d60cd6c56197d7e596a4477ec\",\"zoom\":17.5,\"location\":{\"x\":52.50219547532232,\"y\":29.52948497272096,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4952263,
+     29.5268701
+    ]
+   },
+   "properties": {
+    "name": "کارگاه ضایعاتی دهقانی",
+    "address": "فارس، شهرستان شیراز، بلوار خرمشهر، چهار شهید خانعلی گرگی، مخابرات، جاده محمود اباد",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "خدمات و کارگاه صنعتی",
+    "category_id": "workshop",
+    "category_group": "place",
+    "phone": "09172626596",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d4a0be8c778289e35f82d5e6c1a93bc5",
+    "poi_id": "poi_7951833",
+    "neshan_url": "https://neshan.org/maps/places/d4a0be8c778289e35f82d5e6c1a93bc5",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7951833",
+     "title": "کارگاه ضایعاتی دهقانی",
+     "subtitle": "فارس، شهرستان شیراز، بلوار خرمشهر، چهار شهید خانعلی گرگی، مخابرات، جاده محمود اباد",
+     "category": "place",
+     "type": "workshop",
+     "location": {
+      "x": 52.49522633906178,
+      "y": 29.526870135165773
+     },
+     "zoom": 20,
+     "iconUri": "64/workshop.png",
+     "typeTitle": "خدمات و کارگاه صنعتی",
+     "crowdId": "d4a0be8c778289e35f82d5e6c1a93bc5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/workshop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کارگاه ضایعاتی دهقانی\",\"crowdId\":\"d4a0be8c778289e35f82d5e6c1a93bc5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.49522633906178,\"y\":29.526870135165773,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09172626596\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارگاه ضایعاتی دهقانی\",\"location\":{\"x\":52.49522633906178,\"y\":29.526870135165773,\"valid\":true},\"crowdId\":\"d4a0be8c778289e35f82d5e6c1a93bc5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارگاه ضایعاتی دهقانی\",\"crowdId\":\"d4a0be8c778289e35f82d5e6c1a93bc5\",\"zoom\":20.0,\"location\":{\"x\":52.49522633906178,\"y\":29.526870135165773,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5033012,
+     29.5295905
+    ]
+   },
+   "properties": {
+    "name": "مشاور املاک تاج محل",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": "+989176570113",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7b733050bc695158d6bce538e4f339e7",
+    "poi_id": "poi_7367444",
+    "neshan_url": "https://neshan.org/maps/places/7b733050bc695158d6bce538e4f339e7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7367444",
+     "title": "مشاور املاک تاج محل",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 52.503301248938314,
+      "y": 29.529590451095082
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "7b733050bc695158d6bce538e4f339e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مشاور املاک تاج محل\",\"crowdId\":\"7b733050bc695158d6bce538e4f339e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.503301248938314,\"y\":29.529590451095082,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989176570113\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مشاور املاک تاج محل\",\"location\":{\"x\":52.503301248938314,\"y\":29.529590451095082,\"valid\":true},\"crowdId\":\"7b733050bc695158d6bce538e4f339e7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مشاور املاک تاج محل\",\"crowdId\":\"7b733050bc695158d6bce538e4f339e7\",\"zoom\":19.0,\"location\":{\"x\":52.503301248938314,\"y\":29.529590451095082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5007548,
+     29.5299677
+    ]
+   },
+   "properties": {
+    "name": "هایپر ارزانسرای برادران روستا",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": "09176100421",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/47e/2668842_12077031_Thumbnail.jpeg"
+    ],
+    "hash_id": "47e948ad5059e17fb7ca6996eae3e8ac",
+    "poi_id": "poi_7936123",
+    "neshan_url": "https://neshan.org/maps/places/47e948ad5059e17fb7ca6996eae3e8ac",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7936123",
+     "title": "هایپر ارزانسرای برادران روستا",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 52.500754789111106,
+      "y": 29.529967707474025
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "47e948ad5059e17fb7ca6996eae3e8ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/47e/2668842_12077031_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هایپر ارزانسرای برادران روستا\",\"crowdId\":\"47e948ad5059e17fb7ca6996eae3e8ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.500754789111106,\"y\":29.529967707474025,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09176100421\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://instagram.com/hyper.rosta\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هایپر ارزانسرای برادران روستا\",\"location\":{\"x\":52.500754789111106,\"y\":29.529967707474025,\"valid\":true},\"crowdId\":\"47e948ad5059e17fb7ca6996eae3e8ac\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هایپر ارزانسرای برادران روستا\",\"crowdId\":\"47e948ad5059e17fb7ca6996eae3e8ac\",\"zoom\":18.0,\"location\":{\"x\":52.500754789111106,\"y\":29.529967707474025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.502736,
+     29.5296671
+    ]
+   },
+   "properties": {
+    "name": "بانک املاک آذرخش",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a2503fbf9b777e2fdcfa08c2a827d8fd",
+    "poi_id": "poi_8398517",
+    "neshan_url": "https://neshan.org/maps/places/a2503fbf9b777e2fdcfa08c2a827d8fd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8398517",
+     "title": "بانک املاک آذرخش",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 52.502736024872554,
+      "y": 29.529667053342447
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "a2503fbf9b777e2fdcfa08c2a827d8fd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"بانک املاک آذرخش\",\"crowdId\":\"a2503fbf9b777e2fdcfa08c2a827d8fd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.502736024872554,\"y\":29.529667053342447,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بانک املاک آذرخش\",\"location\":{\"x\":52.502736024872554,\"y\":29.529667053342447,\"valid\":true},\"crowdId\":\"a2503fbf9b777e2fdcfa08c2a827d8fd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بانک املاک آذرخش\",\"crowdId\":\"a2503fbf9b777e2fdcfa08c2a827d8fd\",\"zoom\":19.0,\"location\":{\"x\":52.502736024872554,\"y\":29.529667053342447,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5954572,
+     29.4509226
+    ]
+   },
+   "properties": {
+    "name": "شرکت سامانه‌های مدرن افرا تولید",
+    "address": "فارس، شهرستان شیراز، بلوار مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کارخانه",
+    "category_id": "factory",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a90/2715313_12323796_Thumbnail.jpeg"
+    ],
+    "hash_id": "a90c96af987b8f7a8b3ebd6822fbd583",
+    "poi_id": "poi_7967709",
+    "neshan_url": "https://neshan.org/maps/places/a90c96af987b8f7a8b3ebd6822fbd583",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7967709",
+     "title": "شرکت سامانه‌های مدرن افرا تولید",
+     "subtitle": "فارس، شهرستان شیراز، بلوار مخابرات",
+     "category": "place",
+     "type": "factory",
+     "location": {
+      "x": 52.595457232238516,
+      "y": 29.45092262468237
+     },
+     "zoom": 19,
+     "iconUri": "64/factory.png",
+     "typeTitle": "کارخانه",
+     "crowdId": "a90c96af987b8f7a8b3ebd6822fbd583",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/factory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a90/2715313_12323796_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شرکت سامانه‌های مدرن افرا تولید\",\"crowdId\":\"a90c96af987b8f7a8b3ebd6822fbd583\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.595457232238516,\"y\":29.45092262468237,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت سامانه‌های مدرن افرا تولید\",\"location\":{\"x\":52.595457232238516,\"y\":29.45092262468237,\"valid\":true},\"crowdId\":\"a90c96af987b8f7a8b3ebd6822fbd583\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت سامانه‌های مدرن افرا تولید\",\"crowdId\":\"a90c96af987b8f7a8b3ebd6822fbd583\",\"zoom\":19.0,\"location\":{\"x\":52.595457232238516,\"y\":29.45092262468237,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.502555,
+     29.5296687
+    ]
+   },
+   "properties": {
+    "name": "سوپرمارکت آذرخش",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b7d939d865b1cb3bb03777f4c91b7fdb",
+    "poi_id": "poi_8398523",
+    "neshan_url": "https://neshan.org/maps/places/b7d939d865b1cb3bb03777f4c91b7fdb",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8398523",
+     "title": "سوپرمارکت آذرخش",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 52.50255500993874,
+      "y": 29.52966873618039
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "b7d939d865b1cb3bb03777f4c91b7fdb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپرمارکت آذرخش\",\"crowdId\":\"b7d939d865b1cb3bb03777f4c91b7fdb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50255500993874,\"y\":29.52966873618039,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپرمارکت آذرخش\",\"location\":{\"x\":52.50255500993874,\"y\":29.52966873618039,\"valid\":true},\"crowdId\":\"b7d939d865b1cb3bb03777f4c91b7fdb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپرمارکت آذرخش\",\"crowdId\":\"b7d939d865b1cb3bb03777f4c91b7fdb\",\"zoom\":18.0,\"location\":{\"x\":52.50255500993874,\"y\":29.52966873618039,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5025415,
+     29.5296258
+    ]
+   },
+   "properties": {
+    "name": "مشاور املاک درکی",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": "09173178083",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "285a0bd47b8d27b6da457ef717babf9a",
+    "poi_id": "poi_8383129",
+    "neshan_url": "https://neshan.org/maps/places/285a0bd47b8d27b6da457ef717babf9a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8383129",
+     "title": "مشاور املاک درکی",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 52.502541456652494,
+      "y": 29.529625783576044
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "285a0bd47b8d27b6da457ef717babf9a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مشاور املاک درکی\",\"crowdId\":\"285a0bd47b8d27b6da457ef717babf9a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.502541456652494,\"y\":29.529625783576044,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09173178083\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مشاور املاک درکی\",\"location\":{\"x\":52.502541456652494,\"y\":29.529625783576044,\"valid\":true},\"crowdId\":\"285a0bd47b8d27b6da457ef717babf9a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مشاور املاک درکی\",\"crowdId\":\"285a0bd47b8d27b6da457ef717babf9a\",\"zoom\":19.0,\"location\":{\"x\":52.502541456652494,\"y\":29.529625783576044,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5031972,
+     29.529606
+    ]
+   },
+   "properties": {
+    "name": "ایمن یدک (نمایندگی پارت لوکس)",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "لوازم یدکی خودرو",
+    "category_id": "auto_spare_parts_store",
+    "category_group": "place",
+    "phone": "09177309491",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/1b4/3886844_14238558_Thumbnail.jpeg"
+    ],
+    "hash_id": "1b430f324e2b065bddc09991e410c2f2",
+    "poi_id": "poi_8057934",
+    "neshan_url": "https://neshan.org/maps/places/1b430f324e2b065bddc09991e410c2f2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8057934",
+     "title": "ایمن یدک (نمایندگی پارت لوکس)",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات",
+     "category": "place",
+     "type": "auto_spare_parts_store",
+     "location": {
+      "x": 52.50319721879629,
+      "y": 29.529606029822347
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "لوازم یدکی خودرو",
+     "crowdId": "1b430f324e2b065bddc09991e410c2f2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1b4/3886844_14238558_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"ایمن یدک (نمایندگی پارت لوکس)\",\"crowdId\":\"1b430f324e2b065bddc09991e410c2f2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.50319721879629,\"y\":29.529606029822347,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09177309491\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://emenyadak.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایمن یدک (نمایندگی پارت لوکس)\",\"location\":{\"x\":52.50319721879629,\"y\":29.529606029822347,\"valid\":true},\"crowdId\":\"1b430f324e2b065bddc09991e410c2f2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایمن یدک (نمایندگی پارت لوکس)\",\"crowdId\":\"1b430f324e2b065bddc09991e410c2f2\",\"zoom\":19.0,\"location\":{\"x\":52.50319721879629,\"y\":29.529606029822347,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4645919,
+     29.6081473
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت شهیدشهرام",
+    "address": "فارس، شیراز، بلوار میثم شمالی، بزرگراه امام خمینی (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e1b29b7daed7955d0aee33392248f23d",
+    "poi_id": "poi_2164880",
+    "neshan_url": "https://neshan.org/maps/places/e1b29b7daed7955d0aee33392248f23d",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2164880",
+     "title": "سوپر مارکت شهیدشهرام",
+     "subtitle": "فارس، شیراز، بلوار میثم شمالی، بزرگراه امام خمینی (شهرک مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 52.464591866892924,
+      "y": 29.608147331534767
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "e1b29b7daed7955d0aee33392248f23d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت شهیدشهرام\",\"crowdId\":\"e1b29b7daed7955d0aee33392248f23d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.464591866892924,\"y\":29.608147331534767,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت شهیدشهرام\",\"location\":{\"x\":52.464591866892924,\"y\":29.608147331534767,\"valid\":true},\"crowdId\":\"e1b29b7daed7955d0aee33392248f23d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت شهیدشهرام\",\"crowdId\":\"e1b29b7daed7955d0aee33392248f23d\",\"zoom\":18.0,\"location\":{\"x\":52.464591866892924,\"y\":29.608147331534767,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4991808,
+     29.5303603
+    ]
+   },
+   "properties": {
+    "name": "ساختمان تجاری مسکونی علی اکبر (ع)",
+    "address": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 16",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "60553819ae6030173d4337ad2a2f76e2",
+    "poi_id": "poi_18145",
+    "neshan_url": "https://neshan.org/maps/places/60553819ae6030173d4337ad2a2f76e2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_18145",
+     "title": "ساختمان تجاری مسکونی علی اکبر (ع)",
+     "subtitle": "فارس، شهرستان شیراز، خرمشهر، مخابرات، مخابرات 16",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 52.499180800000005,
+      "y": 29.5303603
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "60553819ae6030173d4337ad2a2f76e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان تجاری مسکونی علی اکبر (ع)\",\"crowdId\":\"60553819ae6030173d4337ad2a2f76e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.499180800000005,\"y\":29.5303603,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان تجاری مسکونی علی اکبر (ع)\",\"location\":{\"x\":52.499180800000005,\"y\":29.5303603,\"valid\":true},\"crowdId\":\"60553819ae6030173d4337ad2a2f76e2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان تجاری مسکونی علی اکبر (ع)\",\"crowdId\":\"60553819ae6030173d4337ad2a2f76e2\",\"zoom\":18.0,\"location\":{\"x\":52.499180800000005,\"y\":29.5303603,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5127961,
+     29.5028478
+    ]
+   },
+   "properties": {
+    "name": "شرکت قند و شکر لابیت",
+    "address": "فارس، شهرستان شیراز، کاوش، خیابان 430",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "0ccfe25e39ebdd3fe1e763579df831ec",
+    "poi_id": "poi_8329138",
+    "neshan_url": "https://neshan.org/maps/places/0ccfe25e39ebdd3fe1e763579df831ec",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8329138",
+     "title": "شرکت قند و شکر لابیت",
+     "subtitle": "فارس، شهرستان شیراز، کاوش، خیابان 430",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 52.512796134595185,
+      "y": 29.502847766260576
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "0ccfe25e39ebdd3fe1e763579df831ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت قند و شکر لابیت\",\"crowdId\":\"0ccfe25e39ebdd3fe1e763579df831ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.512796134595185,\"y\":29.502847766260576,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت قند و شکر لابیت\",\"location\":{\"x\":52.512796134595185,\"y\":29.502847766260576,\"valid\":true},\"crowdId\":\"0ccfe25e39ebdd3fe1e763579df831ec\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت قند و شکر لابیت\",\"crowdId\":\"0ccfe25e39ebdd3fe1e763579df831ec\",\"zoom\":20.0,\"location\":{\"x\":52.512796134595185,\"y\":29.502847766260576,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.513203,
+     29.6108787
+    ]
+   },
+   "properties": {
+    "name": "خدمات مخابراتی شیراز (تعمیرات)",
+    "address": "فارس، شیراز، بلوار شهید بهشتی، قدمگاه غربی (محله ابیاری)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "تعمیرات لوازم الکترونیک",
+    "category_id": "electronics_repair_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4158c4eafd69027738e99310f24bba5c",
+    "poi_id": "poi_7245855",
+    "neshan_url": "https://neshan.org/maps/places/4158c4eafd69027738e99310f24bba5c",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7245855",
+     "title": "خدمات مخابراتی شیراز (تعمیرات)",
+     "subtitle": "فارس، شیراز، بلوار شهید بهشتی، قدمگاه غربی (محله ابیاری)",
+     "category": "place",
+     "type": "electronics_repair_shop",
+     "location": {
+      "x": 52.51320300369167,
+      "y": 29.61087870186379
+     },
+     "zoom": 19,
+     "iconUri": "64/repair.png",
+     "typeTitle": "تعمیرات لوازم الکترونیک",
+     "crowdId": "4158c4eafd69027738e99310f24bba5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خدمات مخابراتی شیراز (تعمیرات)\",\"crowdId\":\"4158c4eafd69027738e99310f24bba5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.51320300369167,\"y\":29.61087870186379,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات مخابراتی شیراز (تعمیرات)\",\"location\":{\"x\":52.51320300369167,\"y\":29.61087870186379,\"valid\":true},\"crowdId\":\"4158c4eafd69027738e99310f24bba5c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات مخابراتی شیراز (تعمیرات)\",\"crowdId\":\"4158c4eafd69027738e99310f24bba5c\",\"zoom\":19.0,\"location\":{\"x\":52.51320300369167,\"y\":29.61087870186379,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5513193,
+     29.6535944
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی باباکوهی",
+    "address": "فارس، شهرستان شیراز",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "37069648d4c191c3d22fe6eb2b873435",
+    "poi_id": "poi_6425670",
+    "neshan_url": "https://neshan.org/maps/places/37069648d4c191c3d22fe6eb2b873435",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6425670",
+     "title": "مرکز مخابراتی باباکوهی",
+     "subtitle": "فارس، شهرستان شیراز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.55131925698361,
+      "y": 29.653594405950937
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37069648d4c191c3d22fe6eb2b873435",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی باباکوهی\",\"crowdId\":\"37069648d4c191c3d22fe6eb2b873435\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.55131925698361,\"y\":29.653594405950937,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی باباکوهی\",\"location\":{\"x\":52.55131925698361,\"y\":29.653594405950937,\"valid\":true},\"crowdId\":\"37069648d4c191c3d22fe6eb2b873435\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی باباکوهی\",\"crowdId\":\"37069648d4c191c3d22fe6eb2b873435\",\"zoom\":18.0,\"location\":{\"x\":52.55131925698361,\"y\":29.653594405950937,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5726804,
+     29.593132
+    ]
+   },
+   "properties": {
+    "name": "درمانگاه کارخانجات مخابراتی ایران",
+    "address": "فارس، شیراز، ازادگان (محله ازادگان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "درمانگاه",
+    "category_id": "clinic",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "6514a772133f02762c849eba8d9faff8",
+    "poi_id": "poi_2251655",
+    "neshan_url": "https://neshan.org/maps/places/6514a772133f02762c849eba8d9faff8",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2251655",
+     "title": "درمانگاه کارخانجات مخابراتی ایران",
+     "subtitle": "فارس، شیراز، ازادگان (محله ازادگان)",
+     "category": "place",
+     "type": "clinic",
+     "location": {
+      "x": 52.57268040000001,
+      "y": 29.593131999999997
+     },
+     "zoom": 17.5,
+     "iconUri": "64/clinic.png",
+     "typeTitle": "درمانگاه",
+     "crowdId": "6514a772133f02762c849eba8d9faff8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/clinic.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"درمانگاه کارخانجات مخابراتی ایران\",\"crowdId\":\"6514a772133f02762c849eba8d9faff8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.57268040000001,\"y\":29.593131999999997,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"درمانگاه کارخانجات مخابراتی ایران\",\"location\":{\"x\":52.57268040000001,\"y\":29.593131999999997,\"valid\":true},\"crowdId\":\"6514a772133f02762c849eba8d9faff8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"درمانگاه کارخانجات مخابراتی ایران\",\"crowdId\":\"6514a772133f02762c849eba8d9faff8\",\"zoom\":17.5,\"location\":{\"x\":52.57268040000001,\"y\":29.593131999999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5707646,
+     29.5944418
+    ]
+   },
+   "properties": {
+    "name": "کارخانجات مخابراتی ایران",
+    "address": "فارس، شیراز، مدرس (محله ازادگان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "کارخانه",
+    "category_id": "factory",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b4ac31c50d7cf6a5b9ce20a0b222a7cc",
+    "poi_id": "poi_250773",
+    "neshan_url": "https://neshan.org/maps/places/b4ac31c50d7cf6a5b9ce20a0b222a7cc",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_250773",
+     "title": "کارخانجات مخابراتی ایران",
+     "subtitle": "فارس، شیراز، مدرس (محله ازادگان)",
+     "category": "place",
+     "type": "factory",
+     "location": {
+      "x": 52.5707646,
+      "y": 29.59444179999999
+     },
+     "zoom": 19,
+     "iconUri": "64/factory.png",
+     "typeTitle": "کارخانه",
+     "crowdId": "b4ac31c50d7cf6a5b9ce20a0b222a7cc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/factory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کارخانجات مخابراتی ایران\",\"crowdId\":\"b4ac31c50d7cf6a5b9ce20a0b222a7cc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.5707646,\"y\":29.59444179999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.itmc.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارخانجات مخابراتی ایران\",\"location\":{\"x\":52.5707646,\"y\":29.59444179999999,\"valid\":true},\"crowdId\":\"b4ac31c50d7cf6a5b9ce20a0b222a7cc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارخانجات مخابراتی ایران\",\"crowdId\":\"b4ac31c50d7cf6a5b9ce20a0b222a7cc\",\"zoom\":19.0,\"location\":{\"x\":52.5707646,\"y\":29.59444179999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5719719,
+     29.5935511
+    ]
+   },
+   "properties": {
+    "name": "مرکز آموزش علمی کاربردی کارخانجات مخابراتی ایران",
+    "address": "فارس، شیراز، ازادگان (محله ازادگان)",
+    "address_city": null,
+    "county": "Shiraz",
+    "province": "فارس",
+    "category": "دانشگاه و موسسه آموزش عالی",
+    "category_id": "university",
+    "category_group": "place",
+    "phone": "07137276633",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/990/34669_71058_Thumbnail.jpeg"
+    ],
+    "hash_id": "990f7253b860c9698f935bb02ddb0aef",
+    "poi_id": "poi_236020",
+    "neshan_url": "https://neshan.org/maps/places/990f7253b860c9698f935bb02ddb0aef",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_236020",
+     "title": "مرکز آموزش علمی کاربردی کارخانجات مخابراتی ایران",
+     "subtitle": "فارس، شیراز، ازادگان (محله ازادگان)",
+     "category": "place",
+     "type": "university",
+     "location": {
+      "x": 52.57197189999999,
+      "y": 29.593551099999985
+     },
+     "zoom": 16,
+     "iconUri": "64/university.png",
+     "typeTitle": "دانشگاه و موسسه آموزش عالی",
+     "crowdId": "990f7253b860c9698f935bb02ddb0aef",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/university.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/990/34669_71058_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"مرکز آموزش علمی کاربردی کارخانجات مخابراتی ایران\",\"crowdId\":\"990f7253b860c9698f935bb02ddb0aef\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.57197189999999,\"y\":29.593551099999985,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07137276633\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.uast.itmc.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز آموزش علمی کاربردی کارخانجات مخابراتی ایران\",\"location\":{\"x\":52.57197189999999,\"y\":29.593551099999985,\"valid\":true},\"crowdId\":\"990f7253b860c9698f935bb02ddb0aef\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز آموزش علمی کاربردی کارخانجات مخابراتی ایران\",\"crowdId\":\"990f7253b860c9698f935bb02ddb0aef\",\"zoom\":16.0,\"location\":{\"x\":52.57197189999999,\"y\":29.593551099999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

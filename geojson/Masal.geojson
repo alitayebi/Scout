@@ -1,0 +1,269 @@
+{
+ "type": "FeatureCollection",
+ "name": "Masal",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.855Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1219839,
+     37.4054786
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شاندرمن",
+    "address": "گیلان، بازارجمعه، شاندرمن - ضیابر",
+    "address_city": null,
+    "county": "Masal",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/5a3/1571487_6429084_Thumbnail.jpeg"
+    ],
+    "hash_id": "5a368d6411110d92f2cabfc35f71b623",
+    "poi_id": "poi_7102886",
+    "neshan_url": "https://neshan.org/maps/places/5a368d6411110d92f2cabfc35f71b623",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7102886",
+     "title": "مرکز مخابرات شاندرمن",
+     "subtitle": "گیلان، بازارجمعه، شاندرمن - ضیابر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.12198388889823,
+      "y": 37.40547860783138
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5a368d6411110d92f2cabfc35f71b623",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5a3/1571487_6429084_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شاندرمن\",\"crowdId\":\"5a368d6411110d92f2cabfc35f71b623\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.12198388889823,\"y\":37.40547860783138}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شاندرمن\",\"location\":{\"x\":49.12198388889823,\"y\":37.40547860783138},\"crowdId\":\"5a368d6411110d92f2cabfc35f71b623\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شاندرمن\",\"crowdId\":\"5a368d6411110d92f2cabfc35f71b623\",\"zoom\":18.0,\"location\":{\"x\":49.12198388889823,\"y\":37.40547860783138}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1326839,
+     37.3638164
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان ماسال",
+    "address": "گیلان، ماسال، بلوار بهشتی، روشن",
+    "address_city": null,
+    "county": "Masal",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01344662014",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e60/1599177_6568059_Thumbnail.jpeg"
+    ],
+    "hash_id": "a08a2dde90c7730000d6136916dff558",
+    "poi_id": "poi_131441",
+    "neshan_url": "https://neshan.org/maps/places/a08a2dde90c7730000d6136916dff558",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_131441",
+     "title": "مخابرات شهرستان ماسال",
+     "subtitle": "گیلان، ماسال، بلوار بهشتی، روشن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.132683899999996,
+      "y": 37.36381639999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a08a2dde90c7730000d6136916dff558",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e60/1599177_6568059_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان ماسال\",\"crowdId\":\"a08a2dde90c7730000d6136916dff558\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.132683899999996,\"y\":37.36381639999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344662014\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان ماسال\",\"location\":{\"x\":49.132683899999996,\"y\":37.36381639999999},\"crowdId\":\"a08a2dde90c7730000d6136916dff558\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان ماسال\",\"crowdId\":\"a08a2dde90c7730000d6136916dff558\",\"zoom\":18.0,\"location\":{\"x\":49.132683899999996,\"y\":37.36381639999999}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

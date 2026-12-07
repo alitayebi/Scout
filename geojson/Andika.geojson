@@ -1,0 +1,126 @@
+{
+ "type": "FeatureCollection",
+ "name": "Andika",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.891Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4812132,
+     32.2821616
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابراتی روستای زیرتنگ آبزر",
+    "address": "خوزستان، شهرستان اندیکا، جاده دینه راک - لالی، دینه راک - لالی، مسجد سلیمان - شهرکرد، جاده امام زاده عبدالله، مسیر غار ابزر",
+    "address_city": null,
+    "county": "Andika",
+    "province": "خوزستان",
+    "category": "عمومی",
+    "category_id": "general_poi",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "85d81041e86db04b05a2a7d48d99a6ad",
+    "poi_id": "poi_8541389",
+    "neshan_url": "https://neshan.org/maps/places/85d81041e86db04b05a2a7d48d99a6ad",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8541389",
+     "title": "دکل مخابراتی روستای زیرتنگ آبزر",
+     "subtitle": "خوزستان، شهرستان اندیکا، جاده دینه راک - لالی، دینه راک - لالی، مسجد سلیمان - شهرکرد، جاده امام زاده عبدالله، مسیر غار ابزر",
+     "category": "place",
+     "type": "general_poi",
+     "location": {
+      "x": 49.481213186845714,
+      "y": 32.282161605098324
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "عمومی",
+     "crowdId": "85d81041e86db04b05a2a7d48d99a6ad",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابراتی روستای زیرتنگ آبزر\",\"crowdId\":\"85d81041e86db04b05a2a7d48d99a6ad\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.481213186845714,\"y\":32.282161605098324,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابراتی روستای زیرتنگ آبزر\",\"location\":{\"x\":49.481213186845714,\"y\":32.282161605098324,\"valid\":true},\"crowdId\":\"85d81041e86db04b05a2a7d48d99a6ad\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابراتی روستای زیرتنگ آبزر\",\"crowdId\":\"85d81041e86db04b05a2a7d48d99a6ad\",\"zoom\":18.0,\"location\":{\"x\":49.481213186845714,\"y\":32.282161605098324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

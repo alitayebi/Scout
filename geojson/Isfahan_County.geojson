@@ -1,0 +1,3034 @@
+{
+ "type": "FeatureCollection",
+ "name": "Isfahan County",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.757Z",
+  "feature_count": 28
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7483055,
+     32.6572967
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات (88)",
+    "address": "استان اصفهان، اصفهان، خیابان مخابرات (88) (محله کنگاز)",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56833450",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56833450",
+     "title": "خیابان مخابرات (88)",
+     "subtitle": "استان اصفهان، اصفهان، خیابان مخابرات (88) (محله کنگاز)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.74830548187206,
+      "y": 32.65729673726494
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات (88)\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.74830548187206,\"y\":32.65729673726494}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات (88)\",\"zoom\":17.0,\"location\":{\"x\":51.74830548187206,\"y\":32.65729673726494}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6226489,
+     32.1367517
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید مجید منصوری",
+    "address": "استان اصفهان، حسن اباد، 15 خرداد، ازادی",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/619/1666565_6895737_Thumbnail.jpeg"
+    ],
+    "hash_id": "61976a4d0948c168071313845bcc2c44",
+    "poi_id": "poi_6712727",
+    "neshan_url": "https://neshan.org/maps/places/61976a4d0948c168071313845bcc2c44",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6712727",
+     "title": "مخابرات شهید مجید منصوری",
+     "subtitle": "استان اصفهان، حسن اباد، 15 خرداد، ازادی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6226489347004,
+      "y": 32.136751679098325
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "61976a4d0948c168071313845bcc2c44",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/619/1666565_6895737_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید مجید منصوری\",\"crowdId\":\"61976a4d0948c168071313845bcc2c44\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6226489347004,\"y\":32.136751679098325,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید مجید منصوری\",\"location\":{\"x\":52.6226489347004,\"y\":32.136751679098325,\"valid\":true},\"crowdId\":\"61976a4d0948c168071313845bcc2c44\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید مجید منصوری\",\"crowdId\":\"61976a4d0948c168071313845bcc2c44\",\"zoom\":18.0,\"location\":{\"x\":52.6226489347004,\"y\":32.136751679098325,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5746089,
+     32.4395151
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش بن رود، اژیه -ورزنه، ولایت، امام رضا",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "726b48603d30a44052f0c2b1e53aed62",
+    "poi_id": "poi_1153413",
+    "neshan_url": "https://neshan.org/maps/places/726b48603d30a44052f0c2b1e53aed62",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1153413",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش بن رود، اژیه -ورزنه، ولایت، امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.574608913526646,
+      "y": 32.43951506218942
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "726b48603d30a44052f0c2b1e53aed62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"726b48603d30a44052f0c2b1e53aed62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.574608913526646,\"y\":32.43951506218942,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.574608913526646,\"y\":32.43951506218942,\"valid\":true},\"crowdId\":\"726b48603d30a44052f0c2b1e53aed62\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"726b48603d30a44052f0c2b1e53aed62\",\"zoom\":18.0,\"location\":{\"x\":52.574608913526646,\"y\":32.43951506218942,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5149693,
+     32.4102255
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات جندان",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش بن رود، اژیه -ورزنه، جاده جندان",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/60d/2113606_9184528_Thumbnail.jpeg"
+    ],
+    "hash_id": "60dcdeb1bb99c0566cb7f136d99afb47",
+    "poi_id": "poi_7541912",
+    "neshan_url": "https://neshan.org/maps/places/60dcdeb1bb99c0566cb7f136d99afb47",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7541912",
+     "title": "مرکز مخابرات جندان",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش بن رود، اژیه -ورزنه، جاده جندان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.5149693228212,
+      "y": 32.41022552208013
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60dcdeb1bb99c0566cb7f136d99afb47",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/60d/2113606_9184528_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات جندان\",\"crowdId\":\"60dcdeb1bb99c0566cb7f136d99afb47\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.5149693228212,\"y\":32.41022552208013,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات جندان\",\"location\":{\"x\":52.5149693228212,\"y\":32.41022552208013,\"valid\":true},\"crowdId\":\"60dcdeb1bb99c0566cb7f136d99afb47\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات جندان\",\"crowdId\":\"60dcdeb1bb99c0566cb7f136d99afb47\",\"zoom\":18.0,\"location\":{\"x\":52.5149693228212,\"y\":32.41022552208013,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3775118,
+     32.4377183
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، اژیه، شهدا، امام سجاد",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e099d6ae56c1966bcc54c9e8254217e4",
+    "poi_id": "poi_6640253",
+    "neshan_url": "https://neshan.org/maps/places/e099d6ae56c1966bcc54c9e8254217e4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6640253",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، اژیه، شهدا، امام سجاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.377511786742105,
+      "y": 32.43771828488306
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e099d6ae56c1966bcc54c9e8254217e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e099d6ae56c1966bcc54c9e8254217e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.377511786742105,\"y\":32.43771828488306,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.377511786742105,\"y\":32.43771828488306,\"valid\":true},\"crowdId\":\"e099d6ae56c1966bcc54c9e8254217e4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e099d6ae56c1966bcc54c9e8254217e4\",\"zoom\":18.0,\"location\":{\"x\":52.377511786742105,\"y\":32.43771828488306,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.435637,
+     32.5626714
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان هرند",
+    "address": "استان اصفهان، هرند، امام، مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/834/709216_2382030_Thumbnail.png"
+    ],
+    "hash_id": "834a352f8a218a8ece57839ebc0bf161",
+    "poi_id": "poi_6473962",
+    "neshan_url": "https://neshan.org/maps/places/834a352f8a218a8ece57839ebc0bf161",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6473962",
+     "title": "مخابرات شهرستان هرند",
+     "subtitle": "استان اصفهان، هرند، امام، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.43563702787002,
+      "y": 32.562671449555296
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "834a352f8a218a8ece57839ebc0bf161",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/834/709216_2382030_Thumbnail.png"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان هرند\",\"crowdId\":\"834a352f8a218a8ece57839ebc0bf161\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.43563702787002,\"y\":32.562671449555296}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان هرند\",\"crowdId\":\"834a352f8a218a8ece57839ebc0bf161\",\"zoom\":18.0,\"location\":{\"x\":52.43563702787002,\"y\":32.562671449555296}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.672,
+     32.7235
+    ]
+   },
+   "properties": {
+    "name": "مخابرات تودشک",
+    "address": "استان اصفهان، تودشک، نایین - کوهپایه، کوهپایه - نایین",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/597/4372443_16960667_Thumbnail.jpeg"
+    ],
+    "hash_id": "5970db47e2e0953454a6b02c8a844877",
+    "poi_id": "poi_8405515",
+    "neshan_url": "https://neshan.org/maps/places/5970db47e2e0953454a6b02c8a844877",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8405515",
+     "title": "مخابرات تودشک",
+     "subtitle": "استان اصفهان، تودشک، نایین - کوهپایه، کوهپایه - نایین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.671999992668,
+      "y": 32.72349999594067
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5970db47e2e0953454a6b02c8a844877",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/597/4372443_16960667_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات تودشک\",\"crowdId\":\"5970db47e2e0953454a6b02c8a844877\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.671999992668,\"y\":32.72349999594067}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات تودشک\",\"crowdId\":\"5970db47e2e0953454a6b02c8a844877\",\"zoom\":18.0,\"location\":{\"x\":52.671999992668,\"y\":32.72349999594067}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1476913,
+     32.3236237
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آذرخواران ",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش جرقویه سفلی، بلوار امام خمینی، بزرگراه 15 خرداد، بلوار امام حسین",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/d94/2779921_12670040_Thumbnail.jpeg"
+    ],
+    "hash_id": "d9447a89ddc6ba04d59f00744f120644",
+    "poi_id": "poi_8011312",
+    "neshan_url": "https://neshan.org/maps/places/d9447a89ddc6ba04d59f00744f120644",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8011312",
+     "title": "مرکز مخابرات آذرخواران ",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش جرقویه سفلی، بلوار امام خمینی، بزرگراه 15 خرداد، بلوار امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.14769126037572,
+      "y": 32.323623684158406
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d9447a89ddc6ba04d59f00744f120644",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d94/2779921_12670040_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آذرخواران \",\"crowdId\":\"d9447a89ddc6ba04d59f00744f120644\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.14769126037572,\"y\":32.323623684158406}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آذرخواران \",\"crowdId\":\"d9447a89ddc6ba04d59f00744f120644\",\"zoom\":18.0,\"location\":{\"x\":52.14769126037572,\"y\":32.323623684158406}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.2685706,
+     32.4934788
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شاه تور",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش جلگه، جاده قهی - امامزاده عبدالعزیز، جاده امامزاده عبدالعزیز",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "67e359a6aad84b0cb9878eb6a228ec34",
+    "poi_id": "poi_7586627",
+    "neshan_url": "https://neshan.org/maps/places/67e359a6aad84b0cb9878eb6a228ec34",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7586627",
+     "title": "مخابرات شاه تور",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش جلگه، جاده قهی - امامزاده عبدالعزیز، جاده امامزاده عبدالعزیز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.26857063037679,
+      "y": 32.49347880046663
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "67e359a6aad84b0cb9878eb6a228ec34",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شاه تور\",\"crowdId\":\"67e359a6aad84b0cb9878eb6a228ec34\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.26857063037679,\"y\":32.49347880046663}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شاه تور\",\"crowdId\":\"67e359a6aad84b0cb9878eb6a228ec34\",\"zoom\":18.0,\"location\":{\"x\":52.26857063037679,\"y\":32.49347880046663}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5379916,
+     32.7395037
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جزه سهر، ولیعصر",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f1b4d8732fe298a704e617acd97b1f0e",
+    "poi_id": "poi_6353916",
+    "neshan_url": "https://neshan.org/maps/places/f1b4d8732fe298a704e617acd97b1f0e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6353916",
+     "title": "مخابرات ",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جزه سهر، ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.537991589961976,
+      "y": 32.739503662195034
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1b4d8732fe298a704e617acd97b1f0e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"f1b4d8732fe298a704e617acd97b1f0e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.537991589961976,\"y\":32.739503662195034}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"f1b4d8732fe298a704e617acd97b1f0e\",\"zoom\":18.0,\"location\":{\"x\":52.537991589961976,\"y\":32.739503662195034}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.53932,
+     32.7391979
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جزه سهر، ولیعصر",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983146566000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "13ecdf40787cfe55800472e458f9ac64",
+    "poi_id": "poi_6356996",
+    "neshan_url": "https://neshan.org/maps/places/13ecdf40787cfe55800472e458f9ac64",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6356996",
+     "title": "مخابرات ",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جزه سهر، ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.539320023376156,
+      "y": 32.73919791535058
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "13ecdf40787cfe55800472e458f9ac64",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"13ecdf40787cfe55800472e458f9ac64\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.539320023376156,\"y\":32.73919791535058}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+983146566000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"13ecdf40787cfe55800472e458f9ac64\",\"zoom\":18.0,\"location\":{\"x\":52.539320023376156,\"y\":32.73919791535058}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.585396,
+     32.75912
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سهر",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5fa396a4e2b5f1513a497c83808b7236",
+    "poi_id": "poi_899190",
+    "neshan_url": "https://neshan.org/maps/places/5fa396a4e2b5f1513a497c83808b7236",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_899190",
+     "title": "مخابرات سهر",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.585396,
+      "y": 32.75911999999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5fa396a4e2b5f1513a497c83808b7236",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سهر\",\"crowdId\":\"5fa396a4e2b5f1513a497c83808b7236\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.585396,\"y\":32.75911999999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.roostayesohr.ir/\"}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سهر\",\"crowdId\":\"5fa396a4e2b5f1513a497c83808b7236\",\"zoom\":18.0,\"location\":{\"x\":52.585396,\"y\":32.75911999999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0602398,
+     32.2799928
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان اصفهان، نصرآباد، بلوار امام رضا، امام خمینی",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7b84cfc6db1795869f4722276db769e1",
+    "poi_id": "poi_695905",
+    "neshan_url": "https://neshan.org/maps/places/7b84cfc6db1795869f4722276db769e1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_695905",
+     "title": "اداره مخابرات",
+     "subtitle": "استان اصفهان، نصرآباد، بلوار امام رضا، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.06023976755521,
+      "y": 32.27999282580175
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7b84cfc6db1795869f4722276db769e1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"7b84cfc6db1795869f4722276db769e1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.06023976755521,\"y\":32.27999282580175}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"7b84cfc6db1795869f4722276db769e1\",\"zoom\":18.0,\"location\":{\"x\":52.06023976755521,\"y\":32.27999282580175}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4427,
+     32.7142
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کوهپایه",
+    "address": "اصفهان، کوهپایه، شهید بهشتی، بین آیت الله قهپایه ای و مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983146422000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/679/4384366_17041493_Thumbnail.jpeg"
+    ],
+    "hash_id": "6793846fa68d314f94b92aea53c22c43",
+    "poi_id": "poi_1201255",
+    "neshan_url": "https://neshan.org/maps/places/6793846fa68d314f94b92aea53c22c43",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1201255",
+     "title": "اداره مخابرات کوهپایه",
+     "subtitle": "اصفهان، کوهپایه، شهید بهشتی، بین آیت الله قهپایه ای و مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.442699992699914,
+      "y": 32.714199995941534
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6793846fa68d314f94b92aea53c22c43",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/679/4384366_17041493_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کوهپایه\",\"crowdId\":\"6793846fa68d314f94b92aea53c22c43\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.442699992699914,\"y\":32.714199995941534}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+983146422000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کوهپایه\",\"crowdId\":\"6793846fa68d314f94b92aea53c22c43\",\"zoom\":18.0,\"location\":{\"x\":52.442699992699914,\"y\":32.714199995941534}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4352187,
+     32.5623675
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، هرند، امام، مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56917587_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56917587_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، هرند، امام، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.4352187,
+      "y": 32.5623675
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.4352187,\"y\":32.5623675,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.4352187,\"y\":32.5623675,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.4352187,\"y\":32.5623675,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4423573,
+     32.7146259
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56653489_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56653489_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.442357349999995,
+      "y": 32.71462595
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.442357349999995,\"y\":32.71462595,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.442357349999995,\"y\":32.71462595,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.442357349999995,\"y\":32.71462595,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4422,
+     32.7147
+    ]
+   },
+   "properties": {
+    "name": "اداره پست شهرستان کوهپایه",
+    "address": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": "03146422319",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/eb1/269020_637760_Thumbnail.jpeg"
+    ],
+    "hash_id": "eb1b5454116e11436714002029a80f59",
+    "poi_id": "poi_5956422",
+    "neshan_url": "https://neshan.org/maps/places/eb1b5454116e11436714002029a80f59",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5956422",
+     "title": "اداره پست شهرستان کوهپایه",
+     "subtitle": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 52.44219999269999,
+      "y": 32.71469999594151
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "eb1b5454116e11436714002029a80f59",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eb1/269020_637760_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره پست شهرستان کوهپایه\",\"crowdId\":\"eb1b5454116e11436714002029a80f59\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.44219999269999,\"y\":32.71469999594151,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03146422319\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره پست شهرستان کوهپایه\",\"location\":{\"x\":52.44219999269999,\"y\":32.71469999594151,\"valid\":true},\"crowdId\":\"eb1b5454116e11436714002029a80f59\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره پست شهرستان کوهپایه\",\"crowdId\":\"eb1b5454116e11436714002029a80f59\",\"zoom\":18.0,\"location\":{\"x\":52.44219999269999,\"y\":32.71469999594151,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4431682,
+     32.7144753
+    ]
+   },
+   "properties": {
+    "name": "نانوایی سید",
+    "address": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": "03146422998",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/189/795900_2786335_Thumbnail.jpeg"
+    ],
+    "hash_id": "189026a741f5a6bb344eed9c40ca273d",
+    "poi_id": "poi_61982",
+    "neshan_url": "https://neshan.org/maps/places/189026a741f5a6bb344eed9c40ca273d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_61982",
+     "title": "نانوایی سید",
+     "subtitle": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 52.443168199999995,
+      "y": 32.71447529999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "189026a741f5a6bb344eed9c40ca273d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/189/795900_2786335_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی سید\",\"crowdId\":\"189026a741f5a6bb344eed9c40ca273d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.443168199999995,\"y\":32.71447529999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03146422998\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی سید\",\"location\":{\"x\":52.443168199999995,\"y\":32.71447529999999,\"valid\":true},\"crowdId\":\"189026a741f5a6bb344eed9c40ca273d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی سید\",\"crowdId\":\"189026a741f5a6bb344eed9c40ca273d\",\"zoom\":17.5,\"location\":{\"x\":52.443168199999995,\"y\":32.71447529999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4446184,
+     32.7166049
+    ]
+   },
+   "properties": {
+    "name": "دبستان دخترانه فاطمیه",
+    "address": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات، مسجد الزهرا",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "37970acc603acc4482d304d44baaa22b",
+    "poi_id": "poi_6914974",
+    "neshan_url": "https://neshan.org/maps/places/37970acc603acc4482d304d44baaa22b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6914974",
+     "title": "دبستان دخترانه فاطمیه",
+     "subtitle": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات، مسجد الزهرا",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 52.44461835523372,
+      "y": 32.716604874154704
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "37970acc603acc4482d304d44baaa22b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبستان دخترانه فاطمیه\",\"crowdId\":\"37970acc603acc4482d304d44baaa22b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.44461835523372,\"y\":32.716604874154704,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبستان دخترانه فاطمیه\",\"location\":{\"x\":52.44461835523372,\"y\":32.716604874154704,\"valid\":true},\"crowdId\":\"37970acc603acc4482d304d44baaa22b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبستان دخترانه فاطمیه\",\"crowdId\":\"37970acc603acc4482d304d44baaa22b\",\"zoom\":19.0,\"location\":{\"x\":52.44461835523372,\"y\":32.716604874154704,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4439716,
+     32.7155732
+    ]
+   },
+   "properties": {
+    "name": "مسجد الزهرا کوهپایه",
+    "address": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات، مسجد الزهرا",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": "09138718572",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/957/1769348_7385279_Thumbnail.jpeg"
+    ],
+    "hash_id": "9577efa29d7ace142ba869aa0a17a49a",
+    "poi_id": "poi_221222",
+    "neshan_url": "https://neshan.org/maps/places/9577efa29d7ace142ba869aa0a17a49a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_221222",
+     "title": "مسجد الزهرا کوهپایه",
+     "subtitle": "استان اصفهان، کوهپایه، شهید بهشتی، مخابرات، مسجد الزهرا",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 52.44397159999999,
+      "y": 32.715573199999994
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "9577efa29d7ace142ba869aa0a17a49a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/957/1769348_7385279_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد الزهرا کوهپایه\",\"crowdId\":\"9577efa29d7ace142ba869aa0a17a49a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.44397159999999,\"y\":32.715573199999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09138718572\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد الزهرا کوهپایه\",\"location\":{\"x\":52.44397159999999,\"y\":32.715573199999994,\"valid\":true},\"crowdId\":\"9577efa29d7ace142ba869aa0a17a49a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد الزهرا کوهپایه\",\"crowdId\":\"9577efa29d7ace142ba869aa0a17a49a\",\"zoom\":17.0,\"location\":{\"x\":52.44397159999999,\"y\":32.715573199999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4430109,
+     32.714771
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، کوهپایه، خیابان مخابرات",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56653489",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56653489",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، کوهپایه، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.44301089508952,
+      "y": 32.71477098424744
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.44301089508952,\"y\":32.71477098424744}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":52.44301089508952,\"y\":32.71477098424744}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1211062,
+     32.6881348
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان اصفهان، سجزی، امام خمینی، شهید مطهری، پیروزی، یونس",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "cb3a9c67c2120295505a49ddddca69de",
+    "poi_id": "poi_2130440",
+    "neshan_url": "https://neshan.org/maps/places/cb3a9c67c2120295505a49ddddca69de",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2130440",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان اصفهان، سجزی، امام خمینی، شهید مطهری، پیروزی، یونس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.12110621728189,
+      "y": 32.68813480622342
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cb3a9c67c2120295505a49ddddca69de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"cb3a9c67c2120295505a49ddddca69de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.12110621728189,\"y\":32.68813480622342}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"cb3a9c67c2120295505a49ddddca69de\",\"zoom\":18.0,\"location\":{\"x\":52.12110621728189,\"y\":32.68813480622342}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1172894,
+     32.8328276
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستا",
+    "address": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جاده ورتون",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "20da92851d6032e413e4471d160680c6",
+    "poi_id": "poi_6175662",
+    "neshan_url": "https://neshan.org/maps/places/20da92851d6032e413e4471d160680c6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6175662",
+     "title": "مخابرات روستا",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، بخش کوهپایه، جاده ورتون",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.1172893614024,
+      "y": 32.83282757119117
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "20da92851d6032e413e4471d160680c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستا\",\"crowdId\":\"20da92851d6032e413e4471d160680c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.1172893614024,\"y\":32.83282757119117}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستا\",\"crowdId\":\"20da92851d6032e413e4471d160680c6\",\"zoom\":18.0,\"location\":{\"x\":52.1172893614024,\"y\":32.83282757119117}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8901205,
+     32.4746139
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای روران",
+    "address": "استان اصفهان، شهرستان اصفهان، امام خمینی، زاینده رود",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "11eefe46f575696d058635f0c8eaf57f",
+    "poi_id": "poi_7471028",
+    "neshan_url": "https://neshan.org/maps/places/11eefe46f575696d058635f0c8eaf57f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7471028",
+     "title": "مخابرات روستای روران",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، امام خمینی، زاینده رود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.89012047720349,
+      "y": 32.474613897407856
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "11eefe46f575696d058635f0c8eaf57f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای روران\",\"crowdId\":\"11eefe46f575696d058635f0c8eaf57f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.89012047720349,\"y\":32.474613897407856}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای روران\",\"crowdId\":\"11eefe46f575696d058635f0c8eaf57f\",\"zoom\":18.0,\"location\":{\"x\":51.89012047720349,\"y\":32.474613897407856}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8709482,
+     32.5567305
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان اصفهان، شهرستان اصفهان، جاده حسین آباد، جاده براآن شمالی",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "38414eed30f17ed954c90e78a254453c",
+    "poi_id": "poi_6344209",
+    "neshan_url": "https://neshan.org/maps/places/38414eed30f17ed954c90e78a254453c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6344209",
+     "title": "مخابرات ",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، جاده حسین آباد، جاده براآن شمالی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.87094819434805,
+      "y": 32.556730456485596
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "38414eed30f17ed954c90e78a254453c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"38414eed30f17ed954c90e78a254453c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.87094819434805,\"y\":32.556730456485596}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"38414eed30f17ed954c90e78a254453c\",\"zoom\":18.0,\"location\":{\"x\":51.87094819434805,\"y\":32.556730456485596}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8617687,
+     32.534176
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ایچی",
+    "address": "استان اصفهان، شهرستان اصفهان، ایچی، امام خمینی",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d8bc42c8f348467494339e533f8a52f5",
+    "poi_id": "poi_6350813",
+    "neshan_url": "https://neshan.org/maps/places/d8bc42c8f348467494339e533f8a52f5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6350813",
+     "title": "مخابرات ایچی",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، ایچی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.861768723103765,
+      "y": 32.534175972949086
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d8bc42c8f348467494339e533f8a52f5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ایچی\",\"crowdId\":\"d8bc42c8f348467494339e533f8a52f5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.861768723103765,\"y\":32.534175972949086}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ایچی\",\"crowdId\":\"d8bc42c8f348467494339e533f8a52f5\",\"zoom\":18.0,\"location\":{\"x\":51.861768723103765,\"y\":32.534175972949086}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.813293,
+     32.5372526
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سروشبادران",
+    "address": "استان اصفهان، شهرستان اصفهان، آبشار",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b25/2381908_10589569_Thumbnail.jpeg"
+    ],
+    "hash_id": "b251bb0cb6904faf4b44912e186895fe",
+    "poi_id": "poi_1554705",
+    "neshan_url": "https://neshan.org/maps/places/b251bb0cb6904faf4b44912e186895fe",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1554705",
+     "title": "مخابرات سروشبادران",
+     "subtitle": "استان اصفهان، شهرستان اصفهان، آبشار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.81329303126263,
+      "y": 32.53725256547029
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b251bb0cb6904faf4b44912e186895fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b25/2381908_10589569_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سروشبادران\",\"crowdId\":\"b251bb0cb6904faf4b44912e186895fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.81329303126263,\"y\":32.53725256547029}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سروشبادران\",\"crowdId\":\"b251bb0cb6904faf4b44912e186895fe\",\"zoom\":18.0,\"location\":{\"x\":51.81329303126263,\"y\":32.53725256547029}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7762641,
+     32.4841954
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بهارستان اصفهان",
+    "address": "استان اصفهان، بهارستان، ایثار جنوبی، شمشاد",
+    "address_city": null,
+    "county": "Isfahan County",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "c7733fd8530a86010fcf34dbe31029bd",
+    "poi_id": "poi_885260",
+    "neshan_url": "https://neshan.org/maps/places/c7733fd8530a86010fcf34dbe31029bd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_885260",
+     "title": "مخابرات بهارستان اصفهان",
+     "subtitle": "استان اصفهان، بهارستان، ایثار جنوبی، شمشاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.776264101459994,
+      "y": 32.484195433576396
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c7733fd8530a86010fcf34dbe31029bd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بهارستان اصفهان\",\"crowdId\":\"c7733fd8530a86010fcf34dbe31029bd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.776264101459994,\"y\":32.484195433576396}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بهارستان اصفهان\",\"crowdId\":\"c7733fd8530a86010fcf34dbe31029bd\",\"zoom\":18.0,\"location\":{\"x\":51.776264101459994,\"y\":32.484195433576396}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

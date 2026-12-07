@@ -1,0 +1,109 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shemiranat",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.872Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7325581,
+     35.8421392
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان تهران، شهرستان شمیرانات، بخش لواسانات، مخابرات",
+    "address_city": null,
+    "county": "Shemiranat",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57184532",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57184532",
+     "title": "مخابرات",
+     "subtitle": "استان تهران، شهرستان شمیرانات، بخش لواسانات، مخابرات",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 51.73255809458904,
+      "y": 35.84213919184401
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":14.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.73255809458904,\"y\":35.84213919184401}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":14.0,\"location\":{\"x\":51.73255809458904,\"y\":35.84213919184401}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

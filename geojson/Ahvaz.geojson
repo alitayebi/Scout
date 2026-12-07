@@ -1,0 +1,3973 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ahvaz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.754Z",
+  "feature_count": 34
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.60384,
+     31.6526004
+    ]
+   },
+   "properties": {
+    "name": "مخابرات الهایی",
+    "address": "خوزستان، الهایی، بزرگراه اهواز - شوش",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6d3073f10ba0da4ab80ec952f42a7735",
+    "poi_id": "poi_7415193",
+    "neshan_url": "https://neshan.org/maps/places/6d3073f10ba0da4ab80ec952f42a7735",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7415193",
+     "title": "مخابرات الهایی",
+     "subtitle": "خوزستان، الهایی، بزرگراه اهواز - شوش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.60384001673051,
+      "y": 31.652600371107024
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6d3073f10ba0da4ab80ec952f42a7735",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات الهایی\",\"crowdId\":\"6d3073f10ba0da4ab80ec952f42a7735\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.60384001673051,\"y\":31.652600371107024}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات الهایی\",\"crowdId\":\"6d3073f10ba0da4ab80ec952f42a7735\",\"zoom\":18.0,\"location\":{\"x\":48.60384001673051,\"y\":31.652600371107024}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7418284,
+     31.3658015
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ملت",
+    "address": "خوزستان، اهواز، بلوار دانیال، بلوار 7 (محله کوروش)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986134460638",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.8,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "654a104ffa0bfa9fb17bbb68f559883b",
+    "poi_id": "poi_2147710",
+    "neshan_url": "https://neshan.org/maps/places/654a104ffa0bfa9fb17bbb68f559883b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2147710",
+     "title": "مرکز مخابرات ملت",
+     "subtitle": "خوزستان، اهواز، بلوار دانیال، بلوار 7 (محله کوروش)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.7418284,
+      "y": 31.365801499999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "654a104ffa0bfa9fb17bbb68f559883b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.8,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ملت\",\"crowdId\":\"654a104ffa0bfa9fb17bbb68f559883b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.7418284,\"y\":31.365801499999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+986134460638\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ملت\",\"crowdId\":\"654a104ffa0bfa9fb17bbb68f559883b\",\"zoom\":18.0,\"location\":{\"x\":48.7418284,\"y\":31.365801499999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6287459,
+     31.3137941
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کوی علوی",
+    "address": "خوزستان، اهواز، بزرگراه هاشمی، ازادی (کوی علوی)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986133391717",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.6,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "120324e9967abe05559343d967e90b72",
+    "poi_id": "poi_6654149",
+    "neshan_url": "https://neshan.org/maps/places/120324e9967abe05559343d967e90b72",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6654149",
+     "title": "مخابرات کوی علوی",
+     "subtitle": "خوزستان، اهواز، بزرگراه هاشمی، ازادی (کوی علوی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.62874585501865,
+      "y": 31.313794149553207
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "120324e9967abe05559343d967e90b72",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.6,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کوی علوی\",\"crowdId\":\"120324e9967abe05559343d967e90b72\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.62874585501865,\"y\":31.313794149553207,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986133391717\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کوی علوی\",\"location\":{\"x\":48.62874585501865,\"y\":31.313794149553207,\"valid\":true},\"crowdId\":\"120324e9967abe05559343d967e90b72\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کوی علوی\",\"crowdId\":\"120324e9967abe05559343d967e90b72\",\"zoom\":18.0,\"location\":{\"x\":48.62874585501865,\"y\":31.313794149553207,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6782929,
+     31.3215663
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام",
+    "address": "خوزستان، اهواز، بلوار ساحلی شرقی، شهید سعید اعتدالی 2 (محله نادری)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06132210021",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "a1c417a160b4636f786caf2785c456b5",
+    "poi_id": "poi_401248",
+    "neshan_url": "https://neshan.org/maps/places/a1c417a160b4636f786caf2785c456b5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_401248",
+     "title": "مرکز مخابرات امام",
+     "subtitle": "خوزستان، اهواز، بلوار ساحلی شرقی، شهید سعید اعتدالی 2 (محله نادری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.6782929,
+      "y": 31.3215663
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a1c417a160b4636f786caf2785c456b5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام\",\"crowdId\":\"a1c417a160b4636f786caf2785c456b5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6782929,\"y\":31.3215663,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06132210021\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام\",\"location\":{\"x\":48.6782929,\"y\":31.3215663,\"valid\":true},\"crowdId\":\"a1c417a160b4636f786caf2785c456b5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام\",\"crowdId\":\"a1c417a160b4636f786caf2785c456b5\",\"zoom\":18.0,\"location\":{\"x\":48.6782929,\"y\":31.3215663,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5633068,
+     31.2992178
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "خوزستان، اهواز، بزرگراه هاشمی، هشتم، کمربندی، مخابرات (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56898629_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56898629_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "خوزستان، اهواز، بزرگراه هاشمی، هشتم، کمربندی، مخابرات (محله ملاشیه یک)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.56330684533433,
+      "y": 31.299217848738536
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.56330684533433,\"y\":31.299217848738536,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":48.56330684533433,\"y\":31.299217848738536,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.56330684533433,\"y\":31.299217848738536,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6196112,
+     31.2838247
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات گلستان",
+    "address": "خوزستان، اهواز، بلوار نخلستان، پیام 1، پیام (محله معین زاده)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "00488220a644c74c4e15022199af9e57",
+    "poi_id": "poi_554028",
+    "neshan_url": "https://neshan.org/maps/places/00488220a644c74c4e15022199af9e57",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_554028",
+     "title": "مرکز مخابرات گلستان",
+     "subtitle": "خوزستان، اهواز، بلوار نخلستان، پیام 1، پیام (محله معین زاده)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.619611189297636,
+      "y": 31.283824712474953
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "00488220a644c74c4e15022199af9e57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات گلستان\",\"crowdId\":\"00488220a644c74c4e15022199af9e57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.619611189297636,\"y\":31.283824712474953,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات گلستان\",\"location\":{\"x\":48.619611189297636,\"y\":31.283824712474953,\"valid\":true},\"crowdId\":\"00488220a644c74c4e15022199af9e57\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات گلستان\",\"crowdId\":\"00488220a644c74c4e15022199af9e57\",\"zoom\":18.0,\"location\":{\"x\":48.619611189297636,\"y\":31.283824712474953,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.567875,
+     31.2941269
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ملاشیه",
+    "address": "خوزستان، اهواز، هاشمی (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8d19df4f3ffd0dfde2a67f12fc33a688",
+    "poi_id": "poi_6002075",
+    "neshan_url": "https://neshan.org/maps/places/8d19df4f3ffd0dfde2a67f12fc33a688",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6002075",
+     "title": "مرکز مخابرات ملاشیه",
+     "subtitle": "خوزستان، اهواز، هاشمی (محله ملاشیه یک)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.56787498024782,
+      "y": 31.29412692311446
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d19df4f3ffd0dfde2a67f12fc33a688",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ملاشیه\",\"crowdId\":\"8d19df4f3ffd0dfde2a67f12fc33a688\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.56787498024782,\"y\":31.29412692311446,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ملاشیه\",\"location\":{\"x\":48.56787498024782,\"y\":31.29412692311446,\"valid\":true},\"crowdId\":\"8d19df4f3ffd0dfde2a67f12fc33a688\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ملاشیه\",\"crowdId\":\"8d19df4f3ffd0dfde2a67f12fc33a688\",\"zoom\":18.0,\"location\":{\"x\":48.56787498024782,\"y\":31.29412692311446,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6808761,
+     31.3517963
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات چمران",
+    "address": "خوزستان، اهواز، کیانپارس، کیان پارس 13 غربی (محله کیان پارس)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/f94/4693183_18827595_Thumbnail.jpeg"
+    ],
+    "hash_id": "f9448ee85d5dd83ab298995d7051410b",
+    "poi_id": "poi_8618279",
+    "neshan_url": "https://neshan.org/maps/places/f9448ee85d5dd83ab298995d7051410b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8618279",
+     "title": "مرکز مخابرات چمران",
+     "subtitle": "خوزستان، اهواز، کیانپارس، کیان پارس 13 غربی (محله کیان پارس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.68087609867142,
+      "y": 31.351796343303892
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f9448ee85d5dd83ab298995d7051410b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f94/4693183_18827595_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات چمران\",\"crowdId\":\"f9448ee85d5dd83ab298995d7051410b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.68087609867142,\"y\":31.351796343303892,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات چمران\",\"location\":{\"x\":48.68087609867142,\"y\":31.351796343303892,\"valid\":true},\"crowdId\":\"f9448ee85d5dd83ab298995d7051410b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات چمران\",\"crowdId\":\"f9448ee85d5dd83ab298995d7051410b\",\"zoom\":18.0,\"location\":{\"x\":48.68087609867142,\"y\":31.351796343303892,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6916316,
+     31.3544295
+    ]
+   },
+   "properties": {
+    "name": "زمین چمن فوتبال مخابرات",
+    "address": "کیانپارس، 17 شرقی",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "bc82ec05f5059910cfde91b4c7fe8fdb",
+    "poi_id": "poi_177236",
+    "neshan_url": "https://neshan.org/maps/places/bc82ec05f5059910cfde91b4c7fe8fdb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_177236",
+     "title": "زمین چمن فوتبال مخابرات",
+     "subtitle": "کیانپارس، 17 شرقی",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 48.6916316,
+      "y": 31.35442949999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "bc82ec05f5059910cfde91b4c7fe8fdb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"زمین چمن فوتبال مخابرات\",\"crowdId\":\"bc82ec05f5059910cfde91b4c7fe8fdb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6916316,\"y\":31.35442949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"زمین چمن فوتبال مخابرات\",\"location\":{\"x\":48.6916316,\"y\":31.35442949999999,\"valid\":true},\"crowdId\":\"bc82ec05f5059910cfde91b4c7fe8fdb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"زمین چمن فوتبال مخابرات\",\"crowdId\":\"bc82ec05f5059910cfde91b4c7fe8fdb\",\"zoom\":17.5,\"location\":{\"x\":48.6916316,\"y\":31.35442949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5980406,
+     31.3473773
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی عین دو",
+    "address": "خوزستان، شهرستان اهواز، سوسنگرد - حمیدیه - اهواز، نبی عبیات، بهاردونه (محله عین دو)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ca972ed27a8deb2360b7655f59661c10",
+    "poi_id": "poi_97559",
+    "neshan_url": "https://neshan.org/maps/places/ca972ed27a8deb2360b7655f59661c10",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_97559",
+     "title": "مخابرات مرکزی عین دو",
+     "subtitle": "خوزستان، شهرستان اهواز، سوسنگرد - حمیدیه - اهواز، نبی عبیات، بهاردونه (محله عین دو)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.5980406,
+      "y": 31.347377299999987
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ca972ed27a8deb2360b7655f59661c10",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی عین دو\",\"crowdId\":\"ca972ed27a8deb2360b7655f59661c10\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5980406,\"y\":31.347377299999987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزی عین دو\",\"location\":{\"x\":48.5980406,\"y\":31.347377299999987,\"valid\":true},\"crowdId\":\"ca972ed27a8deb2360b7655f59661c10\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی عین دو\",\"crowdId\":\"ca972ed27a8deb2360b7655f59661c10\",\"zoom\":18.0,\"location\":{\"x\":48.5980406,\"y\":31.347377299999987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6929244,
+     31.3545852
+    ]
+   },
+   "properties": {
+    "name": "استخر مخابرات اهواز",
+    "address": "خوزستان، اهواز، بزرگراه مدرس (محله کیان پارس)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "استخر شنا",
+    "category_id": "pool",
+    "category_group": "place",
+    "phone": "+986133388218",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.1,
+    "votes": "10 رای",
+    "images": [],
+    "hash_id": "4a22034024252bb29ea7375cab008b1e",
+    "poi_id": "poi_344775",
+    "neshan_url": "https://neshan.org/maps/places/4a22034024252bb29ea7375cab008b1e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_344775",
+     "title": "استخر مخابرات اهواز",
+     "subtitle": "خوزستان، اهواز، بزرگراه مدرس (محله کیان پارس)",
+     "category": "place",
+     "type": "pool",
+     "location": {
+      "x": 48.69292438030243,
+      "y": 31.35458521684294
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pool.png",
+     "typeTitle": "استخر شنا",
+     "crowdId": "4a22034024252bb29ea7375cab008b1e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pool.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.1,
+      "vote": "10 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"استخر مخابرات اهواز\",\"crowdId\":\"4a22034024252bb29ea7375cab008b1e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.69292438030243,\"y\":31.35458521684294,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986133388218\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر مخابرات اهواز\",\"location\":{\"x\":48.69292438030243,\"y\":31.35458521684294,\"valid\":true},\"crowdId\":\"4a22034024252bb29ea7375cab008b1e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر مخابرات اهواز\",\"crowdId\":\"4a22034024252bb29ea7375cab008b1e\",\"zoom\":17.5,\"location\":{\"x\":48.69292438030243,\"y\":31.35458521684294,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6734676,
+     31.2737576
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات اسلام آباد",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، چهاردهم اسلام اباد شرقی، 20 متری بلوار (محله اسلام اباد شرقی)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06133993449",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/930/1835605_7721087_Thumbnail.jpeg"
+    ],
+    "hash_id": "930bf496a9a2bd0048b5d3b45d6e8e68",
+    "poi_id": "poi_5979547",
+    "neshan_url": "https://neshan.org/maps/places/930bf496a9a2bd0048b5d3b45d6e8e68",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5979547",
+     "title": "مرکز مخابرات اسلام آباد",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، چهاردهم اسلام اباد شرقی، 20 متری بلوار (محله اسلام اباد شرقی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.67346762525656,
+      "y": 31.273757565479276
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "930bf496a9a2bd0048b5d3b45d6e8e68",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/930/1835605_7721087_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات اسلام آباد\",\"crowdId\":\"930bf496a9a2bd0048b5d3b45d6e8e68\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.67346762525656,\"y\":31.273757565479276,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06133993449\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات اسلام آباد\",\"location\":{\"x\":48.67346762525656,\"y\":31.273757565479276,\"valid\":true},\"crowdId\":\"930bf496a9a2bd0048b5d3b45d6e8e68\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات اسلام آباد\",\"crowdId\":\"930bf496a9a2bd0048b5d3b45d6e8e68\",\"zoom\":18.0,\"location\":{\"x\":48.67346762525656,\"y\":31.273757565479276,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.691255,
+     31.3521048
+    ]
+   },
+   "properties": {
+    "name": "مخابرات استان خوزستان",
+    "address": "خوزستان، اهواز، کیانپارس، کیان پارس 17 شرقی (محله کیان پارس)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06132281111",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "ce2ce91a6842e356b0f3fb3c05aa86ee",
+    "poi_id": "poi_237455",
+    "neshan_url": "https://neshan.org/maps/places/ce2ce91a6842e356b0f3fb3c05aa86ee",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_237455",
+     "title": "مخابرات استان خوزستان",
+     "subtitle": "خوزستان، اهواز، کیانپارس، کیان پارس 17 شرقی (محله کیان پارس)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.691255000000005,
+      "y": 31.352104799999992
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ce2ce91a6842e356b0f3fb3c05aa86ee",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات استان خوزستان\",\"crowdId\":\"ce2ce91a6842e356b0f3fb3c05aa86ee\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.691255000000005,\"y\":31.352104799999992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06132281111\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات استان خوزستان\",\"location\":{\"x\":48.691255000000005,\"y\":31.352104799999992,\"valid\":true},\"crowdId\":\"ce2ce91a6842e356b0f3fb3c05aa86ee\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات استان خوزستان\",\"crowdId\":\"ce2ce91a6842e356b0f3fb3c05aa86ee\",\"zoom\":18.0,\"location\":{\"x\":48.691255000000005,\"y\":31.352104799999992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6695549,
+     31.3188459
+    ]
+   },
+   "properties": {
+    "name": "خوابگاه مخابرات اهواز مهمانسرا",
+    "address": "خوزستان، اهواز، امام موسی صدر، لقمان (کوی تختی)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "خوابگاه و پانسیون",
+    "category_id": "student_dormitory",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "cff196d520696d6d273857a6d38f1921",
+    "poi_id": "poi_6226798",
+    "neshan_url": "https://neshan.org/maps/places/cff196d520696d6d273857a6d38f1921",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6226798",
+     "title": "خوابگاه مخابرات اهواز مهمانسرا",
+     "subtitle": "خوزستان، اهواز، امام موسی صدر، لقمان (کوی تختی)",
+     "category": "place",
+     "type": "student_dormitory",
+     "location": {
+      "x": 48.669554903307535,
+      "y": 31.318845923264746
+     },
+     "zoom": 19,
+     "iconUri": "64/student_dormitory.png",
+     "typeTitle": "خوابگاه و پانسیون",
+     "crowdId": "cff196d520696d6d273857a6d38f1921",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/student_dormitory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خوابگاه مخابرات اهواز مهمانسرا\",\"crowdId\":\"cff196d520696d6d273857a6d38f1921\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.669554903307535,\"y\":31.318845923264746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خوابگاه مخابرات اهواز مهمانسرا\",\"location\":{\"x\":48.669554903307535,\"y\":31.318845923264746,\"valid\":true},\"crowdId\":\"cff196d520696d6d273857a6d38f1921\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خوابگاه مخابرات اهواز مهمانسرا\",\"crowdId\":\"cff196d520696d6d273857a6d38f1921\",\"zoom\":19.0,\"location\":{\"x\":48.669554903307535,\"y\":31.318845923264746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7452849,
+     31.3179682
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کوی نفت",
+    "address": "خوزستان، اهواز، بزرگراه مدرس، بلوار بهارستان (کوی ملی حفاری)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d5bc8f13c035d859456893829e64ab82",
+    "poi_id": "poi_6195166",
+    "neshan_url": "https://neshan.org/maps/places/d5bc8f13c035d859456893829e64ab82",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6195166",
+     "title": "مرکز مخابرات کوی نفت",
+     "subtitle": "خوزستان، اهواز، بزرگراه مدرس، بلوار بهارستان (کوی ملی حفاری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.745284887655444,
+      "y": 31.31796819984227
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d5bc8f13c035d859456893829e64ab82",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کوی نفت\",\"crowdId\":\"d5bc8f13c035d859456893829e64ab82\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.745284887655444,\"y\":31.31796819984227,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات کوی نفت\",\"location\":{\"x\":48.745284887655444,\"y\":31.31796819984227,\"valid\":true},\"crowdId\":\"d5bc8f13c035d859456893829e64ab82\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کوی نفت\",\"crowdId\":\"d5bc8f13c035d859456893829e64ab82\",\"zoom\":18.0,\"location\":{\"x\":48.745284887655444,\"y\":31.31796819984227,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.686789,
+     31.3049547
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز آزادی اهواز",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، جمهوری (محله پادادشهر)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1b175bb316956a38c26059373ef85b12",
+    "poi_id": "poi_2220155",
+    "neshan_url": "https://neshan.org/maps/places/1b175bb316956a38c26059373ef85b12",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2220155",
+     "title": "مخابرات مرکز آزادی اهواز",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی، جمهوری (محله پادادشهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.68678900756115,
+      "y": 31.304954702389278
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1b175bb316956a38c26059373ef85b12",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز آزادی اهواز\",\"crowdId\":\"1b175bb316956a38c26059373ef85b12\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.68678900756115,\"y\":31.304954702389278,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکز آزادی اهواز\",\"location\":{\"x\":48.68678900756115,\"y\":31.304954702389278,\"valid\":true},\"crowdId\":\"1b175bb316956a38c26059373ef85b12\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز آزادی اهواز\",\"crowdId\":\"1b175bb316956a38c26059373ef85b12\",\"zoom\":18.0,\"location\":{\"x\":48.68678900756115,\"y\":31.304954702389278,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7419509,
+     31.2981701
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید رجایی",
+    "address": "خوزستان، اهواز، بلوار سهند (کوی بعثت)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "05de31cd673a2a6e8174c23b68fb3ebd",
+    "poi_id": "poi_5980271",
+    "neshan_url": "https://neshan.org/maps/places/05de31cd673a2a6e8174c23b68fb3ebd",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5980271",
+     "title": "مخابرات شهید رجایی",
+     "subtitle": "خوزستان، اهواز، بلوار سهند (کوی بعثت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.74195088551152,
+      "y": 31.298170078417584
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "05de31cd673a2a6e8174c23b68fb3ebd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید رجایی\",\"crowdId\":\"05de31cd673a2a6e8174c23b68fb3ebd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.74195088551152,\"y\":31.298170078417584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید رجایی\",\"location\":{\"x\":48.74195088551152,\"y\":31.298170078417584,\"valid\":true},\"crowdId\":\"05de31cd673a2a6e8174c23b68fb3ebd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید رجایی\",\"crowdId\":\"05de31cd673a2a6e8174c23b68fb3ebd\",\"zoom\":18.0,\"location\":{\"x\":48.74195088551152,\"y\":31.298170078417584,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7077999,
+     31.3574231
+    ]
+   },
+   "properties": {
+    "name": "باشگاه ورزشی پیام مخابرات",
+    "address": "خوزستان، اهواز، بلوار ملی راه (کوی ملی راه)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": "06134493626",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "3e856d42b1774bc10be52014c31158e4",
+    "poi_id": "poi_238083",
+    "neshan_url": "https://neshan.org/maps/places/3e856d42b1774bc10be52014c31158e4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_238083",
+     "title": "باشگاه ورزشی پیام مخابرات",
+     "subtitle": "خوزستان، اهواز، بلوار ملی راه (کوی ملی راه)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 48.707799900000005,
+      "y": 31.357423099999995
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "3e856d42b1774bc10be52014c31158e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"باشگاه ورزشی پیام مخابرات\",\"crowdId\":\"3e856d42b1774bc10be52014c31158e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.707799900000005,\"y\":31.357423099999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06134493626\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باشگاه ورزشی پیام مخابرات\",\"location\":{\"x\":48.707799900000005,\"y\":31.357423099999995,\"valid\":true},\"crowdId\":\"3e856d42b1774bc10be52014c31158e4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باشگاه ورزشی پیام مخابرات\",\"crowdId\":\"3e856d42b1774bc10be52014c31158e4\",\"zoom\":17.5,\"location\":{\"x\":48.707799900000005,\"y\":31.357423099999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7172913,
+     31.3519516
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، بلوار توحید (محله زیتون کارمندی)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c4da9c280765491f4ce3f2dfbd1e1482",
+    "poi_id": "poi_787185",
+    "neshan_url": "https://neshan.org/maps/places/c4da9c280765491f4ce3f2dfbd1e1482",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_787185",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، بلوار توحید (محله زیتون کارمندی)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.71729125397,
+      "y": 31.351951570619995
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "c4da9c280765491f4ce3f2dfbd1e1482",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"c4da9c280765491f4ce3f2dfbd1e1482\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.71729125397,\"y\":31.351951570619995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.71729125397,\"y\":31.351951570619995,\"valid\":true},\"crowdId\":\"c4da9c280765491f4ce3f2dfbd1e1482\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"c4da9c280765491f4ce3f2dfbd1e1482\",\"zoom\":18.0,\"location\":{\"x\":48.71729125397,\"y\":31.351951570619995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5772562,
+     31.3027876
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت عبدالواحد مسعودی",
+    "address": "خوزستان، شهرستان اهواز، بزرگراه هاشمی (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c3fdf3dd7c3f8de89b0d1177e7740819",
+    "poi_id": "poi_1142625",
+    "neshan_url": "https://neshan.org/maps/places/c3fdf3dd7c3f8de89b0d1177e7740819",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1142625",
+     "title": "سوپر مارکت عبدالواحد مسعودی",
+     "subtitle": "خوزستان، شهرستان اهواز، بزرگراه هاشمی (محله ملاشیه یک)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.57725617467966,
+      "y": 31.302787620107278
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "c3fdf3dd7c3f8de89b0d1177e7740819",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت عبدالواحد مسعودی\",\"crowdId\":\"c3fdf3dd7c3f8de89b0d1177e7740819\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.57725617467966,\"y\":31.302787620107278,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت عبدالواحد مسعودی\",\"location\":{\"x\":48.57725617467966,\"y\":31.302787620107278,\"valid\":true},\"crowdId\":\"c3fdf3dd7c3f8de89b0d1177e7740819\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت عبدالواحد مسعودی\",\"crowdId\":\"c3fdf3dd7c3f8de89b0d1177e7740819\",\"zoom\":18.0,\"location\":{\"x\":48.57725617467966,\"y\":31.302787620107278,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7009969,
+     31.3366893
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه خوزستان",
+    "address": "خوزستان، اهواز، بزرگراه شهید سلیمانی، شهید فاضلی (محله نیو سایت)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06132176123",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/504/303001_725657_Thumbnail.jpeg"
+    ],
+    "hash_id": "50408062e46800c1459e3f2fbe678cc8",
+    "poi_id": "poi_1354905",
+    "neshan_url": "https://neshan.org/maps/places/50408062e46800c1459e3f2fbe678cc8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1354905",
+     "title": "شرکت خطوط لوله و مخابرات نفت ایران _ منطقه خوزستان",
+     "subtitle": "خوزستان، اهواز، بزرگراه شهید سلیمانی، شهید فاضلی (محله نیو سایت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.70099691253519,
+      "y": 31.3366892752152
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "50408062e46800c1459e3f2fbe678cc8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/504/303001_725657_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه خوزستان\",\"crowdId\":\"50408062e46800c1459e3f2fbe678cc8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.70099691253519,\"y\":31.3366892752152,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06132176123\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه خوزستان\",\"location\":{\"x\":48.70099691253519,\"y\":31.3366892752152,\"valid\":true},\"crowdId\":\"50408062e46800c1459e3f2fbe678cc8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت ایران _ منطقه خوزستان\",\"crowdId\":\"50408062e46800c1459e3f2fbe678cc8\",\"zoom\":18.0,\"location\":{\"x\":48.70099691253519,\"y\":31.3366892752152,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7076034,
+     31.3338308
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، کارون (محله اسی اباد)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "31d87072a1c09d234b82153bbe63f7e9",
+    "poi_id": "poi_782595",
+    "neshan_url": "https://neshan.org/maps/places/31d87072a1c09d234b82153bbe63f7e9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_782595",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، کارون (محله اسی اباد)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.70760341105,
+      "y": 31.33383083594
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "31d87072a1c09d234b82153bbe63f7e9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"31d87072a1c09d234b82153bbe63f7e9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.70760341105,\"y\":31.33383083594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.70760341105,\"y\":31.33383083594,\"valid\":true},\"crowdId\":\"31d87072a1c09d234b82153bbe63f7e9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"31d87072a1c09d234b82153bbe63f7e9\",\"zoom\":18.0,\"location\":{\"x\":48.70760341105,\"y\":31.33383083594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7077005,
+     31.3337754
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، کارون (محله بیست متری شهرداری)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2a7f7df96443194ff3fee9323e986a5e",
+    "poi_id": "poi_782185",
+    "neshan_url": "https://neshan.org/maps/places/2a7f7df96443194ff3fee9323e986a5e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_782185",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، کارون (محله بیست متری شهرداری)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.70770049570001,
+      "y": 31.33377541797
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "2a7f7df96443194ff3fee9323e986a5e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"2a7f7df96443194ff3fee9323e986a5e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.70770049570001,\"y\":31.33377541797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.70770049570001,\"y\":31.33377541797,\"valid\":true},\"crowdId\":\"2a7f7df96443194ff3fee9323e986a5e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"2a7f7df96443194ff3fee9323e986a5e\",\"zoom\":18.0,\"location\":{\"x\":48.70770049570001,\"y\":31.33377541797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6990291,
+     31.338944
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت منطقه خوزستان",
+    "address": "خوزستان، اهواز، بلوار شریعتی، شهید فاضلی (محله نیو سایت)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "06132176019",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "deac808e719653658be6aa1a9c2b6496",
+    "poi_id": "poi_226286",
+    "neshan_url": "https://neshan.org/maps/places/deac808e719653658be6aa1a9c2b6496",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_226286",
+     "title": "شرکت خطوط لوله و مخابرات نفت منطقه خوزستان",
+     "subtitle": "خوزستان، اهواز، بلوار شریعتی، شهید فاضلی (محله نیو سایت)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 48.6990291,
+      "y": 31.338943999999994
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "deac808e719653658be6aa1a9c2b6496",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه خوزستان\",\"crowdId\":\"deac808e719653658be6aa1a9c2b6496\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.6990291,\"y\":31.338943999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06132176019\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه خوزستان\",\"location\":{\"x\":48.6990291,\"y\":31.338943999999994,\"valid\":true},\"crowdId\":\"deac808e719653658be6aa1a9c2b6496\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه خوزستان\",\"crowdId\":\"deac808e719653658be6aa1a9c2b6496\",\"zoom\":20.0,\"location\":{\"x\":48.6990291,\"y\":31.338943999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6858189,
+     31.3052775
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله پادادشهر)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "45b41808c0a09c3e33ea56aaa7ea4cfb",
+    "poi_id": "poi_786475",
+    "neshan_url": "https://neshan.org/maps/places/45b41808c0a09c3e33ea56aaa7ea4cfb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_786475",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله پادادشهر)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.68581889203,
+      "y": 31.305277500509998
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "45b41808c0a09c3e33ea56aaa7ea4cfb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"45b41808c0a09c3e33ea56aaa7ea4cfb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.68581889203,\"y\":31.305277500509998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.68581889203,\"y\":31.305277500509998,\"valid\":true},\"crowdId\":\"45b41808c0a09c3e33ea56aaa7ea4cfb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"45b41808c0a09c3e33ea56aaa7ea4cfb\",\"zoom\":18.0,\"location\":{\"x\":48.68581889203,\"y\":31.305277500509998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.564219,
+     31.2987128
+    ]
+   },
+   "properties": {
+    "name": "آب تصفیه شریفی",
+    "address": "خوزستان، اهواز، مخابرات (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "فروشگاه تجهیزات تصفیه آب",
+    "category_id": "water_filter_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e1e8f08aee0ef88d7309beaae89c1c38",
+    "poi_id": "poi_8252423",
+    "neshan_url": "https://neshan.org/maps/places/e1e8f08aee0ef88d7309beaae89c1c38",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8252423",
+     "title": "آب تصفیه شریفی",
+     "subtitle": "خوزستان، اهواز، مخابرات (محله ملاشیه یک)",
+     "category": "place",
+     "type": "water_filter_shop",
+     "location": {
+      "x": 48.5642190183205,
+      "y": 31.29871281051685
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه تجهیزات تصفیه آب",
+     "crowdId": "e1e8f08aee0ef88d7309beaae89c1c38",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"آب تصفیه شریفی\",\"crowdId\":\"e1e8f08aee0ef88d7309beaae89c1c38\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5642190183205,\"y\":31.29871281051685,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آب تصفیه شریفی\",\"location\":{\"x\":48.5642190183205,\"y\":31.29871281051685,\"valid\":true},\"crowdId\":\"e1e8f08aee0ef88d7309beaae89c1c38\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آب تصفیه شریفی\",\"crowdId\":\"e1e8f08aee0ef88d7309beaae89c1c38\",\"zoom\":19.0,\"location\":{\"x\":48.5642190183205,\"y\":31.29871281051685,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6860961,
+     31.3051992
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله پادادشهر)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5c523beb7a162ba36a963f51f783bbc8",
+    "poi_id": "poi_786520",
+    "neshan_url": "https://neshan.org/maps/places/5c523beb7a162ba36a963f51f783bbc8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_786520",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "خوزستان، اهواز، بزرگراه ایت الله بهبهانی (محله پادادشهر)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.68609606382001,
+      "y": 31.305199166839987
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "5c523beb7a162ba36a963f51f783bbc8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"5c523beb7a162ba36a963f51f783bbc8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.68609606382001,\"y\":31.305199166839987,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":48.68609606382001,\"y\":31.305199166839987,\"valid\":true},\"crowdId\":\"5c523beb7a162ba36a963f51f783bbc8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"5c523beb7a162ba36a963f51f783bbc8\",\"zoom\":18.0,\"location\":{\"x\":48.68609606382001,\"y\":31.305199166839987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.70343,
+     31.2905
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات2",
+    "address": "خوزستان، اهواز، بلوار سعادت (محله فاز 2 پادادشهر)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5545d94d09c0416c526b1067fdb7e250",
+    "poi_id": "poi_782225",
+    "neshan_url": "https://neshan.org/maps/places/5545d94d09c0416c526b1067fdb7e250",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_782225",
+     "title": "ایستگاه اتوبوس مخابرات2",
+     "subtitle": "خوزستان، اهواز، بلوار سعادت (محله فاز 2 پادادشهر)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.70343,
+      "y": 31.29049999999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "5545d94d09c0416c526b1067fdb7e250",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات2\",\"crowdId\":\"5545d94d09c0416c526b1067fdb7e250\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.70343,\"y\":31.29049999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات2\",\"location\":{\"x\":48.70343,\"y\":31.29049999999999,\"valid\":true},\"crowdId\":\"5545d94d09c0416c526b1067fdb7e250\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات2\",\"crowdId\":\"5545d94d09c0416c526b1067fdb7e250\",\"zoom\":18.0,\"location\":{\"x\":48.70343,\"y\":31.29049999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5635585,
+     31.2991238
+    ]
+   },
+   "properties": {
+    "name": "سوپرمارکت سعید",
+    "address": "خوزستان، اهواز، مخابرات (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bd26f09ed417382a1af92b7529911dff",
+    "poi_id": "poi_8252419",
+    "neshan_url": "https://neshan.org/maps/places/bd26f09ed417382a1af92b7529911dff",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8252419",
+     "title": "سوپرمارکت سعید",
+     "subtitle": "خوزستان، اهواز، مخابرات (محله ملاشیه یک)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.5635585331943,
+      "y": 31.29912379290197
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "bd26f09ed417382a1af92b7529911dff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپرمارکت سعید\",\"crowdId\":\"bd26f09ed417382a1af92b7529911dff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5635585331943,\"y\":31.29912379290197,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپرمارکت سعید\",\"location\":{\"x\":48.5635585331943,\"y\":31.29912379290197,\"valid\":true},\"crowdId\":\"bd26f09ed417382a1af92b7529911dff\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپرمارکت سعید\",\"crowdId\":\"bd26f09ed417382a1af92b7529911dff\",\"zoom\":18.0,\"location\":{\"x\":48.5635585331943,\"y\":31.29912379290197,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5624455,
+     31.2977866
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت حسین الحایی",
+    "address": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 3 (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fe1/1607418_6607307_Thumbnail.jpeg"
+    ],
+    "hash_id": "fe1a4b56a704be137e60861274c30cff",
+    "poi_id": "poi_7130383",
+    "neshan_url": "https://neshan.org/maps/places/fe1a4b56a704be137e60861274c30cff",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7130383",
+     "title": "سوپر مارکت حسین الحایی",
+     "subtitle": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 3 (محله ملاشیه یک)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.56244546124471,
+      "y": 31.29778659987363
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "fe1a4b56a704be137e60861274c30cff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fe1/1607418_6607307_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت حسین الحایی\",\"crowdId\":\"fe1a4b56a704be137e60861274c30cff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.56244546124471,\"y\":31.29778659987363,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت حسین الحایی\",\"location\":{\"x\":48.56244546124471,\"y\":31.29778659987363,\"valid\":true},\"crowdId\":\"fe1a4b56a704be137e60861274c30cff\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت حسین الحایی\",\"crowdId\":\"fe1a4b56a704be137e60861274c30cff\",\"zoom\":18.0,\"location\":{\"x\":48.56244546124471,\"y\":31.29778659987363,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5621706,
+     31.2990071
+    ]
+   },
+   "properties": {
+    "name": "مسجد ابوالفضل (ع)",
+    "address": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 5 (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "11516bd56ae2c46ca4e691d72ded7c86",
+    "poi_id": "poi_7006468",
+    "neshan_url": "https://neshan.org/maps/places/11516bd56ae2c46ca4e691d72ded7c86",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7006468",
+     "title": "مسجد ابوالفضل (ع)",
+     "subtitle": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 5 (محله ملاشیه یک)",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 48.562170569792286,
+      "y": 31.299007072569015
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "11516bd56ae2c46ca4e691d72ded7c86",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد ابوالفضل (ع)\",\"crowdId\":\"11516bd56ae2c46ca4e691d72ded7c86\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.562170569792286,\"y\":31.299007072569015,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد ابوالفضل (ع)\",\"location\":{\"x\":48.562170569792286,\"y\":31.299007072569015,\"valid\":true},\"crowdId\":\"11516bd56ae2c46ca4e691d72ded7c86\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد ابوالفضل (ع)\",\"crowdId\":\"11516bd56ae2c46ca4e691d72ded7c86\",\"zoom\":17.0,\"location\":{\"x\":48.562170569792286,\"y\":31.299007072569015,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.562899,
+     31.297495
+    ]
+   },
+   "properties": {
+    "name": "سوپر میوه حسین",
+    "address": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 2 (محله ملاشیه یک)",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "میوه و سبزی فروشی",
+    "category_id": "greengrocer",
+    "category_group": "place",
+    "phone": "09380916869",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9d18a9fa23bcbfd8afcca073ed2b0c5c",
+    "poi_id": "poi_330221",
+    "neshan_url": "https://neshan.org/maps/places/9d18a9fa23bcbfd8afcca073ed2b0c5c",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_330221",
+     "title": "سوپر میوه حسین",
+     "subtitle": "خوزستان، اهواز، هاشمی، هشتم، مخابرات 2 (محله ملاشیه یک)",
+     "category": "place",
+     "type": "greengrocer",
+     "location": {
+      "x": 48.562898999999994,
+      "y": 31.297494999999994
+     },
+     "zoom": 19,
+     "iconUri": "64/greengrocer.png",
+     "typeTitle": "میوه و سبزی فروشی",
+     "crowdId": "9d18a9fa23bcbfd8afcca073ed2b0c5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/greengrocer.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سوپر میوه حسین\",\"crowdId\":\"9d18a9fa23bcbfd8afcca073ed2b0c5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.562898999999994,\"y\":31.297494999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09380916869\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر میوه حسین\",\"location\":{\"x\":48.562898999999994,\"y\":31.297494999999994,\"valid\":true},\"crowdId\":\"9d18a9fa23bcbfd8afcca073ed2b0c5c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر میوه حسین\",\"crowdId\":\"9d18a9fa23bcbfd8afcca073ed2b0c5c\",\"zoom\":19.0,\"location\":{\"x\":48.562898999999994,\"y\":31.297494999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1234189,
+     31.2394709
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات غیزانیه کوچک (نزهه)",
+    "address": "خوزستان، شهرستان اهواز، بخش غیزانیه، هفتکل - رامهرمز - اهواز",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06134602333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "838ea3da19684aeec73051fdfbdc9804",
+    "poi_id": "poi_413762",
+    "neshan_url": "https://neshan.org/maps/places/838ea3da19684aeec73051fdfbdc9804",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_413762",
+     "title": "مرکز مخابرات غیزانیه کوچک (نزهه)",
+     "subtitle": "خوزستان، شهرستان اهواز، بخش غیزانیه، هفتکل - رامهرمز - اهواز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.1234189,
+      "y": 31.239470899999986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "838ea3da19684aeec73051fdfbdc9804",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات غیزانیه کوچک (نزهه)\",\"crowdId\":\"838ea3da19684aeec73051fdfbdc9804\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.1234189,\"y\":31.239470899999986}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06134602333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات غیزانیه کوچک (نزهه)\",\"location\":{\"x\":49.1234189,\"y\":31.239470899999986},\"crowdId\":\"838ea3da19684aeec73051fdfbdc9804\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات غیزانیه کوچک (نزهه)\",\"crowdId\":\"838ea3da19684aeec73051fdfbdc9804\",\"zoom\":18.0,\"location\":{\"x\":49.1234189,\"y\":31.239470899999986}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1786134,
+     31.2191323
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات غیزانیه بزرگ",
+    "address": "خوزستان، شهرستان اهواز، بخش غیزانیه، جاده هفتکل - رامهرمز - اهواز، هفتکل - رامهرمز - اهواز، رامهرمز - اهواز،",
+    "address_city": null,
+    "county": "Ahvaz",
+    "province": "خوزستان",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": "06134601333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "76c4bee319a2346bf681b600065b9cb2",
+    "poi_id": "poi_2119805",
+    "neshan_url": "https://neshan.org/maps/places/76c4bee319a2346bf681b600065b9cb2",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2119805",
+     "title": "مرکز مخابرات غیزانیه بزرگ",
+     "subtitle": "خوزستان، شهرستان اهواز، بخش غیزانیه، جاده هفتکل - رامهرمز - اهواز، هفتکل - رامهرمز - اهواز، رامهرمز - اهواز،",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 49.178613387187845,
+      "y": 31.219132326880956
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "76c4bee319a2346bf681b600065b9cb2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات غیزانیه بزرگ\",\"crowdId\":\"76c4bee319a2346bf681b600065b9cb2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.178613387187845,\"y\":31.219132326880956}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06134601333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات غیزانیه بزرگ\",\"location\":{\"x\":49.178613387187845,\"y\":31.219132326880956},\"crowdId\":\"76c4bee319a2346bf681b600065b9cb2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات غیزانیه بزرگ\",\"crowdId\":\"76c4bee319a2346bf681b600065b9cb2\",\"zoom\":18.0,\"location\":{\"x\":49.178613387187845,\"y\":31.219132326880956}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,709 @@
+{
+ "type": "FeatureCollection",
+ "name": "Damghan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.804Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3477318,
+     36.1667479
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان سمنان، دامغان، بلوار امام خمینی، فرهنگ (محله امام خمینی)",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "66465a0f240b917a4e9950bdf88d78bb",
+    "poi_id": "poi_18753",
+    "neshan_url": "https://neshan.org/maps/places/66465a0f240b917a4e9950bdf88d78bb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_18753",
+     "title": "اداره مخابرات",
+     "subtitle": "استان سمنان، دامغان، بلوار امام خمینی، فرهنگ (محله امام خمینی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.34773180513503,
+      "y": 36.16674786094668
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "66465a0f240b917a4e9950bdf88d78bb",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"66465a0f240b917a4e9950bdf88d78bb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.34773180513503,\"y\":36.16674786094668,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":54.34773180513503,\"y\":36.16674786094668,\"valid\":true},\"crowdId\":\"66465a0f240b917a4e9950bdf88d78bb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"66465a0f240b917a4e9950bdf88d78bb\",\"zoom\":18.0,\"location\":{\"x\":54.34773180513503,\"y\":36.16674786094668,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3398322,
+     35.9463518
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای خورزان",
+    "address": "استان سمنان، شهرستان دامغان، بخش امیراباد، بلوار سید الشهدا",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "11 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d2f/4103387_15408942_Thumbnail.jpeg"
+    ],
+    "hash_id": "d2f9973bf5f4f5d62707aa5d246d492f",
+    "poi_id": "poi_1487285",
+    "neshan_url": "https://neshan.org/maps/places/d2f9973bf5f4f5d62707aa5d246d492f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1487285",
+     "title": "مخابرات روستای خورزان",
+     "subtitle": "استان سمنان، شهرستان دامغان، بخش امیراباد، بلوار سید الشهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.3398322065622,
+      "y": 35.94635176727404
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d2f9973bf5f4f5d62707aa5d246d492f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "11 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d2f/4103387_15408942_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای خورزان\",\"crowdId\":\"d2f9973bf5f4f5d62707aa5d246d492f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3398322065622,\"y\":35.94635176727404,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای خورزان\",\"location\":{\"x\":54.3398322065622,\"y\":35.94635176727404,\"valid\":true},\"crowdId\":\"d2f9973bf5f4f5d62707aa5d246d492f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای خورزان\",\"crowdId\":\"d2f9973bf5f4f5d62707aa5d246d492f\",\"zoom\":18.0,\"location\":{\"x\":54.3398322065622,\"y\":35.94635176727404,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3412276,
+     36.165754
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان سمنان، دامغان، بلوار ازادی، شهید فلاحی (بالا محله)",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d9d/1752254_7301568_Thumbnail.jpeg"
+    ],
+    "hash_id": "d9d5ebb9d146f874fb34026da73c537f",
+    "poi_id": "poi_1779615",
+    "neshan_url": "https://neshan.org/maps/places/d9d5ebb9d146f874fb34026da73c537f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1779615",
+     "title": "اداره مخابرات",
+     "subtitle": "استان سمنان، دامغان، بلوار ازادی، شهید فلاحی (بالا محله)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.34122756532222,
+      "y": 36.16575396264815
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d9d5ebb9d146f874fb34026da73c537f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d9d/1752254_7301568_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"d9d5ebb9d146f874fb34026da73c537f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.34122756532222,\"y\":36.16575396264815,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":54.34122756532222,\"y\":36.16575396264815,\"valid\":true},\"crowdId\":\"d9d5ebb9d146f874fb34026da73c537f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"d9d5ebb9d146f874fb34026da73c537f\",\"zoom\":18.0,\"location\":{\"x\":54.34122756532222,\"y\":36.16575396264815,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.6182728,
+     36.2510221
+    ]
+   },
+   "properties": {
+    "name": "مخابرات و پست بانک",
+    "address": "استان سمنان، شهرستان دامغان، بزرگراه امام رضا، بلوار امام حسین",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "موسسه مالی و اعتباری",
+    "category_id": "finance",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "34fc2c69f546fc933d252113790764dd",
+    "poi_id": "poi_292024",
+    "neshan_url": "https://neshan.org/maps/places/34fc2c69f546fc933d252113790764dd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_292024",
+     "title": "مخابرات و پست بانک",
+     "subtitle": "استان سمنان، شهرستان دامغان، بزرگراه امام رضا، بلوار امام حسین",
+     "category": "place",
+     "type": "finance",
+     "location": {
+      "x": 54.61827279999999,
+      "y": 36.2510221
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "موسسه مالی و اعتباری",
+     "crowdId": "34fc2c69f546fc933d252113790764dd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مخابرات و پست بانک\",\"crowdId\":\"34fc2c69f546fc933d252113790764dd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.61827279999999,\"y\":36.2510221,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات و پست بانک\",\"location\":{\"x\":54.61827279999999,\"y\":36.2510221,\"valid\":true},\"crowdId\":\"34fc2c69f546fc933d252113790764dd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات و پست بانک\",\"crowdId\":\"34fc2c69f546fc933d252113790764dd\",\"zoom\":19.0,\"location\":{\"x\":54.61827279999999,\"y\":36.2510221,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3120588,
+     35.9249455
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای فرات",
+    "address": "استان سمنان، شهرستان دامغان، بخش امیراباد، جندق - دامغان، جاده فرات",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d522ff9e95036b5d4776ca2d05e88bd5",
+    "poi_id": "poi_6782737",
+    "neshan_url": "https://neshan.org/maps/places/d522ff9e95036b5d4776ca2d05e88bd5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6782737",
+     "title": "مخابرات روستای فرات",
+     "subtitle": "استان سمنان، شهرستان دامغان، بخش امیراباد، جندق - دامغان، جاده فرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.3120587882539,
+      "y": 35.924945544244075
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d522ff9e95036b5d4776ca2d05e88bd5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای فرات\",\"crowdId\":\"d522ff9e95036b5d4776ca2d05e88bd5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3120587882539,\"y\":35.924945544244075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای فرات\",\"location\":{\"x\":54.3120587882539,\"y\":35.924945544244075,\"valid\":true},\"crowdId\":\"d522ff9e95036b5d4776ca2d05e88bd5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای فرات\",\"crowdId\":\"d522ff9e95036b5d4776ca2d05e88bd5\",\"zoom\":18.0,\"location\":{\"x\":54.3120587882539,\"y\":35.924945544244075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4201399,
+     36.1411373
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان سمنان، شهرستان دامغان، جاده حیدراباد، شاهد پنجم",
+    "address_city": null,
+    "county": "Damghan",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "43bf57ae034c5da60c51759912380d89",
+    "poi_id": "poi_6703164",
+    "neshan_url": "https://neshan.org/maps/places/43bf57ae034c5da60c51759912380d89",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6703164",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان سمنان، شهرستان دامغان، جاده حیدراباد، شاهد پنجم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.420139897934405,
+      "y": 36.141137347151634
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "43bf57ae034c5da60c51759912380d89",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"43bf57ae034c5da60c51759912380d89\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.420139897934405,\"y\":36.141137347151634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":54.420139897934405,\"y\":36.141137347151634,\"valid\":true},\"crowdId\":\"43bf57ae034c5da60c51759912380d89\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"43bf57ae034c5da60c51759912380d89\",\"zoom\":18.0,\"location\":{\"x\":54.420139897934405,\"y\":36.141137347151634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

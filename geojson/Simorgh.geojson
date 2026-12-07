@@ -1,0 +1,203 @@
+{
+ "type": "FeatureCollection",
+ "name": "Simorgh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.868Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8081586,
+     36.5769291
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، کیاکلا، کشوری",
+    "address_city": null,
+    "county": "Simorgh",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e506d48d13c35fe4e4736cedbc920be1",
+    "poi_id": "poi_6192606",
+    "neshan_url": "https://neshan.org/maps/places/e506d48d13c35fe4e4736cedbc920be1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6192606",
+     "title": "مخابرات",
+     "subtitle": "مازندران، کیاکلا، کشوری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.808158638298615,
+      "y": 36.576929118157935
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e506d48d13c35fe4e4736cedbc920be1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e506d48d13c35fe4e4736cedbc920be1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.808158638298615,\"y\":36.576929118157935}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e506d48d13c35fe4e4736cedbc920be1\",\"zoom\":18.0,\"location\":{\"x\":52.808158638298615,\"y\":36.576929118157935}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7842741,
+     36.5987723
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، شهرستان سیمرغ، جاده قائمشهر - کیاکلا - بابلسر، جاده بابلسر - کیاکلا - قائمشهر، شهدا رکن کلا، ولیعصر",
+    "address_city": null,
+    "county": "Simorgh",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7b611f406f92755b4a3d646a4aca21ed",
+    "poi_id": "poi_6045763",
+    "neshan_url": "https://neshan.org/maps/places/7b611f406f92755b4a3d646a4aca21ed",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6045763",
+     "title": "مخابرات",
+     "subtitle": "مازندران، شهرستان سیمرغ، جاده قائمشهر - کیاکلا - بابلسر، جاده بابلسر - کیاکلا - قائمشهر، شهدا رکن کلا، ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.78427409872772,
+      "y": 36.59877228357851
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7b611f406f92755b4a3d646a4aca21ed",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"7b611f406f92755b4a3d646a4aca21ed\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.78427409872772,\"y\":36.59877228357851}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"7b611f406f92755b4a3d646a4aca21ed\",\"zoom\":18.0,\"location\":{\"x\":52.78427409872772,\"y\":36.59877228357851}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

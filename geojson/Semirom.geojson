@@ -1,0 +1,1000 @@
+{
+ "type": "FeatureCollection",
+ "name": "Semirom",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.784Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6534241,
+     30.8938184
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، شهرستان سمیرم، بخش دناکوه",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "672cfefe7bd55d0f9d51e60ddf23b516",
+    "poi_id": "poi_5836146",
+    "neshan_url": "https://neshan.org/maps/places/672cfefe7bd55d0f9d51e60ddf23b516",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5836146",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، شهرستان سمیرم، بخش دناکوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.65342409701501,
+      "y": 30.893818436991452
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "672cfefe7bd55d0f9d51e60ddf23b516",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"672cfefe7bd55d0f9d51e60ddf23b516\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.65342409701501,\"y\":30.893818436991452}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"672cfefe7bd55d0f9d51e60ddf23b516\",\"zoom\":18.0,\"location\":{\"x\":51.65342409701501,\"y\":30.893818436991452}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5600209,
+     31.417616
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سمیرم",
+    "address": "استان اصفهان، سمیرم، میرزا رضا کرمانی، علی حسین پیر مرادیان",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "0d8d66ba54a6518a7e0ebe1cdb7cce0a",
+    "poi_id": "poi_6028576",
+    "neshan_url": "https://neshan.org/maps/places/0d8d66ba54a6518a7e0ebe1cdb7cce0a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6028576",
+     "title": "مخابرات سمیرم",
+     "subtitle": "استان اصفهان، سمیرم، میرزا رضا کرمانی، علی حسین پیر مرادیان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.560020905137364,
+      "y": 31.41761603022814
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0d8d66ba54a6518a7e0ebe1cdb7cce0a",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سمیرم\",\"crowdId\":\"0d8d66ba54a6518a7e0ebe1cdb7cce0a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.560020905137364,\"y\":31.41761603022814,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سمیرم\",\"location\":{\"x\":51.560020905137364,\"y\":31.41761603022814,\"valid\":true},\"crowdId\":\"0d8d66ba54a6518a7e0ebe1cdb7cce0a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سمیرم\",\"crowdId\":\"0d8d66ba54a6518a7e0ebe1cdb7cce0a\",\"zoom\":18.0,\"location\":{\"x\":51.560020905137364,\"y\":31.41761603022814,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5682184,
+     31.4154176
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان اصفهان، سمیرم، باهنر",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5061a38e1dd38b9ae67a9930e7494c5d",
+    "poi_id": "poi_5715611",
+    "neshan_url": "https://neshan.org/maps/places/5061a38e1dd38b9ae67a9930e7494c5d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5715611",
+     "title": "اداره مخابرات",
+     "subtitle": "استان اصفهان، سمیرم، باهنر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.56821837597995,
+      "y": 31.41541763058653
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5061a38e1dd38b9ae67a9930e7494c5d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"5061a38e1dd38b9ae67a9930e7494c5d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.56821837597995,\"y\":31.41541763058653,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":51.56821837597995,\"y\":31.41541763058653,\"valid\":true},\"crowdId\":\"5061a38e1dd38b9ae67a9930e7494c5d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"5061a38e1dd38b9ae67a9930e7494c5d\",\"zoom\":18.0,\"location\":{\"x\":51.56821837597995,\"y\":31.41541763058653,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5438604,
+     31.5999981
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، فتح اباد، شورا، مخابرات، معلم",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57043901_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57043901_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، فتح اباد، شورا، مخابرات، معلم",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.543860440330825,
+      "y": 31.599998132681637
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.543860440330825,\"y\":31.599998132681637,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.543860440330825,\"y\":31.599998132681637,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.543860440330825,\"y\":31.599998132681637,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3276707,
+     31.527595
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ونک",
+    "address": "استان اصفهان، ونک، جاده سمیرم ونک، ازادگان",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "690d637dbb62b44ba65a248095338e7c",
+    "poi_id": "poi_1543265",
+    "neshan_url": "https://neshan.org/maps/places/690d637dbb62b44ba65a248095338e7c",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1543265",
+     "title": "مخابرات ونک",
+     "subtitle": "استان اصفهان، ونک، جاده سمیرم ونک، ازادگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3276707247388,
+      "y": 31.527594977704698
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "690d637dbb62b44ba65a248095338e7c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ونک\",\"crowdId\":\"690d637dbb62b44ba65a248095338e7c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3276707247388,\"y\":31.527594977704698,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ونک\",\"location\":{\"x\":51.3276707247388,\"y\":31.527594977704698,\"valid\":true},\"crowdId\":\"690d637dbb62b44ba65a248095338e7c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ونک\",\"crowdId\":\"690d637dbb62b44ba65a248095338e7c\",\"zoom\":18.0,\"location\":{\"x\":51.3276707247388,\"y\":31.527594977704698,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5696294,
+     31.4146069
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات سمیرم",
+    "address": "استان اصفهان، سمیرم، طالقانی",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "cf596a766f8a42e0b9a4c4894de5e3f8",
+    "poi_id": "poi_6779748",
+    "neshan_url": "https://neshan.org/maps/places/cf596a766f8a42e0b9a4c4894de5e3f8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6779748",
+     "title": "مهمانسرای مخابرات سمیرم",
+     "subtitle": "استان اصفهان، سمیرم، طالقانی",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 51.569629449982024,
+      "y": 31.41460689735797
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "cf596a766f8a42e0b9a4c4894de5e3f8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات سمیرم\",\"crowdId\":\"cf596a766f8a42e0b9a4c4894de5e3f8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.569629449982024,\"y\":31.41460689735797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات سمیرم\",\"location\":{\"x\":51.569629449982024,\"y\":31.41460689735797,\"valid\":true},\"crowdId\":\"cf596a766f8a42e0b9a4c4894de5e3f8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات سمیرم\",\"crowdId\":\"cf596a766f8a42e0b9a4c4894de5e3f8\",\"zoom\":19.0,\"location\":{\"x\":51.569629449982024,\"y\":31.41460689735797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7246257,
+     31.1945032
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات حنا",
+    "address": "استان اصفهان، حنا، امام خمینی، فرهنگ",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/307/734396_2502860_Thumbnail.jpeg"
+    ],
+    "hash_id": "3073defc6baa118f5b61e0899858e9a0",
+    "poi_id": "poi_6466522",
+    "neshan_url": "https://neshan.org/maps/places/3073defc6baa118f5b61e0899858e9a0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6466522",
+     "title": "اداره مخابرات حنا",
+     "subtitle": "استان اصفهان، حنا، امام خمینی، فرهنگ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.72462568478537,
+      "y": 31.194503206614797
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3073defc6baa118f5b61e0899858e9a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/307/734396_2502860_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات حنا\",\"crowdId\":\"3073defc6baa118f5b61e0899858e9a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.72462568478537,\"y\":31.194503206614797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات حنا\",\"location\":{\"x\":51.72462568478537,\"y\":31.194503206614797,\"valid\":true},\"crowdId\":\"3073defc6baa118f5b61e0899858e9a0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات حنا\",\"crowdId\":\"3073defc6baa118f5b61e0899858e9a0\",\"zoom\":18.0,\"location\":{\"x\":51.72462568478537,\"y\":31.194503206614797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5429996,
+     31.6002372
+    ]
+   },
+   "properties": {
+    "name": "شرکت تعاونی حامی کشت وردشت",
+    "address": "استان اصفهان، فتح اباد، شورا، مخابرات",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "مرتبط با کشاورزی و دامداری",
+    "category_id": "agriculture",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/89b/1447401_5834745_Thumbnail.jpeg"
+    ],
+    "hash_id": "89b0db1317f2c22abf5ef9fe3eca9866",
+    "poi_id": "poi_7010243",
+    "neshan_url": "https://neshan.org/maps/places/89b0db1317f2c22abf5ef9fe3eca9866",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7010243",
+     "title": "شرکت تعاونی حامی کشت وردشت",
+     "subtitle": "استان اصفهان، فتح اباد، شورا، مخابرات",
+     "category": "place",
+     "type": "agriculture",
+     "location": {
+      "x": 51.542999585168836,
+      "y": 31.60023718249696
+     },
+     "zoom": 20,
+     "iconUri": "64/agriculture.png",
+     "typeTitle": "مرتبط با کشاورزی و دامداری",
+     "crowdId": "89b0db1317f2c22abf5ef9fe3eca9866",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/agriculture.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/89b/1447401_5834745_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت تعاونی حامی کشت وردشت\",\"crowdId\":\"89b0db1317f2c22abf5ef9fe3eca9866\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.542999585168836,\"y\":31.60023718249696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت تعاونی حامی کشت وردشت\",\"location\":{\"x\":51.542999585168836,\"y\":31.60023718249696,\"valid\":true},\"crowdId\":\"89b0db1317f2c22abf5ef9fe3eca9866\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت تعاونی حامی کشت وردشت\",\"crowdId\":\"89b0db1317f2c22abf5ef9fe3eca9866\",\"zoom\":20.0,\"location\":{\"x\":51.542999585168836,\"y\":31.60023718249696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.8061767,
+     31.1966304
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان اصفهان، شهرستان سمیرم، سمیرم - آباده",
+    "address_city": null,
+    "county": "Semirom",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ef6cd9bda41bd3b7d61e16d42fa536f8",
+    "poi_id": "poi_736175",
+    "neshan_url": "https://neshan.org/maps/places/ef6cd9bda41bd3b7d61e16d42fa536f8",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_736175",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان اصفهان، شهرستان سمیرم، سمیرم - آباده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.80617666486959,
+      "y": 31.196630441023512
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ef6cd9bda41bd3b7d61e16d42fa536f8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"ef6cd9bda41bd3b7d61e16d42fa536f8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.80617666486959,\"y\":31.196630441023512}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"ef6cd9bda41bd3b7d61e16d42fa536f8\",\"zoom\":18.0,\"location\":{\"x\":51.80617666486959,\"y\":31.196630441023512}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

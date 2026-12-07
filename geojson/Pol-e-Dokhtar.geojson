@@ -1,0 +1,554 @@
+{
+ "type": "FeatureCollection",
+ "name": "Pol-e-Dokhtar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.817Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5241693,
+     33.1795881
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "لرستان، شهرستان پلدختر",
+    "address_city": null,
+    "county": "Pol-e-Dokhtar",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9bdc999ccb164551d4ffdaaeb3b1ec65",
+    "poi_id": "poi_7774026",
+    "neshan_url": "https://neshan.org/maps/places/9bdc999ccb164551d4ffdaaeb3b1ec65",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7774026",
+     "title": "مخابرات ",
+     "subtitle": "لرستان، شهرستان پلدختر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.52416933763677,
+      "y": 33.17958814776007
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9bdc999ccb164551d4ffdaaeb3b1ec65",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"9bdc999ccb164551d4ffdaaeb3b1ec65\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.52416933763677,\"y\":33.17958814776007}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"9bdc999ccb164551d4ffdaaeb3b1ec65\",\"zoom\":18.0,\"location\":{\"x\":47.52416933763677,\"y\":33.17958814776007}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.710251,
+     33.1531724
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، پلدختر، بلوار امام علی ( ع)، هفت تیر",
+    "address_city": null,
+    "county": "Pol-e-Dokhtar",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "56f9956c36d1336775a3d59e3e912922",
+    "poi_id": "poi_68028",
+    "neshan_url": "https://neshan.org/maps/places/56f9956c36d1336775a3d59e3e912922",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_68028",
+     "title": "مخابرات",
+     "subtitle": "لرستان، پلدختر، بلوار امام علی ( ع)، هفت تیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.71025100519423,
+      "y": 33.153172425762065
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "56f9956c36d1336775a3d59e3e912922",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"56f9956c36d1336775a3d59e3e912922\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.71025100519423,\"y\":33.153172425762065}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"56f9956c36d1336775a3d59e3e912922\",\"zoom\":18.0,\"location\":{\"x\":47.71025100519423,\"y\":33.153172425762065}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6939302,
+     33.112462
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "لرستان، شهرستان پلدختر، جاده پلدختر - دره شهر",
+    "address_city": null,
+    "county": "Pol-e-Dokhtar",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "71fd116df870ed6542facd4289332de4",
+    "poi_id": "poi_7783944",
+    "neshan_url": "https://neshan.org/maps/places/71fd116df870ed6542facd4289332de4",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7783944",
+     "title": "مخابرات",
+     "subtitle": "لرستان، شهرستان پلدختر، جاده پلدختر - دره شهر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.693930168459154,
+      "y": 33.11246198794521
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "71fd116df870ed6542facd4289332de4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"71fd116df870ed6542facd4289332de4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.693930168459154,\"y\":33.11246198794521}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"71fd116df870ed6542facd4289332de4\",\"zoom\":18.0,\"location\":{\"x\":47.693930168459154,\"y\":33.11246198794521}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.959019,
+     33.3771462
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات معمولان",
+    "address": "لرستان، معمولان، جاده بن تومان، بزرگراه خرم‌آباد - معمولان - پلدختر - اندیمشک",
+    "address_city": null,
+    "county": "Pol-e-Dokhtar",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986632253333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/093/2731982_12413567_Thumbnail.jpeg"
+    ],
+    "hash_id": "093656762e95ae7eb724789181119854",
+    "poi_id": "poi_1474215",
+    "neshan_url": "https://neshan.org/maps/places/093656762e95ae7eb724789181119854",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1474215",
+     "title": "مرکز مخابرات معمولان",
+     "subtitle": "لرستان، معمولان، جاده بن تومان، بزرگراه خرم‌آباد - معمولان - پلدختر - اندیمشک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.95901895,
+      "y": 33.37714615
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "093656762e95ae7eb724789181119854",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/093/2731982_12413567_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات معمولان\",\"crowdId\":\"093656762e95ae7eb724789181119854\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.95901895,\"y\":33.37714615}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986632253333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات معمولان\",\"location\":{\"x\":47.95901895,\"y\":33.37714615},\"crowdId\":\"093656762e95ae7eb724789181119854\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات معمولان\",\"crowdId\":\"093656762e95ae7eb724789181119854\",\"zoom\":18.0,\"location\":{\"x\":47.95901895,\"y\":33.37714615}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7160639,
+     33.1514763
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات پلدختر",
+    "address": "لرستان، پلدختر، بلوار امام خمینی، محمد گلشن",
+    "address_city": null,
+    "county": "Pol-e-Dokhtar",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "3bf76176ac6220b4952e00d03800d313",
+    "poi_id": "poi_1188791",
+    "neshan_url": "https://neshan.org/maps/places/3bf76176ac6220b4952e00d03800d313",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1188791",
+     "title": "اداره مخابرات پلدختر",
+     "subtitle": "لرستان، پلدختر، بلوار امام خمینی، محمد گلشن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.716063874310706,
+      "y": 33.15147625823753
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3bf76176ac6220b4952e00d03800d313",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات پلدختر\",\"crowdId\":\"3bf76176ac6220b4952e00d03800d313\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.716063874310706,\"y\":33.15147625823753,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات پلدختر\",\"location\":{\"x\":47.716063874310706,\"y\":33.15147625823753,\"valid\":true},\"crowdId\":\"3bf76176ac6220b4952e00d03800d313\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات پلدختر\",\"crowdId\":\"3bf76176ac6220b4952e00d03800d313\",\"zoom\":18.0,\"location\":{\"x\":47.716063874310706,\"y\":33.15147625823753,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

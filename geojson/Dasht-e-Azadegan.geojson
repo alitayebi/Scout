@@ -1,0 +1,251 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dasht-e-Azadegan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.861Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9834539,
+     31.7212361
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بستان",
+    "address": "خوزستان، بستان، بستان - چذابه",
+    "address_city": null,
+    "county": "Dasht-e-Azadegan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bbf8e5d1b762f6af972269c41c63154b",
+    "poi_id": "poi_1612700",
+    "neshan_url": "https://neshan.org/maps/places/bbf8e5d1b762f6af972269c41c63154b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1612700",
+     "title": "مخابرات بستان",
+     "subtitle": "خوزستان، بستان، بستان - چذابه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.98345394591786,
+      "y": 31.721236072039947
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bbf8e5d1b762f6af972269c41c63154b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بستان\",\"crowdId\":\"bbf8e5d1b762f6af972269c41c63154b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.98345394591786,\"y\":31.721236072039947,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بستان\",\"location\":{\"x\":47.98345394591786,\"y\":31.721236072039947,\"valid\":true},\"crowdId\":\"bbf8e5d1b762f6af972269c41c63154b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بستان\",\"crowdId\":\"bbf8e5d1b762f6af972269c41c63154b\",\"zoom\":18.0,\"location\":{\"x\":47.98345394591786,\"y\":31.721236072039947,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1874748,
+     31.5596499
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات دشت آزادگان",
+    "address": "خوزستان، سوسنگرد، بلوار امام، شیخ مهدی طرفی",
+    "address_city": null,
+    "county": "Dasht-e-Azadegan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "0613647777",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6a5df65d23fa13a2f19cf521bc131a47",
+    "poi_id": "poi_1146087",
+    "neshan_url": "https://neshan.org/maps/places/6a5df65d23fa13a2f19cf521bc131a47",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1146087",
+     "title": "اداره مخابرات دشت آزادگان",
+     "subtitle": "خوزستان، سوسنگرد، بلوار امام، شیخ مهدی طرفی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.18747484265843,
+      "y": 31.559649932076912
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6a5df65d23fa13a2f19cf521bc131a47",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات دشت آزادگان\",\"crowdId\":\"6a5df65d23fa13a2f19cf521bc131a47\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.18747484265843,\"y\":31.559649932076912,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"0613647777\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات دشت آزادگان\",\"location\":{\"x\":48.18747484265843,\"y\":31.559649932076912,\"valid\":true},\"crowdId\":\"6a5df65d23fa13a2f19cf521bc131a47\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات دشت آزادگان\",\"crowdId\":\"6a5df65d23fa13a2f19cf521bc131a47\",\"zoom\":18.0,\"location\":{\"x\":48.18747484265843,\"y\":31.559649932076912,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1248 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gonabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.778Z",
+  "feature_count": 11
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.690953,
+     34.3454466
+    ]
+   },
+   "properties": {
+    "name": "امور مشترکین مخابرات",
+    "address": "خراسان رضوی، گناباد، ناصر خسرو (محله صد دستگاه)",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "9ce66c2c30bcfdb97a4778c5504c946c",
+    "poi_id": "poi_6139993",
+    "neshan_url": "https://neshan.org/maps/places/9ce66c2c30bcfdb97a4778c5504c946c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6139993",
+     "title": "امور مشترکین مخابرات",
+     "subtitle": "خراسان رضوی، گناباد، ناصر خسرو (محله صد دستگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.690953017625375,
+      "y": 34.345446616067285
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9ce66c2c30bcfdb97a4778c5504c946c",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امور مشترکین مخابرات\",\"crowdId\":\"9ce66c2c30bcfdb97a4778c5504c946c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.690953017625375,\"y\":34.345446616067285,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات\",\"location\":{\"x\":58.690953017625375,\"y\":34.345446616067285,\"valid\":true},\"crowdId\":\"9ce66c2c30bcfdb97a4778c5504c946c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات\",\"crowdId\":\"9ce66c2c30bcfdb97a4778c5504c946c\",\"zoom\":18.0,\"location\":{\"x\":58.690953017625375,\"y\":34.345446616067285,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.7755214,
+     34.131388
+    ]
+   },
+   "properties": {
+    "name": "مخابرات و پست بانک استاد",
+    "address": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده استاد",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "87e17d32dafdbde7a385ecffcdaeed2f",
+    "poi_id": "poi_6216351",
+    "neshan_url": "https://neshan.org/maps/places/87e17d32dafdbde7a385ecffcdaeed2f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6216351",
+     "title": "مخابرات و پست بانک استاد",
+     "subtitle": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده استاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.77552135732442,
+      "y": 34.131387992982326
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "87e17d32dafdbde7a385ecffcdaeed2f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات و پست بانک استاد\",\"crowdId\":\"87e17d32dafdbde7a385ecffcdaeed2f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.77552135732442,\"y\":34.131387992982326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات و پست بانک استاد\",\"location\":{\"x\":58.77552135732442,\"y\":34.131387992982326,\"valid\":true},\"crowdId\":\"87e17d32dafdbde7a385ecffcdaeed2f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات و پست بانک استاد\",\"crowdId\":\"87e17d32dafdbde7a385ecffcdaeed2f\",\"zoom\":18.0,\"location\":{\"x\":58.77552135732442,\"y\":34.131387992982326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.7556559,
+     34.3472408
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بیدخت",
+    "address": "خراسان رضوی، بیدخت، بلوار طالقانی، شهید کاظمی",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "04a5ce434f75e1f11c038f9ad8891905",
+    "poi_id": "poi_5717172",
+    "neshan_url": "https://neshan.org/maps/places/04a5ce434f75e1f11c038f9ad8891905",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5717172",
+     "title": "اداره مخابرات بیدخت",
+     "subtitle": "خراسان رضوی، بیدخت، بلوار طالقانی، شهید کاظمی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.755655904005145,
+      "y": 34.347240762522226
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "04a5ce434f75e1f11c038f9ad8891905",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بیدخت\",\"crowdId\":\"04a5ce434f75e1f11c038f9ad8891905\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.755655904005145,\"y\":34.347240762522226,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات بیدخت\",\"location\":{\"x\":58.755655904005145,\"y\":34.347240762522226,\"valid\":true},\"crowdId\":\"04a5ce434f75e1f11c038f9ad8891905\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بیدخت\",\"crowdId\":\"04a5ce434f75e1f11c038f9ad8891905\",\"zoom\":18.0,\"location\":{\"x\":58.755655904005145,\"y\":34.347240762522226,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.6463349,
+     34.1478467
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کاخک",
+    "address": "خراسان رضوی، کاخک، انقلاب",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ec51c77b4cac19902fce1b3f51cb5ba5",
+    "poi_id": "poi_633281",
+    "neshan_url": "https://neshan.org/maps/places/ec51c77b4cac19902fce1b3f51cb5ba5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.651Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_633281",
+     "title": "مخابرات کاخک",
+     "subtitle": "خراسان رضوی، کاخک، انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.64633485373273,
+      "y": 34.14784672683821
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ec51c77b4cac19902fce1b3f51cb5ba5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کاخک\",\"crowdId\":\"ec51c77b4cac19902fce1b3f51cb5ba5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.64633485373273,\"y\":34.14784672683821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کاخک\",\"location\":{\"x\":58.64633485373273,\"y\":34.14784672683821,\"valid\":true},\"crowdId\":\"ec51c77b4cac19902fce1b3f51cb5ba5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کاخک\",\"crowdId\":\"ec51c77b4cac19902fce1b3f51cb5ba5\",\"zoom\":18.0,\"location\":{\"x\":58.64633485373273,\"y\":34.14784672683821,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2573404,
+     34.265973
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گیسور",
+    "address": "خراسان رضوی، شهرستان گناباد",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/906/909816_3296353_Thumbnail.jpeg"
+    ],
+    "hash_id": "90685485da9b21a049179574ebd8714c",
+    "poi_id": "poi_6616997",
+    "neshan_url": "https://neshan.org/maps/places/90685485da9b21a049179574ebd8714c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6616997",
+     "title": "مخابرات گیسور",
+     "subtitle": "خراسان رضوی، شهرستان گناباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.257340361390874,
+      "y": 34.26597300395119
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "90685485da9b21a049179574ebd8714c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/906/909816_3296353_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گیسور\",\"crowdId\":\"90685485da9b21a049179574ebd8714c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.257340361390874,\"y\":34.26597300395119}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گیسور\",\"crowdId\":\"90685485da9b21a049179574ebd8714c\",\"zoom\":18.0,\"location\":{\"x\":59.257340361390874,\"y\":34.26597300395119}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.676106,
+     34.3586964
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابرات شاهد",
+    "address": "خراسان رضوی، گناباد، شهدا",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "59da1396b1d9190efa50edf30d5b5d54",
+    "poi_id": "poi_5891942",
+    "neshan_url": "https://neshan.org/maps/places/59da1396b1d9190efa50edf30d5b5d54",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5891942",
+     "title": "ایستگاه مخابرات شاهد",
+     "subtitle": "خراسان رضوی، گناباد، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.676105972801864,
+      "y": 34.35869638031164
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "59da1396b1d9190efa50edf30d5b5d54",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابرات شاهد\",\"crowdId\":\"59da1396b1d9190efa50edf30d5b5d54\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.676105972801864,\"y\":34.35869638031164}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابرات شاهد\",\"crowdId\":\"59da1396b1d9190efa50edf30d5b5d54\",\"zoom\":18.0,\"location\":{\"x\":58.676105972801864,\"y\":34.35869638031164}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5276802,
+     34.2237108
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای سقی",
+    "address": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده شیراز آباد، جاده سقی",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "747a595cfab7604cf23955305e8738dd",
+    "poi_id": "poi_7409659",
+    "neshan_url": "https://neshan.org/maps/places/747a595cfab7604cf23955305e8738dd",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7409659",
+     "title": "مخابرات روستای سقی",
+     "subtitle": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده شیراز آباد، جاده سقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.527680230021375,
+      "y": 34.22371075362314
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "747a595cfab7604cf23955305e8738dd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای سقی\",\"crowdId\":\"747a595cfab7604cf23955305e8738dd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.527680230021375,\"y\":34.22371075362314}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای سقی\",\"crowdId\":\"747a595cfab7604cf23955305e8738dd\",\"zoom\":18.0,\"location\":{\"x\":58.527680230021375,\"y\":34.22371075362314}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.9122913,
+     34.4669119
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روشناوند",
+    "address": "خراسان رضوی، روشناوند",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05157473333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/6a9/959467_3515619_Thumbnail.jpeg"
+    ],
+    "hash_id": "4d2c6edfe660f6ce57a4bf1df9a73d4d",
+    "poi_id": "poi_5931496",
+    "neshan_url": "https://neshan.org/maps/places/4d2c6edfe660f6ce57a4bf1df9a73d4d",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5931496",
+     "title": "مرکز مخابرات روشناوند",
+     "subtitle": "خراسان رضوی، روشناوند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.91229126502467,
+      "y": 34.466911916981914
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4d2c6edfe660f6ce57a4bf1df9a73d4d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6a9/959467_3515619_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روشناوند\",\"crowdId\":\"4d2c6edfe660f6ce57a4bf1df9a73d4d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.91229126502467,\"y\":34.466911916981914}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"05157473333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روشناوند\",\"crowdId\":\"4d2c6edfe660f6ce57a4bf1df9a73d4d\",\"zoom\":18.0,\"location\":{\"x\":58.91229126502467,\"y\":34.466911916981914}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4833614,
+     34.2765646
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات زیبد",
+    "address": "خراسان رضوی، شهرستان گناباد، بخش کاخک، بلوار امام رضا، زیبد",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05157353333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b8d8bb1437c6c843de57edcf0810f832",
+    "poi_id": "poi_316565",
+    "neshan_url": "https://neshan.org/maps/places/b8d8bb1437c6c843de57edcf0810f832",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_316565",
+     "title": "مرکز مخابرات زیبد",
+     "subtitle": "خراسان رضوی، شهرستان گناباد، بخش کاخک، بلوار امام رضا، زیبد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.483361408265374,
+      "y": 34.2765646156727
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b8d8bb1437c6c843de57edcf0810f832",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات زیبد\",\"crowdId\":\"b8d8bb1437c6c843de57edcf0810f832\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.483361408265374,\"y\":34.2765646156727}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"05157353333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات زیبد\",\"crowdId\":\"b8d8bb1437c6c843de57edcf0810f832\",\"zoom\":18.0,\"location\":{\"x\":58.483361408265374,\"y\":34.2765646156727}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4020139,
+     34.3500655
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نوده میرمحراب پست بانک",
+    "address": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده کامه-سنو، جاده نوده میر محراب",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "5400d15c8cb249291d6e78e3000c8692",
+    "poi_id": "poi_107155",
+    "neshan_url": "https://neshan.org/maps/places/5400d15c8cb249291d6e78e3000c8692",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_107155",
+     "title": "مخابرات نوده میرمحراب پست بانک",
+     "subtitle": "خراسان رضوی، شهرستان گناباد، بخش کاخک، جاده کامه-سنو، جاده نوده میر محراب",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 58.40201390000001,
+      "y": 34.35006549999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "5400d15c8cb249291d6e78e3000c8692",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نوده میرمحراب پست بانک\",\"crowdId\":\"5400d15c8cb249291d6e78e3000c8692\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.40201390000001,\"y\":34.35006549999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات نوده میرمحراب پست بانک\",\"location\":{\"x\":58.40201390000001,\"y\":34.35006549999999,\"valid\":true},\"crowdId\":\"5400d15c8cb249291d6e78e3000c8692\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نوده میرمحراب پست بانک\",\"crowdId\":\"5400d15c8cb249291d6e78e3000c8692\",\"zoom\":18.0,\"location\":{\"x\":58.40201390000001,\"y\":34.35006549999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.6733913,
+     34.3569907
+    ]
+   },
+   "properties": {
+    "name": "هیراد سیستم (نمایندگی اینترنت مخابرات)",
+    "address": "خراسان رضوی، گناباد، بلوار شهید کامیاب، جانبازان، امام علی (شهرک حافظ)",
+    "address_city": null,
+    "county": "Gonabad",
+    "province": "خراسان رضوی",
+    "category": "خدمات نرم‌افزاری",
+    "category_id": "software",
+    "category_group": "place",
+    "phone": "+985157263200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "036b38952e56963ee90dffef02c93c30",
+    "poi_id": "poi_7573385",
+    "neshan_url": "https://neshan.org/maps/places/036b38952e56963ee90dffef02c93c30",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7573385",
+     "title": "هیراد سیستم (نمایندگی اینترنت مخابرات)",
+     "subtitle": "خراسان رضوی، گناباد، بلوار شهید کامیاب، جانبازان، امام علی (شهرک حافظ)",
+     "category": "place",
+     "type": "software",
+     "location": {
+      "x": 58.67339131259831,
+      "y": 34.35699065925866
+     },
+     "zoom": 18,
+     "iconUri": "64/software.png",
+     "typeTitle": "خدمات نرم‌افزاری",
+     "crowdId": "036b38952e56963ee90dffef02c93c30",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/software.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هیراد سیستم (نمایندگی اینترنت مخابرات)\",\"crowdId\":\"036b38952e56963ee90dffef02c93c30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.67339131259831,\"y\":34.35699065925866,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985157263200\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هیراد سیستم (نمایندگی اینترنت مخابرات)\",\"location\":{\"x\":58.67339131259831,\"y\":34.35699065925866,\"valid\":true},\"crowdId\":\"036b38952e56963ee90dffef02c93c30\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هیراد سیستم (نمایندگی اینترنت مخابرات)\",\"crowdId\":\"036b38952e56963ee90dffef02c93c30\",\"zoom\":18.0,\"location\":{\"x\":58.67339131259831,\"y\":34.35699065925866,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

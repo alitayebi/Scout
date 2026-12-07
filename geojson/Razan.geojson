@@ -1,0 +1,972 @@
+{
+ "type": "FeatureCollection",
+ "name": "Razan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.790Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6772293,
+     35.5145368
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان رزن، بخش سردرود",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08136428000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7e592db2ffcc2139774f52092b669915",
+    "poi_id": "poi_6917005",
+    "neshan_url": "https://neshan.org/maps/places/7e592db2ffcc2139774f52092b669915",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6917005",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان رزن، بخش سردرود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.677229292576165,
+      "y": 35.51453677144186
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7e592db2ffcc2139774f52092b669915",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"7e592db2ffcc2139774f52092b669915\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.677229292576165,\"y\":35.51453677144186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08136428000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.677229292576165,\"y\":35.51453677144186,\"valid\":true},\"crowdId\":\"7e592db2ffcc2139774f52092b669915\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"7e592db2ffcc2139774f52092b669915\",\"zoom\":18.0,\"location\":{\"x\":48.677229292576165,\"y\":35.51453677144186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0357219,
+     35.3843773
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان همدان، رزن، جاده رزن - قروه - درجزین",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8c5585c2f8b2f36ef5860961c3835892",
+    "poi_id": "poi_5646371",
+    "neshan_url": "https://neshan.org/maps/places/8c5585c2f8b2f36ef5860961c3835892",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5646371",
+     "title": "اداره مخابرات",
+     "subtitle": "استان همدان، رزن، جاده رزن - قروه - درجزین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.03572188603606,
+      "y": 35.38437725951301
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8c5585c2f8b2f36ef5860961c3835892",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"8c5585c2f8b2f36ef5860961c3835892\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.03572188603606,\"y\":35.38437725951301,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":49.03572188603606,\"y\":35.38437725951301,\"valid\":true},\"crowdId\":\"8c5585c2f8b2f36ef5860961c3835892\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"8c5585c2f8b2f36ef5860961c3835892\",\"zoom\":18.0,\"location\":{\"x\":49.03572188603606,\"y\":35.38437725951301,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0981721,
+     35.2738359
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهید غلامی (مخابرات)",
+    "address": "استان همدان، شهرستان درگزین، بخش قروه در جزین، ولیعصر، شهید غلامی",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56856567_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56856567_1",
+     "title": "خیابان شهید غلامی (مخابرات)",
+     "subtitle": "استان همدان، شهرستان درگزین، بخش قروه در جزین، ولیعصر، شهید غلامی",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.09817209516111,
+      "y": 35.273835910341475
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهید غلامی (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.09817209516111,\"y\":35.273835910341475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهید غلامی (مخابرات)\",\"location\":{\"x\":49.09817209516111,\"y\":35.273835910341475,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهید غلامی (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.09817209516111,\"y\":35.273835910341475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0999917,
+     35.3096562
+    ]
+   },
+   "properties": {
+    "name": "مخابرات درگزین",
+    "address": "استان همدان، قروه درگزین، بلوار بوعلی سینا، مدنی",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988126562000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5b41ba51acc029a6572b47a62ff52e20",
+    "poi_id": "poi_7062046",
+    "neshan_url": "https://neshan.org/maps/places/5b41ba51acc029a6572b47a62ff52e20",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7062046",
+     "title": "مخابرات درگزین",
+     "subtitle": "استان همدان، قروه درگزین، بلوار بوعلی سینا، مدنی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.09999166640784,
+      "y": 35.30965621528097
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5b41ba51acc029a6572b47a62ff52e20",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات درگزین\",\"crowdId\":\"5b41ba51acc029a6572b47a62ff52e20\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.09999166640784,\"y\":35.30965621528097,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988126562000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات درگزین\",\"location\":{\"x\":49.09999166640784,\"y\":35.30965621528097,\"valid\":true},\"crowdId\":\"5b41ba51acc029a6572b47a62ff52e20\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات درگزین\",\"crowdId\":\"5b41ba51acc029a6572b47a62ff52e20\",\"zoom\":18.0,\"location\":{\"x\":49.09999166640784,\"y\":35.30965621528097,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8239637,
+     35.4481668
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دمق",
+    "address": "استان همدان، دمق، شهید مفتح",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "932609f3fdd8c63422ef0f7246a74986",
+    "poi_id": "poi_593019",
+    "neshan_url": "https://neshan.org/maps/places/932609f3fdd8c63422ef0f7246a74986",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_593019",
+     "title": "مخابرات دمق",
+     "subtitle": "استان همدان، دمق، شهید مفتح",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.82396368550501,
+      "y": 35.448166814152366
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "932609f3fdd8c63422ef0f7246a74986",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دمق\",\"crowdId\":\"932609f3fdd8c63422ef0f7246a74986\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.82396368550501,\"y\":35.448166814152366,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دمق\",\"location\":{\"x\":48.82396368550501,\"y\":35.448166814152366,\"valid\":true},\"crowdId\":\"932609f3fdd8c63422ef0f7246a74986\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دمق\",\"crowdId\":\"932609f3fdd8c63422ef0f7246a74986\",\"zoom\":18.0,\"location\":{\"x\":48.82396368550501,\"y\":35.448166814152366,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3036137,
+     35.3628031
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان همدان، کرفس، کشاورز، مخابرات",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57198058_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57198058_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان همدان، کرفس، کشاورز، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.30361370493073,
+      "y": 35.36280305553961
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.30361370493073,\"y\":35.36280305553961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.30361370493073,\"y\":35.36280305553961,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.30361370493073,\"y\":35.36280305553961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.243096,
+     35.4039856
+    ]
+   },
+   "properties": {
+    "name": "مخابرات عین اباد",
+    "address": "استان همدان، شهرستان درگزین، بخش قروه در جزین",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "312e09e60d7429a8a1d6cfbed3b3409f",
+    "poi_id": "poi_8370062",
+    "neshan_url": "https://neshan.org/maps/places/312e09e60d7429a8a1d6cfbed3b3409f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8370062",
+     "title": "مخابرات عین اباد",
+     "subtitle": "استان همدان، شهرستان درگزین، بخش قروه در جزین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.243095988839535,
+      "y": 35.403985580838686
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "312e09e60d7429a8a1d6cfbed3b3409f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات عین اباد\",\"crowdId\":\"312e09e60d7429a8a1d6cfbed3b3409f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.243095988839535,\"y\":35.403985580838686,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات عین اباد\",\"location\":{\"x\":49.243095988839535,\"y\":35.403985580838686,\"valid\":true},\"crowdId\":\"312e09e60d7429a8a1d6cfbed3b3409f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات عین اباد\",\"crowdId\":\"312e09e60d7429a8a1d6cfbed3b3409f\",\"zoom\":18.0,\"location\":{\"x\":49.243095988839535,\"y\":35.403985580838686,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2099094,
+     35.3729022
+    ]
+   },
+   "properties": {
+    "name": "دفتر مخابرات",
+    "address": "استان همدان، شهرستان درگزین، بخش قروه در جزین",
+    "address_city": null,
+    "county": "Razan",
+    "province": "همدان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": "08136482000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5114026875b4bce5c241d1e8fec812dd",
+    "poi_id": "poi_362632",
+    "neshan_url": "https://neshan.org/maps/places/5114026875b4bce5c241d1e8fec812dd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_362632",
+     "title": "دفتر مخابرات",
+     "subtitle": "استان همدان، شهرستان درگزین، بخش قروه در جزین",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 49.2099094,
+      "y": 35.3729022
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "5114026875b4bce5c241d1e8fec812dd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مخابرات\",\"crowdId\":\"5114026875b4bce5c241d1e8fec812dd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.2099094,\"y\":35.3729022,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08136482000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر مخابرات\",\"location\":{\"x\":49.2099094,\"y\":35.3729022,\"valid\":true},\"crowdId\":\"5114026875b4bce5c241d1e8fec812dd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مخابرات\",\"crowdId\":\"5114026875b4bce5c241d1e8fec812dd\",\"zoom\":18.0,\"location\":{\"x\":49.2099094,\"y\":35.3729022,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

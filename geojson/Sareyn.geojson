@@ -1,0 +1,114 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sareyn",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.892Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0713248,
+     38.1509245
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سرعین",
+    "address": "استان اردبیل، سرعین، ولیعصر شرقی (محله کودری)",
+    "address_city": null,
+    "county": "Sareyn",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "096bf83d9364e9dbe18c6ed911ff4f75",
+    "poi_id": "poi_7248429",
+    "neshan_url": "https://neshan.org/maps/places/096bf83d9364e9dbe18c6ed911ff4f75",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7248429",
+     "title": "اداره مخابرات سرعین",
+     "subtitle": "استان اردبیل، سرعین، ولیعصر شرقی (محله کودری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.071324786441586,
+      "y": 38.150924528107254
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "096bf83d9364e9dbe18c6ed911ff4f75",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سرعین\",\"crowdId\":\"096bf83d9364e9dbe18c6ed911ff4f75\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.071324786441586,\"y\":38.150924528107254}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سرعین\",\"crowdId\":\"096bf83d9364e9dbe18c6ed911ff4f75\",\"zoom\":18.0,\"location\":{\"x\":48.071324786441586,\"y\":38.150924528107254}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

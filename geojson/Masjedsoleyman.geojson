@@ -1,0 +1,1348 @@
+{
+ "type": "FeatureCollection",
+ "name": "Masjedsoleyman",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.776Z",
+  "feature_count": 12
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2563102,
+     31.9870195
+    ]
+   },
+   "properties": {
+    "name": "خیابان لین 1 مخابرات",
+    "address": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 1 مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56790659_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56790659_0",
+     "title": "خیابان لین 1 مخابرات",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 1 مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.25631025,
+      "y": 31.98701955
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان لین 1 مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.25631025,\"y\":31.98701955,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان لین 1 مخابرات\",\"location\":{\"x\":49.25631025,\"y\":31.98701955,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان لین 1 مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.25631025,\"y\":31.98701955,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2841064,
+     31.9753193
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مطهری مسجدسلیمان",
+    "address": "خوزستان، مسجد سلیمان، بلوار شهید حاتمی",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a453ef3887acd2b8147d0af797cdf990",
+    "poi_id": "poi_6066376",
+    "neshan_url": "https://neshan.org/maps/places/a453ef3887acd2b8147d0af797cdf990",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6066376",
+     "title": "مخابرات مطهری مسجدسلیمان",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار شهید حاتمی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.28410637207357,
+      "y": 31.975319317103107
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a453ef3887acd2b8147d0af797cdf990",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مطهری مسجدسلیمان\",\"crowdId\":\"a453ef3887acd2b8147d0af797cdf990\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.28410637207357,\"y\":31.975319317103107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مطهری مسجدسلیمان\",\"location\":{\"x\":49.28410637207357,\"y\":31.975319317103107,\"valid\":true},\"crowdId\":\"a453ef3887acd2b8147d0af797cdf990\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مطهری مسجدسلیمان\",\"crowdId\":\"a453ef3887acd2b8147d0af797cdf990\",\"zoom\":18.0,\"location\":{\"x\":49.28410637207357,\"y\":31.975319317103107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2996621,
+     31.9354484
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56787542_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56787542_0",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 49.29966205089735,
+      "y": 31.935448367730086
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.29966205089735,\"y\":31.935448367730086,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.29966205089735,\"y\":31.935448367730086,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.29966205089735,\"y\":31.935448367730086,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2564329,
+     31.9875525
+    ]
+   },
+   "properties": {
+    "name": "لین 2 مخابرات",
+    "address": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 2 مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56790684_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56790684_0",
+     "title": "لین 2 مخابرات",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 2 مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 49.25643294746778,
+      "y": 31.987552450669934
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"لین 2 مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.25643294746778,\"y\":31.987552450669934,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لین 2 مخابرات\",\"location\":{\"x\":49.25643294746778,\"y\":31.987552450669934,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لین 2 مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.25643294746778,\"y\":31.987552450669934,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2993939,
+     31.9354402
+    ]
+   },
+   "properties": {
+    "name": "شرکت ارتباطات زیرساخت مسجد سلیمان",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/28a/1462693_5909829_Thumbnail.jpeg"
+    ],
+    "hash_id": "28aad8dd0c7eea33e08f0c2328dc5653",
+    "poi_id": "poi_7021768",
+    "neshan_url": "https://neshan.org/maps/places/28aad8dd0c7eea33e08f0c2328dc5653",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7021768",
+     "title": "شرکت ارتباطات زیرساخت مسجد سلیمان",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.29939389992656,
+      "y": 31.93544019099677
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "28aad8dd0c7eea33e08f0c2328dc5653",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/28a/1462693_5909829_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت ارتباطات زیرساخت مسجد سلیمان\",\"crowdId\":\"28aad8dd0c7eea33e08f0c2328dc5653\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.29939389992656,\"y\":31.93544019099677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت ارتباطات زیرساخت مسجد سلیمان\",\"location\":{\"x\":49.29939389992656,\"y\":31.93544019099677,\"valid\":true},\"crowdId\":\"28aad8dd0c7eea33e08f0c2328dc5653\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت ارتباطات زیرساخت مسجد سلیمان\",\"crowdId\":\"28aad8dd0c7eea33e08f0c2328dc5653\",\"zoom\":18.0,\"location\":{\"x\":49.29939389992656,\"y\":31.93544019099677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2990792,
+     31.9354756
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات زیر ساخت",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "خودپرداز",
+    "category_id": "atm",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "71264ec8ddc7caf03146c7e37827034a",
+    "poi_id": "poi_484796",
+    "neshan_url": "https://neshan.org/maps/places/71264ec8ddc7caf03146c7e37827034a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_484796",
+     "title": "مرکز مخابرات زیر ساخت",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "place",
+     "type": "atm",
+     "location": {
+      "x": 49.2990792,
+      "y": 31.935475600000007
+     },
+     "zoom": 17.5,
+     "iconUri": "64/atm.png",
+     "typeTitle": "خودپرداز",
+     "crowdId": "71264ec8ddc7caf03146c7e37827034a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/atm.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مرکز مخابرات زیر ساخت\",\"crowdId\":\"71264ec8ddc7caf03146c7e37827034a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.2990792,\"y\":31.935475600000007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات زیر ساخت\",\"location\":{\"x\":49.2990792,\"y\":31.935475600000007,\"valid\":true},\"crowdId\":\"71264ec8ddc7caf03146c7e37827034a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات زیر ساخت\",\"crowdId\":\"71264ec8ddc7caf03146c7e37827034a\",\"zoom\":17.5,\"location\":{\"x\":49.2990792,\"y\":31.935475600000007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2982228,
+     31.9355975
+    ]
+   },
+   "properties": {
+    "name": "کوچه لین مخابرات 1",
+    "address": "خوزستان، مسجد سلیمان، استاد فرامرز هاشمی-نمره چهل، سبز اباد، لین مخابرات 1",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "کوچه",
+    "category_id": "living_street",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56787466_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56787466_0",
+     "title": "کوچه لین مخابرات 1",
+     "subtitle": "خوزستان، مسجد سلیمان، استاد فرامرز هاشمی-نمره چهل، سبز اباد، لین مخابرات 1",
+     "category": "municipal",
+     "type": "living_street",
+     "location": {
+      "x": 49.29822277358397,
+      "y": 31.935597540657003
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "کوچه",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"کوچه لین مخابرات 1\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.29822277358397,\"y\":31.935597540657003,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوچه لین مخابرات 1\",\"location\":{\"x\":49.29822277358397,\"y\":31.935597540657003,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوچه لین مخابرات 1\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.29822277358397,\"y\":31.935597540657003,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2997699,
+     31.9353312
+    ]
+   },
+   "properties": {
+    "name": "اداره تعاونی روستایی",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6dfc1c2cd5b93b1af7aea5ff570819fd",
+    "poi_id": "poi_6897292",
+    "neshan_url": "https://neshan.org/maps/places/6dfc1c2cd5b93b1af7aea5ff570819fd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6897292",
+     "title": "اداره تعاونی روستایی",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.2997699,
+      "y": 31.935331199999993
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6dfc1c2cd5b93b1af7aea5ff570819fd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره تعاونی روستایی\",\"crowdId\":\"6dfc1c2cd5b93b1af7aea5ff570819fd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.2997699,\"y\":31.935331199999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره تعاونی روستایی\",\"location\":{\"x\":49.2997699,\"y\":31.935331199999993,\"valid\":true},\"crowdId\":\"6dfc1c2cd5b93b1af7aea5ff570819fd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره تعاونی روستایی\",\"crowdId\":\"6dfc1c2cd5b93b1af7aea5ff570819fd\",\"zoom\":18.0,\"location\":{\"x\":49.2997699,\"y\":31.935331199999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2984009,
+     31.9358531
+    ]
+   },
+   "properties": {
+    "name": "مادیران شاپ",
+    "address": "خوزستان، مسجد سلیمان، استاد فرامرز هاشمی-نمره چهل، سبز اباد، لین مخابرات 1",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "فروشگاه ملزومات خانه و آشپزخانه",
+    "category_id": "home_kitchen_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9e84a561a1ff2c4b435e39bdbeb70beb",
+    "poi_id": "poi_8687064",
+    "neshan_url": "https://neshan.org/maps/places/9e84a561a1ff2c4b435e39bdbeb70beb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8687064",
+     "title": "مادیران شاپ",
+     "subtitle": "خوزستان، مسجد سلیمان، استاد فرامرز هاشمی-نمره چهل، سبز اباد، لین مخابرات 1",
+     "category": "place",
+     "type": "home_kitchen_shop",
+     "location": {
+      "x": 49.29840089999999,
+      "y": 31.9358531
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه ملزومات خانه و آشپزخانه",
+     "crowdId": "9e84a561a1ff2c4b435e39bdbeb70beb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مادیران شاپ\",\"crowdId\":\"9e84a561a1ff2c4b435e39bdbeb70beb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.29840089999999,\"y\":31.9358531,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مادیران شاپ\",\"location\":{\"x\":49.29840089999999,\"y\":31.9358531,\"valid\":true},\"crowdId\":\"9e84a561a1ff2c4b435e39bdbeb70beb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مادیران شاپ\",\"crowdId\":\"9e84a561a1ff2c4b435e39bdbeb70beb\",\"zoom\":19.0,\"location\":{\"x\":49.29840089999999,\"y\":31.9358531,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2558092,
+     31.9874068
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت",
+    "address": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 2 مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0cab7a05b36a1bcc91f82d70d8d9b5e3",
+    "poi_id": "poi_6926723",
+    "neshan_url": "https://neshan.org/maps/places/0cab7a05b36a1bcc91f82d70d8d9b5e3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6926723",
+     "title": "سوپر مارکت",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ولیعصر، لین 2 مخابرات",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 49.25580915128268,
+      "y": 31.987406828705982
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "0cab7a05b36a1bcc91f82d70d8d9b5e3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت\",\"crowdId\":\"0cab7a05b36a1bcc91f82d70d8d9b5e3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.25580915128268,\"y\":31.987406828705982,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت\",\"location\":{\"x\":49.25580915128268,\"y\":31.987406828705982,\"valid\":true},\"crowdId\":\"0cab7a05b36a1bcc91f82d70d8d9b5e3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت\",\"crowdId\":\"0cab7a05b36a1bcc91f82d70d8d9b5e3\",\"zoom\":18.0,\"location\":{\"x\":49.25580915128268,\"y\":31.987406828705982,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2994416,
+     31.9357802
+    ]
+   },
+   "properties": {
+    "name": "کافه خدادوستان 321",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "کافی‌شاپ",
+    "category_id": "cafe",
+    "category_group": "place",
+    "phone": "09359532909",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "e5437b8fa91a8e3aa28fe4ee171776eb",
+    "poi_id": "poi_400076",
+    "neshan_url": "https://neshan.org/maps/places/e5437b8fa91a8e3aa28fe4ee171776eb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_400076",
+     "title": "کافه خدادوستان 321",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "place",
+     "type": "cafe",
+     "location": {
+      "x": 49.299441599999994,
+      "y": 31.9357802
+     },
+     "zoom": 17,
+     "iconUri": "64/cafe.png",
+     "typeTitle": "کافی‌شاپ",
+     "crowdId": "e5437b8fa91a8e3aa28fe4ee171776eb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cafe.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"کافه خدادوستان 321\",\"crowdId\":\"e5437b8fa91a8e3aa28fe4ee171776eb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.299441599999994,\"y\":31.9357802,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09359532909\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کافه خدادوستان 321\",\"location\":{\"x\":49.299441599999994,\"y\":31.9357802,\"valid\":true},\"crowdId\":\"e5437b8fa91a8e3aa28fe4ee171776eb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کافه خدادوستان 321\",\"crowdId\":\"e5437b8fa91a8e3aa28fe4ee171776eb\",\"zoom\":17.0,\"location\":{\"x\":49.299441599999994,\"y\":31.9357802,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2996823,
+     31.9353401
+    ]
+   },
+   "properties": {
+    "name": "کلبه تفریحی دویل",
+    "address": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+    "address_city": null,
+    "county": "Masjedsoleyman",
+    "province": "خوزستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f458e93cd74704cff82f904ae5520f1c",
+    "poi_id": "poi_229488",
+    "neshan_url": "https://neshan.org/maps/places/f458e93cd74704cff82f904ae5520f1c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_229488",
+     "title": "کلبه تفریحی دویل",
+     "subtitle": "خوزستان، مسجد سلیمان، بلوار ازادی، مخابرات",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 49.2996823,
+      "y": 31.93534009999999
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "f458e93cd74704cff82f904ae5520f1c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کلبه تفریحی دویل\",\"crowdId\":\"f458e93cd74704cff82f904ae5520f1c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.2996823,\"y\":31.93534009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کلبه تفریحی دویل\",\"location\":{\"x\":49.2996823,\"y\":31.93534009999999,\"valid\":true},\"crowdId\":\"f458e93cd74704cff82f904ae5520f1c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کلبه تفریحی دویل\",\"crowdId\":\"f458e93cd74704cff82f904ae5520f1c\",\"zoom\":19.0,\"location\":{\"x\":49.2996823,\"y\":31.93534009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "type": "FeatureCollection",
+ "name": "Baft",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.852Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.6072245,
+     29.2325706
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بافت",
+    "address": "استان کرمان، بافت، بلوار امام رضا، امام رضا 2",
+    "address_city": null,
+    "county": "Baft",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "319796028de67a28f1e65c02cfd3b9a0",
+    "poi_id": "poi_2086090",
+    "neshan_url": "https://neshan.org/maps/places/319796028de67a28f1e65c02cfd3b9a0",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2086090",
+     "title": "اداره مخابرات بافت",
+     "subtitle": "استان کرمان، بافت، بلوار امام رضا، امام رضا 2",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.60722451174557,
+      "y": 29.232570615857135
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "319796028de67a28f1e65c02cfd3b9a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بافت\",\"crowdId\":\"319796028de67a28f1e65c02cfd3b9a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.60722451174557,\"y\":29.232570615857135}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات بافت\",\"location\":{\"x\":56.60722451174557,\"y\":29.232570615857135},\"crowdId\":\"319796028de67a28f1e65c02cfd3b9a0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بافت\",\"crowdId\":\"319796028de67a28f1e65c02cfd3b9a0\",\"zoom\":18.0,\"location\":{\"x\":56.60722451174557,\"y\":29.232570615857135}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.7545669,
+     28.7552954
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، بخش خبر",
+    "address_city": null,
+    "county": "Baft",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "09139479464",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/6f0/1956244_8346459_Thumbnail.jpeg"
+    ],
+    "hash_id": "6f038c54e26a554b06931dc913a434c5",
+    "poi_id": "poi_6409884",
+    "neshan_url": "https://neshan.org/maps/places/6f038c54e26a554b06931dc913a434c5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6409884",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، بخش خبر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.75456689366268,
+      "y": 28.755295367319807
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6f038c54e26a554b06931dc913a434c5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6f0/1956244_8346459_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"6f038c54e26a554b06931dc913a434c5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.75456689366268,\"y\":28.755295367319807}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09139479464\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":56.75456689366268,\"y\":28.755295367319807},\"crowdId\":\"6f038c54e26a554b06931dc913a434c5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"6f038c54e26a554b06931dc913a434c5\",\"zoom\":18.0,\"location\":{\"x\":56.75456689366268,\"y\":28.755295367319807}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

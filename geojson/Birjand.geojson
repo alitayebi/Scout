@@ -1,0 +1,1388 @@
+{
+ "type": "FeatureCollection",
+ "name": "Birjand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.779Z",
+  "feature_count": 11
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2341044,
+     32.8709181
+    ]
+   },
+   "properties": {
+    "name": "انبار مرکزی مخابرات بیرجند (منطقه خراسان جنوبی)",
+    "address": "خراسان جنوبی، بیرجند، بلوار غفاری، خلیج فارس (محله ظفر)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "انبار",
+    "category_id": "storage",
+    "category_group": "place",
+    "phone": "05632218220",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3a1/4675795_18728489_Thumbnail.jpeg"
+    ],
+    "hash_id": "f48897a0484ec9bef33b2bb8067b5516",
+    "poi_id": "poi_8600162",
+    "neshan_url": "https://neshan.org/maps/places/f48897a0484ec9bef33b2bb8067b5516",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8600162",
+     "title": "انبار مرکزی مخابرات بیرجند (منطقه خراسان جنوبی)",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار غفاری، خلیج فارس (محله ظفر)",
+     "category": "place",
+     "type": "storage",
+     "location": {
+      "x": 59.234104382339105,
+      "y": 32.87091810027081
+     },
+     "zoom": 20,
+     "iconUri": "64/storage.png",
+     "typeTitle": "انبار",
+     "crowdId": "f48897a0484ec9bef33b2bb8067b5516",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/storage.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3a1/4675795_18728489_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"انبار مرکزی مخابرات بیرجند (منطقه خراسان جنوبی)\",\"crowdId\":\"f48897a0484ec9bef33b2bb8067b5516\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.234104382339105,\"y\":32.87091810027081,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05632218220\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.tci.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مرکزی مخابرات بیرجند (منطقه خراسان جنوبی)\",\"location\":{\"x\":59.234104382339105,\"y\":32.87091810027081,\"valid\":true},\"crowdId\":\"f48897a0484ec9bef33b2bb8067b5516\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مرکزی مخابرات بیرجند (منطقه خراسان جنوبی)\",\"crowdId\":\"f48897a0484ec9bef33b2bb8067b5516\",\"zoom\":20.0,\"location\":{\"x\":59.234104382339105,\"y\":32.87091810027081,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2220485,
+     32.8534762
+    ]
+   },
+   "properties": {
+    "name": "مخابرات منطقه خراسان جنوبی",
+    "address": "خراسان جنوبی، بیرجند، بلوار پاسداران، امام موسی صدر شرقی (محله رحیم اباد)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05632447777",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/5e1/351161_845368_Thumbnail.jpeg"
+    ],
+    "hash_id": "5e1d4e0b2ac35f991cb4520b31ebd285",
+    "poi_id": "poi_122960",
+    "neshan_url": "https://neshan.org/maps/places/5e1d4e0b2ac35f991cb4520b31ebd285",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_122960",
+     "title": "مخابرات منطقه خراسان جنوبی",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار پاسداران، امام موسی صدر شرقی (محله رحیم اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.2220485,
+      "y": 32.85347619999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5e1d4e0b2ac35f991cb4520b31ebd285",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5e1/351161_845368_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات منطقه خراسان جنوبی\",\"crowdId\":\"5e1d4e0b2ac35f991cb4520b31ebd285\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.2220485,\"y\":32.85347619999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05632447777\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://mci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات منطقه خراسان جنوبی\",\"location\":{\"x\":59.2220485,\"y\":32.85347619999999,\"valid\":true},\"crowdId\":\"5e1d4e0b2ac35f991cb4520b31ebd285\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات منطقه خراسان جنوبی\",\"crowdId\":\"5e1d4e0b2ac35f991cb4520b31ebd285\",\"zoom\":18.0,\"location\":{\"x\":59.2220485,\"y\":32.85347619999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.224602,
+     32.8996056
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید رجایی",
+    "address": "خراسان جنوبی، بیرجند، بلوار امام رضا، کارگران جنوبی، شهدای یگان ویژه",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05632310009",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "4d3408ae064482014ce4bc237b6f1b18",
+    "poi_id": "poi_254215",
+    "neshan_url": "https://neshan.org/maps/places/4d3408ae064482014ce4bc237b6f1b18",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_254215",
+     "title": "مخابرات شهید رجایی",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار امام رضا، کارگران جنوبی، شهدای یگان ویژه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.224602,
+      "y": 32.8996056
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4d3408ae064482014ce4bc237b6f1b18",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید رجایی\",\"crowdId\":\"4d3408ae064482014ce4bc237b6f1b18\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.224602,\"y\":32.8996056,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05632310009\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید رجایی\",\"location\":{\"x\":59.224602,\"y\":32.8996056,\"valid\":true},\"crowdId\":\"4d3408ae064482014ce4bc237b6f1b18\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید رجایی\",\"crowdId\":\"4d3408ae064482014ce4bc237b6f1b18\",\"zoom\":18.0,\"location\":{\"x\":59.224602,\"y\":32.8996056,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2222189,
+     32.8582073
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات انقلاب",
+    "address": "خراسان جنوبی، بیرجند، بلوار پاسداران، شهید فکوری (محله عدالت)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "964d6eb9e5730fe79f2ee24c9616f38c",
+    "poi_id": "poi_7632861",
+    "neshan_url": "https://neshan.org/maps/places/964d6eb9e5730fe79f2ee24c9616f38c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7632861",
+     "title": "مرکز مخابرات انقلاب",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار پاسداران، شهید فکوری (محله عدالت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.22221885197878,
+      "y": 32.858207318650734
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "964d6eb9e5730fe79f2ee24c9616f38c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات انقلاب\",\"crowdId\":\"964d6eb9e5730fe79f2ee24c9616f38c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.22221885197878,\"y\":32.858207318650734,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات انقلاب\",\"location\":{\"x\":59.22221885197878,\"y\":32.858207318650734,\"valid\":true},\"crowdId\":\"964d6eb9e5730fe79f2ee24c9616f38c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات انقلاب\",\"crowdId\":\"964d6eb9e5730fe79f2ee24c9616f38c\",\"zoom\":18.0,\"location\":{\"x\":59.22221885197878,\"y\":32.858207318650734,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2160967,
+     32.8766617
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شاهد",
+    "address": "خراسان جنوبی، بیرجند، شهید منتظری، شهدا 8، شهدا 6 (محله شهدا)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "194df23c59aeb16df770fda5ade49c08",
+    "poi_id": "poi_1340075",
+    "neshan_url": "https://neshan.org/maps/places/194df23c59aeb16df770fda5ade49c08",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1340075",
+     "title": "مرکز مخابرات شاهد",
+     "subtitle": "خراسان جنوبی، بیرجند، شهید منتظری، شهدا 8، شهدا 6 (محله شهدا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.216096666666665,
+      "y": 32.876661666666664
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "194df23c59aeb16df770fda5ade49c08",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شاهد\",\"crowdId\":\"194df23c59aeb16df770fda5ade49c08\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.216096666666665,\"y\":32.876661666666664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شاهد\",\"location\":{\"x\":59.216096666666665,\"y\":32.876661666666664,\"valid\":true},\"crowdId\":\"194df23c59aeb16df770fda5ade49c08\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شاهد\",\"crowdId\":\"194df23c59aeb16df770fda5ade49c08\",\"zoom\":18.0,\"location\":{\"x\":59.216096666666665,\"y\":32.876661666666664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2210404,
+     32.8748666
+    ]
+   },
+   "properties": {
+    "name": "سیستم های حفاظتی مخابراتی ندانت",
+    "address": "خراسان جنوبی، بیرجند، بلوار صیاد شیرازی، شهید قرنی (محله شهدا)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "مرتبط با صنعت ساختمان",
+    "category_id": "building_materials",
+    "category_group": "place",
+    "phone": "+989156669600",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "d3925227e6477b004542b984d53acbc0",
+    "poi_id": "poi_7115833",
+    "neshan_url": "https://neshan.org/maps/places/d3925227e6477b004542b984d53acbc0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7115833",
+     "title": "سیستم های حفاظتی مخابراتی ندانت",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار صیاد شیرازی، شهید قرنی (محله شهدا)",
+     "category": "place",
+     "type": "building_materials",
+     "location": {
+      "x": 59.22104042796789,
+      "y": 32.87486656645065
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "مرتبط با صنعت ساختمان",
+     "crowdId": "d3925227e6477b004542b984d53acbc0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سیستم های حفاظتی مخابراتی ندانت\",\"crowdId\":\"d3925227e6477b004542b984d53acbc0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.22104042796789,\"y\":32.87486656645065,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989156669600\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://nedanetco.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سیستم های حفاظتی مخابراتی ندانت\",\"location\":{\"x\":59.22104042796789,\"y\":32.87486656645065,\"valid\":true},\"crowdId\":\"d3925227e6477b004542b984d53acbc0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سیستم های حفاظتی مخابراتی ندانت\",\"crowdId\":\"d3925227e6477b004542b984d53acbc0\",\"zoom\":19.0,\"location\":{\"x\":59.22104042796789,\"y\":32.87486656645065,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2077919,
+     32.783205
+    ]
+   },
+   "properties": {
+    "name": "دکل های مخابراتی کوههای باقران",
+    "address": "خراسان جنوبی، شهرستان بیرجند",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "جاذبه طبیعی",
+    "category_id": "natural_feature",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "9368b6c75bd49316d89b2b24be05d068",
+    "poi_id": "poi_7445211",
+    "neshan_url": "https://neshan.org/maps/places/9368b6c75bd49316d89b2b24be05d068",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7445211",
+     "title": "دکل های مخابراتی کوههای باقران",
+     "subtitle": "خراسان جنوبی، شهرستان بیرجند",
+     "category": "place",
+     "type": "natural_feature",
+     "location": {
+      "x": 59.20779188569891,
+      "y": 32.783205047540186
+     },
+     "zoom": 17.5,
+     "iconUri": "64/natural_feature.png",
+     "typeTitle": "جاذبه طبیعی",
+     "crowdId": "9368b6c75bd49316d89b2b24be05d068",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/natural_feature.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"دکل های مخابراتی کوههای باقران\",\"crowdId\":\"9368b6c75bd49316d89b2b24be05d068\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.20779188569891,\"y\":32.783205047540186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل های مخابراتی کوههای باقران\",\"location\":{\"x\":59.20779188569891,\"y\":32.783205047540186,\"valid\":true},\"crowdId\":\"9368b6c75bd49316d89b2b24be05d068\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل های مخابراتی کوههای باقران\",\"crowdId\":\"9368b6c75bd49316d89b2b24be05d068\",\"zoom\":17.5,\"location\":{\"x\":59.20779188569891,\"y\":32.783205047540186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2213999,
+     32.8534403
+    ]
+   },
+   "properties": {
+    "name": "سالن ورزشی مخابرات",
+    "address": "خراسان جنوبی، بیرجند، بلوار پاسداران، امام موسی صدر شرقی، استانداری (محله رحیم اباد)",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.9,
+    "votes": "7 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a9c/351165_845373_Thumbnail.jpeg"
+    ],
+    "hash_id": "a9c67fd0fde4ef799a4bea1c63e76c5c",
+    "poi_id": "poi_954820",
+    "neshan_url": "https://neshan.org/maps/places/a9c67fd0fde4ef799a4bea1c63e76c5c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_954820",
+     "title": "سالن ورزشی مخابرات",
+     "subtitle": "خراسان جنوبی، بیرجند، بلوار پاسداران، امام موسی صدر شرقی، استانداری (محله رحیم اباد)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 59.22139987312151,
+      "y": 32.85344029605157
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "a9c67fd0fde4ef799a4bea1c63e76c5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.9,
+      "vote": "7 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a9c/351165_845373_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"a9c67fd0fde4ef799a4bea1c63e76c5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.22139987312151,\"y\":32.85344029605157,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"location\":{\"x\":59.22139987312151,\"y\":32.85344029605157,\"valid\":true},\"crowdId\":\"a9c67fd0fde4ef799a4bea1c63e76c5c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"a9c67fd0fde4ef799a4bea1c63e76c5c\",\"zoom\":17.5,\"location\":{\"x\":59.22139987312151,\"y\":32.85344029605157,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.2871963,
+     33.100442
+    ]
+   },
+   "properties": {
+    "name": "مخابرات غیوگ",
+    "address": "خراسان جنوبی، شهرستان بیرجند، بیرجند - قائن",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c49df503ab5869ba5bdb956a76701a28",
+    "poi_id": "poi_8026145",
+    "neshan_url": "https://neshan.org/maps/places/c49df503ab5869ba5bdb956a76701a28",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8026145",
+     "title": "مخابرات غیوگ",
+     "subtitle": "خراسان جنوبی، شهرستان بیرجند، بیرجند - قائن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.28719629972491,
+      "y": 33.100441971582754
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c49df503ab5869ba5bdb956a76701a28",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات غیوگ\",\"crowdId\":\"c49df503ab5869ba5bdb956a76701a28\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.28719629972491,\"y\":33.100441971582754}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات غیوگ\",\"location\":{\"x\":59.28719629972491,\"y\":33.100441971582754},\"crowdId\":\"c49df503ab5869ba5bdb956a76701a28\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات غیوگ\",\"crowdId\":\"c49df503ab5869ba5bdb956a76701a28\",\"zoom\":18.0,\"location\":{\"x\":59.28719629972491,\"y\":33.100441971582754}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.506107,
+     33.283454
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای بیدخت",
+    "address": "خراسان جنوبی، شهرستان بیرجند، جاده گازار، بیدخت",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "20f038edfe718a71ad9b469675a44401",
+    "poi_id": "poi_8508896",
+    "neshan_url": "https://neshan.org/maps/places/20f038edfe718a71ad9b469675a44401",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8508896",
+     "title": "مخابرات روستای بیدخت",
+     "subtitle": "خراسان جنوبی، شهرستان بیرجند، جاده گازار، بیدخت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.50610699171669,
+      "y": 33.28345399588867
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "20f038edfe718a71ad9b469675a44401",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای بیدخت\",\"crowdId\":\"20f038edfe718a71ad9b469675a44401\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.50610699171669,\"y\":33.28345399588867}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای بیدخت\",\"location\":{\"x\":59.50610699171669,\"y\":33.28345399588867},\"crowdId\":\"20f038edfe718a71ad9b469675a44401\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای بیدخت\",\"crowdId\":\"20f038edfe718a71ad9b469675a44401\",\"zoom\":18.0,\"location\":{\"x\":59.50610699171669,\"y\":33.28345399588867}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3523918,
+     33.3285808
+    ]
+   },
+   "properties": {
+    "name": "دقتر مخابرات",
+    "address": "خراسان جنوبی، شهرستان بیرجند، جاده گازار، کشاورز",
+    "address_city": null,
+    "county": "Birjand",
+    "province": "خراسان جنوبی",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6a8cac08b879c176cf5346d47b09080e",
+    "poi_id": "poi_5835880",
+    "neshan_url": "https://neshan.org/maps/places/6a8cac08b879c176cf5346d47b09080e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5835880",
+     "title": "دقتر مخابرات",
+     "subtitle": "خراسان جنوبی، شهرستان بیرجند، جاده گازار، کشاورز",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 59.35239184135863,
+      "y": 33.32858076864453
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "6a8cac08b879c176cf5346d47b09080e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دقتر مخابرات\",\"crowdId\":\"6a8cac08b879c176cf5346d47b09080e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.35239184135863,\"y\":33.32858076864453,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دقتر مخابرات\",\"location\":{\"x\":59.35239184135863,\"y\":33.32858076864453,\"valid\":true},\"crowdId\":\"6a8cac08b879c176cf5346d47b09080e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دقتر مخابرات\",\"crowdId\":\"6a8cac08b879c176cf5346d47b09080e\",\"zoom\":18.0,\"location\":{\"x\":59.35239184135863,\"y\":33.32858076864453,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "type": "FeatureCollection",
+ "name": "Chardavol",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.870Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0689085,
+     33.7285224
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرک توحید",
+    "address": "استان ایلام، توحید، بلوار بسیج",
+    "address_city": null,
+    "county": "Chardavol",
+    "province": "ایلام",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08424343200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a94c1b2d7340986a5d99f35fe8af6b20",
+    "poi_id": "poi_312118",
+    "neshan_url": "https://neshan.org/maps/places/a94c1b2d7340986a5d99f35fe8af6b20",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_312118",
+     "title": "مخابرات شهرک توحید",
+     "subtitle": "استان ایلام، توحید، بلوار بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.0689085,
+      "y": 33.728522399999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a94c1b2d7340986a5d99f35fe8af6b20",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرک توحید\",\"crowdId\":\"a94c1b2d7340986a5d99f35fe8af6b20\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.0689085,\"y\":33.728522399999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08424343200\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرک توحید\",\"location\":{\"x\":47.0689085,\"y\":33.728522399999996,\"valid\":true},\"crowdId\":\"a94c1b2d7340986a5d99f35fe8af6b20\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرک توحید\",\"crowdId\":\"a94c1b2d7340986a5d99f35fe8af6b20\",\"zoom\":18.0,\"location\":{\"x\":47.0689085,\"y\":33.728522399999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

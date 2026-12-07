@@ -1,0 +1,338 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sib and Suran",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.832Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.8799104,
+     27.3769092
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران، جاده نورآباد",
+    "address_city": null,
+    "county": "Sib and Suran",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "022fd403a4f345ad250daac145eb4dd7",
+    "poi_id": "poi_7300326",
+    "neshan_url": "https://neshan.org/maps/places/022fd403a4f345ad250daac145eb4dd7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7300326",
+     "title": "مخابرات",
+     "subtitle": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران، جاده نورآباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.87991042869968,
+      "y": 27.376909200528253
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "022fd403a4f345ad250daac145eb4dd7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"022fd403a4f345ad250daac145eb4dd7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.87991042869968,\"y\":27.376909200528253}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":61.87991042869968,\"y\":27.376909200528253},\"crowdId\":\"022fd403a4f345ad250daac145eb4dd7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"022fd403a4f345ad250daac145eb4dd7\",\"zoom\":18.0,\"location\":{\"x\":61.87991042869968,\"y\":27.376909200528253}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.8951024,
+     27.3482836
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران",
+    "address_city": null,
+    "county": "Sib and Suran",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d6c3db2e22b7cc5232962088fdce2e5c",
+    "poi_id": "poi_7300118",
+    "neshan_url": "https://neshan.org/maps/places/d6c3db2e22b7cc5232962088fdce2e5c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7300118",
+     "title": "مخابرات",
+     "subtitle": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.89510241040401,
+      "y": 27.348283593186867
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d6c3db2e22b7cc5232962088fdce2e5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"d6c3db2e22b7cc5232962088fdce2e5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.89510241040401,\"y\":27.348283593186867}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":61.89510241040401,\"y\":27.348283593186867},\"crowdId\":\"d6c3db2e22b7cc5232962088fdce2e5c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"d6c3db2e22b7cc5232962088fdce2e5c\",\"zoom\":18.0,\"location\":{\"x\":61.89510241040401,\"y\":27.348283593186867}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.6349736,
+     27.563637
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پسکوه",
+    "address": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران",
+    "address_city": null,
+    "county": "Sib and Suran",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3ba27ba4b61516ff145852084efcf00a",
+    "poi_id": "poi_5693278",
+    "neshan_url": "https://neshan.org/maps/places/3ba27ba4b61516ff145852084efcf00a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5693278",
+     "title": "مخابرات پسکوه",
+     "subtitle": "سیستان و بلوچستان، شهرستان سیب و سوران، جاده خاش - سوران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.63497356656193,
+      "y": 27.563637015804183
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ba27ba4b61516ff145852084efcf00a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پسکوه\",\"crowdId\":\"3ba27ba4b61516ff145852084efcf00a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.63497356656193,\"y\":27.563637015804183}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات پسکوه\",\"location\":{\"x\":61.63497356656193,\"y\":27.563637015804183},\"crowdId\":\"3ba27ba4b61516ff145852084efcf00a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پسکوه\",\"crowdId\":\"3ba27ba4b61516ff145852084efcf00a\",\"zoom\":18.0,\"location\":{\"x\":61.63497356656193,\"y\":27.563637015804183}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

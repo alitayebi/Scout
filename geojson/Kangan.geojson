@@ -1,0 +1,241 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kangan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.863Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0611654,
+     27.8431888
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کنگان",
+    "address": "استان بوشهر، بندر کنگان، بلوار دارایی (محله حسین اباد)",
+    "address_city": null,
+    "county": "Kangan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7dcf712637419c16968ca0a65beb9851",
+    "poi_id": "poi_1244285",
+    "neshan_url": "https://neshan.org/maps/places/7dcf712637419c16968ca0a65beb9851",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1244285",
+     "title": "اداره مخابرات کنگان",
+     "subtitle": "استان بوشهر، بندر کنگان، بلوار دارایی (محله حسین اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.06116543783283,
+      "y": 27.84318883788134
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7dcf712637419c16968ca0a65beb9851",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کنگان\",\"crowdId\":\"7dcf712637419c16968ca0a65beb9851\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.06116543783283,\"y\":27.84318883788134,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات کنگان\",\"location\":{\"x\":52.06116543783283,\"y\":27.84318883788134,\"valid\":true},\"crowdId\":\"7dcf712637419c16968ca0a65beb9851\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کنگان\",\"crowdId\":\"7dcf712637419c16968ca0a65beb9851\",\"zoom\":18.0,\"location\":{\"x\":52.06116543783283,\"y\":27.84318883788134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0620511,
+     27.8343832
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کنگان (ساختمان اسبق)",
+    "address": "استان بوشهر، بندر کنگان، وحدت",
+    "address_city": null,
+    "county": "Kangan",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a6bb9caa51b852890952a3efb1a66617",
+    "poi_id": "poi_7321993",
+    "neshan_url": "https://neshan.org/maps/places/a6bb9caa51b852890952a3efb1a66617",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7321993",
+     "title": "مخابرات کنگان (ساختمان اسبق)",
+     "subtitle": "استان بوشهر، بندر کنگان، وحدت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.062051080328736,
+      "y": 27.834383241246627
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a6bb9caa51b852890952a3efb1a66617",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کنگان (ساختمان اسبق)\",\"crowdId\":\"a6bb9caa51b852890952a3efb1a66617\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.062051080328736,\"y\":27.834383241246627,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کنگان (ساختمان اسبق)\",\"location\":{\"x\":52.062051080328736,\"y\":27.834383241246627,\"valid\":true},\"crowdId\":\"a6bb9caa51b852890952a3efb1a66617\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کنگان (ساختمان اسبق)\",\"crowdId\":\"a6bb9caa51b852890952a3efb1a66617\",\"zoom\":18.0,\"location\":{\"x\":52.062051080328736,\"y\":27.834383241246627,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1496 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zanjan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.773Z",
+  "feature_count": 13
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4931943,
+     36.6885438
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان زنجان",
+    "address": "استان زنجان، زنجان، شهید بهمن ورقایی، دادگستری",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02433444040",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.6,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "57cdeeb3f4f6b1b00085c213a37602c9",
+    "poi_id": "poi_37604",
+    "neshan_url": "https://neshan.org/maps/places/57cdeeb3f4f6b1b00085c213a37602c9",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_37604",
+     "title": "شرکت مخابرات استان زنجان",
+     "subtitle": "استان زنجان، زنجان، شهید بهمن ورقایی، دادگستری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4931943,
+      "y": 36.6885438
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "57cdeeb3f4f6b1b00085c213a37602c9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.6,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان زنجان\",\"crowdId\":\"57cdeeb3f4f6b1b00085c213a37602c9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4931943,\"y\":36.6885438}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://zanjan.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02433444040\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات استان زنجان\",\"location\":{\"x\":48.4931943,\"y\":36.6885438},\"crowdId\":\"57cdeeb3f4f6b1b00085c213a37602c9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان زنجان\",\"crowdId\":\"57cdeeb3f4f6b1b00085c213a37602c9\",\"zoom\":18.0,\"location\":{\"x\":48.4931943,\"y\":36.6885438}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4648934,
+     36.679692
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات",
+    "address": "استان زنجان، زنجان، مطهری (محله فرودگاه)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02433533333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "d50ef576047df699407ed5c9604a0ade",
+    "poi_id": "poi_760710",
+    "neshan_url": "https://neshan.org/maps/places/d50ef576047df699407ed5c9604a0ade",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_760710",
+     "title": "شرکت مخابرات",
+     "subtitle": "استان زنجان، زنجان، مطهری (محله فرودگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.46489339983145,
+      "y": 36.67969203848415
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d50ef576047df699407ed5c9604a0ade",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات\",\"crowdId\":\"d50ef576047df699407ed5c9604a0ade\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.46489339983145,\"y\":36.67969203848415}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02433533333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"location\":{\"x\":48.46489339983145,\"y\":36.67969203848415},\"crowdId\":\"d50ef576047df699407ed5c9604a0ade\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"crowdId\":\"d50ef576047df699407ed5c9604a0ade\",\"zoom\":18.0,\"location\":{\"x\":48.46489339983145,\"y\":36.67969203848415}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5173647,
+     36.7093976
+    ]
+   },
+   "properties": {
+    "name": "خطوط لوله و مخابرات شرکت نفت",
+    "address": "استان زنجان، زنجان، بلوار پرفسور ثبوتی",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6ba51ce43fd04c987f3a31b8ef4ca7d8",
+    "poi_id": "poi_198844",
+    "neshan_url": "https://neshan.org/maps/places/6ba51ce43fd04c987f3a31b8ef4ca7d8",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_198844",
+     "title": "خطوط لوله و مخابرات شرکت نفت",
+     "subtitle": "استان زنجان، زنجان، بلوار پرفسور ثبوتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.517364684958025,
+      "y": 36.70939763068849
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6ba51ce43fd04c987f3a31b8ef4ca7d8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"خطوط لوله و مخابرات شرکت نفت\",\"crowdId\":\"6ba51ce43fd04c987f3a31b8ef4ca7d8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.517364684958025,\"y\":36.70939763068849}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خطوط لوله و مخابرات شرکت نفت\",\"location\":{\"x\":48.517364684958025,\"y\":36.70939763068849},\"crowdId\":\"6ba51ce43fd04c987f3a31b8ef4ca7d8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خطوط لوله و مخابرات شرکت نفت\",\"crowdId\":\"6ba51ce43fd04c987f3a31b8ef4ca7d8\",\"zoom\":18.0,\"location\":{\"x\":48.517364684958025,\"y\":36.70939763068849}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4521425,
+     36.6957585
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان زنجان، زنجان، شقایق شمالی (کوی فرهنگ)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c0909110dbd6d77b66a739ba111f00ae",
+    "poi_id": "poi_633074",
+    "neshan_url": "https://neshan.org/maps/places/c0909110dbd6d77b66a739ba111f00ae",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_633074",
+     "title": "مخابرات",
+     "subtitle": "استان زنجان، زنجان، شقایق شمالی (کوی فرهنگ)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4521425,
+      "y": 36.69575849999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c0909110dbd6d77b66a739ba111f00ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c0909110dbd6d77b66a739ba111f00ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4521425,\"y\":36.69575849999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.4521425,\"y\":36.69575849999999},\"crowdId\":\"c0909110dbd6d77b66a739ba111f00ae\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c0909110dbd6d77b66a739ba111f00ae\",\"zoom\":18.0,\"location\":{\"x\":48.4521425,\"y\":36.69575849999999}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4162736,
+     36.8652451
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سهرین",
+    "address": "استان زنجان، شهرستان زنجان، بخش قره پشتلو، جاده سهرین، امام خمینی، امام علی، مخابرات",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "98cc9b1d58cafb060f79c0760a2da5ee",
+    "poi_id": "poi_6773894",
+    "neshan_url": "https://neshan.org/maps/places/98cc9b1d58cafb060f79c0760a2da5ee",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6773894",
+     "title": "مخابرات سهرین",
+     "subtitle": "استان زنجان، شهرستان زنجان، بخش قره پشتلو، جاده سهرین، امام خمینی، امام علی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.41627357600773,
+      "y": 36.86524505581454
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "98cc9b1d58cafb060f79c0760a2da5ee",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سهرین\",\"crowdId\":\"98cc9b1d58cafb060f79c0760a2da5ee\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.41627357600773,\"y\":36.86524505581454}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سهرین\",\"location\":{\"x\":48.41627357600773,\"y\":36.86524505581454},\"crowdId\":\"98cc9b1d58cafb060f79c0760a2da5ee\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سهرین\",\"crowdId\":\"98cc9b1d58cafb060f79c0760a2da5ee\",\"zoom\":18.0,\"location\":{\"x\":48.41627357600773,\"y\":36.86524505581454}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4832417,
+     36.6696477
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان زنجان، زنجان، سعدی، مخابرات (محله sadi vasat)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56750092_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56750092_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان زنجان، زنجان، سعدی، مخابرات (محله sadi vasat)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.4832417,
+      "y": 36.66964765
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.4832417,\"y\":36.66964765,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":48.4832417,\"y\":36.66964765,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.4832417,\"y\":36.66964765,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4999578,
+     36.6831707
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی قائم",
+    "address": "استان زنجان، زنجان، بلوار دارالقران، امامت (محله کوچه مشکی)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "e1744fb9fe7cb8ded55137a41b74e2a0",
+    "poi_id": "poi_6296510",
+    "neshan_url": "https://neshan.org/maps/places/e1744fb9fe7cb8ded55137a41b74e2a0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6296510",
+     "title": "مرکز مخابراتی قائم",
+     "subtitle": "استان زنجان، زنجان، بلوار دارالقران، امامت (محله کوچه مشکی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.499957768138465,
+      "y": 36.6831707150002
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e1744fb9fe7cb8ded55137a41b74e2a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی قائم\",\"crowdId\":\"e1744fb9fe7cb8ded55137a41b74e2a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.499957768138465,\"y\":36.6831707150002,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی قائم\",\"location\":{\"x\":48.499957768138465,\"y\":36.6831707150002,\"valid\":true},\"crowdId\":\"e1744fb9fe7cb8ded55137a41b74e2a0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی قائم\",\"crowdId\":\"e1744fb9fe7cb8ded55137a41b74e2a0\",\"zoom\":18.0,\"location\":{\"x\":48.499957768138465,\"y\":36.6831707150002,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5339121,
+     36.6585473
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات",
+    "address": "استان زنجان، زنجان، بلوار مهر، بزرگراه 22 بهمن، انبار مخابرات (محله سایت کارگاهی)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57024279_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57024279_0",
+     "title": "انبار مخابرات",
+     "subtitle": "استان زنجان، زنجان، بلوار مهر، بزرگراه 22 بهمن، انبار مخابرات (محله سایت کارگاهی)",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 48.53391207878724,
+      "y": 36.65854732139647
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"انبار مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.53391207878724,\"y\":36.65854732139647,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مخابرات\",\"location\":{\"x\":48.53391207878724,\"y\":36.65854732139647,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.53391207878724,\"y\":36.65854732139647,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5014157,
+     36.6969692
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "استان زنجان، زنجان، بلوار پرفسور ثبوتی، ازادگان، احمدلو (محله مجتمع ابان)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "d93809633b190b60bf266e3d9ded0401",
+    "poi_id": "poi_146551",
+    "neshan_url": "https://neshan.org/maps/places/d93809633b190b60bf266e3d9ded0401",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_146551",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "استان زنجان، زنجان، بلوار پرفسور ثبوتی، ازادگان، احمدلو (محله مجتمع ابان)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 48.5014157,
+      "y": 36.69696919999999
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "d93809633b190b60bf266e3d9ded0401",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"d93809633b190b60bf266e3d9ded0401\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5014157,\"y\":36.69696919999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":48.5014157,\"y\":36.69696919999999,\"valid\":true},\"crowdId\":\"d93809633b190b60bf266e3d9ded0401\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"d93809633b190b60bf266e3d9ded0401\",\"zoom\":19.0,\"location\":{\"x\":48.5014157,\"y\":36.69696919999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5015051,
+     36.6978439
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مخابرات",
+    "address": "استان زنجان، زنجان، بلوار پرفسور ثبوتی، بهاران (محله مجتمع ابان)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "35dc08e4b48176c04de6918f39f3b003",
+    "poi_id": "poi_7209865",
+    "neshan_url": "https://neshan.org/maps/places/35dc08e4b48176c04de6918f39f3b003",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7209865",
+     "title": "مجتمع مخابرات",
+     "subtitle": "استان زنجان، زنجان، بلوار پرفسور ثبوتی، بهاران (محله مجتمع ابان)",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 48.5015051,
+      "y": 36.6978439
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "35dc08e4b48176c04de6918f39f3b003",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مخابرات\",\"crowdId\":\"35dc08e4b48176c04de6918f39f3b003\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5015051,\"y\":36.6978439,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"location\":{\"x\":48.5015051,\"y\":36.6978439,\"valid\":true},\"crowdId\":\"35dc08e4b48176c04de6918f39f3b003\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"crowdId\":\"35dc08e4b48176c04de6918f39f3b003\",\"zoom\":18.0,\"location\":{\"x\":48.5015051,\"y\":36.6978439,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.537558,
+     36.6640176
+    ]
+   },
+   "properties": {
+    "name": "مجتمع پیام مخابرات",
+    "address": "استان زنجان، زنجان، غدیر (کوی پونک)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8606a5e5c8ea903a473328aa794542e6",
+    "poi_id": "poi_550506",
+    "neshan_url": "https://neshan.org/maps/places/8606a5e5c8ea903a473328aa794542e6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_550506",
+     "title": "مجتمع پیام مخابرات",
+     "subtitle": "استان زنجان، زنجان، غدیر (کوی پونک)",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 48.537558,
+      "y": 36.664017599999994
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "8606a5e5c8ea903a473328aa794542e6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع پیام مخابرات\",\"crowdId\":\"8606a5e5c8ea903a473328aa794542e6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.537558,\"y\":36.664017599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع پیام مخابرات\",\"location\":{\"x\":48.537558,\"y\":36.664017599999994,\"valid\":true},\"crowdId\":\"8606a5e5c8ea903a473328aa794542e6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع پیام مخابرات\",\"crowdId\":\"8606a5e5c8ea903a473328aa794542e6\",\"zoom\":18.0,\"location\":{\"x\":48.537558,\"y\":36.664017599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5186015,
+     36.7101671
+    ]
+   },
+   "properties": {
+    "name": "شرکت نفت و فراورده های نفتی",
+    "address": "استان زنجان، زنجان، بلوار پرفسور ثبوتی",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a9d875e002e13d22a6b15a15c6b30c55",
+    "poi_id": "poi_541856",
+    "neshan_url": "https://neshan.org/maps/places/a9d875e002e13d22a6b15a15c6b30c55",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_541856",
+     "title": "شرکت نفت و فراورده های نفتی",
+     "subtitle": "استان زنجان، زنجان، بلوار پرفسور ثبوتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.51860149763525,
+      "y": 36.71016705281506
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a9d875e002e13d22a6b15a15c6b30c55",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت نفت و فراورده های نفتی\",\"crowdId\":\"a9d875e002e13d22a6b15a15c6b30c55\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.51860149763525,\"y\":36.71016705281506,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت نفت و فراورده های نفتی\",\"location\":{\"x\":48.51860149763525,\"y\":36.71016705281506,\"valid\":true},\"crowdId\":\"a9d875e002e13d22a6b15a15c6b30c55\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت نفت و فراورده های نفتی\",\"crowdId\":\"a9d875e002e13d22a6b15a15c6b30c55\",\"zoom\":18.0,\"location\":{\"x\":48.51860149763525,\"y\":36.71016705281506,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4833947,
+     36.6696486
+    ]
+   },
+   "properties": {
+    "name": "سونوگرافی دکتر یاسمن بیات",
+    "address": "استان زنجان، زنجان، سعدی، مخابرات (محله sadi vasat)",
+    "address_city": null,
+    "county": "Zanjan",
+    "province": "زنجان",
+    "category": "مرکز تصویربرداری پزشکی",
+    "category_id": "medical_imaging_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f929c2b2ef20ac0190ace71ea7626d08",
+    "poi_id": "poi_7388944",
+    "neshan_url": "https://neshan.org/maps/places/f929c2b2ef20ac0190ace71ea7626d08",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7388944",
+     "title": "سونوگرافی دکتر یاسمن بیات",
+     "subtitle": "استان زنجان، زنجان، سعدی، مخابرات (محله sadi vasat)",
+     "category": "place",
+     "type": "medical_imaging_center",
+     "location": {
+      "x": 48.48339467593163,
+      "y": 36.66964860360412
+     },
+     "zoom": 17.5,
+     "iconUri": "64/health.png",
+     "typeTitle": "مرکز تصویربرداری پزشکی",
+     "crowdId": "f929c2b2ef20ac0190ace71ea7626d08",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سونوگرافی دکتر یاسمن بیات\",\"crowdId\":\"f929c2b2ef20ac0190ace71ea7626d08\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.48339467593163,\"y\":36.66964860360412,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سونوگرافی دکتر یاسمن بیات\",\"location\":{\"x\":48.48339467593163,\"y\":36.66964860360412,\"valid\":true},\"crowdId\":\"f929c2b2ef20ac0190ace71ea7626d08\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سونوگرافی دکتر یاسمن بیات\",\"crowdId\":\"f929c2b2ef20ac0190ace71ea7626d08\",\"zoom\":17.5,\"location\":{\"x\":48.48339467593163,\"y\":36.66964860360412,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bahar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.830Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3425213,
+     34.8780718
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان همدان، شهرستان بهار، مخابرات",
+    "address_city": null,
+    "county": "Bahar",
+    "province": "همدان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56566580_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56566580_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان همدان، شهرستان بهار، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.342521250000004,
+      "y": 34.87807185
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.342521250000004,\"y\":34.87807185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.342521250000004,\"y\":34.87807185,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6138414,
+     35.0790202
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، مهاجران، بلوار ازادی، مصلی",
+    "address_city": null,
+    "county": "Bahar",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "594106c353bd047cb8181daafb2dc3de",
+    "poi_id": "poi_7389427",
+    "neshan_url": "https://neshan.org/maps/places/594106c353bd047cb8181daafb2dc3de",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7389427",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، مهاجران، بلوار ازادی، مصلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.61384144809115,
+      "y": 35.079020218028894
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "594106c353bd047cb8181daafb2dc3de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"594106c353bd047cb8181daafb2dc3de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.61384144809115,\"y\":35.079020218028894,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.61384144809115,\"y\":35.079020218028894,\"valid\":true},\"crowdId\":\"594106c353bd047cb8181daafb2dc3de\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"594106c353bd047cb8181daafb2dc3de\",\"zoom\":18.0,\"location\":{\"x\":48.61384144809115,\"y\":35.079020218028894,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4784761,
+     34.9771214
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات لالجین",
+    "address": "استان همدان، لالجین، امام خمینی، حکیم 2",
+    "address_city": null,
+    "county": "Bahar",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "f14ad581dc3422aa5e63a172c7fd5a7c",
+    "poi_id": "poi_5643767",
+    "neshan_url": "https://neshan.org/maps/places/f14ad581dc3422aa5e63a172c7fd5a7c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5643767",
+     "title": "مرکز مخابرات لالجین",
+     "subtitle": "استان همدان، لالجین، امام خمینی، حکیم 2",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.47847611089214,
+      "y": 34.977121447456156
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f14ad581dc3422aa5e63a172c7fd5a7c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات لالجین\",\"crowdId\":\"f14ad581dc3422aa5e63a172c7fd5a7c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.47847611089214,\"y\":34.977121447456156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات لالجین\",\"location\":{\"x\":48.47847611089214,\"y\":34.977121447456156,\"valid\":true},\"crowdId\":\"f14ad581dc3422aa5e63a172c7fd5a7c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات لالجین\",\"crowdId\":\"f14ad581dc3422aa5e63a172c7fd5a7c\",\"zoom\":18.0,\"location\":{\"x\":48.47847611089214,\"y\":34.977121447456156,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4444548,
+     34.9045233
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات بهار",
+    "address": "استان همدان، بهار، سی متری شهید بهشتی",
+    "address_city": null,
+    "county": "Bahar",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0fa/2530827_11358200_Thumbnail.jpeg"
+    ],
+    "hash_id": "0facd05acc0f9ddc85937d73a1318698",
+    "poi_id": "poi_7063628",
+    "neshan_url": "https://neshan.org/maps/places/0facd05acc0f9ddc85937d73a1318698",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7063628",
+     "title": "شرکت مخابرات بهار",
+     "subtitle": "استان همدان، بهار، سی متری شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.444454752451705,
+      "y": 34.90452332601125
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0facd05acc0f9ddc85937d73a1318698",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0fa/2530827_11358200_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات بهار\",\"crowdId\":\"0facd05acc0f9ddc85937d73a1318698\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.444454752451705,\"y\":34.90452332601125}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات بهار\",\"crowdId\":\"0facd05acc0f9ddc85937d73a1318698\",\"zoom\":18.0,\"location\":{\"x\":48.444454752451705,\"y\":34.90452332601125}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

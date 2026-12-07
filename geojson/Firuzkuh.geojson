@@ -1,0 +1,936 @@
+{
+ "type": "FeatureCollection",
+ "name": "Firuzkuh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.787Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7661977,
+     35.7554616
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات فیروزکوه",
+    "address": "استان تهران، فیروزکوه، بسیج",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e03/748165_2566227_Thumbnail.jpeg"
+    ],
+    "hash_id": "e03a90f1f78c91206b3af13091a42d92",
+    "poi_id": "poi_6502415",
+    "neshan_url": "https://neshan.org/maps/places/e03a90f1f78c91206b3af13091a42d92",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6502415",
+     "title": "اداره مخابرات فیروزکوه",
+     "subtitle": "استان تهران، فیروزکوه، بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.76619767463611,
+      "y": 35.75546160628542
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e03a90f1f78c91206b3af13091a42d92",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e03/748165_2566227_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات فیروزکوه\",\"crowdId\":\"e03a90f1f78c91206b3af13091a42d92\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.76619767463611,\"y\":35.75546160628542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات فیروزکوه\",\"location\":{\"x\":52.76619767463611,\"y\":35.75546160628542,\"valid\":true},\"crowdId\":\"e03a90f1f78c91206b3af13091a42d92\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات فیروزکوه\",\"crowdId\":\"e03a90f1f78c91206b3af13091a42d92\",\"zoom\":18.0,\"location\":{\"x\":52.76619767463611,\"y\":35.75546160628542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7736063,
+     35.7519967
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهدای فیروز کوه",
+    "address": "استان تهران، فیروزکوه، پاسداران",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/12b/748269_2566799_Thumbnail.jpeg"
+    ],
+    "hash_id": "12bab51ad34aa22bd80130ccec181648",
+    "poi_id": "poi_6502467",
+    "neshan_url": "https://neshan.org/maps/places/12bab51ad34aa22bd80130ccec181648",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6502467",
+     "title": "مخابرات شهدای فیروز کوه",
+     "subtitle": "استان تهران، فیروزکوه، پاسداران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.7736063,
+      "y": 35.75199669999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12bab51ad34aa22bd80130ccec181648",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/12b/748269_2566799_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهدای فیروز کوه\",\"crowdId\":\"12bab51ad34aa22bd80130ccec181648\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.7736063,\"y\":35.75199669999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهدای فیروز کوه\",\"location\":{\"x\":52.7736063,\"y\":35.75199669999999,\"valid\":true},\"crowdId\":\"12bab51ad34aa22bd80130ccec181648\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهدای فیروز کوه\",\"crowdId\":\"12bab51ad34aa22bd80130ccec181648\",\"zoom\":18.0,\"location\":{\"x\":52.7736063,\"y\":35.75199669999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7779215,
+     35.7583172
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، فیروزکوه، بلوار امام رضا، امام رضا 14، مخابرات",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57068452_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57068452_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، فیروزکوه، بلوار امام رضا، امام رضا 14، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.77792152993057,
+      "y": 35.75831715995225
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.77792152993057,\"y\":35.75831715995225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.77792152993057,\"y\":35.75831715995225,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.77792152993057,\"y\":35.75831715995225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7658347,
+     35.7556976
+    ]
+   },
+   "properties": {
+    "name": "افق کوروش (45متری مخابرات)",
+    "address": "استان تهران، فیروزکوه، بسیج",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/2c6/1167813_4471280_Thumbnail.jpeg"
+    ],
+    "hash_id": "2c65fe8bb7257adedcc60715ae2169b0",
+    "poi_id": "poi_6804761",
+    "neshan_url": "https://neshan.org/maps/places/2c65fe8bb7257adedcc60715ae2169b0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6804761",
+     "title": "افق کوروش (45متری مخابرات)",
+     "subtitle": "استان تهران، فیروزکوه، بسیج",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 52.765834700000006,
+      "y": 35.7556976
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "2c65fe8bb7257adedcc60715ae2169b0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/2c6/1167813_4471280_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"افق کوروش (45متری مخابرات)\",\"crowdId\":\"2c65fe8bb7257adedcc60715ae2169b0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.765834700000006,\"y\":35.7556976,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"افق کوروش (45متری مخابرات)\",\"location\":{\"x\":52.765834700000006,\"y\":35.7556976,\"valid\":true},\"crowdId\":\"2c65fe8bb7257adedcc60715ae2169b0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"افق کوروش (45متری مخابرات)\",\"crowdId\":\"2c65fe8bb7257adedcc60715ae2169b0\",\"zoom\":18.0,\"location\":{\"x\":52.765834700000006,\"y\":35.7556976,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7772742,
+     35.7589641
+    ]
+   },
+   "properties": {
+    "name": "فلکه مخابرات",
+    "address": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57068442_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57068442_0",
+     "title": "فلکه مخابرات",
+     "subtitle": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 52.777274241099825,
+      "y": 35.75896408138483
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.5,\"uri\":null,\"title\":\"فلکه مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.777274241099825,\"y\":35.75896408138483,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فلکه مخابرات\",\"location\":{\"x\":52.777274241099825,\"y\":35.75896408138483,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فلکه مخابرات\",\"crowdId\":null,\"zoom\":16.5,\"location\":{\"x\":52.777274241099825,\"y\":35.75896408138483,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7773488,
+     35.758936
+    ]
+   },
+   "properties": {
+    "name": "میدان شورا",
+    "address": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "میدان",
+    "category_id": "town_square",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/254/1488123_6030788_Thumbnail.jpeg"
+    ],
+    "hash_id": "254091334b6aee42782ff5039ed721fa",
+    "poi_id": "poi_6685747",
+    "neshan_url": "https://neshan.org/maps/places/254091334b6aee42782ff5039ed721fa",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6685747",
+     "title": "میدان شورا",
+     "subtitle": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+     "category": "place",
+     "type": "town_square",
+     "location": {
+      "x": 52.77734880158536,
+      "y": 35.75893604871169
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "میدان",
+     "crowdId": "254091334b6aee42782ff5039ed721fa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/254/1488123_6030788_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"میدان شورا\",\"crowdId\":\"254091334b6aee42782ff5039ed721fa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.77734880158536,\"y\":35.75893604871169,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان شورا\",\"location\":{\"x\":52.77734880158536,\"y\":35.75893604871169,\"valid\":true},\"crowdId\":\"254091334b6aee42782ff5039ed721fa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان شورا\",\"crowdId\":\"254091334b6aee42782ff5039ed721fa\",\"zoom\":18.0,\"location\":{\"x\":52.77734880158536,\"y\":35.75893604871169,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7772488,
+     35.7589511
+    ]
+   },
+   "properties": {
+    "name": "املاک دژان",
+    "address": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4b6586e442a98e2aab7b93eff75a1831",
+    "poi_id": "poi_8173134",
+    "neshan_url": "https://neshan.org/maps/places/4b6586e442a98e2aab7b93eff75a1831",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8173134",
+     "title": "املاک دژان",
+     "subtitle": "استان تهران، فیروزکوه، پاسداران، شورا، فلکه مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 52.77724880596544,
+      "y": 35.758951095139025
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "4b6586e442a98e2aab7b93eff75a1831",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"املاک دژان\",\"crowdId\":\"4b6586e442a98e2aab7b93eff75a1831\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.77724880596544,\"y\":35.758951095139025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"املاک دژان\",\"location\":{\"x\":52.77724880596544,\"y\":35.758951095139025,\"valid\":true},\"crowdId\":\"4b6586e442a98e2aab7b93eff75a1831\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"املاک دژان\",\"crowdId\":\"4b6586e442a98e2aab7b93eff75a1831\",\"zoom\":19.0,\"location\":{\"x\":52.77724880596544,\"y\":35.758951095139025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.433562,
+     35.7854576
+    ]
+   },
+   "properties": {
+    "name": "مخابرات آسور",
+    "address": "استان تهران، شهرستان فیروزکوه، بخش ارجمند، جاده ارجمند - لاسم",
+    "address_city": null,
+    "county": "Firuzkuh",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/f41/167389_387404_Thumbnail.jpeg"
+    ],
+    "hash_id": "f41198c55647d940be868a0bcae953a8",
+    "poi_id": "poi_5793330",
+    "neshan_url": "https://neshan.org/maps/places/f41198c55647d940be868a0bcae953a8",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5793330",
+     "title": "مخابرات آسور",
+     "subtitle": "استان تهران، شهرستان فیروزکوه، بخش ارجمند، جاده ارجمند - لاسم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.43356195247224,
+      "y": 35.78545762773682
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f41198c55647d940be868a0bcae953a8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f41/167389_387404_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات آسور\",\"crowdId\":\"f41198c55647d940be868a0bcae953a8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.43356195247224,\"y\":35.78545762773682}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات آسور\",\"crowdId\":\"f41198c55647d940be868a0bcae953a8\",\"zoom\":18.0,\"location\":{\"x\":52.43356195247224,\"y\":35.78545762773682}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

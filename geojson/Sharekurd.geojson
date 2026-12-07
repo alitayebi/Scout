@@ -1,0 +1,1838 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sharekurd",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.766Z",
+  "feature_count": 18
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9858933,
+     32.1014126
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دستگرد",
+    "address": "چهار محال و بختیاری، شهرستان شهرکرد، بخش فرخ شهر، امام رضا، دانش",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9a5cdbeef60d452b991fa12ce56d4722",
+    "poi_id": "poi_5969893",
+    "neshan_url": "https://neshan.org/maps/places/9a5cdbeef60d452b991fa12ce56d4722",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5969893",
+     "title": "مرکز مخابرات دستگرد",
+     "subtitle": "چهار محال و بختیاری، شهرستان شهرکرد، بخش فرخ شهر، امام رضا، دانش",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 50.98589326447423,
+      "y": 32.10141264789812
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "9a5cdbeef60d452b991fa12ce56d4722",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دستگرد\",\"crowdId\":\"9a5cdbeef60d452b991fa12ce56d4722\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.98589326447423,\"y\":32.10141264789812,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دستگرد\",\"location\":{\"x\":50.98589326447423,\"y\":32.10141264789812,\"valid\":true},\"crowdId\":\"9a5cdbeef60d452b991fa12ce56d4722\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دستگرد\",\"crowdId\":\"9a5cdbeef60d452b991fa12ce56d4722\",\"zoom\":18.0,\"location\":{\"x\":50.98589326447423,\"y\":32.10141264789812,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8557326,
+     32.1652962
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهارمحال و بختیاری، شهرستان شهرکرد، طاقانک - شلمزار",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "baf81e284da17251e35227a3d61458c4",
+    "poi_id": "poi_1171660",
+    "neshan_url": "https://neshan.org/maps/places/baf81e284da17251e35227a3d61458c4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1171660",
+     "title": "مخابرات",
+     "subtitle": "چهارمحال و بختیاری، شهرستان شهرکرد، طاقانک - شلمزار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.855732600536605,
+      "y": 32.16529617449886
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "baf81e284da17251e35227a3d61458c4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"baf81e284da17251e35227a3d61458c4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.855732600536605,\"y\":32.16529617449886}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"baf81e284da17251e35227a3d61458c4\",\"zoom\":18.0,\"location\":{\"x\":50.855732600536605,\"y\":32.16529617449886}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8547334,
+     32.1646091
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "چهارمحال و بختیاری، شهرستان شهرکرد، خیابان مخابرات",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57197447",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57197447",
+     "title": "خیابان مخابرات",
+     "subtitle": "چهارمحال و بختیاری، شهرستان شهرکرد، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.85473337336348,
+      "y": 32.16460908162499
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.85473337336348,\"y\":32.16460908162499}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":50.85473337336348,\"y\":32.16460908162499}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8425631,
+     32.2220605
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهارمحال و بختیاری، طاقانک، کمربندی طاقانک، شهدا، مخابرات",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3ae2b83d8aa810056b3c8b64f15563a4",
+    "poi_id": "poi_1250128",
+    "neshan_url": "https://neshan.org/maps/places/3ae2b83d8aa810056b3c8b64f15563a4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1250128",
+     "title": "مخابرات",
+     "subtitle": "چهارمحال و بختیاری، طاقانک، کمربندی طاقانک، شهدا، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.842563084441316,
+      "y": 32.222060497629975
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ae2b83d8aa810056b3c8b64f15563a4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"3ae2b83d8aa810056b3c8b64f15563a4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.842563084441316,\"y\":32.222060497629975}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"3ae2b83d8aa810056b3c8b64f15563a4\",\"zoom\":18.0,\"location\":{\"x\":50.842563084441316,\"y\":32.222060497629975}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8413871,
+     32.2228121
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "چهارمحال و بختیاری، طاقانک، خیابان مخابرات",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56815179",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56815179",
+     "title": "خیابان مخابرات",
+     "subtitle": "چهارمحال و بختیاری، طاقانک، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.841387131726925,
+      "y": 32.222812054777485
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.841387131726925,\"y\":32.222812054777485}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":50.841387131726925,\"y\":32.222812054777485}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9817828,
+     32.2758739
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهرستان فرخشهر",
+    "address": "چهارمحال و بختیاری، فرخ شهر، شهید قاسم سلیمانی، فدائیان اسلام",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "4239fdaa6e38f4e0bb29671081b9afaa",
+    "poi_id": "poi_1144534",
+    "neshan_url": "https://neshan.org/maps/places/4239fdaa6e38f4e0bb29671081b9afaa",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1144534",
+     "title": "مرکز مخابرات شهرستان فرخشهر",
+     "subtitle": "چهارمحال و بختیاری، فرخ شهر، شهید قاسم سلیمانی، فدائیان اسلام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.981782750845106,
+      "y": 32.27587391584781
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4239fdaa6e38f4e0bb29671081b9afaa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهرستان فرخشهر\",\"crowdId\":\"4239fdaa6e38f4e0bb29671081b9afaa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.981782750845106,\"y\":32.27587391584781}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان فرخشهر\",\"crowdId\":\"4239fdaa6e38f4e0bb29671081b9afaa\",\"zoom\":18.0,\"location\":{\"x\":50.981782750845106,\"y\":32.27587391584781}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8889285,
+     32.2901859
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهدا ",
+    "address": "چهارمحال و بختیاری، کیان، کشاورز، بلوار غدیر",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e02/118994_261782_Thumbnail.jpeg"
+    ],
+    "hash_id": "e02b4e2b9451814cba7f74abcd32cc01",
+    "poi_id": "poi_5697635",
+    "neshan_url": "https://neshan.org/maps/places/e02b4e2b9451814cba7f74abcd32cc01",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5697635",
+     "title": "مرکز مخابرات شهدا ",
+     "subtitle": "چهارمحال و بختیاری، کیان، کشاورز، بلوار غدیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.88892845599427,
+      "y": 32.29018593998933
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e02b4e2b9451814cba7f74abcd32cc01",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e02/118994_261782_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهدا \",\"crowdId\":\"e02b4e2b9451814cba7f74abcd32cc01\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.88892845599427,\"y\":32.29018593998933}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهدا \",\"crowdId\":\"e02b4e2b9451814cba7f74abcd32cc01\",\"zoom\":18.0,\"location\":{\"x\":50.88892845599427,\"y\":32.29018593998933}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8668387,
+     32.3297061
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان چهارمحال و بختیاری",
+    "address": "چهارمحال و بختیاری، شهرکرد، یاسر (محله گودال چشمه)",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03800001111",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "cb33a9cf165eeacafcf5b4e5b4a34fb6",
+    "poi_id": "poi_249348",
+    "neshan_url": "https://neshan.org/maps/places/cb33a9cf165eeacafcf5b4e5b4a34fb6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_249348",
+     "title": "شرکت مخابرات استان چهارمحال و بختیاری",
+     "subtitle": "چهارمحال و بختیاری، شهرکرد، یاسر (محله گودال چشمه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.866838699999995,
+      "y": 32.329706099999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cb33a9cf165eeacafcf5b4e5b4a34fb6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان چهارمحال و بختیاری\",\"crowdId\":\"cb33a9cf165eeacafcf5b4e5b4a34fb6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.866838699999995,\"y\":32.329706099999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"03800001111\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان چهارمحال و بختیاری\",\"crowdId\":\"cb33a9cf165eeacafcf5b4e5b4a34fb6\",\"zoom\":18.0,\"location\":{\"x\":50.866838699999995,\"y\":32.329706099999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8579886,
+     32.327551
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات منطقه چهار محال و بختیاری",
+    "address": "چهارمحال و بختیاری، شهرکرد، بلوار شریعتی (کوی فرهنگیان)",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1d3c7a080321d7697a3da728b243012b",
+    "poi_id": "poi_7865073",
+    "neshan_url": "https://neshan.org/maps/places/1d3c7a080321d7697a3da728b243012b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7865073",
+     "title": "شرکت مخابرات منطقه چهار محال و بختیاری",
+     "subtitle": "چهارمحال و بختیاری، شهرکرد، بلوار شریعتی (کوی فرهنگیان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.85798859425798,
+      "y": 32.32755098785637
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1d3c7a080321d7697a3da728b243012b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات منطقه چهار محال و بختیاری\",\"crowdId\":\"1d3c7a080321d7697a3da728b243012b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.85798859425798,\"y\":32.32755098785637}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات منطقه چهار محال و بختیاری\",\"crowdId\":\"1d3c7a080321d7697a3da728b243012b\",\"zoom\":18.0,\"location\":{\"x\":50.85798859425798,\"y\":32.32755098785637}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8555812,
+     32.3273115
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی ",
+    "address": "چهارمحال و بختیاری، شهرکرد، مولوی (کوی فرهنگیان)",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b3c19d849362e7b5d248b47868f12954",
+    "poi_id": "poi_6282740",
+    "neshan_url": "https://neshan.org/maps/places/b3c19d849362e7b5d248b47868f12954",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6282740",
+     "title": "مرکز مخابرات شهید قندی ",
+     "subtitle": "چهارمحال و بختیاری، شهرکرد، مولوی (کوی فرهنگیان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.855581207674554,
+      "y": 32.32731152145894
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b3c19d849362e7b5d248b47868f12954",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی \",\"crowdId\":\"b3c19d849362e7b5d248b47868f12954\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.855581207674554,\"y\":32.32731152145894}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی \",\"crowdId\":\"b3c19d849362e7b5d248b47868f12954\",\"zoom\":18.0,\"location\":{\"x\":50.855581207674554,\"y\":32.32731152145894}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8711688,
+     32.3441889
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام",
+    "address": "چهارمحال و بختیاری، شهرکرد، امام خمینی (محله میرآباد شرقی)",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03833380000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "37a1d49febc635810768cc5206c8259f",
+    "poi_id": "poi_532115",
+    "neshan_url": "https://neshan.org/maps/places/37a1d49febc635810768cc5206c8259f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_532115",
+     "title": "مرکز مخابرات امام",
+     "subtitle": "چهارمحال و بختیاری، شهرکرد، امام خمینی (محله میرآباد شرقی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.87116879271681,
+      "y": 32.344188861565975
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37a1d49febc635810768cc5206c8259f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام\",\"crowdId\":\"37a1d49febc635810768cc5206c8259f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.87116879271681,\"y\":32.344188861565975}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"03833380000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام\",\"crowdId\":\"37a1d49febc635810768cc5206c8259f\",\"zoom\":18.0,\"location\":{\"x\":50.87116879271681,\"y\":32.344188861565975}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.3963241,
+     32.5222386
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سودجان",
+    "address": "چهارمحال و بختیاری، سودجان، جاده چلگرد - سودجان",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "155c5a6969bf2592a784b7a7e4dfc78e",
+    "poi_id": "poi_7424382",
+    "neshan_url": "https://neshan.org/maps/places/155c5a6969bf2592a784b7a7e4dfc78e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7424382",
+     "title": "مخابرات سودجان",
+     "subtitle": "چهارمحال و بختیاری، سودجان، جاده چلگرد - سودجان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.39632412662146,
+      "y": 32.52223861784096
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "155c5a6969bf2592a784b7a7e4dfc78e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سودجان\",\"crowdId\":\"155c5a6969bf2592a784b7a7e4dfc78e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.39632412662146,\"y\":32.52223861784096}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سودجان\",\"crowdId\":\"155c5a6969bf2592a784b7a7e4dfc78e\",\"zoom\":18.0,\"location\":{\"x\":50.39632412662146,\"y\":32.52223861784096}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7048501,
+     32.4099145
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "چهارمحال و بختیاری، شهرستان شهرکرد، روستای پیربلوط",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "8cf0f1804c762434a44ed51f1a7679ac",
+    "poi_id": "poi_1486360",
+    "neshan_url": "https://neshan.org/maps/places/8cf0f1804c762434a44ed51f1a7679ac",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1486360",
+     "title": "مرکز مخابرات",
+     "subtitle": "چهارمحال و بختیاری، شهرستان شهرکرد، روستای پیربلوط",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.70485007298739,
+      "y": 32.40991452346398
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8cf0f1804c762434a44ed51f1a7679ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"8cf0f1804c762434a44ed51f1a7679ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.70485007298739,\"y\":32.40991452346398}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"8cf0f1804c762434a44ed51f1a7679ac\",\"zoom\":18.0,\"location\":{\"x\":50.70485007298739,\"y\":32.40991452346398}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6525733,
+     32.4294489
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ارجنک",
+    "address": "چهار محال و بختیاری، شهرستان شهرکرد",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dcbf849bc35ad73ca8b4d295ee28db85",
+    "poi_id": "poi_8435499",
+    "neshan_url": "https://neshan.org/maps/places/dcbf849bc35ad73ca8b4d295ee28db85",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8435499",
+     "title": "مخابرات ارجنک",
+     "subtitle": "چهار محال و بختیاری، شهرستان شهرکرد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.652573288058235,
+      "y": 32.429448875863464
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dcbf849bc35ad73ca8b4d295ee28db85",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ارجنک\",\"crowdId\":\"dcbf849bc35ad73ca8b4d295ee28db85\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.652573288058235,\"y\":32.429448875863464,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ارجنک\",\"location\":{\"x\":50.652573288058235,\"y\":32.429448875863464,\"valid\":true},\"crowdId\":\"dcbf849bc35ad73ca8b4d295ee28db85\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ارجنک\",\"crowdId\":\"dcbf849bc35ad73ca8b4d295ee28db85\",\"zoom\":18.0,\"location\":{\"x\":50.652573288058235,\"y\":32.429448875863464,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6809843,
+     32.3166542
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سورشجان",
+    "address": "چهار محال و بختیاری، سورشجان، بلوار انقلاب، فردوسی",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2faa35771c0a0d8e38730e20e2377c4e",
+    "poi_id": "poi_5850617",
+    "neshan_url": "https://neshan.org/maps/places/2faa35771c0a0d8e38730e20e2377c4e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5850617",
+     "title": "مرکز مخابرات سورشجان",
+     "subtitle": "چهار محال و بختیاری، سورشجان، بلوار انقلاب، فردوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.68098431295035,
+      "y": 32.31665420565336
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2faa35771c0a0d8e38730e20e2377c4e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سورشجان\",\"crowdId\":\"2faa35771c0a0d8e38730e20e2377c4e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.68098431295035,\"y\":32.31665420565336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سورشجان\",\"location\":{\"x\":50.68098431295035,\"y\":32.31665420565336,\"valid\":true},\"crowdId\":\"2faa35771c0a0d8e38730e20e2377c4e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سورشجان\",\"crowdId\":\"2faa35771c0a0d8e38730e20e2377c4e\",\"zoom\":18.0,\"location\":{\"x\":50.68098431295035,\"y\":32.31665420565336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6645935,
+     32.3447923
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خوی",
+    "address": "چهار محال و بختیاری، شهرستان شهرکرد، بخش لاران، جاده سورشجان - سودجان، نصرت",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "799196c7469faa5cae07d6f758cf57b8",
+    "poi_id": "poi_7947902",
+    "neshan_url": "https://neshan.org/maps/places/799196c7469faa5cae07d6f758cf57b8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7947902",
+     "title": "مخابرات خوی",
+     "subtitle": "چهار محال و بختیاری، شهرستان شهرکرد، بخش لاران، جاده سورشجان - سودجان، نصرت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.664593513442135,
+      "y": 32.344792261782416
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "799196c7469faa5cae07d6f758cf57b8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خوی\",\"crowdId\":\"799196c7469faa5cae07d6f758cf57b8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.664593513442135,\"y\":32.344792261782416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خوی\",\"location\":{\"x\":50.664593513442135,\"y\":32.344792261782416,\"valid\":true},\"crowdId\":\"799196c7469faa5cae07d6f758cf57b8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خوی\",\"crowdId\":\"799196c7469faa5cae07d6f758cf57b8\",\"zoom\":18.0,\"location\":{\"x\":50.664593513442135,\"y\":32.344792261782416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7840533,
+     32.4248057
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نافچ",
+    "address": "چهارمحال و بختیاری، نافچ، بلوار ولیعصر",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "36aa8105b895d864d65ded6fba571087",
+    "poi_id": "poi_8436982",
+    "neshan_url": "https://neshan.org/maps/places/36aa8105b895d864d65ded6fba571087",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8436982",
+     "title": "مخابرات نافچ",
+     "subtitle": "چهارمحال و بختیاری، نافچ، بلوار ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.78405333514488,
+      "y": 32.42480571979135
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "36aa8105b895d864d65ded6fba571087",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نافچ\",\"crowdId\":\"36aa8105b895d864d65ded6fba571087\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.78405333514488,\"y\":32.42480571979135}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نافچ\",\"crowdId\":\"36aa8105b895d864d65ded6fba571087\",\"zoom\":18.0,\"location\":{\"x\":50.78405333514488,\"y\":32.42480571979135}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7929323,
+     32.3696561
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهارمحال و بختیاری، شهرستان شهرکرد، بلوار رهبر، جاده امامزاده",
+    "address_city": null,
+    "county": "Sharekurd",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "190ea6e1232ff823c244eb576c0e770d",
+    "poi_id": "poi_8085260",
+    "neshan_url": "https://neshan.org/maps/places/190ea6e1232ff823c244eb576c0e770d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8085260",
+     "title": "مخابرات",
+     "subtitle": "چهارمحال و بختیاری، شهرستان شهرکرد، بلوار رهبر، جاده امامزاده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.792932313355536,
+      "y": 32.36965613580421
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "190ea6e1232ff823c244eb576c0e770d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"190ea6e1232ff823c244eb576c0e770d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.792932313355536,\"y\":32.36965613580421}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"190ea6e1232ff823c244eb576c0e770d\",\"zoom\":18.0,\"location\":{\"x\":50.792932313355536,\"y\":32.36965613580421}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "type": "FeatureCollection",
+ "name": "Farahan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.865Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6860151,
+     34.5030447
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، فرمهین، شهید چمران، امام خمینی",
+    "address_city": null,
+    "county": "Farahan",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3b4f08bdaffc1f3caec5b58ed9e60089",
+    "poi_id": "poi_2216355",
+    "neshan_url": "https://neshan.org/maps/places/3b4f08bdaffc1f3caec5b58ed9e60089",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2216355",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، فرمهین، شهید چمران، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.68601507994989,
+      "y": 34.50304470686627
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3b4f08bdaffc1f3caec5b58ed9e60089",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"3b4f08bdaffc1f3caec5b58ed9e60089\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.68601507994989,\"y\":34.50304470686627,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.68601507994989,\"y\":34.50304470686627,\"valid\":true},\"crowdId\":\"3b4f08bdaffc1f3caec5b58ed9e60089\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"3b4f08bdaffc1f3caec5b58ed9e60089\",\"zoom\":18.0,\"location\":{\"x\":49.68601507994989,\"y\":34.50304470686627,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.727115,
+     34.370943
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مصلح‌ آباد",
+    "address": "مرکزی، شهرستان فراهان",
+    "address_city": null,
+    "county": "Farahan",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ddbcbccf998986d9de5e23c2c5b59171",
+    "poi_id": "poi_8446249",
+    "neshan_url": "https://neshan.org/maps/places/ddbcbccf998986d9de5e23c2c5b59171",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8446249",
+     "title": "مخابرات مصلح‌ آباد",
+     "subtitle": "مرکزی، شهرستان فراهان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.72711499307793,
+      "y": 34.37094299579019
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ddbcbccf998986d9de5e23c2c5b59171",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مصلح‌ آباد\",\"crowdId\":\"ddbcbccf998986d9de5e23c2c5b59171\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.72711499307793,\"y\":34.37094299579019}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مصلح‌ آباد\",\"location\":{\"x\":49.72711499307793,\"y\":34.37094299579019},\"crowdId\":\"ddbcbccf998986d9de5e23c2c5b59171\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مصلح‌ آباد\",\"crowdId\":\"ddbcbccf998986d9de5e23c2c5b59171\",\"zoom\":18.0,\"location\":{\"x\":49.72711499307793,\"y\":34.37094299579019}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

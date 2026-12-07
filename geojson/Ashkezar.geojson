@@ -1,0 +1,269 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ashkezar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.868Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.110057,
+     32.0984996
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شمسی",
+    "address": "استان یزد، شهرستان اشکذر، بزرگراه میبد - یزد، جاده صدر اباد - ابراهیم اباد، جاده امام شمسی",
+    "address_city": null,
+    "county": "Ashkezar",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03532762222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8fff5d764e08e7dff6796a1e609ddcba",
+    "poi_id": "poi_593814",
+    "neshan_url": "https://neshan.org/maps/places/8fff5d764e08e7dff6796a1e609ddcba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_593814",
+     "title": "مخابرات شمسی",
+     "subtitle": "استان یزد، شهرستان اشکذر، بزرگراه میبد - یزد، جاده صدر اباد - ابراهیم اباد، جاده امام شمسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.110057000000005,
+      "y": 32.0984996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8fff5d764e08e7dff6796a1e609ddcba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شمسی\",\"crowdId\":\"8fff5d764e08e7dff6796a1e609ddcba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.110057000000005,\"y\":32.0984996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03532762222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شمسی\",\"location\":{\"x\":54.110057000000005,\"y\":32.0984996,\"valid\":true},\"crowdId\":\"8fff5d764e08e7dff6796a1e609ddcba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شمسی\",\"crowdId\":\"8fff5d764e08e7dff6796a1e609ddcba\",\"zoom\":18.0,\"location\":{\"x\":54.110057000000005,\"y\":32.0984996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.211551,
+     32.0025229
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان اشکذر",
+    "address": "استان یزد، اشکذر، امام خمینی",
+    "address_city": null,
+    "county": "Ashkezar",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f0f/230055_547618_Thumbnail.jpeg"
+    ],
+    "hash_id": "f0fde02e2c22975f2197703dbf7f2a57",
+    "poi_id": "poi_2153715",
+    "neshan_url": "https://neshan.org/maps/places/f0fde02e2c22975f2197703dbf7f2a57",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2153715",
+     "title": "اداره مخابرات شهرستان اشکذر",
+     "subtitle": "استان یزد، اشکذر، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.21155102983978,
+      "y": 32.00252286373187
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f0fde02e2c22975f2197703dbf7f2a57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f0f/230055_547618_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان اشکذر\",\"crowdId\":\"f0fde02e2c22975f2197703dbf7f2a57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.21155102983978,\"y\":32.00252286373187,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اشکذر\",\"location\":{\"x\":54.21155102983978,\"y\":32.00252286373187,\"valid\":true},\"crowdId\":\"f0fde02e2c22975f2197703dbf7f2a57\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اشکذر\",\"crowdId\":\"f0fde02e2c22975f2197703dbf7f2a57\",\"zoom\":18.0,\"location\":{\"x\":54.21155102983978,\"y\":32.00252286373187,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

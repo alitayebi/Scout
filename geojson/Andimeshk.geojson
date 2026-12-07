@@ -1,0 +1,595 @@
+{
+ "type": "FeatureCollection",
+ "name": "Andimeshk",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.813Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4424733,
+     32.4444433
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر چمگلک",
+    "address": "خوزستان، چم گلک، امام خمینی",
+    "address_city": null,
+    "county": "Andimeshk",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "544933fed5a8579429ef824ba5bfdc0c",
+    "poi_id": "poi_5698965",
+    "neshan_url": "https://neshan.org/maps/places/544933fed5a8579429ef824ba5bfdc0c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5698965",
+     "title": "مخابرات شهر چمگلک",
+     "subtitle": "خوزستان، چم گلک، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4424733,
+      "y": 32.444443299999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "544933fed5a8579429ef824ba5bfdc0c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر چمگلک\",\"crowdId\":\"544933fed5a8579429ef824ba5bfdc0c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4424733,\"y\":32.444443299999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر چمگلک\",\"crowdId\":\"544933fed5a8579429ef824ba5bfdc0c\",\"zoom\":18.0,\"location\":{\"x\":48.4424733,\"y\":32.444443299999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2468121,
+     32.6763686
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، حسینیه، جاده اندیمشک - پاعلم - پلدختر، میدان جاده قدیم اندیمشک",
+    "address_city": null,
+    "county": "Andimeshk",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4f956cb592709054a9a079b4035cdf68",
+    "poi_id": "poi_1152030",
+    "neshan_url": "https://neshan.org/maps/places/4f956cb592709054a9a079b4035cdf68",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1152030",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، حسینیه، جاده اندیمشک - پاعلم - پلدختر، میدان جاده قدیم اندیمشک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.24681209073897,
+      "y": 32.67636855508823
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4f956cb592709054a9a079b4035cdf68",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"4f956cb592709054a9a079b4035cdf68\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.24681209073897,\"y\":32.67636855508823}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"4f956cb592709054a9a079b4035cdf68\",\"zoom\":18.0,\"location\":{\"x\":48.24681209073897,\"y\":32.67636855508823}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3541063,
+     32.4681935
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان اندیمشک",
+    "address": "خوزستان، اندیمشک، بلوار انقلاب",
+    "address_city": null,
+    "county": "Andimeshk",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e33/114257_251195_Thumbnail.jpeg"
+    ],
+    "hash_id": "e3340453070aa8e58c1ac243d700013e",
+    "poi_id": "poi_5688614",
+    "neshan_url": "https://neshan.org/maps/places/e3340453070aa8e58c1ac243d700013e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5688614",
+     "title": "اداره مخابرات شهرستان اندیمشک",
+     "subtitle": "خوزستان، اندیمشک، بلوار انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.354106263548985,
+      "y": 32.46819352900845
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e3340453070aa8e58c1ac243d700013e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e33/114257_251195_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان اندیمشک\",\"crowdId\":\"e3340453070aa8e58c1ac243d700013e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.354106263548985,\"y\":32.46819352900845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اندیمشک\",\"location\":{\"x\":48.354106263548985,\"y\":32.46819352900845,\"valid\":true},\"crowdId\":\"e3340453070aa8e58c1ac243d700013e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اندیمشک\",\"crowdId\":\"e3340453070aa8e58c1ac243d700013e\",\"zoom\":18.0,\"location\":{\"x\":48.354106263548985,\"y\":32.46819352900845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3376185,
+     32.4618474
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کوی شهدا",
+    "address": "خوزستان، اندیمشک، کرامت",
+    "address_city": null,
+    "county": "Andimeshk",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "95ca38527a650e209521415b8d10cd7f",
+    "poi_id": "poi_1446595",
+    "neshan_url": "https://neshan.org/maps/places/95ca38527a650e209521415b8d10cd7f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1446595",
+     "title": "مرکز مخابرات کوی شهدا",
+     "subtitle": "خوزستان، اندیمشک، کرامت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.3376184565147,
+      "y": 32.46184737082083
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "95ca38527a650e209521415b8d10cd7f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کوی شهدا\",\"crowdId\":\"95ca38527a650e209521415b8d10cd7f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.3376184565147,\"y\":32.46184737082083,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات کوی شهدا\",\"location\":{\"x\":48.3376184565147,\"y\":32.46184737082083,\"valid\":true},\"crowdId\":\"95ca38527a650e209521415b8d10cd7f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کوی شهدا\",\"crowdId\":\"95ca38527a650e209521415b8d10cd7f\",\"zoom\":18.0,\"location\":{\"x\":48.3376184565147,\"y\":32.46184737082083,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2516403,
+     32.4016609
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر آزادی",
+    "address": "خوزستان، ازادی، اندیمشک - دهلران، جاده شهید فخری، بلوار امام خمینی، گلستان 2",
+    "address_city": null,
+    "county": "Andimeshk",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06142644600",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "53ce5502f034cb5e5288d7bdc87a8b26",
+    "poi_id": "poi_190064",
+    "neshan_url": "https://neshan.org/maps/places/53ce5502f034cb5e5288d7bdc87a8b26",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_190064",
+     "title": "مخابرات شهر آزادی",
+     "subtitle": "خوزستان، ازادی، اندیمشک - دهلران، جاده شهید فخری، بلوار امام خمینی، گلستان 2",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.2516403,
+      "y": 32.40166089999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53ce5502f034cb5e5288d7bdc87a8b26",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر آزادی\",\"crowdId\":\"53ce5502f034cb5e5288d7bdc87a8b26\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.2516403,\"y\":32.40166089999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06142644600\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر آزادی\",\"location\":{\"x\":48.2516403,\"y\":32.40166089999999,\"valid\":true},\"crowdId\":\"53ce5502f034cb5e5288d7bdc87a8b26\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر آزادی\",\"crowdId\":\"53ce5502f034cb5e5288d7bdc87a8b26\",\"zoom\":18.0,\"location\":{\"x\":48.2516403,\"y\":32.40166089999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+ "type": "FeatureCollection",
+ "name": "Nir",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.811Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9638823,
+     38.0516097
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای ویرثق نیر",
+    "address": "استان اردبیل، شهرستان نیر، جاده ویرثق - اسلام آباد، ویرثق",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "39c3266a307791c6f286d71041b13b65",
+    "poi_id": "poi_7877127",
+    "neshan_url": "https://neshan.org/maps/places/39c3266a307791c6f286d71041b13b65",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7877127",
+     "title": "مخابرات روستای ویرثق نیر",
+     "subtitle": "استان اردبیل، شهرستان نیر، جاده ویرثق - اسلام آباد، ویرثق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.96388232019616,
+      "y": 38.051609739800334
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "39c3266a307791c6f286d71041b13b65",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای ویرثق نیر\",\"crowdId\":\"39c3266a307791c6f286d71041b13b65\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.96388232019616,\"y\":38.051609739800334}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای ویرثق نیر\",\"crowdId\":\"39c3266a307791c6f286d71041b13b65\",\"zoom\":18.0,\"location\":{\"x\":47.96388232019616,\"y\":38.051609739800334}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0054084,
+     38.0353077
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان نیر_اردبیل",
+    "address": "استان اردبیل، نیر، بلوار بسیج، صادقی",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/956/2096800_9097506_Thumbnail.jpeg"
+    ],
+    "hash_id": "9567c51827f5809dfe1811765a981b9d",
+    "poi_id": "poi_1136785",
+    "neshan_url": "https://neshan.org/maps/places/9567c51827f5809dfe1811765a981b9d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1136785",
+     "title": "مخابرات شهرستان نیر_اردبیل",
+     "subtitle": "استان اردبیل، نیر، بلوار بسیج، صادقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.00540843243595,
+      "y": 38.035307654666674
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9567c51827f5809dfe1811765a981b9d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/956/2096800_9097506_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان نیر_اردبیل\",\"crowdId\":\"9567c51827f5809dfe1811765a981b9d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.00540843243595,\"y\":38.035307654666674}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان نیر_اردبیل\",\"crowdId\":\"9567c51827f5809dfe1811765a981b9d\",\"zoom\":18.0,\"location\":{\"x\":48.00540843243595,\"y\":38.035307654666674}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0620414,
+     38.0637686
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شیرین بلاغ نیر",
+    "address": "استان اردبیل، شهرستان نیر، جاده روستای دیمان، شهید بنامعلی محمدزاده",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "7fe4e7d0c5e93c7c879d3f675b96b744",
+    "poi_id": "poi_1652340",
+    "neshan_url": "https://neshan.org/maps/places/7fe4e7d0c5e93c7c879d3f675b96b744",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1652340",
+     "title": "مخابرات شیرین بلاغ نیر",
+     "subtitle": "استان اردبیل، شهرستان نیر، جاده روستای دیمان، شهید بنامعلی محمدزاده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.06204141095409,
+      "y": 38.06376857728091
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7fe4e7d0c5e93c7c879d3f675b96b744",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شیرین بلاغ نیر\",\"crowdId\":\"7fe4e7d0c5e93c7c879d3f675b96b744\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.06204141095409,\"y\":38.06376857728091}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شیرین بلاغ نیر\",\"crowdId\":\"7fe4e7d0c5e93c7c879d3f675b96b744\",\"zoom\":18.0,\"location\":{\"x\":48.06204141095409,\"y\":38.06376857728091}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2262,
+     37.9709
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خوراییم",
+    "address": "استان اردبیل، شهرستان نیر، بخش کوراییم، جاده کورائیم - اردبیل، خوراییم",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "46130094176c4bffc9f36bf282de5655",
+    "poi_id": "poi_8408492",
+    "neshan_url": "https://neshan.org/maps/places/46130094176c4bffc9f36bf282de5655",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8408492",
+     "title": "مخابرات خوراییم",
+     "subtitle": "استان اردبیل، شهرستان نیر، بخش کوراییم، جاده کورائیم - اردبیل، خوراییم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.226199993286855,
+      "y": 37.970899995489795
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "46130094176c4bffc9f36bf282de5655",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خوراییم\",\"crowdId\":\"46130094176c4bffc9f36bf282de5655\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.226199993286855,\"y\":37.970899995489795}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خوراییم\",\"location\":{\"x\":48.226199993286855,\"y\":37.970899995489795},\"crowdId\":\"46130094176c4bffc9f36bf282de5655\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خوراییم\",\"crowdId\":\"46130094176c4bffc9f36bf282de5655\",\"zoom\":18.0,\"location\":{\"x\":48.226199993286855,\"y\":37.970899995489795}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0581328,
+     37.9529935
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای کورعباسلو",
+    "address": "استان اردبیل، شهرستان نیر، بخش کوراییم",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/e12/2554841_11484573_Thumbnail.jpeg"
+    ],
+    "hash_id": "e12c1cde1a39a452a2839d2ac58e5041",
+    "poi_id": "poi_5888202",
+    "neshan_url": "https://neshan.org/maps/places/e12c1cde1a39a452a2839d2ac58e5041",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5888202",
+     "title": "مخابرات روستای کورعباسلو",
+     "subtitle": "استان اردبیل، شهرستان نیر، بخش کوراییم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.05813281862743,
+      "y": 37.952993516384744
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e12c1cde1a39a452a2839d2ac58e5041",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e12/2554841_11484573_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای کورعباسلو\",\"crowdId\":\"e12c1cde1a39a452a2839d2ac58e5041\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.05813281862743,\"y\":37.952993516384744}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای کورعباسلو\",\"location\":{\"x\":48.05813281862743,\"y\":37.952993516384744},\"crowdId\":\"e12c1cde1a39a452a2839d2ac58e5041\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای کورعباسلو\",\"crowdId\":\"e12c1cde1a39a452a2839d2ac58e5041\",\"zoom\":18.0,\"location\":{\"x\":48.05813281862743,\"y\":37.952993516384744}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0139726,
+     37.9326948
+    ]
+   },
+   "properties": {
+    "name": "مخابرات  مشتقین ",
+    "address": "استان اردبیل، شهرستان نیر، بخش کوراییم",
+    "address_city": null,
+    "county": "Nir",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c1dae7971e84986dfb6e925f0667df87",
+    "poi_id": "poi_6659730",
+    "neshan_url": "https://neshan.org/maps/places/c1dae7971e84986dfb6e925f0667df87",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6659730",
+     "title": "مخابرات  مشتقین ",
+     "subtitle": "استان اردبیل، شهرستان نیر، بخش کوراییم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.013972628440946,
+      "y": 37.93269478490699
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c1dae7971e84986dfb6e925f0667df87",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات  مشتقین \",\"crowdId\":\"c1dae7971e84986dfb6e925f0667df87\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.013972628440946,\"y\":37.93269478490699}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات  مشتقین \",\"location\":{\"x\":48.013972628440946,\"y\":37.93269478490699},\"crowdId\":\"c1dae7971e84986dfb6e925f0667df87\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات  مشتقین \",\"crowdId\":\"c1dae7971e84986dfb6e925f0667df87\",\"zoom\":18.0,\"location\":{\"x\":48.013972628440946,\"y\":37.93269478490699}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

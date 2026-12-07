@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "name": "Anbarabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.878Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.842307,
+     28.473888
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات عنبرآباد",
+    "address": "استان کرمان، عنبرآباد، ‫بلوار امام خمینی، فلسطین شمالی",
+    "address_city": null,
+    "county": "Anbarabad",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dabd88577ad5f2caed136771507f2442",
+    "poi_id": "poi_8496908",
+    "neshan_url": "https://neshan.org/maps/places/dabd88577ad5f2caed136771507f2442",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8496908",
+     "title": "اداره مخابرات عنبرآباد",
+     "subtitle": "استان کرمان، عنبرآباد، ‫بلوار امام خمینی، فلسطین شمالی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.84230699194829,
+      "y": 28.47388799636291
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dabd88577ad5f2caed136771507f2442",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات عنبرآباد\",\"crowdId\":\"dabd88577ad5f2caed136771507f2442\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.84230699194829,\"y\":28.47388799636291}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات عنبرآباد\",\"crowdId\":\"dabd88577ad5f2caed136771507f2442\",\"zoom\":18.0,\"location\":{\"x\":57.84230699194829,\"y\":28.47388799636291}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

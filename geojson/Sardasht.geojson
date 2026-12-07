@@ -1,0 +1,371 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sardasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.840Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.373837,
+     36.3998843
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات میرآباد",
+    "address": "اذربایجان غربی، میراباد، امام",
+    "address_city": null,
+    "county": "Sardasht",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7bb1b436e934ce1d40c665976da2aff8",
+    "poi_id": "poi_6029168",
+    "neshan_url": "https://neshan.org/maps/places/7bb1b436e934ce1d40c665976da2aff8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6029168",
+     "title": "اداره مخابرات میرآباد",
+     "subtitle": "اذربایجان غربی، میراباد، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.37383704251926,
+      "y": 36.39988429432415
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7bb1b436e934ce1d40c665976da2aff8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات میرآباد\",\"crowdId\":\"7bb1b436e934ce1d40c665976da2aff8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.37383704251926,\"y\":36.39988429432415,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات میرآباد\",\"location\":{\"x\":45.37383704251926,\"y\":36.39988429432415,\"valid\":true},\"crowdId\":\"7bb1b436e934ce1d40c665976da2aff8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات میرآباد\",\"crowdId\":\"7bb1b436e934ce1d40c665976da2aff8\",\"zoom\":18.0,\"location\":{\"x\":45.37383704251926,\"y\":36.39988429432415,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.481822,
+     36.154619
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سردشت",
+    "address": "اذربایجان غربی، سردشت، امام خمینی شرقی",
+    "address_city": null,
+    "county": "Sardasht",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/83c/2687956_12178111_Thumbnail.jpeg"
+    ],
+    "hash_id": "83cf0cb89839f9ab7b7295acda2eafcf",
+    "poi_id": "poi_7949347",
+    "neshan_url": "https://neshan.org/maps/places/83cf0cb89839f9ab7b7295acda2eafcf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7949347",
+     "title": "مخابرات سردشت",
+     "subtitle": "اذربایجان غربی، سردشت، امام خمینی شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.48182200273132,
+      "y": 36.15461897578073
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "83cf0cb89839f9ab7b7295acda2eafcf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/83c/2687956_12178111_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سردشت\",\"crowdId\":\"83cf0cb89839f9ab7b7295acda2eafcf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.48182200273132,\"y\":36.15461897578073,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سردشت\",\"location\":{\"x\":45.48182200273132,\"y\":36.15461897578073,\"valid\":true},\"crowdId\":\"83cf0cb89839f9ab7b7295acda2eafcf\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سردشت\",\"crowdId\":\"83cf0cb89839f9ab7b7295acda2eafcf\",\"zoom\":18.0,\"location\":{\"x\":45.48182200273132,\"y\":36.15461897578073,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.4803599,
+     36.1539914
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات سردشت",
+    "address": "اذربایجان غربی، سردشت، حافظ، هه وار 1",
+    "address_city": null,
+    "county": "Sardasht",
+    "province": "آذربایجان غربی",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/5f8/207933_494724_Thumbnail.jpeg"
+    ],
+    "hash_id": "5f84007a01ec7992ec2da4233b3c1204",
+    "poi_id": "poi_5881761",
+    "neshan_url": "https://neshan.org/maps/places/5f84007a01ec7992ec2da4233b3c1204",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5881761",
+     "title": "مهمانسرای مخابرات سردشت",
+     "subtitle": "اذربایجان غربی، سردشت، حافظ، هه وار 1",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 45.4803599,
+      "y": 36.1539914
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "5f84007a01ec7992ec2da4233b3c1204",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5f8/207933_494724_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات سردشت\",\"crowdId\":\"5f84007a01ec7992ec2da4233b3c1204\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.4803599,\"y\":36.1539914,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات سردشت\",\"location\":{\"x\":45.4803599,\"y\":36.1539914,\"valid\":true},\"crowdId\":\"5f84007a01ec7992ec2da4233b3c1204\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات سردشت\",\"crowdId\":\"5f84007a01ec7992ec2da4233b3c1204\",\"zoom\":19.0,\"location\":{\"x\":45.4803599,\"y\":36.1539914,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

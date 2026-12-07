@@ -1,0 +1,761 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khoramshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.796Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1937853,
+     30.4146606
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قدس",
+    "address": "خوزستان، خرمشهر، بلوار علی ابن ابی طالب",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986153530000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "7b842b9b491e9fcb8c28dbb1af068f4c",
+    "poi_id": "poi_5778902",
+    "neshan_url": "https://neshan.org/maps/places/7b842b9b491e9fcb8c28dbb1af068f4c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5778902",
+     "title": "مرکز مخابرات قدس",
+     "subtitle": "خوزستان، خرمشهر، بلوار علی ابن ابی طالب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.19378534405081,
+      "y": 30.414660626461576
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7b842b9b491e9fcb8c28dbb1af068f4c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قدس\",\"crowdId\":\"7b842b9b491e9fcb8c28dbb1af068f4c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.19378534405081,\"y\":30.414660626461576}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+986153530000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قدس\",\"crowdId\":\"7b842b9b491e9fcb8c28dbb1af068f4c\",\"zoom\":18.0,\"location\":{\"x\":48.19378534405081,\"y\":30.414660626461576}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1918561,
+     30.4534541
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خوزستان، خرمشهر، کمربندی شهدای گمنام، منتظری 3",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "99761462ca374d0accf133ccc2322dc9",
+    "poi_id": "poi_5854361",
+    "neshan_url": "https://neshan.org/maps/places/99761462ca374d0accf133ccc2322dc9",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5854361",
+     "title": "اداره مخابرات",
+     "subtitle": "خوزستان، خرمشهر، کمربندی شهدای گمنام، منتظری 3",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.19185606854908,
+      "y": 30.453454067370988
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "99761462ca374d0accf133ccc2322dc9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"99761462ca374d0accf133ccc2322dc9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.19185606854908,\"y\":30.453454067370988}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"99761462ca374d0accf133ccc2322dc9\",\"zoom\":18.0,\"location\":{\"x\":48.19185606854908,\"y\":30.453454067370988}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.174153,
+     30.4333597
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز امام خرمشهر",
+    "address": "خوزستان، خرمشهر، بلوار نقدی",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b711636099752a4676d696563343e90f",
+    "poi_id": "poi_520461",
+    "neshan_url": "https://neshan.org/maps/places/b711636099752a4676d696563343e90f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_520461",
+     "title": "مخابرات مرکز امام خرمشهر",
+     "subtitle": "خوزستان، خرمشهر، بلوار نقدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.17415303887211,
+      "y": 30.433359734862822
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b711636099752a4676d696563343e90f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز امام خرمشهر\",\"crowdId\":\"b711636099752a4676d696563343e90f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.17415303887211,\"y\":30.433359734862822}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز امام خرمشهر\",\"crowdId\":\"b711636099752a4676d696563343e90f\",\"zoom\":18.0,\"location\":{\"x\":48.17415303887211,\"y\":30.433359734862822}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1740627,
+     30.4332039
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات مرکزى شهرستان خرمشهر",
+    "address": "خوزستان، خرمشهر، فردوسی، نقدی",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bec40d0aba055733d0919caa3d0f606f",
+    "poi_id": "poi_8609374",
+    "neshan_url": "https://neshan.org/maps/places/bec40d0aba055733d0919caa3d0f606f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8609374",
+     "title": "اداره مخابرات مرکزى شهرستان خرمشهر",
+     "subtitle": "خوزستان، خرمشهر، فردوسی، نقدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.17406272221299,
+      "y": 30.433203943329158
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bec40d0aba055733d0919caa3d0f606f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات مرکزى شهرستان خرمشهر\",\"crowdId\":\"bec40d0aba055733d0919caa3d0f606f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.17406272221299,\"y\":30.433203943329158}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات مرکزى شهرستان خرمشهر\",\"crowdId\":\"bec40d0aba055733d0919caa3d0f606f\",\"zoom\":18.0,\"location\":{\"x\":48.17406272221299,\"y\":30.433203943329158}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1690414,
+     30.4396908
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان خرمشهر",
+    "address": "خوزستان، خرمشهر، بلوار جانباز",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b6f26b96109f594cbf2e3ce6a80e258a",
+    "poi_id": "poi_7936537",
+    "neshan_url": "https://neshan.org/maps/places/b6f26b96109f594cbf2e3ce6a80e258a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7936537",
+     "title": "اداره مخابرات شهرستان خرمشهر",
+     "subtitle": "خوزستان، خرمشهر، بلوار جانباز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.16904144668752,
+      "y": 30.439690815251783
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b6f26b96109f594cbf2e3ce6a80e258a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان خرمشهر\",\"crowdId\":\"b6f26b96109f594cbf2e3ce6a80e258a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.16904144668752,\"y\":30.439690815251783}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان خرمشهر\",\"crowdId\":\"b6f26b96109f594cbf2e3ce6a80e258a\",\"zoom\":18.0,\"location\":{\"x\":48.16904144668752,\"y\":30.439690815251783}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1695141,
+     30.4366898
+    ]
+   },
+   "properties": {
+    "name": "نمایندگی اینترنت مخابرات غزالی فر",
+    "address": "خوزستان، خرمشهر، مولوی",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "06153515115",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0efa2343274208a1e2dea376ac813c03",
+    "poi_id": "poi_376939",
+    "neshan_url": "https://neshan.org/maps/places/0efa2343274208a1e2dea376ac813c03",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_376939",
+     "title": "نمایندگی اینترنت مخابرات غزالی فر",
+     "subtitle": "خوزستان، خرمشهر، مولوی",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 48.1695141,
+      "y": 30.436689799999996
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "0efa2343274208a1e2dea376ac813c03",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"نمایندگی اینترنت مخابرات غزالی فر\",\"crowdId\":\"0efa2343274208a1e2dea376ac813c03\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.1695141,\"y\":30.436689799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06153515115\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایندگی اینترنت مخابرات غزالی فر\",\"location\":{\"x\":48.1695141,\"y\":30.436689799999996,\"valid\":true},\"crowdId\":\"0efa2343274208a1e2dea376ac813c03\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایندگی اینترنت مخابرات غزالی فر\",\"crowdId\":\"0efa2343274208a1e2dea376ac813c03\",\"zoom\":19.0,\"location\":{\"x\":48.1695141,\"y\":30.436689799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1694725,
+     30.4401973
+    ]
+   },
+   "properties": {
+    "name": "مامور سرا مخابرات",
+    "address": "خوزستان، خرمشهر، بلوار رسول اکرم، بلوار جانباز",
+    "address_city": null,
+    "county": "Khoramshahr",
+    "province": "خوزستان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1e87d5e8ea68771b9b56fb127128d876",
+    "poi_id": "poi_47509",
+    "neshan_url": "https://neshan.org/maps/places/1e87d5e8ea68771b9b56fb127128d876",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_47509",
+     "title": "مامور سرا مخابرات",
+     "subtitle": "خوزستان، خرمشهر، بلوار رسول اکرم، بلوار جانباز",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 48.1694725,
+      "y": 30.440197299999998
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "1e87d5e8ea68771b9b56fb127128d876",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مامور سرا مخابرات\",\"crowdId\":\"1e87d5e8ea68771b9b56fb127128d876\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.1694725,\"y\":30.440197299999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مامور سرا مخابرات\",\"location\":{\"x\":48.1694725,\"y\":30.440197299999998,\"valid\":true},\"crowdId\":\"1e87d5e8ea68771b9b56fb127128d876\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مامور سرا مخابرات\",\"crowdId\":\"1e87d5e8ea68771b9b56fb127128d876\",\"zoom\":19.0,\"location\":{\"x\":48.1694725,\"y\":30.440197299999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

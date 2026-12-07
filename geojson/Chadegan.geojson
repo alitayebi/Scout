@@ -1,0 +1,335 @@
+{
+ "type": "FeatureCollection",
+ "name": "Chadegan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.846Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.431831,
+     32.5923077
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اورگان",
+    "address": "استان اصفهان، شهرستان چادگان، بخش چنارود، بارده - اورگان",
+    "address_city": null,
+    "county": "Chadegan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1071301b6227a48365090642a702d728",
+    "poi_id": "poi_2225630",
+    "neshan_url": "https://neshan.org/maps/places/1071301b6227a48365090642a702d728",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2225630",
+     "title": "مخابرات اورگان",
+     "subtitle": "استان اصفهان، شهرستان چادگان، بخش چنارود، بارده - اورگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.43183099999999,
+      "y": 32.592307700000006
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1071301b6227a48365090642a702d728",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اورگان\",\"crowdId\":\"1071301b6227a48365090642a702d728\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.43183099999999,\"y\":32.592307700000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اورگان\",\"location\":{\"x\":50.43183099999999,\"y\":32.592307700000006,\"valid\":true},\"crowdId\":\"1071301b6227a48365090642a702d728\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اورگان\",\"crowdId\":\"1071301b6227a48365090642a702d728\",\"zoom\":18.0,\"location\":{\"x\":50.43183099999999,\"y\":32.592307700000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.625804,
+     32.7698032
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان اصفهان، چادگان، بلوار خرمشهر، شورا",
+    "address_city": null,
+    "county": "Chadegan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "53ed30feb66667ca25f0cea26b181416",
+    "poi_id": "poi_665350",
+    "neshan_url": "https://neshan.org/maps/places/53ed30feb66667ca25f0cea26b181416",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_665350",
+     "title": "اداره مخابرات",
+     "subtitle": "استان اصفهان، چادگان، بلوار خرمشهر، شورا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.62580402207839,
+      "y": 32.769803187934095
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53ed30feb66667ca25f0cea26b181416",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"53ed30feb66667ca25f0cea26b181416\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.62580402207839,\"y\":32.769803187934095}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"53ed30feb66667ca25f0cea26b181416\",\"zoom\":18.0,\"location\":{\"x\":50.62580402207839,\"y\":32.769803187934095}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6612317,
+     32.7608006
+    ]
+   },
+   "properties": {
+    "name": "ویلاهای شرکت مخابرات استان اصفهان",
+    "address": "استان اصفهان، شهرستان چادگان، جاده چادگان",
+    "address_city": null,
+    "county": "Chadegan",
+    "province": "اصفهان",
+    "category": "تفریح و سرگرمی",
+    "category_id": "entertainment",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/dde/1315197_5207904_Thumbnail.jpeg"
+    ],
+    "hash_id": "dde937d44bf120065ec44cd3b712491f",
+    "poi_id": "poi_6672933",
+    "neshan_url": "https://neshan.org/maps/places/dde937d44bf120065ec44cd3b712491f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6672933",
+     "title": "ویلاهای شرکت مخابرات استان اصفهان",
+     "subtitle": "استان اصفهان، شهرستان چادگان، جاده چادگان",
+     "category": "place",
+     "type": "entertainment",
+     "location": {
+      "x": 50.66123166442705,
+      "y": 32.76080061931616
+     },
+     "zoom": 17,
+     "iconUri": "64/entertainment.png",
+     "typeTitle": "تفریح و سرگرمی",
+     "crowdId": "dde937d44bf120065ec44cd3b712491f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/entertainment.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/dde/1315197_5207904_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"ویلاهای شرکت مخابرات استان اصفهان\",\"crowdId\":\"dde937d44bf120065ec44cd3b712491f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.66123166442705,\"y\":32.76080061931616}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ویلاهای شرکت مخابرات استان اصفهان\",\"crowdId\":\"dde937d44bf120065ec44cd3b712491f\",\"zoom\":17.0,\"location\":{\"x\":50.66123166442705,\"y\":32.76080061931616}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

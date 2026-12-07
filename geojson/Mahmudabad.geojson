@@ -1,0 +1,372 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mahmudabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.848Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3539191,
+     36.6491713
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی بیشه کلا",
+    "address": "مازندران، شهرستان محمودآباد، بخش سرخرود، بزرگراه سرخرود - محمودآباد، سرخرود",
+    "address_city": null,
+    "county": "Mahmudabad",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01144847000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/1da/2101615_9121905_Thumbnail.jpeg"
+    ],
+    "hash_id": "1daff27952147a1b2ddf0aa0438ee47d",
+    "poi_id": "poi_7533339",
+    "neshan_url": "https://neshan.org/maps/places/1daff27952147a1b2ddf0aa0438ee47d",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7533339",
+     "title": "مخابرات مرکزی بیشه کلا",
+     "subtitle": "مازندران، شهرستان محمودآباد، بخش سرخرود، بزرگراه سرخرود - محمودآباد، سرخرود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.35391908087409,
+      "y": 36.64917126204664
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1daff27952147a1b2ddf0aa0438ee47d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1da/2101615_9121905_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی بیشه کلا\",\"crowdId\":\"1daff27952147a1b2ddf0aa0438ee47d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.35391908087409,\"y\":36.64917126204664}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"01144847000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی بیشه کلا\",\"crowdId\":\"1daff27952147a1b2ddf0aa0438ee47d\",\"zoom\":18.0,\"location\":{\"x\":52.35391908087409,\"y\":36.64917126204664}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.2644598,
+     36.629871
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مازندران، محمودآباد، امام، نسیم 13",
+    "address_city": null,
+    "county": "Mahmudabad",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/745/228018_543460_Thumbnail.jpeg"
+    ],
+    "hash_id": "745ca4c7891bf41c55ee939e2c8eaeb9",
+    "poi_id": "poi_520096",
+    "neshan_url": "https://neshan.org/maps/places/745ca4c7891bf41c55ee939e2c8eaeb9",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_520096",
+     "title": "مخابرات",
+     "subtitle": "مازندران، محمودآباد، امام، نسیم 13",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.26445984806577,
+      "y": 36.62987100744975
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "745ca4c7891bf41c55ee939e2c8eaeb9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/745/228018_543460_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"745ca4c7891bf41c55ee939e2c8eaeb9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.26445984806577,\"y\":36.62987100744975}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"745ca4c7891bf41c55ee939e2c8eaeb9\",\"zoom\":18.0,\"location\":{\"x\":52.26445984806577,\"y\":36.62987100744975}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4503351,
+     36.6736024
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سرخ رود",
+    "address": "مازندران، سرخرود، بلوار شهدا، بهار",
+    "address_city": null,
+    "county": "Mahmudabad",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+989119204001",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1e1797c7279fa7a7ff52b3a790e86326",
+    "poi_id": "poi_963835",
+    "neshan_url": "https://neshan.org/maps/places/1e1797c7279fa7a7ff52b3a790e86326",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_963835",
+     "title": "اداره مخابرات سرخ رود",
+     "subtitle": "مازندران، سرخرود، بلوار شهدا، بهار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.450335053112646,
+      "y": 36.67360235162291
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1e1797c7279fa7a7ff52b3a790e86326",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سرخ رود\",\"crowdId\":\"1e1797c7279fa7a7ff52b3a790e86326\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.450335053112646,\"y\":36.67360235162291,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989119204001\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات سرخ رود\",\"location\":{\"x\":52.450335053112646,\"y\":36.67360235162291,\"valid\":true},\"crowdId\":\"1e1797c7279fa7a7ff52b3a790e86326\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سرخ رود\",\"crowdId\":\"1e1797c7279fa7a7ff52b3a790e86326\",\"zoom\":18.0,\"location\":{\"x\":52.450335053112646,\"y\":36.67360235162291,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

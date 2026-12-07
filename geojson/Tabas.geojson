@@ -1,0 +1,739 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tabas",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.799Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9222394,
+     33.5940168
+    ]
+   },
+   "properties": {
+    "name": "خدمات کامپیوتری پاکدلان(نمایندگی اینترنت مخابرات)",
+    "address": "استان خراسان جنوبی، طبس، میدان امام خمینی، محمد منتظری. بین منتظری 4 و 6",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "فروشگاه رایانه و لوازم جانبی",
+    "category_id": "hardware_store",
+    "category_group": "place",
+    "phone": "05632832321",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/96a/107739_237283_Thumbnail.jpeg"
+    ],
+    "hash_id": "96a9dd8e198d75969bc00c8668a77086",
+    "poi_id": "poi_5677729",
+    "neshan_url": "https://neshan.org/maps/places/96a9dd8e198d75969bc00c8668a77086",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5677729",
+     "title": "خدمات کامپیوتری پاکدلان(نمایندگی اینترنت مخابرات)",
+     "subtitle": "استان خراسان جنوبی، طبس، میدان امام خمینی، محمد منتظری. بین منتظری 4 و 6",
+     "category": "place",
+     "type": "hardware_store",
+     "location": {
+      "x": 56.9222394,
+      "y": 33.5940168
+     },
+     "zoom": 18,
+     "iconUri": "64/hardware_store.png",
+     "typeTitle": "فروشگاه رایانه و لوازم جانبی",
+     "crowdId": "96a9dd8e198d75969bc00c8668a77086",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/hardware_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/96a/107739_237283_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"خدمات کامپیوتری پاکدلان(نمایندگی اینترنت مخابرات)\",\"crowdId\":\"96a9dd8e198d75969bc00c8668a77086\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.9222394,\"y\":33.5940168,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05632832321\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://zil.ink/pakdelan\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات کامپیوتری پاکدلان(نمایندگی اینترنت مخابرات)\",\"location\":{\"x\":56.9222394,\"y\":33.5940168,\"valid\":true},\"crowdId\":\"96a9dd8e198d75969bc00c8668a77086\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات کامپیوتری پاکدلان(نمایندگی اینترنت مخابرات)\",\"crowdId\":\"96a9dd8e198d75969bc00c8668a77086\",\"zoom\":18.0,\"location\":{\"x\":56.9222394,\"y\":33.5940168,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9249776,
+     33.59461
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان جنوبی، طبس، بلوار امام خمینی، میدان امام خمینی",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6fb9bfee878c185fba3228d18f60fe32",
+    "poi_id": "poi_304890",
+    "neshan_url": "https://neshan.org/maps/places/6fb9bfee878c185fba3228d18f60fe32",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_304890",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان جنوبی، طبس، بلوار امام خمینی، میدان امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.924977612588144,
+      "y": 33.59460995590545
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6fb9bfee878c185fba3228d18f60fe32",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"6fb9bfee878c185fba3228d18f60fe32\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.924977612588144,\"y\":33.59460995590545,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":56.924977612588144,\"y\":33.59460995590545,\"valid\":true},\"crowdId\":\"6fb9bfee878c185fba3228d18f60fe32\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"6fb9bfee878c185fba3228d18f60fe32\",\"zoom\":18.0,\"location\":{\"x\":56.924977612588144,\"y\":33.59460995590545,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.1917028,
+     33.3869133
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان طبس",
+    "address": "خراسان جنوبی، شهرستان طبس، بخش دیهوک، طبس - دیهوک، جاده امام زاده سید حسین",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "26c3222944a5396db44cb5cfb32ac207",
+    "poi_id": "poi_5904751",
+    "neshan_url": "https://neshan.org/maps/places/26c3222944a5396db44cb5cfb32ac207",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5904751",
+     "title": "اداره مخابرات شهرستان طبس",
+     "subtitle": "خراسان جنوبی، شهرستان طبس، بخش دیهوک، طبس - دیهوک، جاده امام زاده سید حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.191702762924365,
+      "y": 33.386913254542506
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "26c3222944a5396db44cb5cfb32ac207",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان طبس\",\"crowdId\":\"26c3222944a5396db44cb5cfb32ac207\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.191702762924365,\"y\":33.386913254542506,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان طبس\",\"location\":{\"x\":57.191702762924365,\"y\":33.386913254542506,\"valid\":true},\"crowdId\":\"26c3222944a5396db44cb5cfb32ac207\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان طبس\",\"crowdId\":\"26c3222944a5396db44cb5cfb32ac207\",\"zoom\":18.0,\"location\":{\"x\":57.191702762924365,\"y\":33.386913254542506,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9579466,
+     33.4403912
+    ]
+   },
+   "properties": {
+    "name": "پست بانک و مرکز مخابرات",
+    "address": "خراسان جنوبی، شهرستان طبس، کریت",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9b74cdf9d7ca253502ea8b99603aa967",
+    "poi_id": "poi_424905",
+    "neshan_url": "https://neshan.org/maps/places/9b74cdf9d7ca253502ea8b99603aa967",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_424905",
+     "title": "پست بانک و مرکز مخابرات",
+     "subtitle": "خراسان جنوبی، شهرستان طبس، کریت",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 56.9579466,
+      "y": 33.4403912
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "9b74cdf9d7ca253502ea8b99603aa967",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"9b74cdf9d7ca253502ea8b99603aa967\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.9579466,\"y\":33.4403912,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"location\":{\"x\":56.9579466,\"y\":33.4403912,\"valid\":true},\"crowdId\":\"9b74cdf9d7ca253502ea8b99603aa967\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"9b74cdf9d7ca253502ea8b99603aa967\",\"zoom\":18.0,\"location\":{\"x\":56.9579466,\"y\":33.4403912,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9342125,
+     33.6083618
+    ]
+   },
+   "properties": {
+    "name": "شرکت نوین رایانه گلشن تجهیزات مخابراتی",
+    "address": "خراسان جنوبی، طبس، بلوار شهید مطهری، بلوار شهید صدوقی (شهرک شهید صدوقی)",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "05632835696",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e9e510246586aa386533463fe170442b",
+    "poi_id": "poi_1176530",
+    "neshan_url": "https://neshan.org/maps/places/e9e510246586aa386533463fe170442b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1176530",
+     "title": "شرکت نوین رایانه گلشن تجهیزات مخابراتی",
+     "subtitle": "خراسان جنوبی، طبس، بلوار شهید مطهری، بلوار شهید صدوقی (شهرک شهید صدوقی)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 56.93421251091096,
+      "y": 33.608361795733245
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "e9e510246586aa386533463fe170442b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت نوین رایانه گلشن تجهیزات مخابراتی\",\"crowdId\":\"e9e510246586aa386533463fe170442b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.93421251091096,\"y\":33.608361795733245,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05632835696\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت نوین رایانه گلشن تجهیزات مخابراتی\",\"location\":{\"x\":56.93421251091096,\"y\":33.608361795733245,\"valid\":true},\"crowdId\":\"e9e510246586aa386533463fe170442b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت نوین رایانه گلشن تجهیزات مخابراتی\",\"crowdId\":\"e9e510246586aa386533463fe170442b\",\"zoom\":20.0,\"location\":{\"x\":56.93421251091096,\"y\":33.608361795733245,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9148577,
+     33.5971646
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرا مخابرات طبس",
+    "address": "خراسان جنوبی، طبس، امام رضا، جوان غربی، 22 بهمن شمالی، 22 بهمن شمالی 1 (شهرک ولی عصر)",
+    "address_city": null,
+    "county": "Tabas",
+    "province": "خراسان جنوبی",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b845af6b3544fe3656dd12725277ffc2",
+    "poi_id": "poi_6919125",
+    "neshan_url": "https://neshan.org/maps/places/b845af6b3544fe3656dd12725277ffc2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6919125",
+     "title": "مهمانسرا مخابرات طبس",
+     "subtitle": "خراسان جنوبی، طبس، امام رضا، جوان غربی، 22 بهمن شمالی، 22 بهمن شمالی 1 (شهرک ولی عصر)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 56.914857668268766,
+      "y": 33.59716462331144
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "b845af6b3544fe3656dd12725277ffc2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرا مخابرات طبس\",\"crowdId\":\"b845af6b3544fe3656dd12725277ffc2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.914857668268766,\"y\":33.59716462331144,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرا مخابرات طبس\",\"location\":{\"x\":56.914857668268766,\"y\":33.59716462331144,\"valid\":true},\"crowdId\":\"b845af6b3544fe3656dd12725277ffc2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرا مخابرات طبس\",\"crowdId\":\"b845af6b3544fe3656dd12725277ffc2\",\"zoom\":19.0,\"location\":{\"x\":56.914857668268766,\"y\":33.59716462331144,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

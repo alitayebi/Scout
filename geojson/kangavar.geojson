@@ -1,0 +1,445 @@
+{
+ "type": "FeatureCollection",
+ "name": "kangavar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.846Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9645857,
+     34.5033896
+    ]
+   },
+   "properties": {
+    "name": "مخابرات (مرکز تلفن شهری)",
+    "address": "استان کرمانشاه، کنگاور، امام خمینی",
+    "address_city": null,
+    "county": "kangavar",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08348228989",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3bc/254761_601901_Thumbnail.jpeg"
+    ],
+    "hash_id": "3bc9a157fa668f935d5da518119cd9c7",
+    "poi_id": "poi_5673932",
+    "neshan_url": "https://neshan.org/maps/places/3bc9a157fa668f935d5da518119cd9c7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5673932",
+     "title": "مخابرات (مرکز تلفن شهری)",
+     "subtitle": "استان کرمانشاه، کنگاور، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.96458573078412,
+      "y": 34.50338960280196
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3bc9a157fa668f935d5da518119cd9c7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3bc/254761_601901_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات (مرکز تلفن شهری)\",\"crowdId\":\"3bc9a157fa668f935d5da518119cd9c7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.96458573078412,\"y\":34.50338960280196,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08348228989\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات (مرکز تلفن شهری)\",\"location\":{\"x\":47.96458573078412,\"y\":34.50338960280196,\"valid\":true},\"crowdId\":\"3bc9a157fa668f935d5da518119cd9c7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات (مرکز تلفن شهری)\",\"crowdId\":\"3bc9a157fa668f935d5da518119cd9c7\",\"zoom\":18.0,\"location\":{\"x\":47.96458573078412,\"y\":34.50338960280196,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9659223,
+     34.5016709
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمانشاه، کنگاور، بلوار انقلاب، شهدای مدافع حرم",
+    "address_city": null,
+    "county": "kangavar",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08348222929",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fca/255143_602847_Thumbnail.jpeg"
+    ],
+    "hash_id": "fca7b8fde1676e77230441d0d7e77101",
+    "poi_id": "poi_5670954",
+    "neshan_url": "https://neshan.org/maps/places/fca7b8fde1676e77230441d0d7e77101",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5670954",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمانشاه، کنگاور، بلوار انقلاب، شهدای مدافع حرم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.965922307763286,
+      "y": 34.50167091736013
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fca7b8fde1676e77230441d0d7e77101",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fca/255143_602847_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"fca7b8fde1676e77230441d0d7e77101\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.965922307763286,\"y\":34.50167091736013,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08348222929\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":47.965922307763286,\"y\":34.50167091736013,\"valid\":true},\"crowdId\":\"fca7b8fde1676e77230441d0d7e77101\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"fca7b8fde1676e77230441d0d7e77101\",\"zoom\":18.0,\"location\":{\"x\":47.965922307763286,\"y\":34.50167091736013,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9277157,
+     34.4532375
+    ]
+   },
+   "properties": {
+    "name": "پست بانک ومخابرات کرماجان",
+    "address": "استان کرمانشاه، شهرستان کنگاور، بزرگراه کرمانشاه - همدان، جاده کرماجان",
+    "address_city": null,
+    "county": "kangavar",
+    "province": "کرمانشاه",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "08348172000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "69460fe416a6f7c2fb896fb2ebb9fdbe",
+    "poi_id": "poi_219131",
+    "neshan_url": "https://neshan.org/maps/places/69460fe416a6f7c2fb896fb2ebb9fdbe",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_219131",
+     "title": "پست بانک ومخابرات کرماجان",
+     "subtitle": "استان کرمانشاه، شهرستان کنگاور، بزرگراه کرمانشاه - همدان، جاده کرماجان",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 47.92771570000001,
+      "y": 34.4532375
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "69460fe416a6f7c2fb896fb2ebb9fdbe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک ومخابرات کرماجان\",\"crowdId\":\"69460fe416a6f7c2fb896fb2ebb9fdbe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.92771570000001,\"y\":34.4532375,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08348172000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک ومخابرات کرماجان\",\"location\":{\"x\":47.92771570000001,\"y\":34.4532375,\"valid\":true},\"crowdId\":\"69460fe416a6f7c2fb896fb2ebb9fdbe\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک ومخابرات کرماجان\",\"crowdId\":\"69460fe416a6f7c2fb896fb2ebb9fdbe\",\"zoom\":18.0,\"location\":{\"x\":47.92771570000001,\"y\":34.4532375,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

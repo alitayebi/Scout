@@ -1,0 +1,113 @@
+{
+ "type": "FeatureCollection",
+ "name": "_بدون_منطقه",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.885Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.2011367,
+     34.34664
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "افغانستان",
+    "address_city": null,
+    "county": null,
+    "province": null,
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "82a3685095698ca42aa836528f1a7d11",
+    "poi_id": "poi_172497",
+    "neshan_url": "https://neshan.org/maps/places/82a3685095698ca42aa836528f1a7d11",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_172497",
+     "title": "مخابرات",
+     "subtitle": "افغانستان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.2011367,
+      "y": 34.34664
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "82a3685095698ca42aa836528f1a7d11",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"82a3685095698ca42aa836528f1a7d11\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.2011367,\"y\":34.34664}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"82a3685095698ca42aa836528f1a7d11\",\"zoom\":18.0,\"location\":{\"x\":62.2011367,\"y\":34.34664}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

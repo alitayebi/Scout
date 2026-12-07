@@ -1,0 +1,128 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ramsar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.888Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5700591,
+     36.8121446
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات گرسماسر",
+    "address": "مازندران، شهرستان رامسر، جنت رودبار",
+    "address_city": null,
+    "county": "Ramsar",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "feea41d1cfed28c3c3d09e46f54dc98c",
+    "poi_id": "poi_6116720",
+    "neshan_url": "https://neshan.org/maps/places/feea41d1cfed28c3c3d09e46f54dc98c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6116720",
+     "title": "مرکز مخابرات گرسماسر",
+     "subtitle": "مازندران، شهرستان رامسر، جنت رودبار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.57005911333612,
+      "y": 36.81214459335884
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "feea41d1cfed28c3c3d09e46f54dc98c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات گرسماسر\",\"crowdId\":\"feea41d1cfed28c3c3d09e46f54dc98c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.57005911333612,\"y\":36.81214459335884}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات گرسماسر\",\"location\":{\"x\":50.57005911333612,\"y\":36.81214459335884},\"crowdId\":\"feea41d1cfed28c3c3d09e46f54dc98c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات گرسماسر\",\"crowdId\":\"feea41d1cfed28c3c3d09e46f54dc98c\",\"zoom\":18.0,\"location\":{\"x\":50.57005911333612,\"y\":36.81214459335884}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

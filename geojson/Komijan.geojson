@@ -1,0 +1,238 @@
+{
+ "type": "FeatureCollection",
+ "name": "Komijan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.866Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3266057,
+     34.7257388
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کمیجان",
+    "address": "مرکزی، کمیجان، یادگار امام، حسن اباد",
+    "address_city": null,
+    "county": "Komijan",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5cae3fdbde5121174d49531dd7bb2d55",
+    "poi_id": "poi_6206148",
+    "neshan_url": "https://neshan.org/maps/places/5cae3fdbde5121174d49531dd7bb2d55",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6206148",
+     "title": "مخابرات کمیجان",
+     "subtitle": "مرکزی، کمیجان، یادگار امام، حسن اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.32660569047145,
+      "y": 34.725738795155806
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5cae3fdbde5121174d49531dd7bb2d55",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کمیجان\",\"crowdId\":\"5cae3fdbde5121174d49531dd7bb2d55\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.32660569047145,\"y\":34.725738795155806,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کمیجان\",\"location\":{\"x\":49.32660569047145,\"y\":34.725738795155806,\"valid\":true},\"crowdId\":\"5cae3fdbde5121174d49531dd7bb2d55\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کمیجان\",\"crowdId\":\"5cae3fdbde5121174d49531dd7bb2d55\",\"zoom\":18.0,\"location\":{\"x\":49.32660569047145,\"y\":34.725738795155806,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2551286,
+     34.8452968
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چهرقان",
+    "address": "مرکزی، شهرستان کمیجان، بخش میلاجرد",
+    "address_city": null,
+    "county": "Komijan",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "73852a23f59e41defd3c9f1748f4194b",
+    "poi_id": "poi_6201347",
+    "neshan_url": "https://neshan.org/maps/places/73852a23f59e41defd3c9f1748f4194b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6201347",
+     "title": "مخابرات چهرقان",
+     "subtitle": "مرکزی، شهرستان کمیجان، بخش میلاجرد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.25512863195123,
+      "y": 34.845296780893634
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "73852a23f59e41defd3c9f1748f4194b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چهرقان\",\"crowdId\":\"73852a23f59e41defd3c9f1748f4194b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.25512863195123,\"y\":34.845296780893634}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات چهرقان\",\"location\":{\"x\":49.25512863195123,\"y\":34.845296780893634},\"crowdId\":\"73852a23f59e41defd3c9f1748f4194b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چهرقان\",\"crowdId\":\"73852a23f59e41defd3c9f1748f4194b\",\"zoom\":18.0,\"location\":{\"x\":49.25512863195123,\"y\":34.845296780893634}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

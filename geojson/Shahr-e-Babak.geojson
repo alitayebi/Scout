@@ -1,0 +1,573 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shahr-e-Babak",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.815Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1723031,
+     30.0460312
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان کرمان، شهرستان شهربابک، بزرگراه سیرجان - شهر بابک، جاده اشکور محمد اباد، بلوار شهدا، جاده سهراب اشکور",
+    "address_city": null,
+    "county": "Shahr-e-Babak",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b748f6c86d1a6bb775d8fdee09c82b30",
+    "poi_id": "poi_6235783",
+    "neshan_url": "https://neshan.org/maps/places/b748f6c86d1a6bb775d8fdee09c82b30",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6235783",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان کرمان، شهرستان شهربابک، بزرگراه سیرجان - شهر بابک، جاده اشکور محمد اباد، بلوار شهدا، جاده سهراب اشکور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.17230313470288,
+      "y": 30.04603118251601
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b748f6c86d1a6bb775d8fdee09c82b30",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"b748f6c86d1a6bb775d8fdee09c82b30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.17230313470288,\"y\":30.04603118251601,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":55.17230313470288,\"y\":30.04603118251601,\"valid\":true},\"crowdId\":\"b748f6c86d1a6bb775d8fdee09c82b30\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"b748f6c86d1a6bb775d8fdee09c82b30\",\"zoom\":18.0,\"location\":{\"x\":55.17230313470288,\"y\":30.04603118251601,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.130682,
+     30.111165
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمان، شهر بابک، بلوار فردوسی",
+    "address_city": null,
+    "county": "Shahr-e-Babak",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "63f7ba13893aabe5885b66edce1fdd92",
+    "poi_id": "poi_8572218",
+    "neshan_url": "https://neshan.org/maps/places/63f7ba13893aabe5885b66edce1fdd92",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8572218",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمان، شهر بابک، بلوار فردوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.130681992325755,
+      "y": 30.11116499619468
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "63f7ba13893aabe5885b66edce1fdd92",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"63f7ba13893aabe5885b66edce1fdd92\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.130681992325755,\"y\":30.11116499619468,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":55.130681992325755,\"y\":30.11116499619468,\"valid\":true},\"crowdId\":\"63f7ba13893aabe5885b66edce1fdd92\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"63f7ba13893aabe5885b66edce1fdd92\",\"zoom\":18.0,\"location\":{\"x\":55.130681992325755,\"y\":30.11116499619468,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1225486,
+     30.1147009
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "استان کرمان، شهر بابک، میدان نماز",
+    "address_city": null,
+    "county": "Shahr-e-Babak",
+    "province": "کرمان",
+    "category": "میدان",
+    "category_id": "town_square",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8b829f84345becb5bfab6a52d6c3b422",
+    "poi_id": "poi_408073",
+    "neshan_url": "https://neshan.org/maps/places/8b829f84345becb5bfab6a52d6c3b422",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_408073",
+     "title": "میدان مخابرات",
+     "subtitle": "استان کرمان، شهر بابک، میدان نماز",
+     "category": "place",
+     "type": "town_square",
+     "location": {
+      "x": 55.12254861702024,
+      "y": 30.11470089262138
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "میدان",
+     "crowdId": "8b829f84345becb5bfab6a52d6c3b422",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"میدان مخابرات\",\"crowdId\":\"8b829f84345becb5bfab6a52d6c3b422\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.12254861702024,\"y\":30.11470089262138,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"location\":{\"x\":55.12254861702024,\"y\":30.11470089262138,\"valid\":true},\"crowdId\":\"8b829f84345becb5bfab6a52d6c3b422\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"crowdId\":\"8b829f84345becb5bfab6a52d6c3b422\",\"zoom\":18.0,\"location\":{\"x\":55.12254861702024,\"y\":30.11470089262138,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.419942,
+     30.0061925
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، خاتون اباد، بزرگراه رفسنجان - شهر بابک، بلوار شهدای خیبر",
+    "address_city": null,
+    "county": "Shahr-e-Babak",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d45ef6887b83e5039f33ed37c195f442",
+    "poi_id": "poi_1479655",
+    "neshan_url": "https://neshan.org/maps/places/d45ef6887b83e5039f33ed37c195f442",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1479655",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، خاتون اباد، بزرگراه رفسنجان - شهر بابک، بلوار شهدای خیبر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.41994200882055,
+      "y": 30.00619254936035
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d45ef6887b83e5039f33ed37c195f442",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"d45ef6887b83e5039f33ed37c195f442\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.41994200882055,\"y\":30.00619254936035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":55.41994200882055,\"y\":30.00619254936035,\"valid\":true},\"crowdId\":\"d45ef6887b83e5039f33ed37c195f442\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"d45ef6887b83e5039f33ed37c195f442\",\"zoom\":18.0,\"location\":{\"x\":55.41994200882055,\"y\":30.00619254936035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.8794864,
+     30.6936639
+    ]
+   },
+   "properties": {
+    "name": "پست بانک و مرکز مخابرات",
+    "address": "استان کرمان، دهج، بسیج، امامت، امامت 12",
+    "address_city": null,
+    "county": "Shahr-e-Babak",
+    "province": "کرمان",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "464bf096daf6ab8010f4050b46d340e2",
+    "poi_id": "poi_358674",
+    "neshan_url": "https://neshan.org/maps/places/464bf096daf6ab8010f4050b46d340e2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_358674",
+     "title": "پست بانک و مرکز مخابرات",
+     "subtitle": "استان کرمان، دهج، بسیج، امامت، امامت 12",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 54.8794864,
+      "y": 30.693663899999997
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "464bf096daf6ab8010f4050b46d340e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"464bf096daf6ab8010f4050b46d340e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.8794864,\"y\":30.693663899999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"location\":{\"x\":54.8794864,\"y\":30.693663899999997,\"valid\":true},\"crowdId\":\"464bf096daf6ab8010f4050b46d340e2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابرات\",\"crowdId\":\"464bf096daf6ab8010f4050b46d340e2\",\"zoom\":18.0,\"location\":{\"x\":54.8794864,\"y\":30.693663899999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

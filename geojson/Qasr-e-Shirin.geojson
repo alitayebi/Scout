@@ -1,0 +1,4885 @@
+{
+ "type": "FeatureCollection",
+ "name": "Qasr-e-Shirin",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.748Z",
+  "feature_count": 42
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5863724,
+     34.5134625
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56628893",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56628893",
+     "title": "مخابرات",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 45.58637245,
+      "y": 34.5134625
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.58637245,\"y\":34.5134625}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":45.58637245,\"y\":34.5134625}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":14.0,\"location\":{\"x\":45.58637245,\"y\":34.5134625}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5806328,
+     34.5168922
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": null,
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56628893_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56628893_0",
+     "title": "مخابرات",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 45.580632827943504,
+      "y": 34.51689221613336
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.580632827943504,\"y\":34.51689221613336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":45.580632827943504,\"y\":34.51689221613336,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":45.580632827943504,\"y\":34.51689221613336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.4784065,
+     34.3930881
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خسروی",
+    "address": "استان کرمانشاه، شهرستان قصر شیرین، راه کربلا",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c6f993c80687d551170e4f9c3466d75b",
+    "poi_id": "poi_6055298",
+    "neshan_url": "https://neshan.org/maps/places/c6f993c80687d551170e4f9c3466d75b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6055298",
+     "title": "مخابرات خسروی",
+     "subtitle": "استان کرمانشاه، شهرستان قصر شیرین، راه کربلا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.47840654899447,
+      "y": 34.3930880833414
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c6f993c80687d551170e4f9c3466d75b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خسروی\",\"crowdId\":\"c6f993c80687d551170e4f9c3466d75b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.47840654899447,\"y\":34.3930880833414,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خسروی\",\"location\":{\"x\":45.47840654899447,\"y\":34.3930880833414,\"valid\":true},\"crowdId\":\"c6f993c80687d551170e4f9c3466d75b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خسروی\",\"crowdId\":\"c6f993c80687d551170e4f9c3466d75b\",\"zoom\":18.0,\"location\":{\"x\":45.47840654899447,\"y\":34.3930880833414,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5786474,
+     34.5176599
+    ]
+   },
+   "properties": {
+    "name": "نانوایی بربری سهرابی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، راه کربلا (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ffdcce60d0fefba987e268b180bc35b5",
+    "poi_id": "poi_8639493",
+    "neshan_url": "https://neshan.org/maps/places/ffdcce60d0fefba987e268b180bc35b5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8639493",
+     "title": "نانوایی بربری سهرابی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، راه کربلا (محله کد خدا اسد)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 45.57864741951893,
+      "y": 34.517659883681304
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "ffdcce60d0fefba987e268b180bc35b5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی بربری سهرابی\",\"crowdId\":\"ffdcce60d0fefba987e268b180bc35b5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57864741951893,\"y\":34.517659883681304,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی بربری سهرابی\",\"location\":{\"x\":45.57864741951893,\"y\":34.517659883681304,\"valid\":true},\"crowdId\":\"ffdcce60d0fefba987e268b180bc35b5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی بربری سهرابی\",\"crowdId\":\"ffdcce60d0fefba987e268b180bc35b5\",\"zoom\":17.5,\"location\":{\"x\":45.57864741951893,\"y\":34.517659883681304,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.580015,
+     34.515594
+    ]
+   },
+   "properties": {
+    "name": "شرکت واردات خودرو تمدن پویای جهان",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09128324564",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "00c3a0f7be7e4592758849b28f38ee01",
+    "poi_id": "poi_8529597",
+    "neshan_url": "https://neshan.org/maps/places/00c3a0f7be7e4592758849b28f38ee01",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8529597",
+     "title": "شرکت واردات خودرو تمدن پویای جهان",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 45.580014999999996,
+      "y": 34.515594
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "00c3a0f7be7e4592758849b28f38ee01",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت واردات خودرو تمدن پویای جهان\",\"crowdId\":\"00c3a0f7be7e4592758849b28f38ee01\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.580014999999996,\"y\":34.515594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09128324564\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://behtarino.com/p/lfyptbjold\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت واردات خودرو تمدن پویای جهان\",\"location\":{\"x\":45.580014999999996,\"y\":34.515594,\"valid\":true},\"crowdId\":\"00c3a0f7be7e4592758849b28f38ee01\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت واردات خودرو تمدن پویای جهان\",\"crowdId\":\"00c3a0f7be7e4592758849b28f38ee01\",\"zoom\":20.0,\"location\":{\"x\":45.580014999999996,\"y\":34.515594,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.579064,
+     34.516365
+    ]
+   },
+   "properties": {
+    "name": "موکب کارکنان بانک سپه",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "موکب",
+    "category_id": "mukeb",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a1394ed3f378eac06bed1beab5307081",
+    "poi_id": "poi_8455309",
+    "neshan_url": "https://neshan.org/maps/places/a1394ed3f378eac06bed1beab5307081",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8455309",
+     "title": "موکب کارکنان بانک سپه",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+     "category": "place",
+     "type": "mukeb",
+     "location": {
+      "x": 45.579064,
+      "y": 34.516364999999986
+     },
+     "zoom": 20,
+     "iconUri": "64/mukeb.png",
+     "typeTitle": "موکب",
+     "crowdId": "a1394ed3f378eac06bed1beab5307081",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mukeb.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"موکب کارکنان بانک سپه\",\"crowdId\":\"a1394ed3f378eac06bed1beab5307081\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.579064,\"y\":34.516364999999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موکب کارکنان بانک سپه\",\"location\":{\"x\":45.579064,\"y\":34.516364999999986,\"valid\":true},\"crowdId\":\"a1394ed3f378eac06bed1beab5307081\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موکب کارکنان بانک سپه\",\"crowdId\":\"a1394ed3f378eac06bed1beab5307081\",\"zoom\":20.0,\"location\":{\"x\":45.579064,\"y\":34.516364999999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5812245,
+     34.5167065
+    ]
+   },
+   "properties": {
+    "name": "خشکشویی رضا",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "خشکشویی",
+    "category_id": "laundry",
+    "category_group": "place",
+    "phone": "09187340209",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/b12/1584771_6496764_Thumbnail.jpeg"
+    ],
+    "hash_id": "b1238fce590236f75648e21fdaa50d1b",
+    "poi_id": "poi_7112730",
+    "neshan_url": "https://neshan.org/maps/places/b1238fce590236f75648e21fdaa50d1b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7112730",
+     "title": "خشکشویی رضا",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "laundry",
+     "location": {
+      "x": 45.58122448425512,
+      "y": 34.516706459811985
+     },
+     "zoom": 19,
+     "iconUri": "64/laundry.png",
+     "typeTitle": "خشکشویی",
+     "crowdId": "b1238fce590236f75648e21fdaa50d1b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/laundry.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b12/1584771_6496764_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خشکشویی رضا\",\"crowdId\":\"b1238fce590236f75648e21fdaa50d1b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58122448425512,\"y\":34.516706459811985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09187340209\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خشکشویی رضا\",\"location\":{\"x\":45.58122448425512,\"y\":34.516706459811985,\"valid\":true},\"crowdId\":\"b1238fce590236f75648e21fdaa50d1b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خشکشویی رضا\",\"crowdId\":\"b1238fce590236f75648e21fdaa50d1b\",\"zoom\":19.0,\"location\":{\"x\":45.58122448425512,\"y\":34.516706459811985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5798752,
+     34.5175535
+    ]
+   },
+   "properties": {
+    "name": "سیگار فروشی و دخانیات طاها",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09189349004",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c5a481190d99f9b0bb5af5bc0852a162",
+    "poi_id": "poi_7635642",
+    "neshan_url": "https://neshan.org/maps/places/c5a481190d99f9b0bb5af5bc0852a162",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7635642",
+     "title": "سیگار فروشی و دخانیات طاها",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 45.57987519686812,
+      "y": 34.51755354396082
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "c5a481190d99f9b0bb5af5bc0852a162",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سیگار فروشی و دخانیات طاها\",\"crowdId\":\"c5a481190d99f9b0bb5af5bc0852a162\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57987519686812,\"y\":34.51755354396082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09189349004\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سیگار فروشی و دخانیات طاها\",\"location\":{\"x\":45.57987519686812,\"y\":34.51755354396082,\"valid\":true},\"crowdId\":\"c5a481190d99f9b0bb5af5bc0852a162\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سیگار فروشی و دخانیات طاها\",\"crowdId\":\"c5a481190d99f9b0bb5af5bc0852a162\",\"zoom\":19.0,\"location\":{\"x\":45.57987519686812,\"y\":34.51755354396082,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5842367,
+     34.514475
+    ]
+   },
+   "properties": {
+    "name": "نمایندگی اسنوا راه کربلا",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09183345415",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/150/1271627_5000962_Thumbnail.jpeg"
+    ],
+    "hash_id": "150cafda7c2a75a0d124966e579f424c",
+    "poi_id": "poi_6881508",
+    "neshan_url": "https://neshan.org/maps/places/150cafda7c2a75a0d124966e579f424c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6881508",
+     "title": "نمایندگی اسنوا راه کربلا",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 45.584236673750986,
+      "y": 34.514475027966995
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "150cafda7c2a75a0d124966e579f424c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/150/1271627_5000962_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"نمایندگی اسنوا راه کربلا\",\"crowdId\":\"150cafda7c2a75a0d124966e579f424c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.584236673750986,\"y\":34.514475027966995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09183345415\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.instagram.com/snowa.poyamiri/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایندگی اسنوا راه کربلا\",\"location\":{\"x\":45.584236673750986,\"y\":34.514475027966995,\"valid\":true},\"crowdId\":\"150cafda7c2a75a0d124966e579f424c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایندگی اسنوا راه کربلا\",\"crowdId\":\"150cafda7c2a75a0d124966e579f424c\",\"zoom\":19.0,\"location\":{\"x\":45.584236673750986,\"y\":34.514475027966995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5858367,
+     34.5148593
+    ]
+   },
+   "properties": {
+    "name": "اداره آب و فاضلاب شهرستان قصر شیرین",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، تصفیه خانه (محله خانقاه)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4526b65098b4f6cd4bfaa394d0749911",
+    "poi_id": "poi_7997503",
+    "neshan_url": "https://neshan.org/maps/places/4526b65098b4f6cd4bfaa394d0749911",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7997503",
+     "title": "اداره آب و فاضلاب شهرستان قصر شیرین",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، تصفیه خانه (محله خانقاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.585836720971905,
+      "y": 34.51485927024614
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4526b65098b4f6cd4bfaa394d0749911",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره آب و فاضلاب شهرستان قصر شیرین\",\"crowdId\":\"4526b65098b4f6cd4bfaa394d0749911\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.585836720971905,\"y\":34.51485927024614,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره آب و فاضلاب شهرستان قصر شیرین\",\"location\":{\"x\":45.585836720971905,\"y\":34.51485927024614,\"valid\":true},\"crowdId\":\"4526b65098b4f6cd4bfaa394d0749911\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره آب و فاضلاب شهرستان قصر شیرین\",\"crowdId\":\"4526b65098b4f6cd4bfaa394d0749911\",\"zoom\":18.0,\"location\":{\"x\":45.585836720971905,\"y\":34.51485927024614,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5810341,
+     34.5078091
+    ]
+   },
+   "properties": {
+    "name": "مرکز بهداشتی شهری شماره 2",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مرکز بهداشت",
+    "category_id": "health_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/d1f/4626408_18443542_Thumbnail.jpeg"
+    ],
+    "hash_id": "3ed3176dc7eed57b97b6df054cc8cb85",
+    "poi_id": "poi_5815162",
+    "neshan_url": "https://neshan.org/maps/places/3ed3176dc7eed57b97b6df054cc8cb85",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5815162",
+     "title": "مرکز بهداشتی شهری شماره 2",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+     "category": "place",
+     "type": "health_center",
+     "location": {
+      "x": 45.5810340673601,
+      "y": 34.50780906901456
+     },
+     "zoom": 17.5,
+     "iconUri": "64/health_center.png",
+     "typeTitle": "مرکز بهداشت",
+     "crowdId": "3ed3176dc7eed57b97b6df054cc8cb85",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health_center.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d1f/4626408_18443542_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مرکز بهداشتی شهری شماره 2\",\"crowdId\":\"3ed3176dc7eed57b97b6df054cc8cb85\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5810340673601,\"y\":34.50780906901456,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز بهداشتی شهری شماره 2\",\"location\":{\"x\":45.5810340673601,\"y\":34.50780906901456,\"valid\":true},\"crowdId\":\"3ed3176dc7eed57b97b6df054cc8cb85\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز بهداشتی شهری شماره 2\",\"crowdId\":\"3ed3176dc7eed57b97b6df054cc8cb85\",\"zoom\":17.5,\"location\":{\"x\":45.5810340673601,\"y\":34.50780906901456,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.583792,
+     34.5150941
+    ]
+   },
+   "properties": {
+    "name": "نانوایی سنگکی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات (محله خانقاه)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b7c82819f0cf2a21f25aebd2bbcd7d8f",
+    "poi_id": "poi_6616814",
+    "neshan_url": "https://neshan.org/maps/places/b7c82819f0cf2a21f25aebd2bbcd7d8f",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6616814",
+     "title": "نانوایی سنگکی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات (محله خانقاه)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 45.58379196430585,
+      "y": 34.51509408976984
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "b7c82819f0cf2a21f25aebd2bbcd7d8f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی سنگکی\",\"crowdId\":\"b7c82819f0cf2a21f25aebd2bbcd7d8f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58379196430585,\"y\":34.51509408976984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"location\":{\"x\":45.58379196430585,\"y\":34.51509408976984,\"valid\":true},\"crowdId\":\"b7c82819f0cf2a21f25aebd2bbcd7d8f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"crowdId\":\"b7c82819f0cf2a21f25aebd2bbcd7d8f\",\"zoom\":17.5,\"location\":{\"x\":45.58379196430585,\"y\":34.51509408976984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5802289,
+     34.5175519
+    ]
+   },
+   "properties": {
+    "name": "دفتر خدمات الکترونیکی قضایی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، نصر",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "08342426238",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4f48c74d51729560f37ddf5689183de2",
+    "poi_id": "poi_5643089",
+    "neshan_url": "https://neshan.org/maps/places/4f48c74d51729560f37ddf5689183de2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5643089",
+     "title": "دفتر خدمات الکترونیکی قضایی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، نصر",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 45.58022886988011,
+      "y": 34.51755193558559
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "4f48c74d51729560f37ddf5689183de2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر خدمات الکترونیکی قضایی\",\"crowdId\":\"4f48c74d51729560f37ddf5689183de2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58022886988011,\"y\":34.51755193558559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08342426238\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر خدمات الکترونیکی قضایی\",\"location\":{\"x\":45.58022886988011,\"y\":34.51755193558559,\"valid\":true},\"crowdId\":\"4f48c74d51729560f37ddf5689183de2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر خدمات الکترونیکی قضایی\",\"crowdId\":\"4f48c74d51729560f37ddf5689183de2\",\"zoom\":18.0,\"location\":{\"x\":45.58022886988011,\"y\":34.51755193558559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.581408,
+     34.5129345
+    ]
+   },
+   "properties": {
+    "name": "مسجد اهل سنت قصر شیرین",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند، میعاد (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b53015568863477cc3c656f464fe2cba",
+    "poi_id": "poi_341056",
+    "neshan_url": "https://neshan.org/maps/places/b53015568863477cc3c656f464fe2cba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_341056",
+     "title": "مسجد اهل سنت قصر شیرین",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند، میعاد (محله کد خدا اسد)",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 45.581408,
+      "y": 34.5129345
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "b53015568863477cc3c656f464fe2cba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد اهل سنت قصر شیرین\",\"crowdId\":\"b53015568863477cc3c656f464fe2cba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.581408,\"y\":34.5129345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد اهل سنت قصر شیرین\",\"location\":{\"x\":45.581408,\"y\":34.5129345,\"valid\":true},\"crowdId\":\"b53015568863477cc3c656f464fe2cba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد اهل سنت قصر شیرین\",\"crowdId\":\"b53015568863477cc3c656f464fe2cba\",\"zoom\":17.0,\"location\":{\"x\":45.581408,\"y\":34.5129345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5791244,
+     34.5154324
+    ]
+   },
+   "properties": {
+    "name": "نانوایی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5032a1f8692b8600d57d49050779198e",
+    "poi_id": "poi_2190025",
+    "neshan_url": "https://neshan.org/maps/places/5032a1f8692b8600d57d49050779198e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2190025",
+     "title": "نانوایی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 45.57912442190624,
+      "y": 34.51543237854582
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "5032a1f8692b8600d57d49050779198e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی\",\"crowdId\":\"5032a1f8692b8600d57d49050779198e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57912442190624,\"y\":34.51543237854582,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی\",\"location\":{\"x\":45.57912442190624,\"y\":34.51543237854582,\"valid\":true},\"crowdId\":\"5032a1f8692b8600d57d49050779198e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی\",\"crowdId\":\"5032a1f8692b8600d57d49050779198e\",\"zoom\":17.5,\"location\":{\"x\":45.57912442190624,\"y\":34.51543237854582,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5760749,
+     34.5057346
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت الوند",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fecc0ccd232ccbc6cab76aa79e594d3f",
+    "poi_id": "poi_1983820",
+    "neshan_url": "https://neshan.org/maps/places/fecc0ccd232ccbc6cab76aa79e594d3f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1983820",
+     "title": "سوپر مارکت الوند",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 45.57607491244415,
+      "y": 34.50573463949461
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "fecc0ccd232ccbc6cab76aa79e594d3f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت الوند\",\"crowdId\":\"fecc0ccd232ccbc6cab76aa79e594d3f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57607491244415,\"y\":34.50573463949461,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت الوند\",\"location\":{\"x\":45.57607491244415,\"y\":34.50573463949461,\"valid\":true},\"crowdId\":\"fecc0ccd232ccbc6cab76aa79e594d3f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت الوند\",\"crowdId\":\"fecc0ccd232ccbc6cab76aa79e594d3f\",\"zoom\":18.0,\"location\":{\"x\":45.57607491244415,\"y\":34.50573463949461,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5809186,
+     34.5174087
+    ]
+   },
+   "properties": {
+    "name": "آموزشگاه ستوده",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، گلستان",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "موسسه آموزشی",
+    "category_id": "school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0e0f09339a3acae739f38fb08dc788db",
+    "poi_id": "poi_6616786",
+    "neshan_url": "https://neshan.org/maps/places/0e0f09339a3acae739f38fb08dc788db",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6616786",
+     "title": "آموزشگاه ستوده",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، گلستان",
+     "category": "place",
+     "type": "school",
+     "location": {
+      "x": 45.58091857823801,
+      "y": 34.5174087156795
+     },
+     "zoom": 18,
+     "iconUri": "64/school.png",
+     "typeTitle": "موسسه آموزشی",
+     "crowdId": "0e0f09339a3acae739f38fb08dc788db",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"آموزشگاه ستوده\",\"crowdId\":\"0e0f09339a3acae739f38fb08dc788db\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58091857823801,\"y\":34.5174087156795,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آموزشگاه ستوده\",\"location\":{\"x\":45.58091857823801,\"y\":34.5174087156795,\"valid\":true},\"crowdId\":\"0e0f09339a3acae739f38fb08dc788db\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آموزشگاه ستوده\",\"crowdId\":\"0e0f09339a3acae739f38fb08dc788db\",\"zoom\":18.0,\"location\":{\"x\":45.58091857823801,\"y\":34.5174087156795,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5832929,
+     34.5142524
+    ]
+   },
+   "properties": {
+    "name": "مسجد جم خانه اهل حق قصر شیرین",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4568349b74642d68ff09a753c6f42fe9",
+    "poi_id": "poi_7926611",
+    "neshan_url": "https://neshan.org/maps/places/4568349b74642d68ff09a753c6f42fe9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7926611",
+     "title": "مسجد جم خانه اهل حق قصر شیرین",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 45.58329292438349,
+      "y": 34.51425239722022
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "4568349b74642d68ff09a753c6f42fe9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد جم خانه اهل حق قصر شیرین\",\"crowdId\":\"4568349b74642d68ff09a753c6f42fe9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58329292438349,\"y\":34.51425239722022,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد جم خانه اهل حق قصر شیرین\",\"location\":{\"x\":45.58329292438349,\"y\":34.51425239722022,\"valid\":true},\"crowdId\":\"4568349b74642d68ff09a753c6f42fe9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد جم خانه اهل حق قصر شیرین\",\"crowdId\":\"4568349b74642d68ff09a753c6f42fe9\",\"zoom\":17.0,\"location\":{\"x\":45.58329292438349,\"y\":34.51425239722022,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5856201,
+     34.5139562
+    ]
+   },
+   "properties": {
+    "name": "مکانیکی رضا",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، فهمیده",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "26cf5f4a57d43b01bf1fad6999df91fa",
+    "poi_id": "poi_6577614",
+    "neshan_url": "https://neshan.org/maps/places/26cf5f4a57d43b01bf1fad6999df91fa",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6577614",
+     "title": "مکانیکی رضا",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، فهمیده",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 45.58562013302755,
+      "y": 34.51395618990932
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "26cf5f4a57d43b01bf1fad6999df91fa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مکانیکی رضا\",\"crowdId\":\"26cf5f4a57d43b01bf1fad6999df91fa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58562013302755,\"y\":34.51395618990932,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مکانیکی رضا\",\"location\":{\"x\":45.58562013302755,\"y\":34.51395618990932,\"valid\":true},\"crowdId\":\"26cf5f4a57d43b01bf1fad6999df91fa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مکانیکی رضا\",\"crowdId\":\"26cf5f4a57d43b01bf1fad6999df91fa\",\"zoom\":19.0,\"location\":{\"x\":45.58562013302755,\"y\":34.51395618990932,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5849711,
+     34.5142461
+    ]
+   },
+   "properties": {
+    "name": "شهرداری",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "195172ed685d3e663eff79ab61d0ba0b",
+    "poi_id": "poi_1236678",
+    "neshan_url": "https://neshan.org/maps/places/195172ed685d3e663eff79ab61d0ba0b",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1236678",
+     "title": "شهرداری",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.58497108158371,
+      "y": 34.51424610200361
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "195172ed685d3e663eff79ab61d0ba0b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شهرداری\",\"crowdId\":\"195172ed685d3e663eff79ab61d0ba0b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58497108158371,\"y\":34.51424610200361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرداری\",\"location\":{\"x\":45.58497108158371,\"y\":34.51424610200361,\"valid\":true},\"crowdId\":\"195172ed685d3e663eff79ab61d0ba0b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرداری\",\"crowdId\":\"195172ed685d3e663eff79ab61d0ba0b\",\"zoom\":18.0,\"location\":{\"x\":45.58497108158371,\"y\":34.51424610200361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5817305,
+     34.5163939
+    ]
+   },
+   "properties": {
+    "name": "پوشاک ال کی",
+    "address": "استان کرمانشاه، قصر شیرین، راه کربلا، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه لباس",
+    "category_id": "clothing_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "06bb91a22ee3b4fdeb9e33b73f01d60e",
+    "poi_id": "poi_7555021",
+    "neshan_url": "https://neshan.org/maps/places/06bb91a22ee3b4fdeb9e33b73f01d60e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7555021",
+     "title": "پوشاک ال کی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، راه کربلا، مخابرات",
+     "category": "place",
+     "type": "clothing_store",
+     "location": {
+      "x": 45.58173047304747,
+      "y": 34.51639392487696
+     },
+     "zoom": 18,
+     "iconUri": "64/clothes.png",
+     "typeTitle": "فروشگاه لباس",
+     "crowdId": "06bb91a22ee3b4fdeb9e33b73f01d60e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/clothes.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پوشاک ال کی\",\"crowdId\":\"06bb91a22ee3b4fdeb9e33b73f01d60e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58173047304747,\"y\":34.51639392487696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پوشاک ال کی\",\"location\":{\"x\":45.58173047304747,\"y\":34.51639392487696,\"valid\":true},\"crowdId\":\"06bb91a22ee3b4fdeb9e33b73f01d60e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پوشاک ال کی\",\"crowdId\":\"06bb91a22ee3b4fdeb9e33b73f01d60e\",\"zoom\":18.0,\"location\":{\"x\":45.58173047304747,\"y\":34.51639392487696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5807011,
+     34.5170961
+    ]
+   },
+   "properties": {
+    "name": "آموزشگاه قصر تمدن",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، گلستان",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "موسسه آموزشی",
+    "category_id": "school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c2cb8e08796c13e055b94c2a3cac8324",
+    "poi_id": "poi_6616782",
+    "neshan_url": "https://neshan.org/maps/places/c2cb8e08796c13e055b94c2a3cac8324",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6616782",
+     "title": "آموزشگاه قصر تمدن",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، گلستان",
+     "category": "place",
+     "type": "school",
+     "location": {
+      "x": 45.58070105325947,
+      "y": 34.51709614835877
+     },
+     "zoom": 18,
+     "iconUri": "64/school.png",
+     "typeTitle": "موسسه آموزشی",
+     "crowdId": "c2cb8e08796c13e055b94c2a3cac8324",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"آموزشگاه قصر تمدن\",\"crowdId\":\"c2cb8e08796c13e055b94c2a3cac8324\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58070105325947,\"y\":34.51709614835877,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آموزشگاه قصر تمدن\",\"location\":{\"x\":45.58070105325947,\"y\":34.51709614835877,\"valid\":true},\"crowdId\":\"c2cb8e08796c13e055b94c2a3cac8324\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آموزشگاه قصر تمدن\",\"crowdId\":\"c2cb8e08796c13e055b94c2a3cac8324\",\"zoom\":18.0,\"location\":{\"x\":45.58070105325947,\"y\":34.51709614835877,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5806365,
+     34.511667
+    ]
+   },
+   "properties": {
+    "name": "مسجد آیت الله شیخ علی قروی (مسجد کوچیکه)",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ecdadedfb24ca70150cad3842f22d2e9",
+    "poi_id": "poi_2146900",
+    "neshan_url": "https://neshan.org/maps/places/ecdadedfb24ca70150cad3842f22d2e9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2146900",
+     "title": "مسجد آیت الله شیخ علی قروی (مسجد کوچیکه)",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 45.58063653150156,
+      "y": 34.51166704346804
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "ecdadedfb24ca70150cad3842f22d2e9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد آیت الله شیخ علی قروی (مسجد کوچیکه)\",\"crowdId\":\"ecdadedfb24ca70150cad3842f22d2e9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58063653150156,\"y\":34.51166704346804,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد آیت الله شیخ علی قروی (مسجد کوچیکه)\",\"location\":{\"x\":45.58063653150156,\"y\":34.51166704346804,\"valid\":true},\"crowdId\":\"ecdadedfb24ca70150cad3842f22d2e9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد آیت الله شیخ علی قروی (مسجد کوچیکه)\",\"crowdId\":\"ecdadedfb24ca70150cad3842f22d2e9\",\"zoom\":17.0,\"location\":{\"x\":45.58063653150156,\"y\":34.51166704346804,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.582127,
+     34.5160051
+    ]
+   },
+   "properties": {
+    "name": "چاپ دیجیتال قصرشیرین",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "خدمات چاپ",
+    "category_id": "printing",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "516fe79a5771a3dcf7a58cd7fcc61604",
+    "poi_id": "poi_2146865",
+    "neshan_url": "https://neshan.org/maps/places/516fe79a5771a3dcf7a58cd7fcc61604",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2146865",
+     "title": "چاپ دیجیتال قصرشیرین",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "printing",
+     "location": {
+      "x": 45.58212703333333,
+      "y": 34.51600510000001
+     },
+     "zoom": 19,
+     "iconUri": "64/print.png",
+     "typeTitle": "خدمات چاپ",
+     "crowdId": "516fe79a5771a3dcf7a58cd7fcc61604",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/print.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"چاپ دیجیتال قصرشیرین\",\"crowdId\":\"516fe79a5771a3dcf7a58cd7fcc61604\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58212703333333,\"y\":34.51600510000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چاپ دیجیتال قصرشیرین\",\"location\":{\"x\":45.58212703333333,\"y\":34.51600510000001,\"valid\":true},\"crowdId\":\"516fe79a5771a3dcf7a58cd7fcc61604\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چاپ دیجیتال قصرشیرین\",\"crowdId\":\"516fe79a5771a3dcf7a58cd7fcc61604\",\"zoom\":19.0,\"location\":{\"x\":45.58212703333333,\"y\":34.51600510000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5834965,
+     34.5148009
+    ]
+   },
+   "properties": {
+    "name": "لوازم خانگی ابراهیمی و بسوید",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه لوازم خانگی",
+    "category_id": "home_goods_store",
+    "category_group": "place",
+    "phone": "09183343122",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "352fe8b754baed6b7db9626034e803f2",
+    "poi_id": "poi_113869",
+    "neshan_url": "https://neshan.org/maps/places/352fe8b754baed6b7db9626034e803f2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_113869",
+     "title": "لوازم خانگی ابراهیمی و بسوید",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+     "category": "place",
+     "type": "home_goods_store",
+     "location": {
+      "x": 45.5834965,
+      "y": 34.5148009
+     },
+     "zoom": 19,
+     "iconUri": "64/home_goods_store.png",
+     "typeTitle": "فروشگاه لوازم خانگی",
+     "crowdId": "352fe8b754baed6b7db9626034e803f2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/home_goods_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم خانگی ابراهیمی و بسوید\",\"crowdId\":\"352fe8b754baed6b7db9626034e803f2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5834965,\"y\":34.5148009,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09183343122\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم خانگی ابراهیمی و بسوید\",\"location\":{\"x\":45.5834965,\"y\":34.5148009,\"valid\":true},\"crowdId\":\"352fe8b754baed6b7db9626034e803f2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم خانگی ابراهیمی و بسوید\",\"crowdId\":\"352fe8b754baed6b7db9626034e803f2\",\"zoom\":19.0,\"location\":{\"x\":45.5834965,\"y\":34.5148009,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5830095,
+     34.5141074
+    ]
+   },
+   "properties": {
+    "name": "کارواش نانو بخار اراد",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "کارواش",
+    "category_id": "car_wash",
+    "category_group": "place",
+    "phone": "09217818065",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2218cbf000c14491e7b1a530cabf53eb",
+    "poi_id": "poi_324389",
+    "neshan_url": "https://neshan.org/maps/places/2218cbf000c14491e7b1a530cabf53eb",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_324389",
+     "title": "کارواش نانو بخار اراد",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+     "category": "place",
+     "type": "car_wash",
+     "location": {
+      "x": 45.5830095,
+      "y": 34.5141074
+     },
+     "zoom": 19,
+     "iconUri": "64/car_wash.png",
+     "typeTitle": "کارواش",
+     "crowdId": "2218cbf000c14491e7b1a530cabf53eb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_wash.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کارواش نانو بخار اراد\",\"crowdId\":\"2218cbf000c14491e7b1a530cabf53eb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5830095,\"y\":34.5141074,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09217818065\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارواش نانو بخار اراد\",\"location\":{\"x\":45.5830095,\"y\":34.5141074,\"valid\":true},\"crowdId\":\"2218cbf000c14491e7b1a530cabf53eb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارواش نانو بخار اراد\",\"crowdId\":\"2218cbf000c14491e7b1a530cabf53eb\",\"zoom\":19.0,\"location\":{\"x\":45.5830095,\"y\":34.5141074,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5819867,
+     34.5155714
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت پارس",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d13e2e3b5c9a39eab6b6fb3c5689c730",
+    "poi_id": "poi_337998",
+    "neshan_url": "https://neshan.org/maps/places/d13e2e3b5c9a39eab6b6fb3c5689c730",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_337998",
+     "title": "سوپر مارکت پارس",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 45.581986699999995,
+      "y": 34.5155714
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "d13e2e3b5c9a39eab6b6fb3c5689c730",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت پارس\",\"crowdId\":\"d13e2e3b5c9a39eab6b6fb3c5689c730\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.581986699999995,\"y\":34.5155714,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت پارس\",\"location\":{\"x\":45.581986699999995,\"y\":34.5155714,\"valid\":true},\"crowdId\":\"d13e2e3b5c9a39eab6b6fb3c5689c730\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت پارس\",\"crowdId\":\"d13e2e3b5c9a39eab6b6fb3c5689c730\",\"zoom\":18.0,\"location\":{\"x\":45.581986699999995,\"y\":34.5155714,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5822813,
+     34.5158135
+    ]
+   },
+   "properties": {
+    "name": "مرغ و ماهی خلیج فارس",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ef6a906efc42bac11664990a3c582432",
+    "poi_id": "poi_2172095",
+    "neshan_url": "https://neshan.org/maps/places/ef6a906efc42bac11664990a3c582432",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2172095",
+     "title": "مرغ و ماهی خلیج فارس",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات (محله کد خدا اسد)",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 45.58228129505472,
+      "y": 34.51581348933008
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "ef6a906efc42bac11664990a3c582432",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرغ و ماهی خلیج فارس\",\"crowdId\":\"ef6a906efc42bac11664990a3c582432\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58228129505472,\"y\":34.51581348933008,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرغ و ماهی خلیج فارس\",\"location\":{\"x\":45.58228129505472,\"y\":34.51581348933008,\"valid\":true},\"crowdId\":\"ef6a906efc42bac11664990a3c582432\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرغ و ماهی خلیج فارس\",\"crowdId\":\"ef6a906efc42bac11664990a3c582432\",\"zoom\":18.0,\"location\":{\"x\":45.58228129505472,\"y\":34.51581348933008,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5825641,
+     34.5158564
+    ]
+   },
+   "properties": {
+    "name": "مرغ و ماهی خلیج فارس",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "90a7585ffa9e4a90dc0d607d5a204fb2",
+    "poi_id": "poi_2146890",
+    "neshan_url": "https://neshan.org/maps/places/90a7585ffa9e4a90dc0d607d5a204fb2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2146890",
+     "title": "مرغ و ماهی خلیج فارس",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 45.582564060522614,
+      "y": 34.51585635499452
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "90a7585ffa9e4a90dc0d607d5a204fb2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرغ و ماهی خلیج فارس\",\"crowdId\":\"90a7585ffa9e4a90dc0d607d5a204fb2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.582564060522614,\"y\":34.51585635499452,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرغ و ماهی خلیج فارس\",\"location\":{\"x\":45.582564060522614,\"y\":34.51585635499452,\"valid\":true},\"crowdId\":\"90a7585ffa9e4a90dc0d607d5a204fb2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرغ و ماهی خلیج فارس\",\"crowdId\":\"90a7585ffa9e4a90dc0d607d5a204fb2\",\"zoom\":18.0,\"location\":{\"x\":45.582564060522614,\"y\":34.51585635499452,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5835245,
+     34.514432
+    ]
+   },
+   "properties": {
+    "name": "اداره صنعت و معدن و تجارت",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08342423366",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "67a3072c4e18b1f302142a42727626bd",
+    "poi_id": "poi_7832620",
+    "neshan_url": "https://neshan.org/maps/places/67a3072c4e18b1f302142a42727626bd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7832620",
+     "title": "اداره صنعت و معدن و تجارت",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.58352447985647,
+      "y": 34.514431987835984
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "67a3072c4e18b1f302142a42727626bd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره صنعت و معدن و تجارت\",\"crowdId\":\"67a3072c4e18b1f302142a42727626bd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58352447985647,\"y\":34.514431987835984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08342423366\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره صنعت و معدن و تجارت\",\"location\":{\"x\":45.58352447985647,\"y\":34.514431987835984,\"valid\":true},\"crowdId\":\"67a3072c4e18b1f302142a42727626bd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره صنعت و معدن و تجارت\",\"crowdId\":\"67a3072c4e18b1f302142a42727626bd\",\"zoom\":18.0,\"location\":{\"x\":45.58352447985647,\"y\":34.514431987835984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5799074,
+     34.5160157
+    ]
+   },
+   "properties": {
+    "name": "اثر تاریخی قصر شیرین (کاخ خسرو)",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مکان تاریخی",
+    "category_id": "historical",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.4,
+    "votes": "19 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/71d/4418995_17249510_Thumbnail.jpeg"
+    ],
+    "hash_id": "71df09b0983db8cc06b14759a74ae3ec",
+    "poi_id": "poi_28025",
+    "neshan_url": "https://neshan.org/maps/places/71df09b0983db8cc06b14759a74ae3ec",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_28025",
+     "title": "اثر تاریخی قصر شیرین (کاخ خسرو)",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، شیخ فضل الله نوری (محله کد خدا اسد)",
+     "category": "place",
+     "type": "historical",
+     "location": {
+      "x": 45.57990739280285,
+      "y": 34.51601566871845
+     },
+     "zoom": 17.5,
+     "iconUri": "64/historical.png",
+     "typeTitle": "مکان تاریخی",
+     "crowdId": "71df09b0983db8cc06b14759a74ae3ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/historical.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.4,
+      "vote": "19 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/71d/4418995_17249510_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"اثر تاریخی قصر شیرین (کاخ خسرو)\",\"crowdId\":\"71df09b0983db8cc06b14759a74ae3ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57990739280285,\"y\":34.51601566871845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اثر تاریخی قصر شیرین (کاخ خسرو)\",\"location\":{\"x\":45.57990739280285,\"y\":34.51601566871845,\"valid\":true},\"crowdId\":\"71df09b0983db8cc06b14759a74ae3ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اثر تاریخی قصر شیرین (کاخ خسرو)\",\"crowdId\":\"71df09b0983db8cc06b14759a74ae3ec\",\"zoom\":17.5,\"location\":{\"x\":45.57990739280285,\"y\":34.51601566871845,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5809821,
+     34.5168125
+    ]
+   },
+   "properties": {
+    "name": "پیرایشگاه چپ دست",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "آرایشگاه",
+    "category_id": "hair_care",
+    "category_group": "place",
+    "phone": "09182644601",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9d3/971832_3571181_Thumbnail.jpeg"
+    ],
+    "hash_id": "9d328f2b8f1c6f6dfdf868d7ce01efd3",
+    "poi_id": "poi_1130690",
+    "neshan_url": "https://neshan.org/maps/places/9d328f2b8f1c6f6dfdf868d7ce01efd3",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1130690",
+     "title": "پیرایشگاه چپ دست",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "hair_care",
+     "location": {
+      "x": 45.5809820989908,
+      "y": 34.516812487034635
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "آرایشگاه",
+     "crowdId": "9d328f2b8f1c6f6dfdf868d7ce01efd3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9d3/971832_3571181_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"پیرایشگاه چپ دست\",\"crowdId\":\"9d328f2b8f1c6f6dfdf868d7ce01efd3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5809820989908,\"y\":34.516812487034635,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09182644601\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://nobati.app/job/chapdast\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پیرایشگاه چپ دست\",\"location\":{\"x\":45.5809820989908,\"y\":34.516812487034635,\"valid\":true},\"crowdId\":\"9d328f2b8f1c6f6dfdf868d7ce01efd3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پیرایشگاه چپ دست\",\"crowdId\":\"9d328f2b8f1c6f6dfdf868d7ce01efd3\",\"zoom\":19.0,\"location\":{\"x\":45.5809820989908,\"y\":34.516812487034635,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5771065,
+     34.5152669
+    ]
+   },
+   "properties": {
+    "name": "هایمارت شعبه فجر - قصرشیرین",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، راه کربلا (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b3eed70d92c3ee1faa0bdb978bb74bc0",
+    "poi_id": "poi_8699841",
+    "neshan_url": "https://neshan.org/maps/places/b3eed70d92c3ee1faa0bdb978bb74bc0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8699841",
+     "title": "هایمارت شعبه فجر - قصرشیرین",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، راه کربلا (محله کد خدا اسد)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 45.57710648,
+      "y": 34.515266929999996
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "b3eed70d92c3ee1faa0bdb978bb74bc0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هایمارت شعبه فجر - قصرشیرین\",\"crowdId\":\"b3eed70d92c3ee1faa0bdb978bb74bc0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.57710648,\"y\":34.515266929999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هایمارت شعبه فجر - قصرشیرین\",\"location\":{\"x\":45.57710648,\"y\":34.515266929999996,\"valid\":true},\"crowdId\":\"b3eed70d92c3ee1faa0bdb978bb74bc0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هایمارت شعبه فجر - قصرشیرین\",\"crowdId\":\"b3eed70d92c3ee1faa0bdb978bb74bc0\",\"zoom\":18.0,\"location\":{\"x\":45.57710648,\"y\":34.515266929999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5814695,
+     34.5078248
+    ]
+   },
+   "properties": {
+    "name": "مدرسه دخترانه فرشتگان",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "65149845ae9edf6f88e792fbc33deb62",
+    "poi_id": "poi_6558601",
+    "neshan_url": "https://neshan.org/maps/places/65149845ae9edf6f88e792fbc33deb62",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6558601",
+     "title": "مدرسه دخترانه فرشتگان",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 45.58146946894374,
+      "y": 34.50782478297586
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "65149845ae9edf6f88e792fbc33deb62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه دخترانه فرشتگان\",\"crowdId\":\"65149845ae9edf6f88e792fbc33deb62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58146946894374,\"y\":34.50782478297586,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه دخترانه فرشتگان\",\"location\":{\"x\":45.58146946894374,\"y\":34.50782478297586,\"valid\":true},\"crowdId\":\"65149845ae9edf6f88e792fbc33deb62\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه دخترانه فرشتگان\",\"crowdId\":\"65149845ae9edf6f88e792fbc33deb62\",\"zoom\":19.0,\"location\":{\"x\":45.58146946894374,\"y\":34.50782478297586,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5836638,
+     34.5144045
+    ]
+   },
+   "properties": {
+    "name": "نمایشگاه اتومبیل عبدالملکی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "نمایشگاه اتومبیل",
+    "category_id": "car_dealer",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3748fa970a6ebae455d71c828289e087",
+    "poi_id": "poi_261277",
+    "neshan_url": "https://neshan.org/maps/places/3748fa970a6ebae455d71c828289e087",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_261277",
+     "title": "نمایشگاه اتومبیل عبدالملکی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، الوند (محله کد خدا اسد)",
+     "category": "place",
+     "type": "car_dealer",
+     "location": {
+      "x": 45.58366379999999,
+      "y": 34.51440449999998
+     },
+     "zoom": 20,
+     "iconUri": "64/car_related_store.png",
+     "typeTitle": "نمایشگاه اتومبیل",
+     "crowdId": "3748fa970a6ebae455d71c828289e087",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_related_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"نمایشگاه اتومبیل عبدالملکی\",\"crowdId\":\"3748fa970a6ebae455d71c828289e087\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58366379999999,\"y\":34.51440449999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایشگاه اتومبیل عبدالملکی\",\"location\":{\"x\":45.58366379999999,\"y\":34.51440449999998,\"valid\":true},\"crowdId\":\"3748fa970a6ebae455d71c828289e087\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایشگاه اتومبیل عبدالملکی\",\"crowdId\":\"3748fa970a6ebae455d71c828289e087\",\"zoom\":20.0,\"location\":{\"x\":45.58366379999999,\"y\":34.51440449999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5821533,
+     34.5159497
+    ]
+   },
+   "properties": {
+    "name": "بازار بان افشار",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "بازار و مرکز خرید",
+    "category_id": "shopping_mall",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "87772b6396337adf2d0e9fe3028228b1",
+    "poi_id": "poi_245925",
+    "neshan_url": "https://neshan.org/maps/places/87772b6396337adf2d0e9fe3028228b1",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_245925",
+     "title": "بازار بان افشار",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "shopping_mall",
+     "location": {
+      "x": 45.58215329999999,
+      "y": 34.51594969999999
+     },
+     "zoom": 16,
+     "iconUri": "64/shopping_mall.png",
+     "typeTitle": "بازار و مرکز خرید",
+     "crowdId": "87772b6396337adf2d0e9fe3028228b1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shopping_mall.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"بازار بان افشار\",\"crowdId\":\"87772b6396337adf2d0e9fe3028228b1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58215329999999,\"y\":34.51594969999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بازار بان افشار\",\"location\":{\"x\":45.58215329999999,\"y\":34.51594969999999,\"valid\":true},\"crowdId\":\"87772b6396337adf2d0e9fe3028228b1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بازار بان افشار\",\"crowdId\":\"87772b6396337adf2d0e9fe3028228b1\",\"zoom\":16.0,\"location\":{\"x\":45.58215329999999,\"y\":34.51594969999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5818892,
+     34.5159962
+    ]
+   },
+   "properties": {
+    "name": "افق کوروش (زینبیه)",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات (محله کد خدا اسد)",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "351be2e1faba9bc01816bfccceaa06ca",
+    "poi_id": "poi_2146850",
+    "neshan_url": "https://neshan.org/maps/places/351be2e1faba9bc01816bfccceaa06ca",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2146850",
+     "title": "افق کوروش (زینبیه)",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات (محله کد خدا اسد)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 45.58188922831948,
+      "y": 34.51599622915097
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "351be2e1faba9bc01816bfccceaa06ca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"افق کوروش (زینبیه)\",\"crowdId\":\"351be2e1faba9bc01816bfccceaa06ca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58188922831948,\"y\":34.51599622915097,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"افق کوروش (زینبیه)\",\"location\":{\"x\":45.58188922831948,\"y\":34.51599622915097,\"valid\":true},\"crowdId\":\"351be2e1faba9bc01816bfccceaa06ca\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"افق کوروش (زینبیه)\",\"crowdId\":\"351be2e1faba9bc01816bfccceaa06ca\",\"zoom\":18.0,\"location\":{\"x\":45.58188922831948,\"y\":34.51599622915097,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5804944,
+     34.5189255
+    ]
+   },
+   "properties": {
+    "name": "باغ ممی روشنی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات، نصر",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "باغ",
+    "category_id": "garden",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5dd67ae9b60cb1efdc658a8b0d30c639",
+    "poi_id": "poi_419236",
+    "neshan_url": "https://neshan.org/maps/places/5dd67ae9b60cb1efdc658a8b0d30c639",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_419236",
+     "title": "باغ ممی روشنی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات، نصر",
+     "category": "place",
+     "type": "garden",
+     "location": {
+      "x": 45.5804944,
+      "y": 34.5189255
+     },
+     "zoom": 20,
+     "iconUri": "64/park.png",
+     "typeTitle": "باغ",
+     "crowdId": "5dd67ae9b60cb1efdc658a8b0d30c639",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/park.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"باغ ممی روشنی\",\"crowdId\":\"5dd67ae9b60cb1efdc658a8b0d30c639\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5804944,\"y\":34.5189255,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باغ ممی روشنی\",\"location\":{\"x\":45.5804944,\"y\":34.5189255,\"valid\":true},\"crowdId\":\"5dd67ae9b60cb1efdc658a8b0d30c639\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باغ ممی روشنی\",\"crowdId\":\"5dd67ae9b60cb1efdc658a8b0d30c639\",\"zoom\":20.0,\"location\":{\"x\":45.5804944,\"y\":34.5189255,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5824316,
+     34.5159761
+    ]
+   },
+   "properties": {
+    "name": "لوازم خانگی مرتضی کریمی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "فروشگاه لوازم خانگی",
+    "category_id": "home_goods_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2e5332245a9b3c8a99e1ec134f1a277e",
+    "poi_id": "poi_1152866",
+    "neshan_url": "https://neshan.org/maps/places/2e5332245a9b3c8a99e1ec134f1a277e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1152866",
+     "title": "لوازم خانگی مرتضی کریمی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "home_goods_store",
+     "location": {
+      "x": 45.58243164519036,
+      "y": 34.515976085392
+     },
+     "zoom": 19,
+     "iconUri": "64/home_goods_store.png",
+     "typeTitle": "فروشگاه لوازم خانگی",
+     "crowdId": "2e5332245a9b3c8a99e1ec134f1a277e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/home_goods_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم خانگی مرتضی کریمی\",\"crowdId\":\"2e5332245a9b3c8a99e1ec134f1a277e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.58243164519036,\"y\":34.515976085392,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم خانگی مرتضی کریمی\",\"location\":{\"x\":45.58243164519036,\"y\":34.515976085392,\"valid\":true},\"crowdId\":\"2e5332245a9b3c8a99e1ec134f1a277e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم خانگی مرتضی کریمی\",\"crowdId\":\"2e5332245a9b3c8a99e1ec134f1a277e\",\"zoom\":19.0,\"location\":{\"x\":45.58243164519036,\"y\":34.515976085392,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5822308,
+     34.5161355
+    ]
+   },
+   "properties": {
+    "name": "داروخانه دکتر بابایی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "داروخانه",
+    "category_id": "pharmacy",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6dfe7ff792d3d4fa77a0aacfe1b2c92d",
+    "poi_id": "poi_2146860",
+    "neshan_url": "https://neshan.org/maps/places/6dfe7ff792d3d4fa77a0aacfe1b2c92d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2146860",
+     "title": "داروخانه دکتر بابایی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "pharmacy",
+     "location": {
+      "x": 45.5822308353675,
+      "y": 34.51613551944639
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pharmacy.png",
+     "typeTitle": "داروخانه",
+     "crowdId": "6dfe7ff792d3d4fa77a0aacfe1b2c92d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pharmacy.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"داروخانه دکتر بابایی\",\"crowdId\":\"6dfe7ff792d3d4fa77a0aacfe1b2c92d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.5822308353675,\"y\":34.51613551944639,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"داروخانه دکتر بابایی\",\"location\":{\"x\":45.5822308353675,\"y\":34.51613551944639,\"valid\":true},\"crowdId\":\"6dfe7ff792d3d4fa77a0aacfe1b2c92d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"داروخانه دکتر بابایی\",\"crowdId\":\"6dfe7ff792d3d4fa77a0aacfe1b2c92d\",\"zoom\":17.5,\"location\":{\"x\":45.5822308353675,\"y\":34.51613551944639,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5825681,
+     34.5159116
+    ]
+   },
+   "properties": {
+    "name": "داروخانه دکتر بابایی",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "داروخانه",
+    "category_id": "pharmacy",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "84007175c9f6001ac9477af475658a74",
+    "poi_id": "poi_1152867",
+    "neshan_url": "https://neshan.org/maps/places/84007175c9f6001ac9477af475658a74",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1152867",
+     "title": "داروخانه دکتر بابایی",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "pharmacy",
+     "location": {
+      "x": 45.582568064559844,
+      "y": 34.515911625363756
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pharmacy.png",
+     "typeTitle": "داروخانه",
+     "crowdId": "84007175c9f6001ac9477af475658a74",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pharmacy.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"داروخانه دکتر بابایی\",\"crowdId\":\"84007175c9f6001ac9477af475658a74\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.582568064559844,\"y\":34.515911625363756,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"داروخانه دکتر بابایی\",\"location\":{\"x\":45.582568064559844,\"y\":34.515911625363756,\"valid\":true},\"crowdId\":\"84007175c9f6001ac9477af475658a74\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"داروخانه دکتر بابایی\",\"crowdId\":\"84007175c9f6001ac9477af475658a74\",\"zoom\":17.5,\"location\":{\"x\":45.582568064559844,\"y\":34.515911625363756,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.5826528,
+     34.5159322
+    ]
+   },
+   "properties": {
+    "name": "بانک ملی (شعبه فرهاد)",
+    "address": "استان کرمانشاه، قصر شیرین، مخابرات",
+    "address_city": null,
+    "county": "Qasr-e-Shirin",
+    "province": "کرمانشاه",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d8be33dede9a93cceae79c07c6b964e2",
+    "poi_id": "poi_6558616",
+    "neshan_url": "https://neshan.org/maps/places/d8be33dede9a93cceae79c07c6b964e2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6558616",
+     "title": "بانک ملی (شعبه فرهاد)",
+     "subtitle": "استان کرمانشاه، قصر شیرین، مخابرات",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 45.582652823566534,
+      "y": 34.515932225842356
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "d8be33dede9a93cceae79c07c6b964e2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"بانک ملی (شعبه فرهاد)\",\"crowdId\":\"d8be33dede9a93cceae79c07c6b964e2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.582652823566534,\"y\":34.515932225842356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بانک ملی (شعبه فرهاد)\",\"location\":{\"x\":45.582652823566534,\"y\":34.515932225842356,\"valid\":true},\"crowdId\":\"d8be33dede9a93cceae79c07c6b964e2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بانک ملی (شعبه فرهاد)\",\"crowdId\":\"d8be33dede9a93cceae79c07c6b964e2\",\"zoom\":18.0,\"location\":{\"x\":45.582652823566534,\"y\":34.515932225842356,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,2591 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kerman",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.763Z",
+  "feature_count": 21
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.1107542,
+     30.061683
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، جوپار، میدان امام خمینی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8967faf2baa8c369a4a6d1c2d50d767c",
+    "poi_id": "poi_6179049",
+    "neshan_url": "https://neshan.org/maps/places/8967faf2baa8c369a4a6d1c2d50d767c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6179049",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، جوپار، میدان امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.11075418396739,
+      "y": 30.061683016654708
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8967faf2baa8c369a4a6d1c2d50d767c",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8967faf2baa8c369a4a6d1c2d50d767c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.11075418396739,\"y\":30.061683016654708,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":57.11075418396739,\"y\":30.061683016654708,\"valid\":true},\"crowdId\":\"8967faf2baa8c369a4a6d1c2d50d767c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8967faf2baa8c369a4a6d1c2d50d767c\",\"zoom\":18.0,\"location\":{\"x\":57.11075418396739,\"y\":30.061683016654708,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0204375,
+     30.2720115
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید صدوقی",
+    "address": "استان کرمان، کرمان، بلوار شهید صدوقی، بلوار کشاورز (شهرک گاندی)",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "4ac303d4fb57427aa584a076ace157eb",
+    "poi_id": "poi_1569030",
+    "neshan_url": "https://neshan.org/maps/places/4ac303d4fb57427aa584a076ace157eb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1569030",
+     "title": "مرکز مخابرات شهید صدوقی",
+     "subtitle": "استان کرمان، کرمان، بلوار شهید صدوقی، بلوار کشاورز (شهرک گاندی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.02043750903533,
+      "y": 30.27201151411655
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4ac303d4fb57427aa584a076ace157eb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"4ac303d4fb57427aa584a076ace157eb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.02043750903533,\"y\":30.27201151411655,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"location\":{\"x\":57.02043750903533,\"y\":30.27201151411655,\"valid\":true},\"crowdId\":\"4ac303d4fb57427aa584a076ace157eb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"4ac303d4fb57427aa584a076ace157eb\",\"zoom\":18.0,\"location\":{\"x\":57.02043750903533,\"y\":30.27201151411655,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0575179,
+     30.2710017
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، کرمان، بلوار قدس، قدس 18",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03432512345",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "63d5b0557b6d4f71edcf70e518f14126",
+    "poi_id": "poi_775280",
+    "neshan_url": "https://neshan.org/maps/places/63d5b0557b6d4f71edcf70e518f14126",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_775280",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، کرمان، بلوار قدس، قدس 18",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.057517858638654,
+      "y": 30.2710016613529
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "63d5b0557b6d4f71edcf70e518f14126",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"63d5b0557b6d4f71edcf70e518f14126\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.057517858638654,\"y\":30.2710016613529,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03432512345\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":57.057517858638654,\"y\":30.2710016613529,\"valid\":true},\"crowdId\":\"63d5b0557b6d4f71edcf70e518f14126\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"63d5b0557b6d4f71edcf70e518f14126\",\"zoom\":18.0,\"location\":{\"x\":57.057517858638654,\"y\":30.2710016613529,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.8039435,
+     30.1799228
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهدا باغین",
+    "address": "استان کرمان، باغین، بلوار طالقانی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3af0bf48ddedc2de7c96cadaf8111dfe",
+    "poi_id": "poi_6143713",
+    "neshan_url": "https://neshan.org/maps/places/3af0bf48ddedc2de7c96cadaf8111dfe",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6143713",
+     "title": "مرکز مخابرات شهدا باغین",
+     "subtitle": "استان کرمان، باغین، بلوار طالقانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.80394352374882,
+      "y": 30.17992279930379
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3af0bf48ddedc2de7c96cadaf8111dfe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهدا باغین\",\"crowdId\":\"3af0bf48ddedc2de7c96cadaf8111dfe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.80394352374882,\"y\":30.17992279930379,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهدا باغین\",\"location\":{\"x\":56.80394352374882,\"y\":30.17992279930379,\"valid\":true},\"crowdId\":\"3af0bf48ddedc2de7c96cadaf8111dfe\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهدا باغین\",\"crowdId\":\"3af0bf48ddedc2de7c96cadaf8111dfe\",\"zoom\":18.0,\"location\":{\"x\":56.80394352374882,\"y\":30.17992279930379,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0590642,
+     30.311924
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید مفتح",
+    "address": "استان کرمان، کرمان، بلوار شهید مفتح",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03432727160",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.1,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/99f/109822_241496_Thumbnail.jpeg"
+    ],
+    "hash_id": "99f37e70446b4723e87d3e0dbd9404e8",
+    "poi_id": "poi_421599",
+    "neshan_url": "https://neshan.org/maps/places/99f37e70446b4723e87d3e0dbd9404e8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_421599",
+     "title": "مرکز مخابرات شهید مفتح",
+     "subtitle": "استان کرمان، کرمان، بلوار شهید مفتح",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.059064199999995,
+      "y": 30.311923999999983
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "99f37e70446b4723e87d3e0dbd9404e8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.1,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/99f/109822_241496_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید مفتح\",\"crowdId\":\"99f37e70446b4723e87d3e0dbd9404e8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.059064199999995,\"y\":30.311923999999983,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03432727160\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مفتح\",\"location\":{\"x\":57.059064199999995,\"y\":30.311923999999983,\"valid\":true},\"crowdId\":\"99f37e70446b4723e87d3e0dbd9404e8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید مفتح\",\"crowdId\":\"99f37e70446b4723e87d3e0dbd9404e8\",\"zoom\":18.0,\"location\":{\"x\":57.059064199999995,\"y\":30.311923999999983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.1048085,
+     30.2772875
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید باهنر",
+    "address": "استان کرمان، کرمان، بلوار سرباز، سرباز 32، توکل",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "9f3dbae4f618df0ff278d3ea46168e57",
+    "poi_id": "poi_1802310",
+    "neshan_url": "https://neshan.org/maps/places/9f3dbae4f618df0ff278d3ea46168e57",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1802310",
+     "title": "مخابرات شهید باهنر",
+     "subtitle": "استان کرمان، کرمان، بلوار سرباز، سرباز 32، توکل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.10480846578989,
+      "y": 30.277287489251112
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9f3dbae4f618df0ff278d3ea46168e57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید باهنر\",\"crowdId\":\"9f3dbae4f618df0ff278d3ea46168e57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.10480846578989,\"y\":30.277287489251112,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید باهنر\",\"location\":{\"x\":57.10480846578989,\"y\":30.277287489251112,\"valid\":true},\"crowdId\":\"9f3dbae4f618df0ff278d3ea46168e57\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید باهنر\",\"crowdId\":\"9f3dbae4f618df0ff278d3ea46168e57\",\"zoom\":18.0,\"location\":{\"x\":57.10480846578989,\"y\":30.277287489251112,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0202181,
+     30.272179
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید صدوقی",
+    "address": "استان کرمان، کرمان، بلوار جمهوری اسلامی، جمهوری 21، 21، هاتف اصفهانی (شهرک گاندی)",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.7,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "bd952dbfbd829237d5f677de19b53eac",
+    "poi_id": "poi_1517080",
+    "neshan_url": "https://neshan.org/maps/places/bd952dbfbd829237d5f677de19b53eac",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1517080",
+     "title": "مرکز مخابرات شهید صدوقی",
+     "subtitle": "استان کرمان، کرمان، بلوار جمهوری اسلامی، جمهوری 21، 21، هاتف اصفهانی (شهرک گاندی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.020218056321916,
+      "y": 30.27217901849203
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bd952dbfbd829237d5f677de19b53eac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.7,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"bd952dbfbd829237d5f677de19b53eac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.020218056321916,\"y\":30.27217901849203,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"location\":{\"x\":57.020218056321916,\"y\":30.27217901849203,\"valid\":true},\"crowdId\":\"bd952dbfbd829237d5f677de19b53eac\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"bd952dbfbd829237d5f677de19b53eac\",\"zoom\":18.0,\"location\":{\"x\":57.020218056321916,\"y\":30.27217901849203,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0452696,
+     30.2914295
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات استان کرمان",
+    "address": "استان کرمان، کرمان، بلوار جمهوری اسلامی، شهید لاری نجفی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03431418520",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "19 رای",
+    "images": [],
+    "hash_id": "04fecfce029d60707819e146f9aa376c",
+    "poi_id": "poi_249562",
+    "neshan_url": "https://neshan.org/maps/places/04fecfce029d60707819e146f9aa376c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_249562",
+     "title": "اداره کل مخابرات استان کرمان",
+     "subtitle": "استان کرمان، کرمان، بلوار جمهوری اسلامی، شهید لاری نجفی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.0452696,
+      "y": 30.29142949999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "04fecfce029d60707819e146f9aa376c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "19 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات استان کرمان\",\"crowdId\":\"04fecfce029d60707819e146f9aa376c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.0452696,\"y\":30.29142949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03431418520\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.kermantel.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان کرمان\",\"location\":{\"x\":57.0452696,\"y\":30.29142949999999,\"valid\":true},\"crowdId\":\"04fecfce029d60707819e146f9aa376c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان کرمان\",\"crowdId\":\"04fecfce029d60707819e146f9aa376c\",\"zoom\":18.0,\"location\":{\"x\":57.0452696,\"y\":30.29142949999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0949063,
+     30.3102463
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هندوزاده",
+    "address": "استان کرمان، کرمان، فیروز اباد",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "877b9b8659f817a19bdc10238012c89f",
+    "poi_id": "poi_8039572",
+    "neshan_url": "https://neshan.org/maps/places/877b9b8659f817a19bdc10238012c89f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8039572",
+     "title": "مخابرات هندوزاده",
+     "subtitle": "استان کرمان، کرمان، فیروز اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.09490634280136,
+      "y": 30.310246332503702
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "877b9b8659f817a19bdc10238012c89f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هندوزاده\",\"crowdId\":\"877b9b8659f817a19bdc10238012c89f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.09490634280136,\"y\":30.310246332503702,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هندوزاده\",\"location\":{\"x\":57.09490634280136,\"y\":30.310246332503702,\"valid\":true},\"crowdId\":\"877b9b8659f817a19bdc10238012c89f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هندوزاده\",\"crowdId\":\"877b9b8659f817a19bdc10238012c89f\",\"zoom\":18.0,\"location\":{\"x\":57.09490634280136,\"y\":30.310246332503702,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.072541,
+     30.2881361
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قطبی نژاد",
+    "address": "استان کرمان، کرمان، شهید قرنی، عدالت",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a5613b4cdcb516d39fb6d8704f9a8459",
+    "poi_id": "poi_328849",
+    "neshan_url": "https://neshan.org/maps/places/a5613b4cdcb516d39fb6d8704f9a8459",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_328849",
+     "title": "مرکز مخابرات قطبی نژاد",
+     "subtitle": "استان کرمان، کرمان، شهید قرنی، عدالت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.072540999999994,
+      "y": 30.288136099999992
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a5613b4cdcb516d39fb6d8704f9a8459",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قطبی نژاد\",\"crowdId\":\"a5613b4cdcb516d39fb6d8704f9a8459\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.072540999999994,\"y\":30.288136099999992,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات قطبی نژاد\",\"location\":{\"x\":57.072540999999994,\"y\":30.288136099999992,\"valid\":true},\"crowdId\":\"a5613b4cdcb516d39fb6d8704f9a8459\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قطبی نژاد\",\"crowdId\":\"a5613b4cdcb516d39fb6d8704f9a8459\",\"zoom\":18.0,\"location\":{\"x\":57.072540999999994,\"y\":30.288136099999992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0737574,
+     30.2590879
+    ]
+   },
+   "properties": {
+    "name": "مخابرات احمد اسدی",
+    "address": "استان کرمان، کرمان، بزرگراه امام خمینی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0e6/102535_226308_Thumbnail.jpeg"
+    ],
+    "hash_id": "0e68c344111aafefcc1dd7dcfa0a19ea",
+    "poi_id": "poi_5668435",
+    "neshan_url": "https://neshan.org/maps/places/0e68c344111aafefcc1dd7dcfa0a19ea",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5668435",
+     "title": "مخابرات احمد اسدی",
+     "subtitle": "استان کرمان، کرمان، بزرگراه امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.073757407244756,
+      "y": 30.259087927297706
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0e68c344111aafefcc1dd7dcfa0a19ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0e6/102535_226308_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات احمد اسدی\",\"crowdId\":\"0e68c344111aafefcc1dd7dcfa0a19ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.073757407244756,\"y\":30.259087927297706,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات احمد اسدی\",\"location\":{\"x\":57.073757407244756,\"y\":30.259087927297706,\"valid\":true},\"crowdId\":\"0e68c344111aafefcc1dd7dcfa0a19ea\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات احمد اسدی\",\"crowdId\":\"0e68c344111aafefcc1dd7dcfa0a19ea\",\"zoom\":18.0,\"location\":{\"x\":57.073757407244756,\"y\":30.259087927297706,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.065782,
+     30.2974761
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهید سلیمانی",
+    "address": "استان کرمان، کرمان، بلوار پاسداران",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1ed582568bc39eb821c683f2b4d9e343",
+    "poi_id": "poi_521489",
+    "neshan_url": "https://neshan.org/maps/places/1ed582568bc39eb821c683f2b4d9e343",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_521489",
+     "title": "اداره مخابرات شهید سلیمانی",
+     "subtitle": "استان کرمان، کرمان، بلوار پاسداران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.0657820397596,
+      "y": 30.297476054128058
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1ed582568bc39eb821c683f2b4d9e343",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهید سلیمانی\",\"crowdId\":\"1ed582568bc39eb821c683f2b4d9e343\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.0657820397596,\"y\":30.297476054128058,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهید سلیمانی\",\"location\":{\"x\":57.0657820397596,\"y\":30.297476054128058,\"valid\":true},\"crowdId\":\"1ed582568bc39eb821c683f2b4d9e343\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهید سلیمانی\",\"crowdId\":\"1ed582568bc39eb821c683f2b4d9e343\",\"zoom\":18.0,\"location\":{\"x\":57.0657820397596,\"y\":30.297476054128058,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0442373,
+     30.2913167
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سیدالشهدا کرمان",
+    "address": "استان کرمان، کرمان، بلوار امام جمعه، نامدار محمدی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e40a195baab64c6040f6ca58bcc2d5ae",
+    "poi_id": "poi_6135770",
+    "neshan_url": "https://neshan.org/maps/places/e40a195baab64c6040f6ca58bcc2d5ae",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6135770",
+     "title": "مرکز مخابرات سیدالشهدا کرمان",
+     "subtitle": "استان کرمان، کرمان، بلوار امام جمعه، نامدار محمدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.04423729666304,
+      "y": 30.29131669904191
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e40a195baab64c6040f6ca58bcc2d5ae",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سیدالشهدا کرمان\",\"crowdId\":\"e40a195baab64c6040f6ca58bcc2d5ae\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.04423729666304,\"y\":30.29131669904191,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سیدالشهدا کرمان\",\"location\":{\"x\":57.04423729666304,\"y\":30.29131669904191,\"valid\":true},\"crowdId\":\"e40a195baab64c6040f6ca58bcc2d5ae\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سیدالشهدا کرمان\",\"crowdId\":\"e40a195baab64c6040f6ca58bcc2d5ae\",\"zoom\":18.0,\"location\":{\"x\":57.04423729666304,\"y\":30.29131669904191,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0963594,
+     30.3381665
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سعیدی",
+    "address": "استان کرمان، شهرستان کرمان، جاده سیدی، جاده کوهپایه",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "eafce31b1d5efa1086fca8527bad1e33",
+    "poi_id": "poi_5825231",
+    "neshan_url": "https://neshan.org/maps/places/eafce31b1d5efa1086fca8527bad1e33",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5825231",
+     "title": "مرکز مخابرات سعیدی",
+     "subtitle": "استان کرمان، شهرستان کرمان، جاده سیدی، جاده کوهپایه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.096359438391765,
+      "y": 30.338166536332007
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eafce31b1d5efa1086fca8527bad1e33",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سعیدی\",\"crowdId\":\"eafce31b1d5efa1086fca8527bad1e33\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.096359438391765,\"y\":30.338166536332007,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سعیدی\",\"location\":{\"x\":57.096359438391765,\"y\":30.338166536332007,\"valid\":true},\"crowdId\":\"eafce31b1d5efa1086fca8527bad1e33\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سعیدی\",\"crowdId\":\"eafce31b1d5efa1086fca8527bad1e33\",\"zoom\":18.0,\"location\":{\"x\":57.096359438391765,\"y\":30.338166536332007,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9761055,
+     30.2636317
+    ]
+   },
+   "properties": {
+    "name": "مجتمع رفاهی مخابرات کرمان",
+    "address": "استان کرمان، کرمان، بلوار جمهوری اسلامی، جمهوری",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "03432654000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "ee16d0be16495b433d05a3b265845344",
+    "poi_id": "poi_99891",
+    "neshan_url": "https://neshan.org/maps/places/ee16d0be16495b433d05a3b265845344",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_99891",
+     "title": "مجتمع رفاهی مخابرات کرمان",
+     "subtitle": "استان کرمان، کرمان، بلوار جمهوری اسلامی، جمهوری",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 56.976105499999996,
+      "y": 30.26363169999999
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "ee16d0be16495b433d05a3b265845344",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مجتمع رفاهی مخابرات کرمان\",\"crowdId\":\"ee16d0be16495b433d05a3b265845344\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.976105499999996,\"y\":30.26363169999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03432654000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع رفاهی مخابرات کرمان\",\"location\":{\"x\":56.976105499999996,\"y\":30.26363169999999,\"valid\":true},\"crowdId\":\"ee16d0be16495b433d05a3b265845344\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع رفاهی مخابرات کرمان\",\"crowdId\":\"ee16d0be16495b433d05a3b265845344\",\"zoom\":19.0,\"location\":{\"x\":56.976105499999996,\"y\":30.26363169999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.0476133,
+     30.2783731
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مسکونی پیام",
+    "address": "استان کرمان، کرمان، ابوذر شمالی، ابوذر 66، توانیر",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "22b6b08df47e332ef70fa9bdc3831014",
+    "poi_id": "poi_1281750",
+    "neshan_url": "https://neshan.org/maps/places/22b6b08df47e332ef70fa9bdc3831014",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1281750",
+     "title": "مجتمع مسکونی پیام",
+     "subtitle": "استان کرمان، کرمان، ابوذر شمالی، ابوذر 66، توانیر",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 57.04761326210049,
+      "y": 30.27837313215606
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "22b6b08df47e332ef70fa9bdc3831014",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مسکونی پیام\",\"crowdId\":\"22b6b08df47e332ef70fa9bdc3831014\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.04761326210049,\"y\":30.27837313215606,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مسکونی پیام\",\"location\":{\"x\":57.04761326210049,\"y\":30.27837313215606,\"valid\":true},\"crowdId\":\"22b6b08df47e332ef70fa9bdc3831014\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مسکونی پیام\",\"crowdId\":\"22b6b08df47e332ef70fa9bdc3831014\",\"zoom\":18.0,\"location\":{\"x\":57.04761326210049,\"y\":30.27837313215606,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.018839,
+     30.273328
+    ]
+   },
+   "properties": {
+    "name": "شرکت استحکام بتن کرمان",
+    "address": "استان کرمان، کرمان، بلوار کشاورز",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09131423137",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "32a92891c6f33e2a07395a2914f68dde",
+    "poi_id": "poi_8708198",
+    "neshan_url": "https://neshan.org/maps/places/32a92891c6f33e2a07395a2914f68dde",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8708198",
+     "title": "شرکت استحکام بتن کرمان",
+     "subtitle": "استان کرمان، کرمان، بلوار کشاورز",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 57.018839,
+      "y": 30.273327999999992
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "32a92891c6f33e2a07395a2914f68dde",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت استحکام بتن کرمان\",\"crowdId\":\"32a92891c6f33e2a07395a2914f68dde\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.018839,\"y\":30.273327999999992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09131423137\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت استحکام بتن کرمان\",\"location\":{\"x\":57.018839,\"y\":30.273327999999992,\"valid\":true},\"crowdId\":\"32a92891c6f33e2a07395a2914f68dde\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت استحکام بتن کرمان\",\"crowdId\":\"32a92891c6f33e2a07395a2914f68dde\",\"zoom\":20.0,\"location\":{\"x\":57.018839,\"y\":30.273327999999992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.2893472,
+     30.0606451
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ماهان (مرکز غدیر)",
+    "address": "استان کرمان، ماهان، ولی عصر",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1b0ca911d74029c87fb0132b5d97bc74",
+    "poi_id": "poi_2285435",
+    "neshan_url": "https://neshan.org/maps/places/1b0ca911d74029c87fb0132b5d97bc74",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2285435",
+     "title": "مخابرات ماهان (مرکز غدیر)",
+     "subtitle": "استان کرمان، ماهان، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.289347206062125,
+      "y": 30.060645133024988
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1b0ca911d74029c87fb0132b5d97bc74",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ماهان (مرکز غدیر)\",\"crowdId\":\"1b0ca911d74029c87fb0132b5d97bc74\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.289347206062125,\"y\":30.060645133024988}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ماهان (مرکز غدیر)\",\"location\":{\"x\":57.289347206062125,\"y\":30.060645133024988},\"crowdId\":\"1b0ca911d74029c87fb0132b5d97bc74\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ماهان (مرکز غدیر)\",\"crowdId\":\"1b0ca911d74029c87fb0132b5d97bc74\",\"zoom\":18.0,\"location\":{\"x\":57.289347206062125,\"y\":30.060645133024988}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.9587134,
+     30.5335801
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، شهرستان کرمان، بخش چترود، کمربندی شمالی شهر کرمان، سعدی",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c97e7f2211b64e0380f8b13fdab8459a",
+    "poi_id": "poi_6984710",
+    "neshan_url": "https://neshan.org/maps/places/c97e7f2211b64e0380f8b13fdab8459a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6984710",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، شهرستان کرمان، بخش چترود، کمربندی شمالی شهر کرمان، سعدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.9587134322536,
+      "y": 30.533580120773898
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c97e7f2211b64e0380f8b13fdab8459a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c97e7f2211b64e0380f8b13fdab8459a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.9587134322536,\"y\":30.533580120773898}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":56.9587134322536,\"y\":30.533580120773898},\"crowdId\":\"c97e7f2211b64e0380f8b13fdab8459a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c97e7f2211b64e0380f8b13fdab8459a\",\"zoom\":18.0,\"location\":{\"x\":56.9587134322536,\"y\":30.533580120773898}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7297525,
+     29.8868053
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات گلباف",
+    "address": "استان کرمان، گلباف، انقلاب",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6085996341d672f8835377729de79274",
+    "poi_id": "poi_1337630",
+    "neshan_url": "https://neshan.org/maps/places/6085996341d672f8835377729de79274",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1337630",
+     "title": "اداره کل مخابرات گلباف",
+     "subtitle": "استان کرمان، گلباف، انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.7297525,
+      "y": 29.886805299999992
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6085996341d672f8835377729de79274",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات گلباف\",\"crowdId\":\"6085996341d672f8835377729de79274\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.7297525,\"y\":29.886805299999992}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات گلباف\",\"location\":{\"x\":57.7297525,\"y\":29.886805299999992},\"crowdId\":\"6085996341d672f8835377729de79274\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات گلباف\",\"crowdId\":\"6085996341d672f8835377729de79274\",\"zoom\":18.0,\"location\":{\"x\":57.7297525,\"y\":29.886805299999992}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7306189,
+     29.8857138
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمان، گلباف، انقلاب",
+    "address_city": null,
+    "county": "Kerman",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "60f43026921e3586c30fd3b684317f6a",
+    "poi_id": "poi_592902",
+    "neshan_url": "https://neshan.org/maps/places/60f43026921e3586c30fd3b684317f6a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_592902",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمان، گلباف، انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.73061885394495,
+      "y": 29.885713776416175
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60f43026921e3586c30fd3b684317f6a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"60f43026921e3586c30fd3b684317f6a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.73061885394495,\"y\":29.885713776416175}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":57.73061885394495,\"y\":29.885713776416175},\"crowdId\":\"60f43026921e3586c30fd3b684317f6a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"60f43026921e3586c30fd3b684317f6a\",\"zoom\":18.0,\"location\":{\"x\":57.73061885394495,\"y\":29.885713776416175}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,687 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gonbad-e-Kavus",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.805Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1095238,
+     37.9233535
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کلیجه",
+    "address": "گلستان، شهرستان گنبد کاووس، بخش داشلی برون، جاده گنبد مراوه تپه، کلیجه",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "412d5a8297c44ac24ad0f4fc9b697626",
+    "poi_id": "poi_7474621",
+    "neshan_url": "https://neshan.org/maps/places/412d5a8297c44ac24ad0f4fc9b697626",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7474621",
+     "title": "مخابرات کلیجه",
+     "subtitle": "گلستان، شهرستان گنبد کاووس، بخش داشلی برون، جاده گنبد مراوه تپه، کلیجه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.109523777044515,
+      "y": 37.92335354720203
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "412d5a8297c44ac24ad0f4fc9b697626",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کلیجه\",\"crowdId\":\"412d5a8297c44ac24ad0f4fc9b697626\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.109523777044515,\"y\":37.92335354720203,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کلیجه\",\"location\":{\"x\":55.109523777044515,\"y\":37.92335354720203,\"valid\":true},\"crowdId\":\"412d5a8297c44ac24ad0f4fc9b697626\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کلیجه\",\"crowdId\":\"412d5a8297c44ac24ad0f4fc9b697626\",\"zoom\":18.0,\"location\":{\"x\":55.109523777044515,\"y\":37.92335354720203,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1662719,
+     37.2542708
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات زیرساخت",
+    "address": "گلستان، گنبدکاوس، امام خمینی شمالی، دکتر مفتح",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/69a/1512974_6148510_Thumbnail.jpeg"
+    ],
+    "hash_id": "69a4b88950b0e96827656933efe859a5",
+    "poi_id": "poi_6591049",
+    "neshan_url": "https://neshan.org/maps/places/69a4b88950b0e96827656933efe859a5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6591049",
+     "title": "اداره مخابرات زیرساخت",
+     "subtitle": "گلستان، گنبدکاوس، امام خمینی شمالی، دکتر مفتح",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.16627186930376,
+      "y": 37.25427084986592
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "69a4b88950b0e96827656933efe859a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/69a/1512974_6148510_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات زیرساخت\",\"crowdId\":\"69a4b88950b0e96827656933efe859a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.16627186930376,\"y\":37.25427084986592,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات زیرساخت\",\"location\":{\"x\":55.16627186930376,\"y\":37.25427084986592,\"valid\":true},\"crowdId\":\"69a4b88950b0e96827656933efe859a5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات زیرساخت\",\"crowdId\":\"69a4b88950b0e96827656933efe859a5\",\"zoom\":18.0,\"location\":{\"x\":55.16627186930376,\"y\":37.25427084986592,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1775813,
+     37.2592027
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گلستان، گنبدکاوس، بصیرت، شهید فلاحی، مخابرات",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57123230_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57123230_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "گلستان، گنبدکاوس، بصیرت، شهید فلاحی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 55.1775813,
+      "y": 37.2592027
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":55.1775813,\"y\":37.2592027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":55.1775813,\"y\":37.2592027,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":55.1775813,\"y\":37.2592027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.1655906,
+     37.2407737
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "گلستان، گنبدکاوس، امام خمینی جنوبی",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "9f8c4455eca98775153f6ef16b8b33ec",
+    "poi_id": "poi_593050",
+    "neshan_url": "https://neshan.org/maps/places/9f8c4455eca98775153f6ef16b8b33ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_593050",
+     "title": "اداره مخابرات",
+     "subtitle": "گلستان، گنبدکاوس، امام خمینی جنوبی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.165590564709255,
+      "y": 37.2407736566776
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9f8c4455eca98775153f6ef16b8b33ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"9f8c4455eca98775153f6ef16b8b33ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.165590564709255,\"y\":37.2407736566776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":55.165590564709255,\"y\":37.2407736566776,\"valid\":true},\"crowdId\":\"9f8c4455eca98775153f6ef16b8b33ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"9f8c4455eca98775153f6ef16b8b33ec\",\"zoom\":18.0,\"location\":{\"x\":55.165590564709255,\"y\":37.2407736566776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.098944,
+     37.1632908
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستایی کاکا",
+    "address": "گلستان، شهرستان گنبد کاووس، گنبد کاووس - علی‌آباد کتول - آق قلا",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/908/602230_1837387_Thumbnail.jpeg"
+    ],
+    "hash_id": "908bbfe6d4c0295f3528ceab78ed8a3c",
+    "poi_id": "poi_6399146",
+    "neshan_url": "https://neshan.org/maps/places/908bbfe6d4c0295f3528ceab78ed8a3c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6399146",
+     "title": "مرکز مخابرات روستایی کاکا",
+     "subtitle": "گلستان، شهرستان گنبد کاووس، گنبد کاووس - علی‌آباد کتول - آق قلا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.09894396639609,
+      "y": 37.16329081504008
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "908bbfe6d4c0295f3528ceab78ed8a3c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/908/602230_1837387_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستایی کاکا\",\"crowdId\":\"908bbfe6d4c0295f3528ceab78ed8a3c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.09894396639609,\"y\":37.16329081504008}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستایی کاکا\",\"crowdId\":\"908bbfe6d4c0295f3528ceab78ed8a3c\",\"zoom\":18.0,\"location\":{\"x\":55.09894396639609,\"y\":37.16329081504008}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.9842762,
+     37.1267265
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستای سلاق غایب ",
+    "address": "گلستان، شهرستان گنبد کاووس، گنبد کاووس - علی‌آباد کتول - آق قلا، سلاق غایب",
+    "address_city": null,
+    "county": "Gonbad-e-Kavus",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c16/611296_1879685_Thumbnail.jpeg"
+    ],
+    "hash_id": "c16c82aca37257c7f727463152e11426",
+    "poi_id": "poi_6404281",
+    "neshan_url": "https://neshan.org/maps/places/c16c82aca37257c7f727463152e11426",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6404281",
+     "title": "مرکز مخابرات روستای سلاق غایب ",
+     "subtitle": "گلستان، شهرستان گنبد کاووس، گنبد کاووس - علی‌آباد کتول - آق قلا، سلاق غایب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.984276196870624,
+      "y": 37.12672647281458
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c16c82aca37257c7f727463152e11426",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c16/611296_1879685_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستای سلاق غایب \",\"crowdId\":\"c16c82aca37257c7f727463152e11426\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.984276196870624,\"y\":37.12672647281458}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای سلاق غایب \",\"crowdId\":\"c16c82aca37257c7f727463152e11426\",\"zoom\":18.0,\"location\":{\"x\":54.984276196870624,\"y\":37.12672647281458}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

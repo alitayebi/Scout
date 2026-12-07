@@ -1,0 +1,145 @@
+{
+ "type": "FeatureCollection",
+ "name": "Takab",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.874Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.1143149,
+     36.4028992
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات تکاب",
+    "address": "اذربایجان غربی، تکاب، انقلاب",
+    "address_city": null,
+    "county": "Takab",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984445523610",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "50a71241806f9e694d554f644db85470",
+    "poi_id": "poi_1205934",
+    "neshan_url": "https://neshan.org/maps/places/50a71241806f9e694d554f644db85470",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1205934",
+     "title": "اداره مخابرات تکاب",
+     "subtitle": "اذربایجان غربی، تکاب، انقلاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.11431490272755,
+      "y": 36.40289918394222
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "50a71241806f9e694d554f644db85470",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات تکاب\",\"crowdId\":\"50a71241806f9e694d554f644db85470\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.11431490272755,\"y\":36.40289918394222,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+984445523610\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات تکاب\",\"location\":{\"x\":47.11431490272755,\"y\":36.40289918394222,\"valid\":true},\"crowdId\":\"50a71241806f9e694d554f644db85470\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات تکاب\",\"crowdId\":\"50a71241806f9e694d554f644db85470\",\"zoom\":18.0,\"location\":{\"x\":47.11431490272755,\"y\":36.40289918394222,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,342 @@
+{
+ "type": "FeatureCollection",
+ "name": "Doreh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.841Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0217347,
+     33.5623244
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "لرستان، سرابدوره، امام خمینی، بسیج",
+    "address_city": null,
+    "county": "Doreh",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9d4b26bec938c5f12c999cdd7f41ef8a",
+    "poi_id": "poi_5716374",
+    "neshan_url": "https://neshan.org/maps/places/9d4b26bec938c5f12c999cdd7f41ef8a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.687Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5716374",
+     "title": "اداره مخابرات",
+     "subtitle": "لرستان، سرابدوره، امام خمینی، بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.02173468868722,
+      "y": 33.562324436177526
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9d4b26bec938c5f12c999cdd7f41ef8a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"9d4b26bec938c5f12c999cdd7f41ef8a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.02173468868722,\"y\":33.562324436177526}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"9d4b26bec938c5f12c999cdd7f41ef8a\",\"zoom\":18.0,\"location\":{\"x\":48.02173468868722,\"y\":33.562324436177526}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1207259,
+     33.4836342
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت منطقه لرستان",
+    "address": "لرستان، شهرستان چگنی، بخش ویسیان، جاده خرم آباد- پلدختر، جاده قلعه ناوه کش",
+    "address_city": null,
+    "county": "Doreh",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06633404145",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "31e6f4ae6618881a3f8d480f67560746",
+    "poi_id": "poi_1462140",
+    "neshan_url": "https://neshan.org/maps/places/31e6f4ae6618881a3f8d480f67560746",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1462140",
+     "title": "شرکت خطوط لوله و مخابرات نفت منطقه لرستان",
+     "subtitle": "لرستان، شهرستان چگنی، بخش ویسیان، جاده خرم آباد- پلدختر، جاده قلعه ناوه کش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.1207259071641,
+      "y": 33.48363424252714
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "31e6f4ae6618881a3f8d480f67560746",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه لرستان\",\"crowdId\":\"31e6f4ae6618881a3f8d480f67560746\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.1207259071641,\"y\":33.48363424252714}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06633404145\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه لرستان\",\"location\":{\"x\":48.1207259071641,\"y\":33.48363424252714},\"crowdId\":\"31e6f4ae6618881a3f8d480f67560746\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت منطقه لرستان\",\"crowdId\":\"31e6f4ae6618881a3f8d480f67560746\",\"zoom\":18.0,\"location\":{\"x\":48.1207259071641,\"y\":33.48363424252714}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.0298603,
+     33.4873478
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ویسیان",
+    "address": "لرستان، ویسیان، خرم آباد - پل دختر",
+    "address_city": null,
+    "county": "Doreh",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d7369019403a4463c8894f1f192d07b3",
+    "poi_id": "poi_6749152",
+    "neshan_url": "https://neshan.org/maps/places/d7369019403a4463c8894f1f192d07b3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.697Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6749152",
+     "title": "مخابرات ویسیان",
+     "subtitle": "لرستان، ویسیان، خرم آباد - پل دختر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.02986033424556,
+      "y": 33.487347754459684
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d7369019403a4463c8894f1f192d07b3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ویسیان\",\"crowdId\":\"d7369019403a4463c8894f1f192d07b3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.02986033424556,\"y\":33.487347754459684}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ویسیان\",\"location\":{\"x\":48.02986033424556,\"y\":33.487347754459684},\"crowdId\":\"d7369019403a4463c8894f1f192d07b3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ویسیان\",\"crowdId\":\"d7369019403a4463c8894f1f192d07b3\",\"zoom\":18.0,\"location\":{\"x\":48.02986033424556,\"y\":33.487347754459684}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

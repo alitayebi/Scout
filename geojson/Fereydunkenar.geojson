@@ -1,0 +1,248 @@
+{
+ "type": "FeatureCollection",
+ "name": "Fereydunkenar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.860Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5418579,
+     36.6885416
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات فریدونکنار",
+    "address": "مازندران، فریدونکنار، امام خمینی",
+    "address_city": null,
+    "county": "Fereydunkenar",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "451c051c5bf44ae72837601a45c3aa34",
+    "poi_id": "poi_711285",
+    "neshan_url": "https://neshan.org/maps/places/451c051c5bf44ae72837601a45c3aa34",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_711285",
+     "title": "اداره مخابرات فریدونکنار",
+     "subtitle": "مازندران، فریدونکنار، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.54185793192203,
+      "y": 36.68854163683621
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "451c051c5bf44ae72837601a45c3aa34",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات فریدونکنار\",\"crowdId\":\"451c051c5bf44ae72837601a45c3aa34\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.54185793192203,\"y\":36.68854163683621,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات فریدونکنار\",\"location\":{\"x\":52.54185793192203,\"y\":36.68854163683621,\"valid\":true},\"crowdId\":\"451c051c5bf44ae72837601a45c3aa34\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات فریدونکنار\",\"crowdId\":\"451c051c5bf44ae72837601a45c3aa34\",\"zoom\":18.0,\"location\":{\"x\":52.54185793192203,\"y\":36.68854163683621,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5164918,
+     36.6848159
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان فریدونکنار",
+    "address": "مازندران، فریدونکنار، بلوار شهدا",
+    "address_city": null,
+    "county": "Fereydunkenar",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c6cbeef01d6dfb09b5e9cdc29efbb0e0",
+    "poi_id": "poi_8624305",
+    "neshan_url": "https://neshan.org/maps/places/c6cbeef01d6dfb09b5e9cdc29efbb0e0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8624305",
+     "title": "اداره مخابرات شهرستان فریدونکنار",
+     "subtitle": "مازندران، فریدونکنار، بلوار شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.51649183852234,
+      "y": 36.68481590508746
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c6cbeef01d6dfb09b5e9cdc29efbb0e0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان فریدونکنار\",\"crowdId\":\"c6cbeef01d6dfb09b5e9cdc29efbb0e0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.51649183852234,\"y\":36.68481590508746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فریدونکنار\",\"location\":{\"x\":52.51649183852234,\"y\":36.68481590508746,\"valid\":true},\"crowdId\":\"c6cbeef01d6dfb09b5e9cdc29efbb0e0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فریدونکنار\",\"crowdId\":\"c6cbeef01d6dfb09b5e9cdc29efbb0e0\",\"zoom\":18.0,\"location\":{\"x\":52.51649183852234,\"y\":36.68481590508746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

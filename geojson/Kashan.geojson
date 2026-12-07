@@ -1,0 +1,2468 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kashan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.763Z",
+  "feature_count": 21
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1503374,
+     33.9719067
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، نیاسر، ولیعصر، شهید عباسی، مخابرات",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56736473_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56736473_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، نیاسر، ولیعصر، شهید عباسی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.150337431311,
+      "y": 33.971906719577284
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.150337431311,\"y\":33.971906719577284,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.150337431311,\"y\":33.971906719577284,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.150337431311,\"y\":33.971906719577284,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1495854,
+     33.9716388
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نیاسر",
+    "address": "استان اصفهان، نیاسر، نیاسر - کاشان، ولی عصر",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983155722000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c6c19fba44f16ae05345a4dbb85f7896",
+    "poi_id": "poi_2138045",
+    "neshan_url": "https://neshan.org/maps/places/c6c19fba44f16ae05345a4dbb85f7896",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2138045",
+     "title": "مخابرات نیاسر",
+     "subtitle": "استان اصفهان، نیاسر، نیاسر - کاشان، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.149585396948744,
+      "y": 33.971638766414515
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c6c19fba44f16ae05345a4dbb85f7896",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نیاسر\",\"crowdId\":\"c6c19fba44f16ae05345a4dbb85f7896\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.149585396948744,\"y\":33.971638766414515,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983155722000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.niasargardi.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات نیاسر\",\"location\":{\"x\":51.149585396948744,\"y\":33.971638766414515,\"valid\":true},\"crowdId\":\"c6c19fba44f16ae05345a4dbb85f7896\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نیاسر\",\"crowdId\":\"c6c19fba44f16ae05345a4dbb85f7896\",\"zoom\":18.0,\"location\":{\"x\":51.149585396948744,\"y\":33.971638766414515,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3188379,
+     34.0311545
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، شهرستان کاشان، بلوار سید ابو رضا راوندی، بلوار شهدای خزاق، شهیدان اسکندری",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3fe4144377ad0f51305a8119436d4124",
+    "poi_id": "poi_133564",
+    "neshan_url": "https://neshan.org/maps/places/3fe4144377ad0f51305a8119436d4124",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_133564",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، شهرستان کاشان، بلوار سید ابو رضا راوندی، بلوار شهدای خزاق، شهیدان اسکندری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.318837900642244,
+      "y": 34.03115454732934
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3fe4144377ad0f51305a8119436d4124",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"3fe4144377ad0f51305a8119436d4124\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.318837900642244,\"y\":34.03115454732934,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.318837900642244,\"y\":34.03115454732934,\"valid\":true},\"crowdId\":\"3fe4144377ad0f51305a8119436d4124\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"3fe4144377ad0f51305a8119436d4124\",\"zoom\":18.0,\"location\":{\"x\":51.318837900642244,\"y\":34.03115454732934,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4463821,
+     33.9886462
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی شهید قندی",
+    "address": "استان اصفهان، کاشان، رجایی، ایت الله مدنی (محله درب زنجیر)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03155471515",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "a3faeec769dae7417d765f268eafd4f4",
+    "poi_id": "poi_705735",
+    "neshan_url": "https://neshan.org/maps/places/a3faeec769dae7417d765f268eafd4f4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_705735",
+     "title": "مرکز مخابراتی شهید قندی",
+     "subtitle": "استان اصفهان، کاشان، رجایی، ایت الله مدنی (محله درب زنجیر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.44638210047293,
+      "y": 33.988646179978986
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a3faeec769dae7417d765f268eafd4f4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی شهید قندی\",\"crowdId\":\"a3faeec769dae7417d765f268eafd4f4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44638210047293,\"y\":33.988646179978986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03155471515\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.e.tce.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید قندی\",\"location\":{\"x\":51.44638210047293,\"y\":33.988646179978986,\"valid\":true},\"crowdId\":\"a3faeec769dae7417d765f268eafd4f4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید قندی\",\"crowdId\":\"a3faeec769dae7417d765f268eafd4f4\",\"zoom\":18.0,\"location\":{\"x\":51.44638210047293,\"y\":33.988646179978986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4528825,
+     33.9756854
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مهماندوست",
+    "address": "استان اصفهان، کاشان، غیاث الدین جمشید، نجوم 16 (محله پاقپان)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "2d2f8bb419cccc5cbec006c69549f73b",
+    "poi_id": "poi_1660570",
+    "neshan_url": "https://neshan.org/maps/places/2d2f8bb419cccc5cbec006c69549f73b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1660570",
+     "title": "مرکز مخابرات مهماندوست",
+     "subtitle": "استان اصفهان، کاشان، غیاث الدین جمشید، نجوم 16 (محله پاقپان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.45288254997829,
+      "y": 33.975685354576086
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2d2f8bb419cccc5cbec006c69549f73b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مهماندوست\",\"crowdId\":\"2d2f8bb419cccc5cbec006c69549f73b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.45288254997829,\"y\":33.975685354576086,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مهماندوست\",\"location\":{\"x\":51.45288254997829,\"y\":33.975685354576086,\"valid\":true},\"crowdId\":\"2d2f8bb419cccc5cbec006c69549f73b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مهماندوست\",\"crowdId\":\"2d2f8bb419cccc5cbec006c69549f73b\",\"zoom\":18.0,\"location\":{\"x\":51.45288254997829,\"y\":33.975685354576086,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4465484,
+     33.9889578
+    ]
+   },
+   "properties": {
+    "name": "نمایندگی مخابرات ۲۰۲۰",
+    "address": "استان اصفهان، کاشان، رجایی، اندیشه 41 - اقبال لاهوری (محله شاهد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "09130328145",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fa6/4314633_16605354_Thumbnail.jpeg"
+    ],
+    "hash_id": "fa6291662386fd12c4aebed5b8e0dbd4",
+    "poi_id": "poi_8372582",
+    "neshan_url": "https://neshan.org/maps/places/fa6291662386fd12c4aebed5b8e0dbd4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8372582",
+     "title": "نمایندگی مخابرات ۲۰۲۰",
+     "subtitle": "استان اصفهان، کاشان، رجایی، اندیشه 41 - اقبال لاهوری (محله شاهد)",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 51.446548429365905,
+      "y": 33.98895776722578
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "fa6291662386fd12c4aebed5b8e0dbd4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fa6/4314633_16605354_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"نمایندگی مخابرات ۲۰۲۰\",\"crowdId\":\"fa6291662386fd12c4aebed5b8e0dbd4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.446548429365905,\"y\":33.98895776722578,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09130328145\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایندگی مخابرات ۲۰۲۰\",\"location\":{\"x\":51.446548429365905,\"y\":33.98895776722578,\"valid\":true},\"crowdId\":\"fa6291662386fd12c4aebed5b8e0dbd4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایندگی مخابرات ۲۰۲۰\",\"crowdId\":\"fa6291662386fd12c4aebed5b8e0dbd4\",\"zoom\":18.0,\"location\":{\"x\":51.446548429365905,\"y\":33.98895776722578,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.403762,
+     33.9901712
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57174217_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57174217_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.403762,
+      "y": 33.9901712
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.403762,\"y\":33.9901712,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.403762,\"y\":33.9901712,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.403762,\"y\":33.9901712,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3476258,
+     34.0468326
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات طاهرآباد",
+    "address": "استان اصفهان، شهرستان کاشان، بلوار شهدای طاهراباد، ناصحی (محله طاهراباد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "53ee58b07d3938e4f2f39a0a0ebade36",
+    "poi_id": "poi_7087954",
+    "neshan_url": "https://neshan.org/maps/places/53ee58b07d3938e4f2f39a0a0ebade36",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7087954",
+     "title": "مرکز مخابرات طاهرآباد",
+     "subtitle": "استان اصفهان، شهرستان کاشان، بلوار شهدای طاهراباد، ناصحی (محله طاهراباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.34762575408165,
+      "y": 34.04683264892158
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53ee58b07d3938e4f2f39a0a0ebade36",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات طاهرآباد\",\"crowdId\":\"53ee58b07d3938e4f2f39a0a0ebade36\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.34762575408165,\"y\":34.04683264892158,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات طاهرآباد\",\"location\":{\"x\":51.34762575408165,\"y\":34.04683264892158,\"valid\":true},\"crowdId\":\"53ee58b07d3938e4f2f39a0a0ebade36\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات طاهرآباد\",\"crowdId\":\"53ee58b07d3938e4f2f39a0a0ebade36\",\"zoom\":18.0,\"location\":{\"x\":51.34762575408165,\"y\":34.04683264892158,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3450981,
+     34.0202767
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قاسمپور راوند",
+    "address": "استان اصفهان، کاشان، سید ابو رضا راوندی، بلوار حرم (محله ملیحا)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03155516464",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0f4cdf5e14d0f8b4e800e583cc540459",
+    "poi_id": "poi_1660540",
+    "neshan_url": "https://neshan.org/maps/places/0f4cdf5e14d0f8b4e800e583cc540459",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1660540",
+     "title": "مرکز مخابرات قاسمپور راوند",
+     "subtitle": "استان اصفهان، کاشان، سید ابو رضا راوندی، بلوار حرم (محله ملیحا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.345098115983916,
+      "y": 34.02027667618004
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0f4cdf5e14d0f8b4e800e583cc540459",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قاسمپور راوند\",\"crowdId\":\"0f4cdf5e14d0f8b4e800e583cc540459\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.345098115983916,\"y\":34.02027667618004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03155516464\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات قاسمپور راوند\",\"location\":{\"x\":51.345098115983916,\"y\":34.02027667618004,\"valid\":true},\"crowdId\":\"0f4cdf5e14d0f8b4e800e583cc540459\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قاسمپور راوند\",\"crowdId\":\"0f4cdf5e14d0f8b4e800e583cc540459\",\"zoom\":18.0,\"location\":{\"x\":51.345098115983916,\"y\":34.02027667618004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4650671,
+     33.9290756
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اصفهان، کاشان، بلوار جمهوری",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f1a0bd585da15626a6f396c82ad2c1e7",
+    "poi_id": "poi_6781365",
+    "neshan_url": "https://neshan.org/maps/places/f1a0bd585da15626a6f396c82ad2c1e7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6781365",
+     "title": "مخابرات",
+     "subtitle": "استان اصفهان، کاشان، بلوار جمهوری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.46506707198386,
+      "y": 33.92907562501794
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1a0bd585da15626a6f396c82ad2c1e7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"f1a0bd585da15626a6f396c82ad2c1e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.46506707198386,\"y\":33.92907562501794,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":51.46506707198386,\"y\":33.92907562501794,\"valid\":true},\"crowdId\":\"f1a0bd585da15626a6f396c82ad2c1e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"f1a0bd585da15626a6f396c82ad2c1e7\",\"zoom\":18.0,\"location\":{\"x\":51.46506707198386,\"y\":33.92907562501794,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4033693,
+     33.9903688
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات علامه طباطبایی",
+    "address": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "55425000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "45284e9c5c1eeae4da847730c8b839d9",
+    "poi_id": "poi_1184736",
+    "neshan_url": "https://neshan.org/maps/places/45284e9c5c1eeae4da847730c8b839d9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1184736",
+     "title": "مرکز مخابرات علامه طباطبایی",
+     "subtitle": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.40336928711783,
+      "y": 33.990368833251026
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "45284e9c5c1eeae4da847730c8b839d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات علامه طباطبایی\",\"crowdId\":\"45284e9c5c1eeae4da847730c8b839d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.40336928711783,\"y\":33.990368833251026,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"55425000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات علامه طباطبایی\",\"location\":{\"x\":51.40336928711783,\"y\":33.990368833251026,\"valid\":true},\"crowdId\":\"45284e9c5c1eeae4da847730c8b839d9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات علامه طباطبایی\",\"crowdId\":\"45284e9c5c1eeae4da847730c8b839d9\",\"zoom\":18.0,\"location\":{\"x\":51.40336928711783,\"y\":33.990368833251026,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4310719,
+     33.9947261
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی شهید مطهری",
+    "address": "استان اصفهان، کاشان، بلوار کشاورز، بلوار باهنر (محله باغ مهتابی)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "838f479602e07d7519ec4f22681ec7b0",
+    "poi_id": "poi_234862",
+    "neshan_url": "https://neshan.org/maps/places/838f479602e07d7519ec4f22681ec7b0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_234862",
+     "title": "مرکز مخابراتی شهید مطهری",
+     "subtitle": "استان اصفهان، کاشان، بلوار کشاورز، بلوار باهنر (محله باغ مهتابی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.4310719,
+      "y": 33.9947261
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "838f479602e07d7519ec4f22681ec7b0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی شهید مطهری\",\"crowdId\":\"838f479602e07d7519ec4f22681ec7b0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4310719,\"y\":33.9947261,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید مطهری\",\"location\":{\"x\":51.4310719,\"y\":33.9947261,\"valid\":true},\"crowdId\":\"838f479602e07d7519ec4f22681ec7b0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید مطهری\",\"crowdId\":\"838f479602e07d7519ec4f22681ec7b0\",\"zoom\":18.0,\"location\":{\"x\":51.4310719,\"y\":33.9947261,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.0755588,
+     34.0409589
+    ]
+   },
+   "properties": {
+    "name": "پست بانک و مرکز مخابراتی علوی",
+    "address": "استان اصفهان، شهرستان کاشان، بخش نیاسر، کاشان - مشهد اردهال - نراق، بلوار علوی",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/788/4333312_16718839_Thumbnail.jpeg"
+    ],
+    "hash_id": "788de5550995f43f3eb08e07a92d36ec",
+    "poi_id": "poi_249842",
+    "neshan_url": "https://neshan.org/maps/places/788de5550995f43f3eb08e07a92d36ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_249842",
+     "title": "پست بانک و مرکز مخابراتی علوی",
+     "subtitle": "استان اصفهان، شهرستان کاشان، بخش نیاسر، کاشان - مشهد اردهال - نراق، بلوار علوی",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 51.075558799999996,
+      "y": 34.0409589
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "788de5550995f43f3eb08e07a92d36ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/788/4333312_16718839_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک و مرکز مخابراتی علوی\",\"crowdId\":\"788de5550995f43f3eb08e07a92d36ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.075558799999996,\"y\":34.0409589,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابراتی علوی\",\"location\":{\"x\":51.075558799999996,\"y\":34.0409589,\"valid\":true},\"crowdId\":\"788de5550995f43f3eb08e07a92d36ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک و مرکز مخابراتی علوی\",\"crowdId\":\"788de5550995f43f3eb08e07a92d36ec\",\"zoom\":18.0,\"location\":{\"x\":51.075558799999996,\"y\":34.0409589,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3991178,
+     33.9620515
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امیرکبیر فین",
+    "address": "استان اصفهان، کاشان، امیر کبیر (شهرک امیر المومنین)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b17d9213ea0370f4205bb0cbd9459d31",
+    "poi_id": "poi_1660560",
+    "neshan_url": "https://neshan.org/maps/places/b17d9213ea0370f4205bb0cbd9459d31",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1660560",
+     "title": "مرکز مخابرات امیرکبیر فین",
+     "subtitle": "استان اصفهان، کاشان، امیر کبیر (شهرک امیر المومنین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.39911782266015,
+      "y": 33.962051506039074
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b17d9213ea0370f4205bb0cbd9459d31",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امیرکبیر فین\",\"crowdId\":\"b17d9213ea0370f4205bb0cbd9459d31\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.39911782266015,\"y\":33.962051506039074,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امیرکبیر فین\",\"location\":{\"x\":51.39911782266015,\"y\":33.962051506039074,\"valid\":true},\"crowdId\":\"b17d9213ea0370f4205bb0cbd9459d31\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امیرکبیر فین\",\"crowdId\":\"b17d9213ea0370f4205bb0cbd9459d31\",\"zoom\":18.0,\"location\":{\"x\":51.39911782266015,\"y\":33.962051506039074,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4461445,
+     33.9879748
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات کاشان",
+    "address": "استان اصفهان، کاشان، رجایی، ایت الله مدنی (محله درب زنجیر)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983155444445",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d53/1719821_7147426_Thumbnail.jpeg"
+    ],
+    "hash_id": "d5391658584ea0729b0ad4f1372da72d",
+    "poi_id": "poi_6384976",
+    "neshan_url": "https://neshan.org/maps/places/d5391658584ea0729b0ad4f1372da72d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6384976",
+     "title": "مدیریت مخابرات کاشان",
+     "subtitle": "استان اصفهان، کاشان، رجایی، ایت الله مدنی (محله درب زنجیر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.446144491568504,
+      "y": 33.98797483509134
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d5391658584ea0729b0ad4f1372da72d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d53/1719821_7147426_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات کاشان\",\"crowdId\":\"d5391658584ea0729b0ad4f1372da72d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.446144491568504,\"y\":33.98797483509134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983155444445\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات کاشان\",\"location\":{\"x\":51.446144491568504,\"y\":33.98797483509134,\"valid\":true},\"crowdId\":\"d5391658584ea0729b0ad4f1372da72d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات کاشان\",\"crowdId\":\"d5391658584ea0729b0ad4f1372da72d\",\"zoom\":18.0,\"location\":{\"x\":51.446144491568504,\"y\":33.98797483509134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4470615,
+     33.9802766
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "کاشان، میدان کمال الملک",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1da/887677_3197346_Thumbnail.jpeg"
+    ],
+    "hash_id": "8bbef9669b9cf37409aea073ca316c30",
+    "poi_id": "poi_5898059",
+    "neshan_url": "https://neshan.org/maps/places/8bbef9669b9cf37409aea073ca316c30",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5898059",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "کاشان، میدان کمال الملک",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 51.447061475380494,
+      "y": 33.98027661174444
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "8bbef9669b9cf37409aea073ca316c30",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1da/887677_3197346_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"8bbef9669b9cf37409aea073ca316c30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.447061475380494,\"y\":33.98027661174444,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":51.447061475380494,\"y\":33.98027661174444,\"valid\":true},\"crowdId\":\"8bbef9669b9cf37409aea073ca316c30\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"8bbef9669b9cf37409aea073ca316c30\",\"zoom\":19.0,\"location\":{\"x\":51.447061475380494,\"y\":33.98027661174444,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4054746,
+     33.9906433
+    ]
+   },
+   "properties": {
+    "name": "مدرسه امام صادق (ع)",
+    "address": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": "03155426030",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "31e4e45530e33ed26d8230de94c6bf00",
+    "poi_id": "poi_1184733",
+    "neshan_url": "https://neshan.org/maps/places/31e4e45530e33ed26d8230de94c6bf00",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1184733",
+     "title": "مدرسه امام صادق (ع)",
+     "subtitle": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 51.40547463144453,
+      "y": 33.99064334952562
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "31e4e45530e33ed26d8230de94c6bf00",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه امام صادق (ع)\",\"crowdId\":\"31e4e45530e33ed26d8230de94c6bf00\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.40547463144453,\"y\":33.99064334952562,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03155426030\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه امام صادق (ع)\",\"location\":{\"x\":51.40547463144453,\"y\":33.99064334952562,\"valid\":true},\"crowdId\":\"31e4e45530e33ed26d8230de94c6bf00\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه امام صادق (ع)\",\"crowdId\":\"31e4e45530e33ed26d8230de94c6bf00\",\"zoom\":19.0,\"location\":{\"x\":51.40547463144453,\"y\":33.99064334952562,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4044887,
+     33.9903971
+    ]
+   },
+   "properties": {
+    "name": "دبستان پسرانه استثنایی معارفی",
+    "address": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "faf7688bb642bc279d78948764b6ce42",
+    "poi_id": "poi_7242939",
+    "neshan_url": "https://neshan.org/maps/places/faf7688bb642bc279d78948764b6ce42",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7242939",
+     "title": "دبستان پسرانه استثنایی معارفی",
+     "subtitle": "استان اصفهان، کاشان، بلوار بهارستان، مخابرات (محله فاز دو ناجی اباد)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 51.40448869466322,
+      "y": 33.99039714394215
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "faf7688bb642bc279d78948764b6ce42",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبستان پسرانه استثنایی معارفی\",\"crowdId\":\"faf7688bb642bc279d78948764b6ce42\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.40448869466322,\"y\":33.99039714394215,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبستان پسرانه استثنایی معارفی\",\"location\":{\"x\":51.40448869466322,\"y\":33.99039714394215,\"valid\":true},\"crowdId\":\"faf7688bb642bc279d78948764b6ce42\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبستان پسرانه استثنایی معارفی\",\"crowdId\":\"faf7688bb642bc279d78948764b6ce42\",\"zoom\":19.0,\"location\":{\"x\":51.40448869466322,\"y\":33.99039714394215,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5678299,
+     33.7645423
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان اصفهان، شهرستان کاشان",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5f3b95b9188426ebbb98a3795358bb12",
+    "poi_id": "poi_1153163",
+    "neshan_url": "https://neshan.org/maps/places/5f3b95b9188426ebbb98a3795358bb12",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1153163",
+     "title": "مخابرات ",
+     "subtitle": "استان اصفهان، شهرستان کاشان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.567829872397986,
+      "y": 33.76454232017959
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5f3b95b9188426ebbb98a3795358bb12",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"5f3b95b9188426ebbb98a3795358bb12\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.567829872397986,\"y\":33.76454232017959}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"5f3b95b9188426ebbb98a3795358bb12\",\"zoom\":18.0,\"location\":{\"x\":51.567829872397986,\"y\":33.76454232017959}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.205757,
+     33.579828
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان اصفهان، جوشقان قالی، امام رضا، بلوار شهدا",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8cb72bac014bb39c4b7f1ea1fccca5b2",
+    "poi_id": "poi_1162586",
+    "neshan_url": "https://neshan.org/maps/places/8cb72bac014bb39c4b7f1ea1fccca5b2",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1162586",
+     "title": "اداره مخابرات",
+     "subtitle": "استان اصفهان، جوشقان قالی، امام رضا، بلوار شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.20575700245355,
+      "y": 33.579828030589425
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8cb72bac014bb39c4b7f1ea1fccca5b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"8cb72bac014bb39c4b7f1ea1fccca5b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.20575700245355,\"y\":33.579828030589425}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"8cb72bac014bb39c4b7f1ea1fccca5b2\",\"zoom\":18.0,\"location\":{\"x\":51.20575700245355,\"y\":33.579828030589425}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4246385,
+     33.7478297
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات قمصر ",
+    "address": "استان اصفهان، قمصر، بلوار ساحلی، چمران",
+    "address_city": null,
+    "county": "Kashan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/484/2439515_10890709_Thumbnail.jpeg"
+    ],
+    "hash_id": "484b077bf9d1459e03a2ef1b85b536fe",
+    "poi_id": "poi_7779016",
+    "neshan_url": "https://neshan.org/maps/places/484b077bf9d1459e03a2ef1b85b536fe",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7779016",
+     "title": "مرکز مخابرات قمصر ",
+     "subtitle": "استان اصفهان، قمصر، بلوار ساحلی، چمران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.42463846963527,
+      "y": 33.74782967562875
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "484b077bf9d1459e03a2ef1b85b536fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/484/2439515_10890709_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات قمصر \",\"crowdId\":\"484b077bf9d1459e03a2ef1b85b536fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.42463846963527,\"y\":33.74782967562875}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات قمصر \",\"crowdId\":\"484b077bf9d1459e03a2ef1b85b536fe\",\"zoom\":18.0,\"location\":{\"x\":51.42463846963527,\"y\":33.74782967562875}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

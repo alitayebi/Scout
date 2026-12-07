@@ -1,0 +1,131 @@
+{
+ "type": "FeatureCollection",
+ "name": "Deylam",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.886Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1537478,
+     30.0542978
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان دیلم",
+    "address": "استان بوشهر، بندر دیلم، بلوار دریا، شریعتی شمالی، شهید حق گو",
+    "address_city": null,
+    "county": "Deylam",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7d275255cc718d3c36261a91b33ff0d4",
+    "poi_id": "poi_6004064",
+    "neshan_url": "https://neshan.org/maps/places/7d275255cc718d3c36261a91b33ff0d4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6004064",
+     "title": "اداره مخابرات شهرستان دیلم",
+     "subtitle": "استان بوشهر، بندر دیلم، بلوار دریا، شریعتی شمالی، شهید حق گو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.153747843096646,
+      "y": 30.054297796055035
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7d275255cc718d3c36261a91b33ff0d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان دیلم\",\"crowdId\":\"7d275255cc718d3c36261a91b33ff0d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.153747843096646,\"y\":30.054297796055035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان دیلم\",\"location\":{\"x\":50.153747843096646,\"y\":30.054297796055035,\"valid\":true},\"crowdId\":\"7d275255cc718d3c36261a91b33ff0d4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان دیلم\",\"crowdId\":\"7d275255cc718d3c36261a91b33ff0d4\",\"zoom\":18.0,\"location\":{\"x\":50.153747843096646,\"y\":30.054297796055035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

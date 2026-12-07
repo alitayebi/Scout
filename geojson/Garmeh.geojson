@@ -1,0 +1,1196 @@
+{
+ "type": "FeatureCollection",
+ "name": "Garmeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.778Z",
+  "feature_count": 11
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2519325,
+     36.967177
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان شمالی، ایور، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56812258",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56812258",
+     "title": "مخابرات",
+     "subtitle": "خراسان شمالی، ایور، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 56.251932467929485,
+      "y": 36.96717702356376
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":56.251932467929485,\"y\":36.96717702356376}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":56.251932467929485,\"y\":36.96717702356376}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2187022,
+     36.9727836
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات درق",
+    "address": "خراسان شمالی، درق، امام رضا",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "afb7e03dede6611015c3b24468496330",
+    "poi_id": "poi_5884626",
+    "neshan_url": "https://neshan.org/maps/places/afb7e03dede6611015c3b24468496330",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5884626",
+     "title": "مرکز مخابرات درق",
+     "subtitle": "خراسان شمالی، درق، امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.21870223885059,
+      "y": 36.97278357225499
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "afb7e03dede6611015c3b24468496330",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات درق\",\"crowdId\":\"afb7e03dede6611015c3b24468496330\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.21870223885059,\"y\":36.97278357225499}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات درق\",\"crowdId\":\"afb7e03dede6611015c3b24468496330\",\"zoom\":18.0,\"location\":{\"x\":56.21870223885059,\"y\":36.97278357225499}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2932988,
+     36.9833518
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان شمالی، گرمه، میدان امام علی",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8d0e47e5db4234f6566ae8a7e3027d4c",
+    "poi_id": "poi_6058541",
+    "neshan_url": "https://neshan.org/maps/places/8d0e47e5db4234f6566ae8a7e3027d4c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6058541",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان شمالی، گرمه، میدان امام علی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.29329877274514,
+      "y": 36.98335180259121
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d0e47e5db4234f6566ae8a7e3027d4c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"8d0e47e5db4234f6566ae8a7e3027d4c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.29329877274514,\"y\":36.98335180259121}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"8d0e47e5db4234f6566ae8a7e3027d4c\",\"zoom\":18.0,\"location\":{\"x\":56.29329877274514,\"y\":36.98335180259121}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2555381,
+     36.9704657
+    ]
+   },
+   "properties": {
+    "name": "نانوایی حاج حسین محمدی",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3bb663584216088f543069130eaccc56",
+    "poi_id": "poi_249569",
+    "neshan_url": "https://neshan.org/maps/places/3bb663584216088f543069130eaccc56",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_249569",
+     "title": "نانوایی حاج حسین محمدی",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 56.25553809999999,
+      "y": 36.97046569999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "3bb663584216088f543069130eaccc56",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی حاج حسین محمدی\",\"crowdId\":\"3bb663584216088f543069130eaccc56\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.25553809999999,\"y\":36.97046569999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی حاج حسین محمدی\",\"location\":{\"x\":56.25553809999999,\"y\":36.97046569999999,\"valid\":true},\"crowdId\":\"3bb663584216088f543069130eaccc56\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی حاج حسین محمدی\",\"crowdId\":\"3bb663584216088f543069130eaccc56\",\"zoom\":17.5,\"location\":{\"x\":56.25553809999999,\"y\":36.97046569999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2549809,
+     36.9695383
+    ]
+   },
+   "properties": {
+    "name": "نانوایی علی اصغر حاج طالبی",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d7e70f2cd2919aee0fdddc7420af29c1",
+    "poi_id": "poi_433315",
+    "neshan_url": "https://neshan.org/maps/places/d7e70f2cd2919aee0fdddc7420af29c1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_433315",
+     "title": "نانوایی علی اصغر حاج طالبی",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 56.2549809,
+      "y": 36.969538299999996
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "d7e70f2cd2919aee0fdddc7420af29c1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی علی اصغر حاج طالبی\",\"crowdId\":\"d7e70f2cd2919aee0fdddc7420af29c1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.2549809,\"y\":36.969538299999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی علی اصغر حاج طالبی\",\"location\":{\"x\":56.2549809,\"y\":36.969538299999996,\"valid\":true},\"crowdId\":\"d7e70f2cd2919aee0fdddc7420af29c1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی علی اصغر حاج طالبی\",\"crowdId\":\"d7e70f2cd2919aee0fdddc7420af29c1\",\"zoom\":17.5,\"location\":{\"x\":56.2549809,\"y\":36.969538299999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2934625,
+     36.9833148
+    ]
+   },
+   "properties": {
+    "name": "پست گرمه",
+    "address": "خراسان شمالی، گرمه، انقلاب اسلامی",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c60/2188464_9569816_Thumbnail.jpeg"
+    ],
+    "hash_id": "c6056903cbe828556cbb32bcda2262f3",
+    "poi_id": "poi_86498",
+    "neshan_url": "https://neshan.org/maps/places/c6056903cbe828556cbb32bcda2262f3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_86498",
+     "title": "پست گرمه",
+     "subtitle": "خراسان شمالی، گرمه، انقلاب اسلامی",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 56.2934625,
+      "y": 36.983314799999995
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "c6056903cbe828556cbb32bcda2262f3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c60/2188464_9569816_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست گرمه\",\"crowdId\":\"c6056903cbe828556cbb32bcda2262f3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.2934625,\"y\":36.983314799999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست گرمه\",\"location\":{\"x\":56.2934625,\"y\":36.983314799999995,\"valid\":true},\"crowdId\":\"c6056903cbe828556cbb32bcda2262f3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست گرمه\",\"crowdId\":\"c6056903cbe828556cbb32bcda2262f3\",\"zoom\":18.0,\"location\":{\"x\":56.2934625,\"y\":36.983314799999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2563146,
+     36.9702041
+    ]
+   },
+   "properties": {
+    "name": "کتابخانه سلمان فارسی",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "کتابخانه",
+    "category_id": "library",
+    "category_group": "place",
+    "phone": "9431116611",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a34eacc3f3f4174de31cd2e443189022",
+    "poi_id": "poi_5798777",
+    "neshan_url": "https://neshan.org/maps/places/a34eacc3f3f4174de31cd2e443189022",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5798777",
+     "title": "کتابخانه سلمان فارسی",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "library",
+     "location": {
+      "x": 56.25631457,
+      "y": 36.9702041
+     },
+     "zoom": 17.5,
+     "iconUri": "64/library.png",
+     "typeTitle": "کتابخانه",
+     "crowdId": "a34eacc3f3f4174de31cd2e443189022",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/library.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"کتابخانه سلمان فارسی\",\"crowdId\":\"a34eacc3f3f4174de31cd2e443189022\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.25631457,\"y\":36.9702041,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"9431116611\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کتابخانه سلمان فارسی\",\"location\":{\"x\":56.25631457,\"y\":36.9702041,\"valid\":true},\"crowdId\":\"a34eacc3f3f4174de31cd2e443189022\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کتابخانه سلمان فارسی\",\"crowdId\":\"a34eacc3f3f4174de31cd2e443189022\",\"zoom\":17.5,\"location\":{\"x\":56.25631457,\"y\":36.9702041,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2562164,
+     36.9711654
+    ]
+   },
+   "properties": {
+    "name": "مسجد حضرت ابوالفضل ایور",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9853814191c8a67edd5a802970dfae70",
+    "poi_id": "poi_157065",
+    "neshan_url": "https://neshan.org/maps/places/9853814191c8a67edd5a802970dfae70",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_157065",
+     "title": "مسجد حضرت ابوالفضل ایور",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 56.2562164,
+      "y": 36.9711654
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "9853814191c8a67edd5a802970dfae70",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد حضرت ابوالفضل ایور\",\"crowdId\":\"9853814191c8a67edd5a802970dfae70\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.2562164,\"y\":36.9711654,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد حضرت ابوالفضل ایور\",\"location\":{\"x\":56.2562164,\"y\":36.9711654,\"valid\":true},\"crowdId\":\"9853814191c8a67edd5a802970dfae70\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد حضرت ابوالفضل ایور\",\"crowdId\":\"9853814191c8a67edd5a802970dfae70\",\"zoom\":17.0,\"location\":{\"x\":56.2562164,\"y\":36.9711654,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2555664,
+     36.96923
+    ]
+   },
+   "properties": {
+    "name": "مدرسه شهید کاوه",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f2c79c893d9500016b7ad6252b464e07",
+    "poi_id": "poi_5893435",
+    "neshan_url": "https://neshan.org/maps/places/f2c79c893d9500016b7ad6252b464e07",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5893435",
+     "title": "مدرسه شهید کاوه",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 56.25556635658297,
+      "y": 36.96922998049207
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "f2c79c893d9500016b7ad6252b464e07",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه شهید کاوه\",\"crowdId\":\"f2c79c893d9500016b7ad6252b464e07\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.25556635658297,\"y\":36.96922998049207,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه شهید کاوه\",\"location\":{\"x\":56.25556635658297,\"y\":36.96922998049207,\"valid\":true},\"crowdId\":\"f2c79c893d9500016b7ad6252b464e07\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه شهید کاوه\",\"crowdId\":\"f2c79c893d9500016b7ad6252b464e07\",\"zoom\":19.0,\"location\":{\"x\":56.25556635658297,\"y\":36.96922998049207,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2561723,
+     36.9718862
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت نجاری",
+    "address": "خراسان شمالی، ایور، مخابرات، پرستار",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f4a6e389da7484e0f7e2e7396b97b6f8",
+    "poi_id": "poi_6361587",
+    "neshan_url": "https://neshan.org/maps/places/f4a6e389da7484e0f7e2e7396b97b6f8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6361587",
+     "title": "سوپر مارکت نجاری",
+     "subtitle": "خراسان شمالی، ایور، مخابرات، پرستار",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 56.25617226551225,
+      "y": 36.971886223062334
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "f4a6e389da7484e0f7e2e7396b97b6f8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت نجاری\",\"crowdId\":\"f4a6e389da7484e0f7e2e7396b97b6f8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.25617226551225,\"y\":36.971886223062334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت نجاری\",\"location\":{\"x\":56.25617226551225,\"y\":36.971886223062334,\"valid\":true},\"crowdId\":\"f4a6e389da7484e0f7e2e7396b97b6f8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت نجاری\",\"crowdId\":\"f4a6e389da7484e0f7e2e7396b97b6f8\",\"zoom\":18.0,\"location\":{\"x\":56.25617226551225,\"y\":36.971886223062334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.2526513,
+     36.9668502
+    ]
+   },
+   "properties": {
+    "name": "گلزار شهدای ایور",
+    "address": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+    "address_city": null,
+    "county": "Garmeh",
+    "province": "خراسان شمالی",
+    "category": "آرامستان",
+    "category_id": "cemetery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "46159866b8d3b5d91e37b6ac40f94915",
+    "poi_id": "poi_6076829",
+    "neshan_url": "https://neshan.org/maps/places/46159866b8d3b5d91e37b6ac40f94915",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6076829",
+     "title": "گلزار شهدای ایور",
+     "subtitle": "خراسان شمالی، ایور، محور جاجرم - گرمه - میامی، مخابرات",
+     "category": "place",
+     "type": "cemetery",
+     "location": {
+      "x": 56.25265125126478,
+      "y": 36.96685022717142
+     },
+     "zoom": 15,
+     "iconUri": "64/cemetery.png",
+     "typeTitle": "آرامستان",
+     "crowdId": "46159866b8d3b5d91e37b6ac40f94915",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cemetery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"گلزار شهدای ایور\",\"crowdId\":\"46159866b8d3b5d91e37b6ac40f94915\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.25265125126478,\"y\":36.96685022717142,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گلزار شهدای ایور\",\"location\":{\"x\":56.25265125126478,\"y\":36.96685022717142,\"valid\":true},\"crowdId\":\"46159866b8d3b5d91e37b6ac40f94915\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گلزار شهدای ایور\",\"crowdId\":\"46159866b8d3b5d91e37b6ac40f94915\",\"zoom\":15.0,\"location\":{\"x\":56.25265125126478,\"y\":36.96685022717142,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "type": "FeatureCollection",
+ "name": "Parsabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.829Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9237786,
+     39.6534213
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی پارس آباد",
+    "address": "استان اردبیل، پارس اباد، امام خمینی",
+    "address_city": null,
+    "county": "Parsabad",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "4d671b6072d26f91e27141f1f29e7ddf",
+    "poi_id": "poi_1172305",
+    "neshan_url": "https://neshan.org/maps/places/4d671b6072d26f91e27141f1f29e7ddf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1172305",
+     "title": "مخابرات مرکزی پارس آباد",
+     "subtitle": "استان اردبیل، پارس اباد، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.92377857059089,
+      "y": 39.653421288657746
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4d671b6072d26f91e27141f1f29e7ddf",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی پارس آباد\",\"crowdId\":\"4d671b6072d26f91e27141f1f29e7ddf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.92377857059089,\"y\":39.653421288657746,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزی پارس آباد\",\"location\":{\"x\":47.92377857059089,\"y\":39.653421288657746,\"valid\":true},\"crowdId\":\"4d671b6072d26f91e27141f1f29e7ddf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی پارس آباد\",\"crowdId\":\"4d671b6072d26f91e27141f1f29e7ddf\",\"zoom\":18.0,\"location\":{\"x\":47.92377857059089,\"y\":39.653421288657746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.957994,
+     39.5818092
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ایران آباد",
+    "address": "استان اردبیل، شهرستان پارس اباد، جاده پارس اباد",
+    "address_city": null,
+    "county": "Parsabad",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "cf4d1d82d22b5c7db15319b515adbda1",
+    "poi_id": "poi_1842965",
+    "neshan_url": "https://neshan.org/maps/places/cf4d1d82d22b5c7db15319b515adbda1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1842965",
+     "title": "مرکز مخابرات ایران آباد",
+     "subtitle": "استان اردبیل، شهرستان پارس اباد، جاده پارس اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.957994028612035,
+      "y": 39.58180915839722
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cf4d1d82d22b5c7db15319b515adbda1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ایران آباد\",\"crowdId\":\"cf4d1d82d22b5c7db15319b515adbda1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.957994028612035,\"y\":39.58180915839722,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ایران آباد\",\"location\":{\"x\":47.957994028612035,\"y\":39.58180915839722,\"valid\":true},\"crowdId\":\"cf4d1d82d22b5c7db15319b515adbda1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ایران آباد\",\"crowdId\":\"cf4d1d82d22b5c7db15319b515adbda1\",\"zoom\":18.0,\"location\":{\"x\":47.957994028612035,\"y\":39.58180915839722,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7922,
+     39.6232
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اردبیل، شهرستان پارس اباد، پارس اباد- اردبیل",
+    "address_city": null,
+    "county": "Parsabad",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ad996e9deef5177bba37745bfdab0e98",
+    "poi_id": "poi_8300724",
+    "neshan_url": "https://neshan.org/maps/places/ad996e9deef5177bba37745bfdab0e98",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8300724",
+     "title": "مخابرات",
+     "subtitle": "استان اردبیل، شهرستان پارس اباد، پارس اباد- اردبیل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.79219999334728,
+      "y": 39.62319999536581
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ad996e9deef5177bba37745bfdab0e98",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"ad996e9deef5177bba37745bfdab0e98\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.79219999334728,\"y\":39.62319999536581,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.79219999334728,\"y\":39.62319999536581,\"valid\":true},\"crowdId\":\"ad996e9deef5177bba37745bfdab0e98\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"ad996e9deef5177bba37745bfdab0e98\",\"zoom\":18.0,\"location\":{\"x\":47.79219999334728,\"y\":39.62319999536581,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.9042252,
+     39.6482172
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پارس آباد",
+    "address": "استان اردبیل، پارس اباد، امام خمینی، شهید خیر خواه",
+    "address_city": null,
+    "county": "Parsabad",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "43819173b5ed9a41e3844b934e655e4d",
+    "poi_id": "poi_1348810",
+    "neshan_url": "https://neshan.org/maps/places/43819173b5ed9a41e3844b934e655e4d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1348810",
+     "title": "مخابرات پارس آباد",
+     "subtitle": "استان اردبیل، پارس اباد، امام خمینی، شهید خیر خواه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.90422519373406,
+      "y": 39.64821718428568
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "43819173b5ed9a41e3844b934e655e4d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پارس آباد\",\"crowdId\":\"43819173b5ed9a41e3844b934e655e4d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.90422519373406,\"y\":39.64821718428568,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات پارس آباد\",\"location\":{\"x\":47.90422519373406,\"y\":39.64821718428568,\"valid\":true},\"crowdId\":\"43819173b5ed9a41e3844b934e655e4d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پارس آباد\",\"crowdId\":\"43819173b5ed9a41e3844b934e655e4d\",\"zoom\":18.0,\"location\":{\"x\":47.90422519373406,\"y\":39.64821718428568,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,470 @@
+{
+ "type": "FeatureCollection",
+ "name": "Genaveh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.826Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6114764,
+     29.6890621
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای فخرآوری",
+    "address": "استان بوشهر، شهرستان گناوه",
+    "address_city": null,
+    "county": "Genaveh",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a363b534ee93ef190dc814a1c2a4fd0b",
+    "poi_id": "poi_7770444",
+    "neshan_url": "https://neshan.org/maps/places/a363b534ee93ef190dc814a1c2a4fd0b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7770444",
+     "title": "مخابرات روستای فخرآوری",
+     "subtitle": "استان بوشهر، شهرستان گناوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.611476395924896,
+      "y": 29.689062138651362
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a363b534ee93ef190dc814a1c2a4fd0b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای فخرآوری\",\"crowdId\":\"a363b534ee93ef190dc814a1c2a4fd0b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.611476395924896,\"y\":29.689062138651362}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای فخرآوری\",\"crowdId\":\"a363b534ee93ef190dc814a1c2a4fd0b\",\"zoom\":18.0,\"location\":{\"x\":50.611476395924896,\"y\":29.689062138651362}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5077127,
+     29.5935846
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "استان بوشهر، بندرگناوه، بلوار فضیلت، فضیلت 36، رودکی",
+    "address_city": null,
+    "county": "Genaveh",
+    "province": "بوشهر",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "582bd5995abc556eb89a41da7935207f",
+    "poi_id": "poi_155299",
+    "neshan_url": "https://neshan.org/maps/places/582bd5995abc556eb89a41da7935207f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_155299",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "استان بوشهر، بندرگناوه، بلوار فضیلت، فضیلت 36، رودکی",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 50.50771270000001,
+      "y": 29.59358459999999
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "582bd5995abc556eb89a41da7935207f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"582bd5995abc556eb89a41da7935207f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.50771270000001,\"y\":29.59358459999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":50.50771270000001,\"y\":29.59358459999999,\"valid\":true},\"crowdId\":\"582bd5995abc556eb89a41da7935207f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"582bd5995abc556eb89a41da7935207f\",\"zoom\":19.0,\"location\":{\"x\":50.50771270000001,\"y\":29.59358459999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5118381,
+     29.5715401
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "استان بوشهر، بندرگناوه، جانبازان",
+    "address_city": null,
+    "county": "Genaveh",
+    "province": "بوشهر",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "e54b4f9df079d59e8fa0a383edd7cb48",
+    "poi_id": "poi_6928582",
+    "neshan_url": "https://neshan.org/maps/places/e54b4f9df079d59e8fa0a383edd7cb48",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6928582",
+     "title": "چهارراه مخابرات",
+     "subtitle": "استان بوشهر، بندرگناوه، جانبازان",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 50.51183805018443,
+      "y": 29.571540079147187
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "e54b4f9df079d59e8fa0a383edd7cb48",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"e54b4f9df079d59e8fa0a383edd7cb48\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.51183805018443,\"y\":29.571540079147187,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":50.51183805018443,\"y\":29.571540079147187,\"valid\":true},\"crowdId\":\"e54b4f9df079d59e8fa0a383edd7cb48\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"e54b4f9df079d59e8fa0a383edd7cb48\",\"zoom\":18.0,\"location\":{\"x\":50.51183805018443,\"y\":29.571540079147187,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5125571,
+     29.5713977
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گناوه",
+    "address": "استان بوشهر، بندرگناوه، جانبازان",
+    "address_city": null,
+    "county": "Genaveh",
+    "province": "بوشهر",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6581147901eb86a2efe2938480b944f2",
+    "poi_id": "poi_8146434",
+    "neshan_url": "https://neshan.org/maps/places/6581147901eb86a2efe2938480b944f2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8146434",
+     "title": "مخابرات گناوه",
+     "subtitle": "استان بوشهر، بندرگناوه، جانبازان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.51255705031111,
+      "y": 29.571397710568238
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6581147901eb86a2efe2938480b944f2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گناوه\",\"crowdId\":\"6581147901eb86a2efe2938480b944f2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.51255705031111,\"y\":29.571397710568238,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گناوه\",\"location\":{\"x\":50.51255705031111,\"y\":29.571397710568238,\"valid\":true},\"crowdId\":\"6581147901eb86a2efe2938480b944f2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گناوه\",\"crowdId\":\"6581147901eb86a2efe2938480b944f2\",\"zoom\":18.0,\"location\":{\"x\":50.51255705031111,\"y\":29.571397710568238,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sarvestan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.844Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.9603291,
+     29.2295807
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کوهنجان ",
+    "address": "فارس، کوهنجان، شهید علیان",
+    "address_city": null,
+    "county": "Sarvestan",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d5af2d1d9f3175d0a2e9ff2756e3145",
+    "poi_id": "poi_7001261",
+    "neshan_url": "https://neshan.org/maps/places/0d5af2d1d9f3175d0a2e9ff2756e3145",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.692Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7001261",
+     "title": "اداره مخابرات کوهنجان ",
+     "subtitle": "فارس، کوهنجان، شهید علیان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.96032905682245,
+      "y": 29.22958065548322
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0d5af2d1d9f3175d0a2e9ff2756e3145",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کوهنجان \",\"crowdId\":\"0d5af2d1d9f3175d0a2e9ff2756e3145\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.96032905682245,\"y\":29.22958065548322}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کوهنجان \",\"crowdId\":\"0d5af2d1d9f3175d0a2e9ff2756e3145\",\"zoom\":18.0,\"location\":{\"x\":52.96032905682245,\"y\":29.22958065548322}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.220161,
+     29.2720447
+    ]
+   },
+   "properties": {
+    "name": "ساختمان مخابرات سروستان",
+    "address": "فارس، سروستان، دانشگاه، شهید موسوی",
+    "address_city": null,
+    "county": "Sarvestan",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bf331b0b373c3004b717d085bbc3b91a",
+    "poi_id": "poi_1928725",
+    "neshan_url": "https://neshan.org/maps/places/bf331b0b373c3004b717d085bbc3b91a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1928725",
+     "title": "ساختمان مخابرات سروستان",
+     "subtitle": "فارس، سروستان، دانشگاه، شهید موسوی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.220161021366245,
+      "y": 29.27204473705864
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bf331b0b373c3004b717d085bbc3b91a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان مخابرات سروستان\",\"crowdId\":\"bf331b0b373c3004b717d085bbc3b91a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.220161021366245,\"y\":29.27204473705864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان مخابرات سروستان\",\"location\":{\"x\":53.220161021366245,\"y\":29.27204473705864,\"valid\":true},\"crowdId\":\"bf331b0b373c3004b717d085bbc3b91a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان مخابرات سروستان\",\"crowdId\":\"bf331b0b373c3004b717d085bbc3b91a\",\"zoom\":18.0,\"location\":{\"x\":53.220161021366245,\"y\":29.27204473705864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2199745,
+     29.2735977
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه زنجیره ای گندم - سروستان مخابرات",
+    "address": "فارس، سروستان، میدان شیخ یوسف",
+    "address_city": null,
+    "county": "Sarvestan",
+    "province": "فارس",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e4bbbae59c5faf638314e66d5377ef72",
+    "poi_id": "poi_7472688",
+    "neshan_url": "https://neshan.org/maps/places/e4bbbae59c5faf638314e66d5377ef72",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7472688",
+     "title": "فروشگاه زنجیره ای گندم - سروستان مخابرات",
+     "subtitle": "فارس، سروستان، میدان شیخ یوسف",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 53.21997451782227,
+      "y": 29.27359771728514
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "e4bbbae59c5faf638314e66d5377ef72",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه زنجیره ای گندم - سروستان مخابرات\",\"crowdId\":\"e4bbbae59c5faf638314e66d5377ef72\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.21997451782227,\"y\":29.27359771728514,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://gandomcs.com\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه زنجیره ای گندم - سروستان مخابرات\",\"location\":{\"x\":53.21997451782227,\"y\":29.27359771728514,\"valid\":true},\"crowdId\":\"e4bbbae59c5faf638314e66d5377ef72\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه زنجیره ای گندم - سروستان مخابرات\",\"crowdId\":\"e4bbbae59c5faf638314e66d5377ef72\",\"zoom\":19.0,\"location\":{\"x\":53.21997451782227,\"y\":29.27359771728514,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

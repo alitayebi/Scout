@@ -1,0 +1,5336 @@
+{
+ "type": "FeatureCollection",
+ "name": "City of Tehran",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.747Z",
+  "feature_count": 42
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4179026,
+     35.6862145
+    ]
+   },
+   "properties": {
+    "name": "موزه ارتباطات",
+    "address": "استان تهران، تهران، امام خمینی، پست، یار جانی (محله فردوسی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "موزه",
+    "category_id": "museum",
+    "category_group": "place",
+    "phone": "02133262866",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.4,
+    "votes": "40 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/6ac/724792_2458427_Thumbnail.jpeg"
+    ],
+    "hash_id": "6acb1d7fb749623fc3b8550dbde96f72",
+    "poi_id": "poi_10924",
+    "neshan_url": "https://neshan.org/maps/places/6acb1d7fb749623fc3b8550dbde96f72",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_10924",
+     "title": "موزه ارتباطات",
+     "subtitle": "استان تهران، تهران، امام خمینی، پست، یار جانی (محله فردوسی)",
+     "category": "place",
+     "type": "museum",
+     "location": {
+      "x": 51.4179026,
+      "y": 35.68621449999999
+     },
+     "zoom": 15,
+     "iconUri": "64/museum.png",
+     "typeTitle": "موزه",
+     "crowdId": "6acb1d7fb749623fc3b8550dbde96f72",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/museum.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.4,
+      "vote": "40 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6ac/724792_2458427_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"موزه ارتباطات\",\"crowdId\":\"6acb1d7fb749623fc3b8550dbde96f72\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4179026,\"y\":35.68621449999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133262866\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://museum.ict.gov.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موزه ارتباطات\",\"location\":{\"x\":51.4179026,\"y\":35.68621449999999,\"valid\":true},\"crowdId\":\"6acb1d7fb749623fc3b8550dbde96f72\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موزه ارتباطات\",\"crowdId\":\"6acb1d7fb749623fc3b8550dbde96f72\",\"zoom\":15.0,\"location\":{\"x\":51.4179026,\"y\":35.68621449999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.1380164,
+     35.7365126
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات وردآورد",
+    "address": "استان تهران، تهران، لشگری، شصت و هفتم (محله ورد اورد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982144982727",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.4,
+    "votes": "10 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/77a/1335409_5303068_Thumbnail.jpeg"
+    ],
+    "hash_id": "77a710166d5993ee15fe133a5ba0bb54",
+    "poi_id": "poi_5697480",
+    "neshan_url": "https://neshan.org/maps/places/77a710166d5993ee15fe133a5ba0bb54",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5697480",
+     "title": "مرکز مخابرات وردآورد",
+     "subtitle": "استان تهران، تهران، لشگری، شصت و هفتم (محله ورد اورد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.13801641399363,
+      "y": 35.73651259464891
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "77a710166d5993ee15fe133a5ba0bb54",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.4,
+      "vote": "10 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/77a/1335409_5303068_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات وردآورد\",\"crowdId\":\"77a710166d5993ee15fe133a5ba0bb54\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.13801641399363,\"y\":35.73651259464891,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982144982727\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات وردآورد\",\"location\":{\"x\":51.13801641399363,\"y\":35.73651259464891,\"valid\":true},\"crowdId\":\"77a710166d5993ee15fe133a5ba0bb54\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات وردآورد\",\"crowdId\":\"77a710166d5993ee15fe133a5ba0bb54\",\"zoom\":18.0,\"location\":{\"x\":51.13801641399363,\"y\":35.73651259464891,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.127031,
+     35.7377247
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابراتی همراه اول",
+    "address": "استان تهران، تهران، ولیعصر، امام حسین (محله ورد اورد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خدمات عمومی",
+    "category_id": "public_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "282c5c66ec9199f89679b93bf5eff10f",
+    "poi_id": "poi_8092461",
+    "neshan_url": "https://neshan.org/maps/places/282c5c66ec9199f89679b93bf5eff10f",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8092461",
+     "title": "دکل مخابراتی همراه اول",
+     "subtitle": "استان تهران، تهران، ولیعصر، امام حسین (محله ورد اورد)",
+     "category": "place",
+     "type": "public_service",
+     "location": {
+      "x": 51.127030962932295,
+      "y": 35.73772473802367
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "خدمات عمومی",
+     "crowdId": "282c5c66ec9199f89679b93bf5eff10f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابراتی همراه اول\",\"crowdId\":\"282c5c66ec9199f89679b93bf5eff10f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.127030962932295,\"y\":35.73772473802367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابراتی همراه اول\",\"location\":{\"x\":51.127030962932295,\"y\":35.73772473802367,\"valid\":true},\"crowdId\":\"282c5c66ec9199f89679b93bf5eff10f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابراتی همراه اول\",\"crowdId\":\"282c5c66ec9199f89679b93bf5eff10f\",\"zoom\":18.0,\"location\":{\"x\":51.127030962932295,\"y\":35.73772473802367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3614619,
+     35.7862677
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "استان تهران، تهران، بلوار شاهنامه (شهرک مخابرات)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "شهرک مسکونی",
+    "category_id": "residential_zone",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c0b998d924e308151e08875ae4d7889e",
+    "poi_id": "poi_301786",
+    "neshan_url": "https://neshan.org/maps/places/c0b998d924e308151e08875ae4d7889e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_301786",
+     "title": "شهرک مخابرات",
+     "subtitle": "استان تهران، تهران، بلوار شاهنامه (شهرک مخابرات)",
+     "category": "place",
+     "type": "residential_zone",
+     "location": {
+      "x": 51.36146193011503,
+      "y": 35.78626771671969
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "شهرک مسکونی",
+     "crowdId": "c0b998d924e308151e08875ae4d7889e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"c0b998d924e308151e08875ae4d7889e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.36146193011503,\"y\":35.78626771671969}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"c0b998d924e308151e08875ae4d7889e\",\"zoom\":19.0,\"location\":{\"x\":51.36146193011503,\"y\":35.78626771671969}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.2938575,
+     35.7460957
+    ]
+   },
+   "properties": {
+    "name": "شهید اردوشاهی (مخابرات)",
+    "address": null,
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56858219_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56858219_1",
+     "title": "شهید اردوشاهی (مخابرات)",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 51.293857524140826,
+      "y": 35.746095713014086
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"شهید اردوشاهی (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.293857524140826,\"y\":35.746095713014086,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهید اردوشاهی (مخابرات)\",\"location\":{\"x\":51.293857524140826,\"y\":35.746095713014086,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهید اردوشاهی (مخابرات)\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":51.293857524140826,\"y\":35.746095713014086,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3223982,
+     35.776546
+    ]
+   },
+   "properties": {
+    "name": "شهید سرحدی (مخابرات)",
+    "address": "استان تهران، تهران، سیمون بولیوار، شهید سرحدی (محله المهدی - سیمون بولیوار)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56871577_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56871577_1",
+     "title": "شهید سرحدی (مخابرات)",
+     "subtitle": "استان تهران، تهران، سیمون بولیوار، شهید سرحدی (محله المهدی - سیمون بولیوار)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 51.32239820438379,
+      "y": 35.77654603746028
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"شهید سرحدی (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.32239820438379,\"y\":35.77654603746028,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهید سرحدی (مخابرات)\",\"location\":{\"x\":51.32239820438379,\"y\":35.77654603746028,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهید سرحدی (مخابرات)\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":51.32239820438379,\"y\":35.77654603746028,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4491658,
+     35.6384188
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید درزی",
+    "address": "استان تهران، تهران، بزرگراه شهید رییسی، بلوار امام رضا، ال ابراهیم (محله کیان شهر شمالی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02133616620",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "8 رای",
+    "images": [],
+    "hash_id": "b9472b73ce24628eed57e6ac40adcd3c",
+    "poi_id": "poi_999075",
+    "neshan_url": "https://neshan.org/maps/places/b9472b73ce24628eed57e6ac40adcd3c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_999075",
+     "title": "مرکز مخابرات شهید درزی",
+     "subtitle": "استان تهران، تهران، بزرگراه شهید رییسی، بلوار امام رضا، ال ابراهیم (محله کیان شهر شمالی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.44916579018076,
+      "y": 35.63841879947479
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b9472b73ce24628eed57e6ac40adcd3c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "8 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید درزی\",\"crowdId\":\"b9472b73ce24628eed57e6ac40adcd3c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44916579018076,\"y\":35.63841879947479,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133616620\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید درزی\",\"location\":{\"x\":51.44916579018076,\"y\":35.63841879947479,\"valid\":true},\"crowdId\":\"b9472b73ce24628eed57e6ac40adcd3c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید درزی\",\"crowdId\":\"b9472b73ce24628eed57e6ac40adcd3c\",\"zoom\":18.0,\"location\":{\"x\":51.44916579018076,\"y\":35.63841879947479,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4923345,
+     35.7205854
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات نبوت",
+    "address": "ثانی، نرسیده به دکتر آیت",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02177921214",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.6,
+    "votes": "16 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/af0/2033530_8754617_Thumbnail.jpeg"
+    ],
+    "hash_id": "af0b6077ac1fe4ce9784d806939b7b97",
+    "poi_id": "poi_151572",
+    "neshan_url": "https://neshan.org/maps/places/af0b6077ac1fe4ce9784d806939b7b97",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_151572",
+     "title": "مرکز مخابرات نبوت",
+     "subtitle": "ثانی، نرسیده به دکتر آیت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.4923345,
+      "y": 35.7205854
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "af0b6077ac1fe4ce9784d806939b7b97",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.6,
+      "vote": "16 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/af0/2033530_8754617_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات نبوت\",\"crowdId\":\"af0b6077ac1fe4ce9784d806939b7b97\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4923345,\"y\":35.7205854,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02177921214\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tct.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات نبوت\",\"location\":{\"x\":51.4923345,\"y\":35.7205854,\"valid\":true},\"crowdId\":\"af0b6077ac1fe4ce9784d806939b7b97\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات نبوت\",\"crowdId\":\"af0b6077ac1fe4ce9784d806939b7b97\",\"zoom\":18.0,\"location\":{\"x\":51.4923345,\"y\":35.7205854,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4441438,
+     35.611248
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، ری، بلوار بسیج، محمدزاده، مخابرات (محله شهادت)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56908931_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56908931_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، ری، بلوار بسیج، محمدزاده، مخابرات (محله شهادت)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.44414378458302,
+      "y": 35.61124797553467
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.44414378458302,\"y\":35.61124797553467,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.44414378458302,\"y\":35.61124797553467,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.44414378458302,\"y\":35.61124797553467,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4880093,
+     35.6492948
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هجرت",
+    "address": "استان تهران، تهران، بزرگراه بسیج، عنابستانی (محله افسریه جنوبی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02133646339",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.9,
+    "votes": "20 رای",
+    "images": [],
+    "hash_id": "25d43c483f2829f8f0c384a53559090b",
+    "poi_id": "poi_269129",
+    "neshan_url": "https://neshan.org/maps/places/25d43c483f2829f8f0c384a53559090b",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_269129",
+     "title": "مخابرات هجرت",
+     "subtitle": "استان تهران، تهران، بزرگراه بسیج، عنابستانی (محله افسریه جنوبی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.488009299999995,
+      "y": 35.64929479999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "25d43c483f2829f8f0c384a53559090b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.9,
+      "vote": "20 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هجرت\",\"crowdId\":\"25d43c483f2829f8f0c384a53559090b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.488009299999995,\"y\":35.64929479999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133646339\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هجرت\",\"location\":{\"x\":51.488009299999995,\"y\":35.64929479999999,\"valid\":true},\"crowdId\":\"25d43c483f2829f8f0c384a53559090b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هجرت\",\"crowdId\":\"25d43c483f2829f8f0c384a53559090b\",\"zoom\":18.0,\"location\":{\"x\":51.488009299999995,\"y\":35.64929479999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4481546,
+     35.6116544
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات عربسرخی",
+    "address": "استان تهران، ری، بلوار بسیج، علی نواز (محله شهادت)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "16 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e3d/284191_677866_Thumbnail.jpeg"
+    ],
+    "hash_id": "a96866acbf5a88d7264d7b2d922eedf1",
+    "poi_id": "poi_637495",
+    "neshan_url": "https://neshan.org/maps/places/a96866acbf5a88d7264d7b2d922eedf1",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_637495",
+     "title": "مرکز مخابرات عربسرخی",
+     "subtitle": "استان تهران، ری، بلوار بسیج، علی نواز (محله شهادت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.44815461689835,
+      "y": 35.61165436628385
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a96866acbf5a88d7264d7b2d922eedf1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "16 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e3d/284191_677866_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات عربسرخی\",\"crowdId\":\"a96866acbf5a88d7264d7b2d922eedf1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44815461689835,\"y\":35.61165436628385,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات عربسرخی\",\"location\":{\"x\":51.44815461689835,\"y\":35.61165436628385,\"valid\":true},\"crowdId\":\"a96866acbf5a88d7264d7b2d922eedf1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات عربسرخی\",\"crowdId\":\"a96866acbf5a88d7264d7b2d922eedf1\",\"zoom\":18.0,\"location\":{\"x\":51.44815461689835,\"y\":35.61165436628385,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3209209,
+     35.7552717
+    ]
+   },
+   "properties": {
+    "name": "مخابرات پیام نور",
+    "address": "استان تهران، تهران، بزرگراه ستاری، مخبری، افخمی، حیدری مقدم غربی (محله پونک جنوبی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982144482024",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "20 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/7e5/1156476_4410623_Thumbnail.jpeg"
+    ],
+    "hash_id": "7e5a8feb4505e14f0a3f1016498deccc",
+    "poi_id": "poi_1498350",
+    "neshan_url": "https://neshan.org/maps/places/7e5a8feb4505e14f0a3f1016498deccc",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1498350",
+     "title": "مخابرات پیام نور",
+     "subtitle": "استان تهران، تهران، بزرگراه ستاری، مخبری، افخمی، حیدری مقدم غربی (محله پونک جنوبی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.320920869999995,
+      "y": 35.75527166
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7e5a8feb4505e14f0a3f1016498deccc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "20 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7e5/1156476_4410623_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات پیام نور\",\"crowdId\":\"7e5a8feb4505e14f0a3f1016498deccc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.320920869999995,\"y\":35.75527166,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982144482024\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://tci.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات پیام نور\",\"location\":{\"x\":51.320920869999995,\"y\":35.75527166,\"valid\":true},\"crowdId\":\"7e5a8feb4505e14f0a3f1016498deccc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات پیام نور\",\"crowdId\":\"7e5a8feb4505e14f0a3f1016498deccc\",\"zoom\":18.0,\"location\":{\"x\":51.320920869999995,\"y\":35.75527166,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3686039,
+     35.687463
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مالک اشتر",
+    "address": "استان تهران، تهران، امام خمینی (محله کارون جنوبی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02166351088",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.4,
+    "votes": "31 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8ee/155791_352565_Thumbnail.jpeg"
+    ],
+    "hash_id": "8eef5b138dda20869e169aa551aec41f",
+    "poi_id": "poi_223893",
+    "neshan_url": "https://neshan.org/maps/places/8eef5b138dda20869e169aa551aec41f",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_223893",
+     "title": "مخابرات مالک اشتر",
+     "subtitle": "استان تهران، تهران، امام خمینی (محله کارون جنوبی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3686039,
+      "y": 35.687462999999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8eef5b138dda20869e169aa551aec41f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.4,
+      "vote": "31 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8ee/155791_352565_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مالک اشتر\",\"crowdId\":\"8eef5b138dda20869e169aa551aec41f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3686039,\"y\":35.687462999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02166351088\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مالک اشتر\",\"location\":{\"x\":51.3686039,\"y\":35.687462999999994,\"valid\":true},\"crowdId\":\"8eef5b138dda20869e169aa551aec41f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مالک اشتر\",\"crowdId\":\"8eef5b138dda20869e169aa551aec41f\",\"zoom\":18.0,\"location\":{\"x\":51.3686039,\"y\":35.687462999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4,
+     35.6704
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مهدیه",
+    "address": "استان تهران، تهران، ولی عصر (محله فروزش - امیر بهادر)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "9b03256c69603bb12931e0c923f3f129",
+    "poi_id": "poi_6236268",
+    "neshan_url": "https://neshan.org/maps/places/9b03256c69603bb12931e0c923f3f129",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6236268",
+     "title": "مرکز مخابرات مهدیه",
+     "subtitle": "استان تهران، تهران، ولی عصر (محله فروزش - امیر بهادر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.39999999284507,
+      "y": 35.67039999567715
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9b03256c69603bb12931e0c923f3f129",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مهدیه\",\"crowdId\":\"9b03256c69603bb12931e0c923f3f129\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.39999999284507,\"y\":35.67039999567715,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مهدیه\",\"location\":{\"x\":51.39999999284507,\"y\":35.67039999567715,\"valid\":true},\"crowdId\":\"9b03256c69603bb12931e0c923f3f129\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مهدیه\",\"crowdId\":\"9b03256c69603bb12931e0c923f3f129\",\"zoom\":18.0,\"location\":{\"x\":51.39999999284507,\"y\":35.67039999567715,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.425609,
+     35.688052
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ملت",
+    "address": "استان تهران، تهران، سعدی جنوبی، اکباتان (محله بهارستان)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+98212021",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ee9/194131_459724_Thumbnail.jpeg"
+    ],
+    "hash_id": "ee961679d770d2536fdcd67559c155c0",
+    "poi_id": "poi_5657978",
+    "neshan_url": "https://neshan.org/maps/places/ee961679d770d2536fdcd67559c155c0",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5657978",
+     "title": "مرکز مخابرات ملت",
+     "subtitle": "استان تهران، تهران، سعدی جنوبی، اکباتان (محله بهارستان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.42560900000001,
+      "y": 35.68805199999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ee961679d770d2536fdcd67559c155c0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ee9/194131_459724_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ملت\",\"crowdId\":\"ee961679d770d2536fdcd67559c155c0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.42560900000001,\"y\":35.68805199999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+98212021\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ملت\",\"location\":{\"x\":51.42560900000001,\"y\":35.68805199999999,\"valid\":true},\"crowdId\":\"ee961679d770d2536fdcd67559c155c0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ملت\",\"crowdId\":\"ee961679d770d2536fdcd67559c155c0\",\"zoom\":18.0,\"location\":{\"x\":51.42560900000001,\"y\":35.68805199999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3232661,
+     35.7533714
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات ایران",
+    "address": "استان تهران، تهران، همت، سردار جنگل، فرزانه شرقی (محله پونک جنوبی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02144484040",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/219/293195_701187_Thumbnail.jpeg"
+    ],
+    "hash_id": "2191c610ce9bc420a79c642246a6868a",
+    "poi_id": "poi_433073",
+    "neshan_url": "https://neshan.org/maps/places/2191c610ce9bc420a79c642246a6868a",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_433073",
+     "title": "شرکت مخابرات ایران",
+     "subtitle": "استان تهران، تهران، همت، سردار جنگل، فرزانه شرقی (محله پونک جنوبی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3232661,
+      "y": 35.753371400000006
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2191c610ce9bc420a79c642246a6868a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/219/293195_701187_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات ایران\",\"crowdId\":\"2191c610ce9bc420a79c642246a6868a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3232661,\"y\":35.753371400000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02144484040\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات ایران\",\"location\":{\"x\":51.3232661,\"y\":35.753371400000006,\"valid\":true},\"crowdId\":\"2191c610ce9bc420a79c642246a6868a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات ایران\",\"crowdId\":\"2191c610ce9bc420a79c642246a6868a\",\"zoom\":18.0,\"location\":{\"x\":51.3232661,\"y\":35.753371400000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4384793,
+     35.6759252
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید دیالمه",
+    "address": "استان تهران، تهران، ری (محله ابشار)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982133549050",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "13 رای",
+    "images": [],
+    "hash_id": "0478217bb7a02a8271ce67246cdb6e56",
+    "poi_id": "poi_539237",
+    "neshan_url": "https://neshan.org/maps/places/0478217bb7a02a8271ce67246cdb6e56",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_539237",
+     "title": "مرکز مخابرات شهید دیالمه",
+     "subtitle": "استان تهران، تهران، ری (محله ابشار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.438479288755545,
+      "y": 35.67592520852784
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0478217bb7a02a8271ce67246cdb6e56",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "13 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید دیالمه\",\"crowdId\":\"0478217bb7a02a8271ce67246cdb6e56\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.438479288755545,\"y\":35.67592520852784,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982133549050\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید دیالمه\",\"location\":{\"x\":51.438479288755545,\"y\":35.67592520852784,\"valid\":true},\"crowdId\":\"0478217bb7a02a8271ce67246cdb6e56\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید دیالمه\",\"crowdId\":\"0478217bb7a02a8271ce67246cdb6e56\",\"zoom\":18.0,\"location\":{\"x\":51.438479288755545,\"y\":35.67592520852784,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4704034,
+     35.7482938
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید تندگویان",
+    "address": "استان تهران، تهران، استاد حسن بنا شمالی (محله کاظم اباد - بنی هاشم)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02126319974",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "32 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e79/2704505_12265798_Thumbnail.jpeg"
+    ],
+    "hash_id": "e79b7dbe7bfbff9d993cb643802e2945",
+    "poi_id": "poi_384856",
+    "neshan_url": "https://neshan.org/maps/places/e79b7dbe7bfbff9d993cb643802e2945",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_384856",
+     "title": "مرکز مخابرات شهید تندگویان",
+     "subtitle": "استان تهران، تهران، استاد حسن بنا شمالی (محله کاظم اباد - بنی هاشم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.4704034,
+      "y": 35.748293799999985
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e79b7dbe7bfbff9d993cb643802e2945",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "32 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e79/2704505_12265798_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید تندگویان\",\"crowdId\":\"e79b7dbe7bfbff9d993cb643802e2945\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4704034,\"y\":35.748293799999985,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02126319974\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tct.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید تندگویان\",\"location\":{\"x\":51.4704034,\"y\":35.748293799999985,\"valid\":true},\"crowdId\":\"e79b7dbe7bfbff9d993cb643802e2945\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید تندگویان\",\"crowdId\":\"e79b7dbe7bfbff9d993cb643802e2945\",\"zoom\":18.0,\"location\":{\"x\":51.4704034,\"y\":35.748293799999985,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4272493,
+     35.6980707
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سعدی",
+    "address": "استان تهران، تهران، سعدی شمالی، مرادی نور (محله بهارستان)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/81e/208337_495788_Thumbnail.jpeg"
+    ],
+    "hash_id": "79da0b69f04ff8efbbf699901b44b1a7",
+    "poi_id": "poi_5739879",
+    "neshan_url": "https://neshan.org/maps/places/79da0b69f04ff8efbbf699901b44b1a7",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5739879",
+     "title": "مخابرات سعدی",
+     "subtitle": "استان تهران، تهران، سعدی شمالی، مرادی نور (محله بهارستان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.42724929999999,
+      "y": 35.6980707
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "79da0b69f04ff8efbbf699901b44b1a7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/81e/208337_495788_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سعدی\",\"crowdId\":\"79da0b69f04ff8efbbf699901b44b1a7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.42724929999999,\"y\":35.6980707,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سعدی\",\"location\":{\"x\":51.42724929999999,\"y\":35.6980707,\"valid\":true},\"crowdId\":\"79da0b69f04ff8efbbf699901b44b1a7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سعدی\",\"crowdId\":\"79da0b69f04ff8efbbf699901b44b1a7\",\"zoom\":18.0,\"location\":{\"x\":51.42724929999999,\"y\":35.6980707,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4618401,
+     35.5806054
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهید نبوی",
+    "address": "استان تهران، ری، بزرگراه ورامین - تهران، گلستانی (محله تقی اباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02133411051",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "4c645bcf9c584bec3422debe884be52d",
+    "poi_id": "poi_1669480",
+    "neshan_url": "https://neshan.org/maps/places/4c645bcf9c584bec3422debe884be52d",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1669480",
+     "title": "اداره مخابرات شهید نبوی",
+     "subtitle": "استان تهران، ری، بزرگراه ورامین - تهران، گلستانی (محله تقی اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.46184008531381,
+      "y": 35.58060537792964
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4c645bcf9c584bec3422debe884be52d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهید نبوی\",\"crowdId\":\"4c645bcf9c584bec3422debe884be52d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.46184008531381,\"y\":35.58060537792964,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133411051\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهید نبوی\",\"location\":{\"x\":51.46184008531381,\"y\":35.58060537792964,\"valid\":true},\"crowdId\":\"4c645bcf9c584bec3422debe884be52d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهید نبوی\",\"crowdId\":\"4c645bcf9c584bec3422debe884be52d\",\"zoom\":18.0,\"location\":{\"x\":51.46184008531381,\"y\":35.58060537792964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.410182,
+     35.6927265
+    ]
+   },
+   "properties": {
+    "name": "اتحادیه صنف موبایل (دستگاه های مخابراتی و ارتباطی)",
+    "address": "استان تهران، تهران، حافظ، حسنی (محله شیخ هادی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02166763035",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.9,
+    "votes": "7 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f9f/4215979_16037972_Thumbnail.jpeg"
+    ],
+    "hash_id": "f9f3a272698c5d705b730d978d660906",
+    "poi_id": "poi_1352105",
+    "neshan_url": "https://neshan.org/maps/places/f9f3a272698c5d705b730d978d660906",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1352105",
+     "title": "اتحادیه صنف موبایل (دستگاه های مخابراتی و ارتباطی)",
+     "subtitle": "استان تهران، تهران، حافظ، حسنی (محله شیخ هادی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.41018195697407,
+      "y": 35.69272648424816
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f9f3a272698c5d705b730d978d660906",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.9,
+      "vote": "7 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f9f/4215979_16037972_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اتحادیه صنف موبایل (دستگاه های مخابراتی و ارتباطی)\",\"crowdId\":\"f9f3a272698c5d705b730d978d660906\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.41018195697407,\"y\":35.69272648424816,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02166763035\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.ttu.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اتحادیه صنف موبایل (دستگاه های مخابراتی و ارتباطی)\",\"location\":{\"x\":51.41018195697407,\"y\":35.69272648424816,\"valid\":true},\"crowdId\":\"f9f3a272698c5d705b730d978d660906\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اتحادیه صنف موبایل (دستگاه های مخابراتی و ارتباطی)\",\"crowdId\":\"f9f3a272698c5d705b730d978d660906\",\"zoom\":18.0,\"location\":{\"x\":51.41018195697407,\"y\":35.69272648424816,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3969736,
+     35.7434014
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مخابراتی انقلاب اسلامی",
+    "address": "استان تهران، تهران، شیخ بهایی (محله امیر اباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b7afcf9c35d8db9d42a6e5568a6a7196",
+    "poi_id": "poi_6644052",
+    "neshan_url": "https://neshan.org/maps/places/b7afcf9c35d8db9d42a6e5568a6a7196",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6644052",
+     "title": "مجتمع مخابراتی انقلاب اسلامی",
+     "subtitle": "استان تهران، تهران، شیخ بهایی (محله امیر اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3969736,
+      "y": 35.7434014
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b7afcf9c35d8db9d42a6e5568a6a7196",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"b7afcf9c35d8db9d42a6e5568a6a7196\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3969736,\"y\":35.7434014,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"location\":{\"x\":51.3969736,\"y\":35.7434014,\"valid\":true},\"crowdId\":\"b7afcf9c35d8db9d42a6e5568a6a7196\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"b7afcf9c35d8db9d42a6e5568a6a7196\",\"zoom\":18.0,\"location\":{\"x\":51.3969736,\"y\":35.7434014,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3680321,
+     35.7142714
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید یگانه",
+    "address": "استان تهران، تهران، بزرگراه شهید چمران، باقرخان، ستارخان (محله دریان نو)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "13 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/336/3917319_14410081_Thumbnail.jpeg"
+    ],
+    "hash_id": "33663c9a9715ab103482866ca1fcf464",
+    "poi_id": "poi_521769",
+    "neshan_url": "https://neshan.org/maps/places/33663c9a9715ab103482866ca1fcf464",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_521769",
+     "title": "مخابرات شهید یگانه",
+     "subtitle": "استان تهران، تهران، بزرگراه شهید چمران، باقرخان، ستارخان (محله دریان نو)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.36803212993395,
+      "y": 35.71427137264335
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "33663c9a9715ab103482866ca1fcf464",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "13 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/336/3917319_14410081_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید یگانه\",\"crowdId\":\"33663c9a9715ab103482866ca1fcf464\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.36803212993395,\"y\":35.71427137264335,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید یگانه\",\"location\":{\"x\":51.36803212993395,\"y\":35.71427137264335,\"valid\":true},\"crowdId\":\"33663c9a9715ab103482866ca1fcf464\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید یگانه\",\"crowdId\":\"33663c9a9715ab103482866ca1fcf464\",\"zoom\":18.0,\"location\":{\"x\":51.36803212993395,\"y\":35.71427137264335,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3692206,
+     35.7811685
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی سلمان فارسی",
+    "address": "استان تهران، تهران، سعادت اباد، سرو غربی (محله سعادت اباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.1,
+    "votes": "19 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/eea/296713_709941_Thumbnail.jpeg"
+    ],
+    "hash_id": "eea6f3aed11deb10d502d2a7d44cf65b",
+    "poi_id": "poi_177640",
+    "neshan_url": "https://neshan.org/maps/places/eea6f3aed11deb10d502d2a7d44cf65b",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_177640",
+     "title": "مرکز مخابراتی سلمان فارسی",
+     "subtitle": "استان تهران، تهران، سعادت اباد، سرو غربی (محله سعادت اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.369220600000006,
+      "y": 35.78116850000001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eea6f3aed11deb10d502d2a7d44cf65b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.1,
+      "vote": "19 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eea/296713_709941_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی سلمان فارسی\",\"crowdId\":\"eea6f3aed11deb10d502d2a7d44cf65b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.369220600000006,\"y\":35.78116850000001,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی سلمان فارسی\",\"location\":{\"x\":51.369220600000006,\"y\":35.78116850000001,\"valid\":true},\"crowdId\":\"eea6f3aed11deb10d502d2a7d44cf65b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی سلمان فارسی\",\"crowdId\":\"eea6f3aed11deb10d502d2a7d44cf65b\",\"zoom\":18.0,\"location\":{\"x\":51.369220600000006,\"y\":35.78116850000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4497203,
+     35.7473398
+    ]
+   },
+   "properties": {
+    "name": "کارخانجات مخابراتی ایران itmc",
+    "address": "استان تهران، تهران، شریعتی، اریایی (محله مهران)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "کارخانه",
+    "category_id": "factory",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/02e/1698229_7044189_Thumbnail.jpeg"
+    ],
+    "hash_id": "02ef39e2dc6d4e887b4d403f11a6c083",
+    "poi_id": "poi_10233",
+    "neshan_url": "https://neshan.org/maps/places/02ef39e2dc6d4e887b4d403f11a6c083",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_10233",
+     "title": "کارخانجات مخابراتی ایران itmc",
+     "subtitle": "استان تهران، تهران، شریعتی، اریایی (محله مهران)",
+     "category": "place",
+     "type": "factory",
+     "location": {
+      "x": 51.44972029070969,
+      "y": 35.7473397923789
+     },
+     "zoom": 19,
+     "iconUri": "64/factory.png",
+     "typeTitle": "کارخانه",
+     "crowdId": "02ef39e2dc6d4e887b4d403f11a6c083",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/factory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/02e/1698229_7044189_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کارخانجات مخابراتی ایران itmc\",\"crowdId\":\"02ef39e2dc6d4e887b4d403f11a6c083\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44972029070969,\"y\":35.7473397923789,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارخانجات مخابراتی ایران itmc\",\"location\":{\"x\":51.44972029070969,\"y\":35.7473397923789,\"valid\":true},\"crowdId\":\"02ef39e2dc6d4e887b4d403f11a6c083\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارخانجات مخابراتی ایران itmc\",\"crowdId\":\"02ef39e2dc6d4e887b4d403f11a6c083\",\"zoom\":19.0,\"location\":{\"x\":51.44972029070969,\"y\":35.7473397923789,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3966135,
+     35.742978
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مخابراتی انقلاب اسلامی",
+    "address": "استان تهران، تهران، شیخ بهایی (محله امیر اباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "0211588",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "404a1e7898188383c37cf9ed21f1fb7e",
+    "poi_id": "poi_41698",
+    "neshan_url": "https://neshan.org/maps/places/404a1e7898188383c37cf9ed21f1fb7e",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_41698",
+     "title": "مجتمع مخابراتی انقلاب اسلامی",
+     "subtitle": "استان تهران، تهران، شیخ بهایی (محله امیر اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3966135,
+      "y": 35.742977999999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "404a1e7898188383c37cf9ed21f1fb7e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"404a1e7898188383c37cf9ed21f1fb7e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3966135,\"y\":35.742977999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"0211588\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tic.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"location\":{\"x\":51.3966135,\"y\":35.742977999999994,\"valid\":true},\"crowdId\":\"404a1e7898188383c37cf9ed21f1fb7e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"404a1e7898188383c37cf9ed21f1fb7e\",\"zoom\":18.0,\"location\":{\"x\":51.3966135,\"y\":35.742977999999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4482304,
+     35.6966391
+    ]
+   },
+   "properties": {
+    "name": "موسسه خدمات مخابراتی پیام فکس",
+    "address": "استان تهران، تهران، کفایی امانی، 17 شهریور، طوفانی (محله صفا)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "02133319704",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "2e2595811ccea669ecf1b3b14b30cc21",
+    "poi_id": "poi_1223525",
+    "neshan_url": "https://neshan.org/maps/places/2e2595811ccea669ecf1b3b14b30cc21",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1223525",
+     "title": "موسسه خدمات مخابراتی پیام فکس",
+     "subtitle": "استان تهران، تهران، کفایی امانی، 17 شهریور، طوفانی (محله صفا)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.44823043149951,
+      "y": 35.69663910019003
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "2e2595811ccea669ecf1b3b14b30cc21",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"موسسه خدمات مخابراتی پیام فکس\",\"crowdId\":\"2e2595811ccea669ecf1b3b14b30cc21\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.44823043149951,\"y\":35.69663910019003,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133319704\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.payamfax.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موسسه خدمات مخابراتی پیام فکس\",\"location\":{\"x\":51.44823043149951,\"y\":35.69663910019003,\"valid\":true},\"crowdId\":\"2e2595811ccea669ecf1b3b14b30cc21\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موسسه خدمات مخابراتی پیام فکس\",\"crowdId\":\"2e2595811ccea669ecf1b3b14b30cc21\",\"zoom\":20.0,\"location\":{\"x\":51.44823043149951,\"y\":35.69663910019003,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3363361,
+     35.6642773
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابراتی",
+    "address": "استان تهران، تهران، بزرگراه ایت الله سعیدی، یادگار (محله تولید دارو)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d76/2253807_9924566_Thumbnail.jpeg"
+    ],
+    "hash_id": "d7610b55e8c9354bac4cfe1fabd45f9c",
+    "poi_id": "poi_7623460",
+    "neshan_url": "https://neshan.org/maps/places/d7610b55e8c9354bac4cfe1fabd45f9c",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7623460",
+     "title": "دکل مخابراتی",
+     "subtitle": "استان تهران، تهران، بزرگراه ایت الله سعیدی، یادگار (محله تولید دارو)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.33633605692367,
+      "y": 35.664277320426834
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d7610b55e8c9354bac4cfe1fabd45f9c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d76/2253807_9924566_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابراتی\",\"crowdId\":\"d7610b55e8c9354bac4cfe1fabd45f9c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.33633605692367,\"y\":35.664277320426834,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابراتی\",\"location\":{\"x\":51.33633605692367,\"y\":35.664277320426834,\"valid\":true},\"crowdId\":\"d7610b55e8c9354bac4cfe1fabd45f9c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابراتی\",\"crowdId\":\"d7610b55e8c9354bac4cfe1fabd45f9c\",\"zoom\":18.0,\"location\":{\"x\":51.33633605692367,\"y\":35.664277320426834,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4842947,
+     35.7994663
+    ]
+   },
+   "properties": {
+    "name": "شرکت صنایع مخابرات ایران",
+    "address": "استان تهران، تهران، بزرگراه ارتش، موحد دانش، ندا (محله دیباجی - فرمانیه)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "299850c304cdc6c688ecfd20f397da93",
+    "poi_id": "poi_1053650",
+    "neshan_url": "https://neshan.org/maps/places/299850c304cdc6c688ecfd20f397da93",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1053650",
+     "title": "شرکت صنایع مخابرات ایران",
+     "subtitle": "استان تهران، تهران، بزرگراه ارتش، موحد دانش، ندا (محله دیباجی - فرمانیه)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.48429466796683,
+      "y": 35.79946625412585
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "299850c304cdc6c688ecfd20f397da93",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت صنایع مخابرات ایران\",\"crowdId\":\"299850c304cdc6c688ecfd20f397da93\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.48429466796683,\"y\":35.79946625412585,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت صنایع مخابرات ایران\",\"location\":{\"x\":51.48429466796683,\"y\":35.79946625412585,\"valid\":true},\"crowdId\":\"299850c304cdc6c688ecfd20f397da93\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت صنایع مخابرات ایران\",\"crowdId\":\"299850c304cdc6c688ecfd20f397da93\",\"zoom\":20.0,\"location\":{\"x\":51.48429466796683,\"y\":35.79946625412585,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3853308,
+     35.67208
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید نواب صفوی",
+    "address": "استان تهران، تهران، قزوین (محله هلال احمر)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02155402921",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "22 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/045/878707_3154936_Thumbnail.jpeg"
+    ],
+    "hash_id": "0c8a92ae3bae914724afecfcf460d94f",
+    "poi_id": "poi_1144880",
+    "neshan_url": "https://neshan.org/maps/places/0c8a92ae3bae914724afecfcf460d94f",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1144880",
+     "title": "مرکز مخابرات شهید نواب صفوی",
+     "subtitle": "استان تهران، تهران، قزوین (محله هلال احمر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.385330835043426,
+      "y": 35.67207997648297
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0c8a92ae3bae914724afecfcf460d94f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "22 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/045/878707_3154936_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید نواب صفوی\",\"crowdId\":\"0c8a92ae3bae914724afecfcf460d94f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.385330835043426,\"y\":35.67207997648297,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02155402921\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید نواب صفوی\",\"location\":{\"x\":51.385330835043426,\"y\":35.67207997648297,\"valid\":true},\"crowdId\":\"0c8a92ae3bae914724afecfcf460d94f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید نواب صفوی\",\"crowdId\":\"0c8a92ae3bae914724afecfcf460d94f\",\"zoom\":18.0,\"location\":{\"x\":51.385330835043426,\"y\":35.67207997648297,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.2858158,
+     35.6633633
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی محسنیان",
+    "address": "استان تهران، تهران، شهید بروجردی، وثوقی (محله هفده شهریور)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02166787836",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.1,
+    "votes": "18 رای",
+    "images": [],
+    "hash_id": "0a5d4919e925b2b1c36ef88e4d0d40c0",
+    "poi_id": "poi_170150",
+    "neshan_url": "https://neshan.org/maps/places/0a5d4919e925b2b1c36ef88e4d0d40c0",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_170150",
+     "title": "مرکز مخابراتی محسنیان",
+     "subtitle": "استان تهران، تهران، شهید بروجردی، وثوقی (محله هفده شهریور)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.285815799999995,
+      "y": 35.6633633
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0a5d4919e925b2b1c36ef88e4d0d40c0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.1,
+      "vote": "18 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی محسنیان\",\"crowdId\":\"0a5d4919e925b2b1c36ef88e4d0d40c0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.285815799999995,\"y\":35.6633633,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02166787836\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی محسنیان\",\"location\":{\"x\":51.285815799999995,\"y\":35.6633633,\"valid\":true},\"crowdId\":\"0a5d4919e925b2b1c36ef88e4d0d40c0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی محسنیان\",\"crowdId\":\"0a5d4919e925b2b1c36ef88e4d0d40c0\",\"zoom\":18.0,\"location\":{\"x\":51.285815799999995,\"y\":35.6633633,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4143247,
+     35.7469561
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابراتی ارتباط رسا",
+    "address": "استان تهران، تهران، گاندی، گاندی جنوبی، یکم، پلاک 11، طبقه 5، واحد 15",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "02188663115",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/55d/1369476_5471423_Thumbnail.jpeg"
+    ],
+    "hash_id": "55dfd20143c4a53df8c30e4c9d79cbe2",
+    "poi_id": "poi_6954342",
+    "neshan_url": "https://neshan.org/maps/places/55dfd20143c4a53df8c30e4c9d79cbe2",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6954342",
+     "title": "شرکت مخابراتی ارتباط رسا",
+     "subtitle": "استان تهران، تهران، گاندی، گاندی جنوبی، یکم، پلاک 11، طبقه 5، واحد 15",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.41432471584215,
+      "y": 35.7469560788198
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "55dfd20143c4a53df8c30e4c9d79cbe2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/55d/1369476_5471423_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت مخابراتی ارتباط رسا\",\"crowdId\":\"55dfd20143c4a53df8c30e4c9d79cbe2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.41432471584215,\"y\":35.7469560788198,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02188663115\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.ertebatrasa.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابراتی ارتباط رسا\",\"location\":{\"x\":51.41432471584215,\"y\":35.7469560788198,\"valid\":true},\"crowdId\":\"55dfd20143c4a53df8c30e4c9d79cbe2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابراتی ارتباط رسا\",\"crowdId\":\"55dfd20143c4a53df8c30e4c9d79cbe2\",\"zoom\":20.0,\"location\":{\"x\":51.41432471584215,\"y\":35.7469560788198,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3201444,
+     35.7369618
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابراتی",
+    "address": "استان تهران، تهران، بزرگراه حکیم، پیامبر (محله مهران - پیامبر)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خدمات عمومی",
+    "category_id": "public_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/bb8/2287335_10096353_Thumbnail.jpeg"
+    ],
+    "hash_id": "bb813b3f211bcbb4dd87d648704e2794",
+    "poi_id": "poi_7654676",
+    "neshan_url": "https://neshan.org/maps/places/bb813b3f211bcbb4dd87d648704e2794",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7654676",
+     "title": "دکل مخابراتی",
+     "subtitle": "استان تهران، تهران، بزرگراه حکیم، پیامبر (محله مهران - پیامبر)",
+     "category": "place",
+     "type": "public_service",
+     "location": {
+      "x": 51.320144382805864,
+      "y": 35.73696179146052
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "خدمات عمومی",
+     "crowdId": "bb813b3f211bcbb4dd87d648704e2794",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bb8/2287335_10096353_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابراتی\",\"crowdId\":\"bb813b3f211bcbb4dd87d648704e2794\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.320144382805864,\"y\":35.73696179146052,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابراتی\",\"location\":{\"x\":51.320144382805864,\"y\":35.73696179146052,\"valid\":true},\"crowdId\":\"bb813b3f211bcbb4dd87d648704e2794\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابراتی\",\"crowdId\":\"bb813b3f211bcbb4dd87d648704e2794\",\"zoom\":18.0,\"location\":{\"x\":51.320144382805864,\"y\":35.73696179146052,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4229706,
+     35.6897009
+    ]
+   },
+   "properties": {
+    "name": "کانکتور مخابراتی",
+    "address": "استان تهران، تهران، سعدی جنوبی، بوشهری (محله فردوسی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "فروشگاه کالای برق",
+    "category_id": "electrician",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "9d10bfe6e9e8d7747a5512073c492213",
+    "poi_id": "poi_133824",
+    "neshan_url": "https://neshan.org/maps/places/9d10bfe6e9e8d7747a5512073c492213",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_133824",
+     "title": "کانکتور مخابراتی",
+     "subtitle": "استان تهران، تهران، سعدی جنوبی، بوشهری (محله فردوسی)",
+     "category": "place",
+     "type": "electrician",
+     "location": {
+      "x": 51.4229706,
+      "y": 35.6897009
+     },
+     "zoom": 20,
+     "iconUri": "64/repair.png",
+     "typeTitle": "فروشگاه کالای برق",
+     "crowdId": "9d10bfe6e9e8d7747a5512073c492213",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کانکتور مخابراتی\",\"crowdId\":\"9d10bfe6e9e8d7747a5512073c492213\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4229706,\"y\":35.6897009,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کانکتور مخابراتی\",\"location\":{\"x\":51.4229706,\"y\":35.6897009,\"valid\":true},\"crowdId\":\"9d10bfe6e9e8d7747a5512073c492213\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کانکتور مخابراتی\",\"crowdId\":\"9d10bfe6e9e8d7747a5512073c492213\",\"zoom\":20.0,\"location\":{\"x\":51.4229706,\"y\":35.6897009,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4121583,
+     35.7483368
+    ]
+   },
+   "properties": {
+    "name": "شرکت خدمات مخابراتی ارگ جدید",
+    "address": "استان تهران، تهران، گاندی جنوبی، چهارم (محله گاندی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "02142872000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "d2d484d97aae13e68cd69101419b0d48",
+    "poi_id": "poi_5663810",
+    "neshan_url": "https://neshan.org/maps/places/d2d484d97aae13e68cd69101419b0d48",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5663810",
+     "title": "شرکت خدمات مخابراتی ارگ جدید",
+     "subtitle": "استان تهران، تهران، گاندی جنوبی، چهارم (محله گاندی)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.41215829774161,
+      "y": 35.74833683188979
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "d2d484d97aae13e68cd69101419b0d48",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"crowdId\":\"d2d484d97aae13e68cd69101419b0d48\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.41215829774161,\"y\":35.74833683188979,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02142872000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"location\":{\"x\":51.41215829774161,\"y\":35.74833683188979,\"valid\":true},\"crowdId\":\"d2d484d97aae13e68cd69101419b0d48\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خدمات مخابراتی ارگ جدید\",\"crowdId\":\"d2d484d97aae13e68cd69101419b0d48\",\"zoom\":20.0,\"location\":{\"x\":51.41215829774161,\"y\":35.74833683188979,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4870023,
+     35.8082077
+    ]
+   },
+   "properties": {
+    "name": "آنتن مخابرات",
+    "address": "استان تهران، تهران، سباری، شریفی، پادگان (محله داراباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "خدمات عمومی",
+    "category_id": "public_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "443582eb3c36e84ae12bad4bc452f2ee",
+    "poi_id": "poi_7849540",
+    "neshan_url": "https://neshan.org/maps/places/443582eb3c36e84ae12bad4bc452f2ee",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7849540",
+     "title": "آنتن مخابرات",
+     "subtitle": "استان تهران، تهران، سباری، شریفی، پادگان (محله داراباد)",
+     "category": "place",
+     "type": "public_service",
+     "location": {
+      "x": 51.48700229078017,
+      "y": 35.808207719177936
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "خدمات عمومی",
+     "crowdId": "443582eb3c36e84ae12bad4bc452f2ee",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"آنتن مخابرات\",\"crowdId\":\"443582eb3c36e84ae12bad4bc452f2ee\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.48700229078017,\"y\":35.808207719177936,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آنتن مخابرات\",\"location\":{\"x\":51.48700229078017,\"y\":35.808207719177936,\"valid\":true},\"crowdId\":\"443582eb3c36e84ae12bad4bc452f2ee\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آنتن مخابرات\",\"crowdId\":\"443582eb3c36e84ae12bad4bc452f2ee\",\"zoom\":18.0,\"location\":{\"x\":51.48700229078017,\"y\":35.808207719177936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4235886,
+     35.6873084
+    ]
+   },
+   "properties": {
+    "name": "فروش محصولات مخابراتی گجت",
+    "address": "استان تهران، تهران، سعدی جنوبی، اکباتان (محله فردوسی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c836a8cc5c60d1d82ff42890f87941d9",
+    "poi_id": "poi_8549911",
+    "neshan_url": "https://neshan.org/maps/places/c836a8cc5c60d1d82ff42890f87941d9",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8549911",
+     "title": "فروش محصولات مخابراتی گجت",
+     "subtitle": "استان تهران، تهران، سعدی جنوبی، اکباتان (محله فردوسی)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 51.4235886318697,
+      "y": 35.687308364433505
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "c836a8cc5c60d1d82ff42890f87941d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروش محصولات مخابراتی گجت\",\"crowdId\":\"c836a8cc5c60d1d82ff42890f87941d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.4235886318697,\"y\":35.687308364433505,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروش محصولات مخابراتی گجت\",\"location\":{\"x\":51.4235886318697,\"y\":35.687308364433505,\"valid\":true},\"crowdId\":\"c836a8cc5c60d1d82ff42890f87941d9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروش محصولات مخابراتی گجت\",\"crowdId\":\"c836a8cc5c60d1d82ff42890f87941d9\",\"zoom\":19.0,\"location\":{\"x\":51.4235886318697,\"y\":35.687308364433505,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3961468,
+     35.7464576
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ مجتمع مخابراتی انقلاب اسلامی",
+    "address": "استان تهران، تهران، شیخ بهایی، ایران شناسی (محله امیر اباد)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e8491d48ad1d77dbcc04b581b0961197",
+    "poi_id": "poi_139393",
+    "neshan_url": "https://neshan.org/maps/places/e8491d48ad1d77dbcc04b581b0961197",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_139393",
+     "title": "پارکینگ مجتمع مخابراتی انقلاب اسلامی",
+     "subtitle": "استان تهران، تهران، شیخ بهایی، ایران شناسی (محله امیر اباد)",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 51.396146800000004,
+      "y": 35.7464576
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "e8491d48ad1d77dbcc04b581b0961197",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"e8491d48ad1d77dbcc04b581b0961197\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.396146800000004,\"y\":35.7464576,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارکینگ مجتمع مخابراتی انقلاب اسلامی\",\"location\":{\"x\":51.396146800000004,\"y\":35.7464576,\"valid\":true},\"crowdId\":\"e8491d48ad1d77dbcc04b581b0961197\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ مجتمع مخابراتی انقلاب اسلامی\",\"crowdId\":\"e8491d48ad1d77dbcc04b581b0961197\",\"zoom\":18.0,\"location\":{\"x\":51.396146800000004,\"y\":35.7464576,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4891316,
+     35.7420436
+    ]
+   },
+   "properties": {
+    "name": "شرکت راه اندازی دوربین های مداربسته کابلهای مخابراتی و تعمیر",
+    "address": "استان تهران، تهران، طاهر خانی (محله نیروی دریایی)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "تعمیرات لوازم الکترونیک",
+    "category_id": "electronics_repair_shop",
+    "category_group": "place",
+    "phone": "09123179763",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6910cd99eb7f692848fa5a3fd441e35a",
+    "poi_id": "poi_8035496",
+    "neshan_url": "https://neshan.org/maps/places/6910cd99eb7f692848fa5a3fd441e35a",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8035496",
+     "title": "شرکت راه اندازی دوربین های مداربسته کابلهای مخابراتی و تعمیر",
+     "subtitle": "استان تهران، تهران، طاهر خانی (محله نیروی دریایی)",
+     "category": "place",
+     "type": "electronics_repair_shop",
+     "location": {
+      "x": 51.489131553022176,
+      "y": 35.74204359417702
+     },
+     "zoom": 19,
+     "iconUri": "64/repair.png",
+     "typeTitle": "تعمیرات لوازم الکترونیک",
+     "crowdId": "6910cd99eb7f692848fa5a3fd441e35a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شرکت راه اندازی دوربین های مداربسته کابلهای مخابراتی و تعمیر\",\"crowdId\":\"6910cd99eb7f692848fa5a3fd441e35a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.489131553022176,\"y\":35.74204359417702,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09123179763\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت راه اندازی دوربین های مداربسته کابلهای مخابراتی و تعمیر\",\"location\":{\"x\":51.489131553022176,\"y\":35.74204359417702,\"valid\":true},\"crowdId\":\"6910cd99eb7f692848fa5a3fd441e35a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت راه اندازی دوربین های مداربسته کابلهای مخابراتی و تعمیر\",\"crowdId\":\"6910cd99eb7f692848fa5a3fd441e35a\",\"zoom\":19.0,\"location\":{\"x\":51.489131553022176,\"y\":35.74204359417702,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4287189,
+     35.702863
+    ]
+   },
+   "properties": {
+    "name": "سانترال، دوربین و تجهیزات مخابراتی وی وی ان",
+    "address": "استان تهران، تهران، انقلاب اسلامی، بهار جنوبی، هلند (محله بهار)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09303467813",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "268f507f5b85c08eea318371f044d415",
+    "poi_id": "poi_126244",
+    "neshan_url": "https://neshan.org/maps/places/268f507f5b85c08eea318371f044d415",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_126244",
+     "title": "سانترال، دوربین و تجهیزات مخابراتی وی وی ان",
+     "subtitle": "استان تهران، تهران، انقلاب اسلامی، بهار جنوبی، هلند (محله بهار)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 51.428718899999986,
+      "y": 35.70286299999999
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "268f507f5b85c08eea318371f044d415",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سانترال، دوربین و تجهیزات مخابراتی وی وی ان\",\"crowdId\":\"268f507f5b85c08eea318371f044d415\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.428718899999986,\"y\":35.70286299999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09303467813\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.vvnco.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سانترال، دوربین و تجهیزات مخابراتی وی وی ان\",\"location\":{\"x\":51.428718899999986,\"y\":35.70286299999999,\"valid\":true},\"crowdId\":\"268f507f5b85c08eea318371f044d415\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سانترال، دوربین و تجهیزات مخابراتی وی وی ان\",\"crowdId\":\"268f507f5b85c08eea318371f044d415\",\"zoom\":19.0,\"location\":{\"x\":51.428718899999986,\"y\":35.70286299999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3457081,
+     35.6995524
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات منطقه 6 شهید فرد اسدی",
+    "address": "استان تهران، تهران، ازادی (محله استاد معین)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982166066344",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.4,
+    "votes": "26 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/bd8/450344_1157193_Thumbnail.jpeg"
+    ],
+    "hash_id": "bd8f273d199f84c10ab6540db9307c34",
+    "poi_id": "poi_1243940",
+    "neshan_url": "https://neshan.org/maps/places/bd8f273d199f84c10ab6540db9307c34",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1243940",
+     "title": "اداره کل مخابرات منطقه 6 شهید فرد اسدی",
+     "subtitle": "استان تهران، تهران، ازادی (محله استاد معین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.3457081320126,
+      "y": 35.699552406344836
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bd8f273d199f84c10ab6540db9307c34",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.4,
+      "vote": "26 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bd8/450344_1157193_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات منطقه 6 شهید فرد اسدی\",\"crowdId\":\"bd8f273d199f84c10ab6540db9307c34\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3457081320126,\"y\":35.699552406344836,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982166066344\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات منطقه 6 شهید فرد اسدی\",\"location\":{\"x\":51.3457081320126,\"y\":35.699552406344836,\"valid\":true},\"crowdId\":\"bd8f273d199f84c10ab6540db9307c34\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات منطقه 6 شهید فرد اسدی\",\"crowdId\":\"bd8f273d199f84c10ab6540db9307c34\",\"zoom\":18.0,\"location\":{\"x\":51.3457081320126,\"y\":35.699552406344836,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4179844,
+     35.7136371
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه پیام ایران",
+    "address": "استان تهران، تهران، قرنی، باجول زاده (محله ایرانشهر)",
+    "address_city": null,
+    "county": "City of Tehran",
+    "province": "تهران",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "02188831234",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0f8/133940_295957_Thumbnail.jpeg"
+    ],
+    "hash_id": "81c7f95d2a8377c647a4cca44125613a",
+    "poi_id": "poi_5700709",
+    "neshan_url": "https://neshan.org/maps/places/81c7f95d2a8377c647a4cca44125613a",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5700709",
+     "title": "فروشگاه پیام ایران",
+     "subtitle": "استان تهران، تهران، قرنی، باجول زاده (محله ایرانشهر)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 51.41798440007867,
+      "y": 35.7136370587726
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "81c7f95d2a8377c647a4cca44125613a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0f8/133940_295957_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه پیام ایران\",\"crowdId\":\"81c7f95d2a8377c647a4cca44125613a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.41798440007867,\"y\":35.7136370587726,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02188831234\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه پیام ایران\",\"location\":{\"x\":51.41798440007867,\"y\":35.7136370587726,\"valid\":true},\"crowdId\":\"81c7f95d2a8377c647a4cca44125613a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه پیام ایران\",\"crowdId\":\"81c7f95d2a8377c647a4cca44125613a\",\"zoom\":19.0,\"location\":{\"x\":51.41798440007867,\"y\":35.7136370587726,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

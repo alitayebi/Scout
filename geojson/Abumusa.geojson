@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abumusa",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.884Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.5382957,
+     25.8975181
+    ]
+   },
+   "properties": {
+    "name": "مخابرات جزیره سیری",
+    "address": "هرمزگان، جزیره سیری، ایران، شهید سلیمانی",
+    "address_city": null,
+    "county": "Abumusa",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0587b291d9b8b5aef9800f6f3f178368",
+    "poi_id": "poi_7100618",
+    "neshan_url": "https://neshan.org/maps/places/0587b291d9b8b5aef9800f6f3f178368",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7100618",
+     "title": "مخابرات جزیره سیری",
+     "subtitle": "هرمزگان، جزیره سیری، ایران، شهید سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.53829570778509,
+      "y": 25.897518109359797
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0587b291d9b8b5aef9800f6f3f178368",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات جزیره سیری\",\"crowdId\":\"0587b291d9b8b5aef9800f6f3f178368\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.53829570778509,\"y\":25.897518109359797}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات جزیره سیری\",\"crowdId\":\"0587b291d9b8b5aef9800f6f3f178368\",\"zoom\":18.0,\"location\":{\"x\":54.53829570778509,\"y\":25.897518109359797}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

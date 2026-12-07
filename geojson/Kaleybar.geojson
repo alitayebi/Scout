@@ -1,0 +1,625 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kaleybar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.819Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3165093,
+     39.0440403
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، ابش احمد، شهید امینه، مخابرات",
+    "address_city": null,
+    "county": "Kaleybar",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57173190_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57173190_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، ابش احمد، شهید امینه، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 47.316509312845994,
+      "y": 39.04404027765169
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.316509312845994,\"y\":39.04404027765169,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":47.316509312845994,\"y\":39.04404027765169,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":47.316509312845994,\"y\":39.04404027765169,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0396548,
+     38.8640862
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان کلیبر",
+    "address": "اذربایجان شرقی، کلیبر، امام خمینی، یوم الله غربی",
+    "address_city": null,
+    "county": "Kaleybar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984144442966",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/88c/776218_2694415_Thumbnail.jpeg"
+    ],
+    "hash_id": "88c4e12da1116a30839776ea9320424a",
+    "poi_id": "poi_6264937",
+    "neshan_url": "https://neshan.org/maps/places/88c4e12da1116a30839776ea9320424a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6264937",
+     "title": "اداره مخابرات شهرستان کلیبر",
+     "subtitle": "اذربایجان شرقی، کلیبر، امام خمینی، یوم الله غربی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.03965483767223,
+      "y": 38.86408619945067
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "88c4e12da1116a30839776ea9320424a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/88c/776218_2694415_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان کلیبر\",\"crowdId\":\"88c4e12da1116a30839776ea9320424a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.03965483767223,\"y\":38.86408619945067,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+984144442966\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان کلیبر\",\"location\":{\"x\":47.03965483767223,\"y\":38.86408619945067,\"valid\":true},\"crowdId\":\"88c4e12da1116a30839776ea9320424a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان کلیبر\",\"crowdId\":\"88c4e12da1116a30839776ea9320424a\",\"zoom\":18.0,\"location\":{\"x\":47.03965483767223,\"y\":38.86408619945067,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3509906,
+     39.0993416
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستایی",
+    "address": "اذربایجان شرقی، شهرستان کلیبر، ابش احمد، جاده کلانتر - قره وانلو، زادبود",
+    "address_city": null,
+    "county": "Kaleybar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d656a474c1401a358e4a197f2c9cb221",
+    "poi_id": "poi_7322886",
+    "neshan_url": "https://neshan.org/maps/places/d656a474c1401a358e4a197f2c9cb221",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7322886",
+     "title": "مخابرات روستایی",
+     "subtitle": "اذربایجان شرقی، شهرستان کلیبر، ابش احمد، جاده کلانتر - قره وانلو، زادبود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.35099063286051,
+      "y": 39.099341616183175
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d656a474c1401a358e4a197f2c9cb221",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستایی\",\"crowdId\":\"d656a474c1401a358e4a197f2c9cb221\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.35099063286051,\"y\":39.099341616183175,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستایی\",\"location\":{\"x\":47.35099063286051,\"y\":39.099341616183175,\"valid\":true},\"crowdId\":\"d656a474c1401a358e4a197f2c9cb221\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستایی\",\"crowdId\":\"d656a474c1401a358e4a197f2c9cb221\",\"zoom\":18.0,\"location\":{\"x\":47.35099063286051,\"y\":39.099341616183175,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3171354,
+     39.0451307
+    ]
+   },
+   "properties": {
+    "name": "مخابرات آبش احمد",
+    "address": "اذربایجان شرقی، ابش احمد، شهید امینه، امام",
+    "address_city": null,
+    "county": "Kaleybar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dd5e669254e31c36b99d44d91dc1fbd2",
+    "poi_id": "poi_7052907",
+    "neshan_url": "https://neshan.org/maps/places/dd5e669254e31c36b99d44d91dc1fbd2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7052907",
+     "title": "مخابرات آبش احمد",
+     "subtitle": "اذربایجان شرقی، ابش احمد، شهید امینه، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.31713540912158,
+      "y": 39.04513066010927
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dd5e669254e31c36b99d44d91dc1fbd2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات آبش احمد\",\"crowdId\":\"dd5e669254e31c36b99d44d91dc1fbd2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.31713540912158,\"y\":39.04513066010927,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات آبش احمد\",\"location\":{\"x\":47.31713540912158,\"y\":39.04513066010927,\"valid\":true},\"crowdId\":\"dd5e669254e31c36b99d44d91dc1fbd2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات آبش احمد\",\"crowdId\":\"dd5e669254e31c36b99d44d91dc1fbd2\",\"zoom\":18.0,\"location\":{\"x\":47.31713540912158,\"y\":39.04513066010927,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.2885883,
+     39.1070571
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "اذربایجان شرقی، شهرستان کلیبر، ابش احمد، جاده دلاوران - اسبهار علیا، 8 متری",
+    "address_city": null,
+    "county": "Kaleybar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3a36dc0f9f2744bcf712de88bd18a074",
+    "poi_id": "poi_5847225",
+    "neshan_url": "https://neshan.org/maps/places/3a36dc0f9f2744bcf712de88bd18a074",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5847225",
+     "title": "مرکز مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان کلیبر، ابش احمد، جاده دلاوران - اسبهار علیا، 8 متری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.28858825903028,
+      "y": 39.107057142227
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3a36dc0f9f2744bcf712de88bd18a074",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"3a36dc0f9f2744bcf712de88bd18a074\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.28858825903028,\"y\":39.107057142227,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":47.28858825903028,\"y\":39.107057142227,\"valid\":true},\"crowdId\":\"3a36dc0f9f2744bcf712de88bd18a074\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"3a36dc0f9f2744bcf712de88bd18a074\",\"zoom\":18.0,\"location\":{\"x\":47.28858825903028,\"y\":39.107057142227,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

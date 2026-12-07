@@ -1,0 +1,361 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khodabandeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.835Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5902104,
+     36.1218774
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان زنجان، قیدار، بلوار شهید بهشتی، امام خمینی",
+    "address_city": null,
+    "county": "Khodabandeh",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1d42f54ff35b0f37033cbb487a0d541e",
+    "poi_id": "poi_1374735",
+    "neshan_url": "https://neshan.org/maps/places/1d42f54ff35b0f37033cbb487a0d541e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1374735",
+     "title": "اداره مخابرات",
+     "subtitle": "استان زنجان، قیدار، بلوار شهید بهشتی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.590210400000004,
+      "y": 36.12187744999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1d42f54ff35b0f37033cbb487a0d541e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"1d42f54ff35b0f37033cbb487a0d541e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.590210400000004,\"y\":36.12187744999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":48.590210400000004,\"y\":36.12187744999999,\"valid\":true},\"crowdId\":\"1d42f54ff35b0f37033cbb487a0d541e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"1d42f54ff35b0f37033cbb487a0d541e\",\"zoom\":18.0,\"location\":{\"x\":48.590210400000004,\"y\":36.12187744999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.6800911,
+     36.0095349
+    ]
+   },
+   "properties": {
+    "name": "مخابرات محمود آباد",
+    "address": "استان زنجان، شهرستان خدابنده، شهدا",
+    "address_city": null,
+    "county": "Khodabandeh",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2942434b1e0e05f0c97e55a2f9ab423a",
+    "poi_id": "poi_2000195",
+    "neshan_url": "https://neshan.org/maps/places/2942434b1e0e05f0c97e55a2f9ab423a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2000195",
+     "title": "مخابرات محمود آباد",
+     "subtitle": "استان زنجان، شهرستان خدابنده، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.680091069486856,
+      "y": 36.00953492580886
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2942434b1e0e05f0c97e55a2f9ab423a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات محمود آباد\",\"crowdId\":\"2942434b1e0e05f0c97e55a2f9ab423a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.680091069486856,\"y\":36.00953492580886,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات محمود آباد\",\"location\":{\"x\":48.680091069486856,\"y\":36.00953492580886,\"valid\":true},\"crowdId\":\"2942434b1e0e05f0c97e55a2f9ab423a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات محمود آباد\",\"crowdId\":\"2942434b1e0e05f0c97e55a2f9ab423a\",\"zoom\":18.0,\"location\":{\"x\":48.680091069486856,\"y\":36.00953492580886,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.7386496,
+     35.6307185
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان همدان، شهرستان رزن، بخش سردرود",
+    "address_city": null,
+    "county": "Khodabandeh",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8e28d88d915c59d66bbc9e9672997b69",
+    "poi_id": "poi_7576195",
+    "neshan_url": "https://neshan.org/maps/places/8e28d88d915c59d66bbc9e9672997b69",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7576195",
+     "title": "اداره مخابرات",
+     "subtitle": "استان همدان، شهرستان رزن، بخش سردرود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.73864959413436,
+      "y": 35.63071847842787
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8e28d88d915c59d66bbc9e9672997b69",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"8e28d88d915c59d66bbc9e9672997b69\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.73864959413436,\"y\":35.63071847842787}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":48.73864959413436,\"y\":35.63071847842787},\"crowdId\":\"8e28d88d915c59d66bbc9e9672997b69\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"8e28d88d915c59d66bbc9e9672997b69\",\"zoom\":18.0,\"location\":{\"x\":48.73864959413436,\"y\":35.63071847842787}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,613 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bandar-e-Lengeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.819Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.8804993,
+     26.5511721
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام حسین (ع)",
+    "address": "هرمزگان، بندر لنگه، بلوار انقلاب، پاسداران",
+    "address_city": null,
+    "county": "Bandar-e-Lengeh",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1a5bc1c0c4d8ee0ad1027310075bba84",
+    "poi_id": "poi_6676358",
+    "neshan_url": "https://neshan.org/maps/places/1a5bc1c0c4d8ee0ad1027310075bba84",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6676358",
+     "title": "مرکز مخابرات امام حسین (ع)",
+     "subtitle": "هرمزگان، بندر لنگه، بلوار انقلاب، پاسداران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.88049934664635,
+      "y": 26.551172126044662
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1a5bc1c0c4d8ee0ad1027310075bba84",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام حسین (ع)\",\"crowdId\":\"1a5bc1c0c4d8ee0ad1027310075bba84\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.88049934664635,\"y\":26.551172126044662}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام حسین (ع)\",\"crowdId\":\"1a5bc1c0c4d8ee0ad1027310075bba84\",\"zoom\":18.0,\"location\":{\"x\":54.88049934664635,\"y\":26.551172126044662}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.9060593,
+     26.5783078
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "هرمزگان، بندر لنگه، بلوار معلم، مخابرات",
+    "address_city": null,
+    "county": "Bandar-e-Lengeh",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+987644222046",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/373/1377671_5510089_Thumbnail.jpeg"
+    ],
+    "hash_id": "37360983ccbd7eab6ff6c84b40375f7f",
+    "poi_id": "poi_6752162",
+    "neshan_url": "https://neshan.org/maps/places/37360983ccbd7eab6ff6c84b40375f7f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6752162",
+     "title": "مخابرات",
+     "subtitle": "هرمزگان، بندر لنگه، بلوار معلم، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.90605928714301,
+      "y": 26.578307782341543
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37360983ccbd7eab6ff6c84b40375f7f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/373/1377671_5510089_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"37360983ccbd7eab6ff6c84b40375f7f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.90605928714301,\"y\":26.578307782341543}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+987644222046\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"37360983ccbd7eab6ff6c84b40375f7f\",\"zoom\":18.0,\"location\":{\"x\":54.90605928714301,\"y\":26.578307782341543}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0165943,
+     26.5573394
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کیش",
+    "address": "هرمزگان، جزیره کیش، بلوار سنایی، میدان ماشه",
+    "address_city": null,
+    "county": "Bandar-e-Lengeh",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07644423456",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "dc21156b8fc1b8bcbe0cf70112ed2911",
+    "poi_id": "poi_221123",
+    "neshan_url": "https://neshan.org/maps/places/dc21156b8fc1b8bcbe0cf70112ed2911",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_221123",
+     "title": "اداره مخابرات کیش",
+     "subtitle": "هرمزگان، جزیره کیش، بلوار سنایی، میدان ماشه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.01659429999999,
+      "y": 26.557339399999993
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dc21156b8fc1b8bcbe0cf70112ed2911",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کیش\",\"crowdId\":\"dc21156b8fc1b8bcbe0cf70112ed2911\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.01659429999999,\"y\":26.557339399999993,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"07644423456\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات کیش\",\"location\":{\"x\":54.01659429999999,\"y\":26.557339399999993,\"valid\":true},\"crowdId\":\"dc21156b8fc1b8bcbe0cf70112ed2911\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کیش\",\"crowdId\":\"dc21156b8fc1b8bcbe0cf70112ed2911\",\"zoom\":18.0,\"location\":{\"x\":54.01659429999999,\"y\":26.557339399999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.9510958,
+     26.568967
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات میرمهنا(شهرک صفین)",
+    "address": "هرمزگان، جزیره کیش، بلوار میرمهنا، شمس (شهرک سفین)",
+    "address_city": null,
+    "county": "Bandar-e-Lengeh",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/869/1471705_5951826_Thumbnail.jpeg"
+    ],
+    "hash_id": "8698aa6a8885e4db5fad30c25d5f013c",
+    "poi_id": "poi_7028616",
+    "neshan_url": "https://neshan.org/maps/places/8698aa6a8885e4db5fad30c25d5f013c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7028616",
+     "title": "مرکز مخابرات میرمهنا(شهرک صفین)",
+     "subtitle": "هرمزگان، جزیره کیش، بلوار میرمهنا، شمس (شهرک سفین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.95109584638218,
+      "y": 26.568967025361783
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8698aa6a8885e4db5fad30c25d5f013c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/869/1471705_5951826_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات میرمهنا(شهرک صفین)\",\"crowdId\":\"8698aa6a8885e4db5fad30c25d5f013c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.95109584638218,\"y\":26.568967025361783,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات میرمهنا(شهرک صفین)\",\"location\":{\"x\":53.95109584638218,\"y\":26.568967025361783,\"valid\":true},\"crowdId\":\"8698aa6a8885e4db5fad30c25d5f013c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات میرمهنا(شهرک صفین)\",\"crowdId\":\"8698aa6a8885e4db5fad30c25d5f013c\",\"zoom\":18.0,\"location\":{\"x\":53.95109584638218,\"y\":26.568967025361783,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0011322,
+     26.538988
+    ]
+   },
+   "properties": {
+    "name": "هتل مخابرات",
+    "address": "هرمزگان، جزیره کیش، بزرگراه خلیج فارس، صدف یک، خرمشهر (شهرک صدف)",
+    "address_city": null,
+    "county": "Bandar-e-Lengeh",
+    "province": "هرمزگان",
+    "category": "اقامتگاه بومگردی",
+    "category_id": "lodging_tourist",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1089d0e6f73f0627c053483ba4033c0c",
+    "poi_id": "poi_7202551",
+    "neshan_url": "https://neshan.org/maps/places/1089d0e6f73f0627c053483ba4033c0c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7202551",
+     "title": "هتل مخابرات",
+     "subtitle": "هرمزگان، جزیره کیش، بزرگراه خلیج فارس، صدف یک، خرمشهر (شهرک صدف)",
+     "category": "place",
+     "type": "lodging_tourist",
+     "location": {
+      "x": 54.00113219895663,
+      "y": 26.538988031088454
+     },
+     "zoom": 17.5,
+     "iconUri": "64/lodging_tourist.png",
+     "typeTitle": "اقامتگاه بومگردی",
+     "crowdId": "1089d0e6f73f0627c053483ba4033c0c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging_tourist.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"هتل مخابرات\",\"crowdId\":\"1089d0e6f73f0627c053483ba4033c0c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.00113219895663,\"y\":26.538988031088454,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هتل مخابرات\",\"location\":{\"x\":54.00113219895663,\"y\":26.538988031088454,\"valid\":true},\"crowdId\":\"1089d0e6f73f0627c053483ba4033c0c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هتل مخابرات\",\"crowdId\":\"1089d0e6f73f0627c053483ba4033c0c\",\"zoom\":17.5,\"location\":{\"x\":54.00113219895663,\"y\":26.538988031088454,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

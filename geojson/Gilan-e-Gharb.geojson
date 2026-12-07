@@ -1,0 +1,460 @@
+{
+ "type": "FeatureCollection",
+ "name": "Gilan-e-Gharb",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.823Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4196941,
+     33.9848557
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمانشاه، شهرستان گیلانغرب، بخش گوآور، جاده کلهر",
+    "address_city": null,
+    "county": "Gilan-e-Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "477fe7656d42fd84733b9bdc6fae81f1",
+    "poi_id": "poi_5675977",
+    "neshan_url": "https://neshan.org/maps/places/477fe7656d42fd84733b9bdc6fae81f1",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5675977",
+     "title": "مخابرات",
+     "subtitle": "استان کرمانشاه، شهرستان گیلانغرب، بخش گوآور، جاده کلهر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.419694126051205,
+      "y": 33.98485569536822
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "477fe7656d42fd84733b9bdc6fae81f1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"477fe7656d42fd84733b9bdc6fae81f1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.419694126051205,\"y\":33.98485569536822}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.419694126051205,\"y\":33.98485569536822},\"crowdId\":\"477fe7656d42fd84733b9bdc6fae81f1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"477fe7656d42fd84733b9bdc6fae81f1\",\"zoom\":18.0,\"location\":{\"x\":46.419694126051205,\"y\":33.98485569536822}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.9232493,
+     34.1418169
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمانشاه، گیلانغرب، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Gilan-e-Gharb",
+    "province": "کرمانشاه",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e3130a6754eb37c3019239eb5cb9e6bc",
+    "poi_id": "poi_1529230",
+    "neshan_url": "https://neshan.org/maps/places/e3130a6754eb37c3019239eb5cb9e6bc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1529230",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمانشاه، گیلانغرب، بلوار امام خمینی",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 45.923249253015584,
+      "y": 34.141816878832806
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "e3130a6754eb37c3019239eb5cb9e6bc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"e3130a6754eb37c3019239eb5cb9e6bc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.923249253015584,\"y\":34.141816878832806,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":45.923249253015584,\"y\":34.141816878832806,\"valid\":true},\"crowdId\":\"e3130a6754eb37c3019239eb5cb9e6bc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"e3130a6754eb37c3019239eb5cb9e6bc\",\"zoom\":18.0,\"location\":{\"x\":45.923249253015584,\"y\":34.141816878832806,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0602259,
+     34.0725822
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان کرمانشاه، شهرستان گیلانغرب، جاده سرمست -گیلان غرب، گیلان غرب",
+    "address_city": null,
+    "county": "Gilan-e-Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7d535df6f5f6e63c98b5ff10adfac598",
+    "poi_id": "poi_7150520",
+    "neshan_url": "https://neshan.org/maps/places/7d535df6f5f6e63c98b5ff10adfac598",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7150520",
+     "title": "اداره مخابرات",
+     "subtitle": "استان کرمانشاه، شهرستان گیلانغرب، جاده سرمست -گیلان غرب، گیلان غرب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.06022586805517,
+      "y": 34.072582201235775
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7d535df6f5f6e63c98b5ff10adfac598",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"7d535df6f5f6e63c98b5ff10adfac598\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.06022586805517,\"y\":34.072582201235775,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":46.06022586805517,\"y\":34.072582201235775,\"valid\":true},\"crowdId\":\"7d535df6f5f6e63c98b5ff10adfac598\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"7d535df6f5f6e63c98b5ff10adfac598\",\"zoom\":18.0,\"location\":{\"x\":46.06022586805517,\"y\":34.072582201235775,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1731786,
+     34.1305846
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کل کش",
+    "address": "استان کرمانشاه، شهرستان گیلانغرب، بخش گواور",
+    "address_city": null,
+    "county": "Gilan-e-Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4a1db95dd797c70ad6e69810eeeb521d",
+    "poi_id": "poi_6760172",
+    "neshan_url": "https://neshan.org/maps/places/4a1db95dd797c70ad6e69810eeeb521d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.675Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6760172",
+     "title": "مخابرات کل کش",
+     "subtitle": "استان کرمانشاه، شهرستان گیلانغرب، بخش گواور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.17317861764213,
+      "y": 34.130584564387924
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4a1db95dd797c70ad6e69810eeeb521d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کل کش\",\"crowdId\":\"4a1db95dd797c70ad6e69810eeeb521d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.17317861764213,\"y\":34.130584564387924,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کل کش\",\"location\":{\"x\":46.17317861764213,\"y\":34.130584564387924,\"valid\":true},\"crowdId\":\"4a1db95dd797c70ad6e69810eeeb521d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کل کش\",\"crowdId\":\"4a1db95dd797c70ad6e69810eeeb521d\",\"zoom\":18.0,\"location\":{\"x\":46.17317861764213,\"y\":34.130584564387924,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

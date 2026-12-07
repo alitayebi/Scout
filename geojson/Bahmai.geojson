@@ -1,0 +1,128 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bahmai",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.896Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.0968524,
+     30.8937618
+    ]
+   },
+   "properties": {
+    "name": "مخابرات لیکک",
+    "address": "کهگیلویه و بویر احمد، لیکک، بلوار امام خمینی، بعثت",
+    "address_city": null,
+    "county": "Bahmai",
+    "province": "کهگیلویه و بویراحمد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07432822020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "31093c8f5236a7259bf12c0f2be94c56",
+    "poi_id": "poi_28903",
+    "neshan_url": "https://neshan.org/maps/places/31093c8f5236a7259bf12c0f2be94c56",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_28903",
+     "title": "مخابرات لیکک",
+     "subtitle": "کهگیلویه و بویر احمد، لیکک، بلوار امام خمینی، بعثت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.09685241557485,
+      "y": 30.893761837308816
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "31093c8f5236a7259bf12c0f2be94c56",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات لیکک\",\"crowdId\":\"31093c8f5236a7259bf12c0f2be94c56\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.09685241557485,\"y\":30.893761837308816}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"07432822020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات لیکک\",\"crowdId\":\"31093c8f5236a7259bf12c0f2be94c56\",\"zoom\":18.0,\"location\":{\"x\":50.09685241557485,\"y\":30.893761837308816}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,969 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sabzevar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.787Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.6740363,
+     36.2853508
+    ]
+   },
+   "properties": {
+    "name": "مخابرات توحید",
+    "address": "خراسان رضوی، شهرستان سبزوار، بلوار خبرنگار، مولوی، مولوی 5 (شهرک توحید)",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "61484ce25ef1f1df2c4b59750ff3870f",
+    "poi_id": "poi_6000901",
+    "neshan_url": "https://neshan.org/maps/places/61484ce25ef1f1df2c4b59750ff3870f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6000901",
+     "title": "مخابرات توحید",
+     "subtitle": "خراسان رضوی، شهرستان سبزوار، بلوار خبرنگار، مولوی، مولوی 5 (شهرک توحید)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.67403625125922,
+      "y": 36.285350843880856
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "61484ce25ef1f1df2c4b59750ff3870f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات توحید\",\"crowdId\":\"61484ce25ef1f1df2c4b59750ff3870f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.67403625125922,\"y\":36.285350843880856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات توحید\",\"location\":{\"x\":57.67403625125922,\"y\":36.285350843880856,\"valid\":true},\"crowdId\":\"61484ce25ef1f1df2c4b59750ff3870f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات توحید\",\"crowdId\":\"61484ce25ef1f1df2c4b59750ff3870f\",\"zoom\":18.0,\"location\":{\"x\":57.67403625125922,\"y\":36.285350843880856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.6809463,
+     36.2109714
+    ]
+   },
+   "properties": {
+    "name": "نمایندگی رسمی اینترنت مخابرات دهقانی",
+    "address": "خراسان رضوی، سبزوار، کاشفی شمالی، فرمانداری، میدان فرمانداری (محله نواب صفوی)",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": "09129367522",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "21 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a96/4353790_16843949_Thumbnail.jpeg"
+    ],
+    "hash_id": "a966b1496529cb9be2b369d6dc150c53",
+    "poi_id": "poi_154631",
+    "neshan_url": "https://neshan.org/maps/places/a966b1496529cb9be2b369d6dc150c53",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_154631",
+     "title": "نمایندگی رسمی اینترنت مخابرات دهقانی",
+     "subtitle": "خراسان رضوی، سبزوار، کاشفی شمالی، فرمانداری، میدان فرمانداری (محله نواب صفوی)",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 57.680946325411924,
+      "y": 36.2109713535811
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "a966b1496529cb9be2b369d6dc150c53",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "21 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a96/4353790_16843949_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"نمایندگی رسمی اینترنت مخابرات دهقانی\",\"crowdId\":\"a966b1496529cb9be2b369d6dc150c53\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.680946325411924,\"y\":36.2109713535811,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09129367522\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://mediapayam.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایندگی رسمی اینترنت مخابرات دهقانی\",\"location\":{\"x\":57.680946325411924,\"y\":36.2109713535811,\"valid\":true},\"crowdId\":\"a966b1496529cb9be2b369d6dc150c53\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایندگی رسمی اینترنت مخابرات دهقانی\",\"crowdId\":\"a966b1496529cb9be2b369d6dc150c53\",\"zoom\":18.0,\"location\":{\"x\":57.680946325411924,\"y\":36.2109713535811,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.6805501,
+     36.2112621
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان سبزوار",
+    "address": "خراسان رضوی، سبزوار، اسدابادی، فرمانداری، میدان فرمانداری (محله نواب صفوی)",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "ad64a31738b7eb2b00845e341669a048",
+    "poi_id": "poi_5689586",
+    "neshan_url": "https://neshan.org/maps/places/ad64a31738b7eb2b00845e341669a048",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5689586",
+     "title": "مخابرات شهرستان سبزوار",
+     "subtitle": "خراسان رضوی، سبزوار، اسدابادی، فرمانداری، میدان فرمانداری (محله نواب صفوی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.680550134765355,
+      "y": 36.211262120883184
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ad64a31738b7eb2b00845e341669a048",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان سبزوار\",\"crowdId\":\"ad64a31738b7eb2b00845e341669a048\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.680550134765355,\"y\":36.211262120883184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان سبزوار\",\"location\":{\"x\":57.680550134765355,\"y\":36.211262120883184,\"valid\":true},\"crowdId\":\"ad64a31738b7eb2b00845e341669a048\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان سبزوار\",\"crowdId\":\"ad64a31738b7eb2b00845e341669a048\",\"zoom\":18.0,\"location\":{\"x\":57.680550134765355,\"y\":36.211262120883184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.6843894,
+     36.2158332
+    ]
+   },
+   "properties": {
+    "name": "مامورسرای مخابرات سبزوار",
+    "address": "خراسان رضوی، سبزوار، انقلاب، خرمشهر، خرمشهر 3 (کوی بهار)",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "ستاد اسکان",
+    "category_id": "eskan",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c259eed53e62d208a2b588db293a4b57",
+    "poi_id": "poi_6382808",
+    "neshan_url": "https://neshan.org/maps/places/c259eed53e62d208a2b588db293a4b57",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6382808",
+     "title": "مامورسرای مخابرات سبزوار",
+     "subtitle": "خراسان رضوی، سبزوار، انقلاب، خرمشهر، خرمشهر 3 (کوی بهار)",
+     "category": "place",
+     "type": "eskan",
+     "location": {
+      "x": 57.68438935264077,
+      "y": 36.21583322696363
+     },
+     "zoom": 18,
+     "iconUri": "64/eskan.png",
+     "typeTitle": "ستاد اسکان",
+     "crowdId": "c259eed53e62d208a2b588db293a4b57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/eskan.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مامورسرای مخابرات سبزوار\",\"crowdId\":\"c259eed53e62d208a2b588db293a4b57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.68438935264077,\"y\":36.21583322696363,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مامورسرای مخابرات سبزوار\",\"location\":{\"x\":57.68438935264077,\"y\":36.21583322696363,\"valid\":true},\"crowdId\":\"c259eed53e62d208a2b588db293a4b57\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مامورسرای مخابرات سبزوار\",\"crowdId\":\"c259eed53e62d208a2b588db293a4b57\",\"zoom\":18.0,\"location\":{\"x\":57.68438935264077,\"y\":36.21583322696363,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7337165,
+     36.1352614
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، شهرستان سبزوار، جاده دولت اباد، بردسکن - سبزوار",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d0b4000b1aff51d83c6fa028d36ba373",
+    "poi_id": "poi_8219590",
+    "neshan_url": "https://neshan.org/maps/places/d0b4000b1aff51d83c6fa028d36ba373",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8219590",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان سبزوار، جاده دولت اباد، بردسکن - سبزوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.7337165354686,
+      "y": 36.13526144504107
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d0b4000b1aff51d83c6fa028d36ba373",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"d0b4000b1aff51d83c6fa028d36ba373\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.7337165354686,\"y\":36.13526144504107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":57.7337165354686,\"y\":36.13526144504107,\"valid\":true},\"crowdId\":\"d0b4000b1aff51d83c6fa028d36ba373\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"d0b4000b1aff51d83c6fa028d36ba373\",\"zoom\":18.0,\"location\":{\"x\":57.7337165354686,\"y\":36.13526144504107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7367696,
+     35.9919961
+    ]
+   },
+   "properties": {
+    "name": "مخابرات برازق",
+    "address": "خراسان رضوی، شهرستان ششتمد، بخش ششتمد",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985144783200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4c7695e892b342f2fadd56fd679480ba",
+    "poi_id": "poi_6283368",
+    "neshan_url": "https://neshan.org/maps/places/4c7695e892b342f2fadd56fd679480ba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6283368",
+     "title": "مخابرات برازق",
+     "subtitle": "خراسان رضوی، شهرستان ششتمد، بخش ششتمد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.736769642617304,
+      "y": 35.99199614971587
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4c7695e892b342f2fadd56fd679480ba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات برازق\",\"crowdId\":\"4c7695e892b342f2fadd56fd679480ba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.736769642617304,\"y\":35.99199614971587,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985144783200\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات برازق\",\"location\":{\"x\":57.736769642617304,\"y\":35.99199614971587,\"valid\":true},\"crowdId\":\"4c7695e892b342f2fadd56fd679480ba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات برازق\",\"crowdId\":\"4c7695e892b342f2fadd56fd679480ba\",\"zoom\":18.0,\"location\":{\"x\":57.736769642617304,\"y\":35.99199614971587,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.680012,
+     36.2117721
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ مخابرات سبزوار",
+    "address": "خراسان رضوی، سبزوار، اسدابادی، فرمانداری (محله نواب صفوی)",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f0d26985efe37c3f5395e278c22070af",
+    "poi_id": "poi_7232814",
+    "neshan_url": "https://neshan.org/maps/places/f0d26985efe37c3f5395e278c22070af",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7232814",
+     "title": "پارکینگ مخابرات سبزوار",
+     "subtitle": "خراسان رضوی، سبزوار، اسدابادی، فرمانداری (محله نواب صفوی)",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 57.68001199116761,
+      "y": 36.21177205490695
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "f0d26985efe37c3f5395e278c22070af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ مخابرات سبزوار\",\"crowdId\":\"f0d26985efe37c3f5395e278c22070af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.68001199116761,\"y\":36.21177205490695,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارکینگ مخابرات سبزوار\",\"location\":{\"x\":57.68001199116761,\"y\":36.21177205490695,\"valid\":true},\"crowdId\":\"f0d26985efe37c3f5395e278c22070af\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ مخابرات سبزوار\",\"crowdId\":\"f0d26985efe37c3f5395e278c22070af\",\"zoom\":18.0,\"location\":{\"x\":57.68001199116761,\"y\":36.21177205490695,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.1427309,
+     35.5496434
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دهنو",
+    "address": "خراسان رضوی، شهرستان ششتمد، بخش ششتمد",
+    "address_city": null,
+    "county": "Sabzevar",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fb6998e5c218b5a818f83aa0ae397932",
+    "poi_id": "poi_8174152",
+    "neshan_url": "https://neshan.org/maps/places/fb6998e5c218b5a818f83aa0ae397932",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8174152",
+     "title": "مخابرات دهنو",
+     "subtitle": "خراسان رضوی، شهرستان ششتمد، بخش ششتمد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.14273087248043,
+      "y": 35.54964336989925
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fb6998e5c218b5a818f83aa0ae397932",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دهنو\",\"crowdId\":\"fb6998e5c218b5a818f83aa0ae397932\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.14273087248043,\"y\":35.54964336989925}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دهنو\",\"location\":{\"x\":58.14273087248043,\"y\":35.54964336989925},\"crowdId\":\"fb6998e5c218b5a818f83aa0ae397932\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دهنو\",\"crowdId\":\"fb6998e5c218b5a818f83aa0ae397932\",\"zoom\":18.0,\"location\":{\"x\":58.14273087248043,\"y\":35.54964336989925}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

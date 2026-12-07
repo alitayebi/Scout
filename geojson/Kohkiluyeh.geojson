@@ -1,0 +1,115 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kohkiluyeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.896Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.4607264,
+     30.854411
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سوق",
+    "address": "کهگیلویه و بویر احمد، سوق، بلوار شهدا، مخابرات، بسیج",
+    "address_city": null,
+    "county": "Kohkiluyeh",
+    "province": "کهگیلویه و بویراحمد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1f3fff4fa56fc00699d0d94330fd2a54",
+    "poi_id": "poi_5667238",
+    "neshan_url": "https://neshan.org/maps/places/1f3fff4fa56fc00699d0d94330fd2a54",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5667238",
+     "title": "اداره مخابرات سوق",
+     "subtitle": "کهگیلویه و بویر احمد، سوق، بلوار شهدا، مخابرات، بسیج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.4607264,
+      "y": 30.85441099999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1f3fff4fa56fc00699d0d94330fd2a54",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سوق\",\"crowdId\":\"1f3fff4fa56fc00699d0d94330fd2a54\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.4607264,\"y\":30.85441099999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سوق\",\"crowdId\":\"1f3fff4fa56fc00699d0d94330fd2a54\",\"zoom\":18.0,\"location\":{\"x\":50.4607264,\"y\":30.85441099999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

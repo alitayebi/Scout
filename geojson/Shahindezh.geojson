@@ -1,0 +1,688 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shahindezh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.806Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4007112,
+     36.8779385
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e78f972669b51c83777589af8aa97110",
+    "poi_id": "poi_353361",
+    "neshan_url": "https://neshan.org/maps/places/e78f972669b51c83777589af8aa97110",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_353361",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.400711199999996,
+      "y": 36.87793849999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e78f972669b51c83777589af8aa97110",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e78f972669b51c83777589af8aa97110\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.400711199999996,\"y\":36.87793849999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e78f972669b51c83777589af8aa97110\",\"zoom\":18.0,\"location\":{\"x\":46.400711199999996,\"y\":36.87793849999999}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5599222,
+     36.6795847
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان شاهین دژ",
+    "address": "اذربایجان غربی، شاهین دژ، سربازان گمنام، پیام",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "99ce55205a11bcde9d0226afae5ba45d",
+    "poi_id": "poi_1548440",
+    "neshan_url": "https://neshan.org/maps/places/99ce55205a11bcde9d0226afae5ba45d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1548440",
+     "title": "اداره مخابرات شهرستان شاهین دژ",
+     "subtitle": "اذربایجان غربی، شاهین دژ، سربازان گمنام، پیام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.55992221931146,
+      "y": 36.679584696225724
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "99ce55205a11bcde9d0226afae5ba45d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان شاهین دژ\",\"crowdId\":\"99ce55205a11bcde9d0226afae5ba45d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.55992221931146,\"y\":36.679584696225724,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان شاهین دژ\",\"location\":{\"x\":46.55992221931146,\"y\":36.679584696225724,\"valid\":true},\"crowdId\":\"99ce55205a11bcde9d0226afae5ba45d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان شاهین دژ\",\"crowdId\":\"99ce55205a11bcde9d0226afae5ba45d\",\"zoom\":18.0,\"location\":{\"x\":46.55992221931146,\"y\":36.679584696225724,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4744767,
+     36.8050595
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "اذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1c86753180d69596b737d23eafb508bd",
+    "poi_id": "poi_6771750",
+    "neshan_url": "https://neshan.org/maps/places/1c86753180d69596b737d23eafb508bd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6771750",
+     "title": "اداره مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.474476691469,
+      "y": 36.80505947578987
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1c86753180d69596b737d23eafb508bd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"1c86753180d69596b737d23eafb508bd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.474476691469,\"y\":36.80505947578987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":46.474476691469,\"y\":36.80505947578987,\"valid\":true},\"crowdId\":\"1c86753180d69596b737d23eafb508bd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"1c86753180d69596b737d23eafb508bd\",\"zoom\":18.0,\"location\":{\"x\":46.474476691469,\"y\":36.80505947578987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5609242,
+     36.6774803
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن پیام شهری شاهین دژ",
+    "address": "اذربایجان غربی، شاهین دژ، امام خمینی شمالی",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "6ff858343b7e9efd3749b4b1e591320a",
+    "poi_id": "poi_881360",
+    "neshan_url": "https://neshan.org/maps/places/6ff858343b7e9efd3749b4b1e591320a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_881360",
+     "title": "مرکز تلفن پیام شهری شاهین دژ",
+     "subtitle": "اذربایجان غربی، شاهین دژ، امام خمینی شمالی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.56092418765185,
+      "y": 36.67748026962629
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6ff858343b7e9efd3749b4b1e591320a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن پیام شهری شاهین دژ\",\"crowdId\":\"6ff858343b7e9efd3749b4b1e591320a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.56092418765185,\"y\":36.67748026962629,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن پیام شهری شاهین دژ\",\"location\":{\"x\":46.56092418765185,\"y\":36.67748026962629,\"valid\":true},\"crowdId\":\"6ff858343b7e9efd3749b4b1e591320a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن پیام شهری شاهین دژ\",\"crowdId\":\"6ff858343b7e9efd3749b4b1e591320a\",\"zoom\":18.0,\"location\":{\"x\":46.56092418765185,\"y\":36.67748026962629,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5600529,
+     36.68048
+    ]
+   },
+   "properties": {
+    "name": "اداره پست شهرستان شاهین دژ",
+    "address": "اذربایجان غربی، شاهین دژ، بلوار پاسداران، پاسداران اول",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": "04446322752",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "1fb44ed7f75baa1806179b60a5e60c6b",
+    "poi_id": "poi_246510",
+    "neshan_url": "https://neshan.org/maps/places/1fb44ed7f75baa1806179b60a5e60c6b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_246510",
+     "title": "اداره پست شهرستان شاهین دژ",
+     "subtitle": "اذربایجان غربی، شاهین دژ، بلوار پاسداران، پاسداران اول",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 46.560052899999995,
+      "y": 36.68047999999999
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "1fb44ed7f75baa1806179b60a5e60c6b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره پست شهرستان شاهین دژ\",\"crowdId\":\"1fb44ed7f75baa1806179b60a5e60c6b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.560052899999995,\"y\":36.68047999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04446322752\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره پست شهرستان شاهین دژ\",\"location\":{\"x\":46.560052899999995,\"y\":36.68047999999999,\"valid\":true},\"crowdId\":\"1fb44ed7f75baa1806179b60a5e60c6b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره پست شهرستان شاهین دژ\",\"crowdId\":\"1fb44ed7f75baa1806179b60a5e60c6b\",\"zoom\":18.0,\"location\":{\"x\":46.560052899999995,\"y\":36.68047999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.7091367,
+     36.8398068
+    ]
+   },
+   "properties": {
+    "name": "قله عین البک",
+    "address": "اذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+    "address_city": null,
+    "county": "Shahindezh",
+    "province": "آذربایجان غربی",
+    "category": "جاذبه طبیعی",
+    "category_id": "natural_feature",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.9,
+    "votes": "15 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/99d/4486_9094_Thumbnail.jpeg"
+    ],
+    "hash_id": "99d9484320abf4388ae7ff861a78048c",
+    "poi_id": "poi_890980",
+    "neshan_url": "https://neshan.org/maps/places/99d9484320abf4388ae7ff861a78048c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_890980",
+     "title": "قله عین البک",
+     "subtitle": "اذربایجان غربی، شهرستان شاهین دژ، بخش کشاورز",
+     "category": "place",
+     "type": "natural_feature",
+     "location": {
+      "x": 46.70913674540329,
+      "y": 36.83980677690215
+     },
+     "zoom": 17.5,
+     "iconUri": "64/natural_feature.png",
+     "typeTitle": "جاذبه طبیعی",
+     "crowdId": "99d9484320abf4388ae7ff861a78048c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/natural_feature.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.9,
+      "vote": "15 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/99d/4486_9094_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"قله عین البک\",\"crowdId\":\"99d9484320abf4388ae7ff861a78048c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.70913674540329,\"y\":36.83980677690215,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قله عین البک\",\"location\":{\"x\":46.70913674540329,\"y\":36.83980677690215,\"valid\":true},\"crowdId\":\"99d9484320abf4388ae7ff861a78048c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قله عین البک\",\"crowdId\":\"99d9484320abf4388ae7ff861a78048c\",\"zoom\":17.5,\"location\":{\"x\":46.70913674540329,\"y\":36.83980677690215,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

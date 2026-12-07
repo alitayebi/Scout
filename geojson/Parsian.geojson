@@ -1,0 +1,310 @@
+{
+ "type": "FeatureCollection",
+ "name": "Parsian",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.844Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3668211,
+     27.104684
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بهده",
+    "address": "هرمزگان، شهرستان پارسیان، بزرگراه بندرلنگه -پارسیان، معلم",
+    "address_city": null,
+    "county": "Parsian",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "07644683333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bd062f6fe12d22361a4c30b86ada28f4",
+    "poi_id": "poi_358672",
+    "neshan_url": "https://neshan.org/maps/places/bd062f6fe12d22361a4c30b86ada28f4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_358672",
+     "title": "مخابرات بهده",
+     "subtitle": "هرمزگان، شهرستان پارسیان، بزرگراه بندرلنگه -پارسیان، معلم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.366821099999996,
+      "y": 27.104684000000002
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bd062f6fe12d22361a4c30b86ada28f4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بهده\",\"crowdId\":\"bd062f6fe12d22361a4c30b86ada28f4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.366821099999996,\"y\":27.104684000000002}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"07644683333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بهده\",\"crowdId\":\"bd062f6fe12d22361a4c30b86ada28f4\",\"zoom\":18.0,\"location\":{\"x\":53.366821099999996,\"y\":27.104684000000002}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0382773,
+     27.2066091
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات پارسیان",
+    "address": "هرمزگان، پارسیان، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Parsian",
+    "province": "هرمزگان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a741427701bfa113ff27bbd04a4d5e0d",
+    "poi_id": "poi_6881251",
+    "neshan_url": "https://neshan.org/maps/places/a741427701bfa113ff27bbd04a4d5e0d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6881251",
+     "title": "اداره مخابرات پارسیان",
+     "subtitle": "هرمزگان، پارسیان، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.03827733059674,
+      "y": 27.206609144256845
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a741427701bfa113ff27bbd04a4d5e0d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات پارسیان\",\"crowdId\":\"a741427701bfa113ff27bbd04a4d5e0d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.03827733059674,\"y\":27.206609144256845}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات پارسیان\",\"crowdId\":\"a741427701bfa113ff27bbd04a4d5e0d\",\"zoom\":18.0,\"location\":{\"x\":53.03827733059674,\"y\":27.206609144256845}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.0032656,
+     27.1805087
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دشتی",
+    "address": "هرمزگان، دشتی",
+    "address_city": null,
+    "county": "Parsian",
+    "province": "هرمزگان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e9968d10c5adb1ecba7a6f4987cea5d5",
+    "poi_id": "poi_1174373",
+    "neshan_url": "https://neshan.org/maps/places/e9968d10c5adb1ecba7a6f4987cea5d5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1174373",
+     "title": "مرکز مخابرات دشتی",
+     "subtitle": "هرمزگان، دشتی",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 53.003265553300004,
+      "y": 27.180508719491048
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "e9968d10c5adb1ecba7a6f4987cea5d5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دشتی\",\"crowdId\":\"e9968d10c5adb1ecba7a6f4987cea5d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.003265553300004,\"y\":27.180508719491048}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دشتی\",\"crowdId\":\"e9968d10c5adb1ecba7a6f4987cea5d5\",\"zoom\":18.0,\"location\":{\"x\":53.003265553300004,\"y\":27.180508719491048}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

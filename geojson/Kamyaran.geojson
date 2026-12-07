@@ -1,0 +1,471 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kamyaran",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.824Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.6705154,
+     35.0103945
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کاشتر",
+    "address": "کردستان، شهرستان کامیاران، جاده تنگیور، مریوان - کامیاران",
+    "address_city": null,
+    "county": "Kamyaran",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "95b1eb96dc3434dc7ad670a99ea4a825",
+    "poi_id": "poi_937890",
+    "neshan_url": "https://neshan.org/maps/places/95b1eb96dc3434dc7ad670a99ea4a825",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_937890",
+     "title": "مخابرات کاشتر",
+     "subtitle": "کردستان، شهرستان کامیاران، جاده تنگیور، مریوان - کامیاران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.67051542376365,
+      "y": 35.01039451006094
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "95b1eb96dc3434dc7ad670a99ea4a825",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کاشتر\",\"crowdId\":\"95b1eb96dc3434dc7ad670a99ea4a825\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.67051542376365,\"y\":35.01039451006094}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کاشتر\",\"location\":{\"x\":46.67051542376365,\"y\":35.01039451006094},\"crowdId\":\"95b1eb96dc3434dc7ad670a99ea4a825\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کاشتر\",\"crowdId\":\"95b1eb96dc3434dc7ad670a99ea4a825\",\"zoom\":18.0,\"location\":{\"x\":46.67051542376365,\"y\":35.01039451006094}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9129955,
+     34.8110731
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "کردستان، شهرستان کامیاران، کامیاران - مریوان، امام شافعی، مخابرات",
+    "address_city": null,
+    "county": "Kamyaran",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "21830eaca9dd12658b73ca996e64a301",
+    "poi_id": "poi_6038374",
+    "neshan_url": "https://neshan.org/maps/places/21830eaca9dd12658b73ca996e64a301",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6038374",
+     "title": "مخابرات ",
+     "subtitle": "کردستان، شهرستان کامیاران، کامیاران - مریوان، امام شافعی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.91299549980633,
+      "y": 34.811073122827665
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "21830eaca9dd12658b73ca996e64a301",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"21830eaca9dd12658b73ca996e64a301\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.91299549980633,\"y\":34.811073122827665}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات \",\"location\":{\"x\":46.91299549980633,\"y\":34.811073122827665},\"crowdId\":\"21830eaca9dd12658b73ca996e64a301\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"21830eaca9dd12658b73ca996e64a301\",\"zoom\":18.0,\"location\":{\"x\":46.91299549980633,\"y\":34.811073122827665}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9628182,
+     34.7974881
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای شیروانه",
+    "address": "کردستان، شهرستان کامیاران، بلوار اسد آبادی، سنقر - سطر - کامیاران",
+    "address_city": null,
+    "county": "Kamyaran",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08735573333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "930a542794ba6e95f5dc092342a5a781",
+    "poi_id": "poi_7088845",
+    "neshan_url": "https://neshan.org/maps/places/930a542794ba6e95f5dc092342a5a781",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7088845",
+     "title": "مخابرات روستای شیروانه",
+     "subtitle": "کردستان، شهرستان کامیاران، بلوار اسد آبادی، سنقر - سطر - کامیاران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.962818203546206,
+      "y": 34.79748814215917
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "930a542794ba6e95f5dc092342a5a781",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای شیروانه\",\"crowdId\":\"930a542794ba6e95f5dc092342a5a781\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.962818203546206,\"y\":34.79748814215917}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08735573333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای شیروانه\",\"location\":{\"x\":46.962818203546206,\"y\":34.79748814215917},\"crowdId\":\"930a542794ba6e95f5dc092342a5a781\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای شیروانه\",\"crowdId\":\"930a542794ba6e95f5dc092342a5a781\",\"zoom\":18.0,\"location\":{\"x\":46.962818203546206,\"y\":34.79748814215917}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9368989,
+     34.7948693
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان کامیاران",
+    "address": "کردستان، کامیاران، بلوار امام خمینی، سعید آزادی",
+    "address_city": null,
+    "county": "Kamyaran",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4bd618db0b753b3ab8794ae2e0494d97",
+    "poi_id": "poi_938245",
+    "neshan_url": "https://neshan.org/maps/places/4bd618db0b753b3ab8794ae2e0494d97",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_938245",
+     "title": "اداره مخابرات شهرستان کامیاران",
+     "subtitle": "کردستان، کامیاران، بلوار امام خمینی، سعید آزادی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.93689892422058,
+      "y": 34.7948693247467
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4bd618db0b753b3ab8794ae2e0494d97",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان کامیاران\",\"crowdId\":\"4bd618db0b753b3ab8794ae2e0494d97\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.93689892422058,\"y\":34.7948693247467}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان کامیاران\",\"location\":{\"x\":46.93689892422058,\"y\":34.7948693247467},\"crowdId\":\"4bd618db0b753b3ab8794ae2e0494d97\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان کامیاران\",\"crowdId\":\"4bd618db0b753b3ab8794ae2e0494d97\",\"zoom\":18.0,\"location\":{\"x\":46.93689892422058,\"y\":34.7948693247467}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,800 @@
+{
+ "type": "FeatureCollection",
+ "name": "Damavand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.791Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0504267,
+     35.7575617
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان تهران، شهرستان دماوند، بخش رودهن، مخابرات",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56774429",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56774429",
+     "title": "مخابرات",
+     "subtitle": "استان تهران، شهرستان دماوند، بخش رودهن، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 52.05042674815758,
+      "y": 35.757561740373006
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.05042674815758,\"y\":35.757561740373006}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":52.05042674815758,\"y\":35.757561740373006}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.0168675,
+     35.6540008
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان تهران، شهرستان دماوند",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c11f717ca67c370d027b34572a960b4c",
+    "poi_id": "poi_6824353",
+    "neshan_url": "https://neshan.org/maps/places/c11f717ca67c370d027b34572a960b4c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6824353",
+     "title": "مخابرات",
+     "subtitle": "استان تهران، شهرستان دماوند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.016867519752324,
+      "y": 35.65400079208469
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c11f717ca67c370d027b34572a960b4c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c11f717ca67c370d027b34572a960b4c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.016867519752324,\"y\":35.65400079208469}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c11f717ca67c370d027b34572a960b4c\",\"zoom\":18.0,\"location\":{\"x\":52.016867519752324,\"y\":35.65400079208469}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3698047,
+     35.6420542
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سید آباد",
+    "address": "استان تهران، شهرستان دماوند، تهران - فیروز کوه",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/501/1067471_4005586_Thumbnail.jpeg"
+    ],
+    "hash_id": "501499804e2e4febae8c4a3abf7d6f71",
+    "poi_id": "poi_1213972",
+    "neshan_url": "https://neshan.org/maps/places/501499804e2e4febae8c4a3abf7d6f71",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1213972",
+     "title": "مخابرات سید آباد",
+     "subtitle": "استان تهران، شهرستان دماوند، تهران - فیروز کوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.36980469999999,
+      "y": 35.6420542
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "501499804e2e4febae8c4a3abf7d6f71",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/501/1067471_4005586_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سید آباد\",\"crowdId\":\"501499804e2e4febae8c4a3abf7d6f71\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.36980469999999,\"y\":35.6420542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات سید آباد\",\"location\":{\"x\":52.36980469999999,\"y\":35.6420542,\"valid\":true},\"crowdId\":\"501499804e2e4febae8c4a3abf7d6f71\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سید آباد\",\"crowdId\":\"501499804e2e4febae8c4a3abf7d6f71\",\"zoom\":18.0,\"location\":{\"x\":52.36980469999999,\"y\":35.6420542,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3494025,
+     35.4697472
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات گرمابسرد",
+    "address": "استان تهران، شهرستان دماوند، گرمابسرد - سرخده",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/659/1178572_4531080_Thumbnail.jpeg"
+    ],
+    "hash_id": "65927119efeef73bffbc8659914af4ec",
+    "poi_id": "poi_6813730",
+    "neshan_url": "https://neshan.org/maps/places/65927119efeef73bffbc8659914af4ec",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6813730",
+     "title": "مرکز مخابرات گرمابسرد",
+     "subtitle": "استان تهران، شهرستان دماوند، گرمابسرد - سرخده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.34940251299929,
+      "y": 35.46974717163829
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "65927119efeef73bffbc8659914af4ec",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/659/1178572_4531080_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات گرمابسرد\",\"crowdId\":\"65927119efeef73bffbc8659914af4ec\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.34940251299929,\"y\":35.46974717163829,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات گرمابسرد\",\"location\":{\"x\":52.34940251299929,\"y\":35.46974717163829,\"valid\":true},\"crowdId\":\"65927119efeef73bffbc8659914af4ec\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات گرمابسرد\",\"crowdId\":\"65927119efeef73bffbc8659914af4ec\",\"zoom\":18.0,\"location\":{\"x\":52.34940251299929,\"y\":35.46974717163829,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1533495,
+     35.6220259
+    ]
+   },
+   "properties": {
+    "name": "مخابرات آبسرد",
+    "address": "استان تهران، ابسرد، شهید بهشتی جنوبی، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a29105ef9dce1b0d2f752927484a3941",
+    "poi_id": "poi_6883069",
+    "neshan_url": "https://neshan.org/maps/places/a29105ef9dce1b0d2f752927484a3941",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6883069",
+     "title": "مخابرات آبسرد",
+     "subtitle": "استان تهران، ابسرد، شهید بهشتی جنوبی، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.15334945454011,
+      "y": 35.62202592831069
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a29105ef9dce1b0d2f752927484a3941",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات آبسرد\",\"crowdId\":\"a29105ef9dce1b0d2f752927484a3941\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.15334945454011,\"y\":35.62202592831069,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات آبسرد\",\"location\":{\"x\":52.15334945454011,\"y\":35.62202592831069,\"valid\":true},\"crowdId\":\"a29105ef9dce1b0d2f752927484a3941\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات آبسرد\",\"crowdId\":\"a29105ef9dce1b0d2f752927484a3941\",\"zoom\":18.0,\"location\":{\"x\":52.15334945454011,\"y\":35.62202592831069,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3253482,
+     35.6354937
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سربندان",
+    "address": "استان تهران، شهرستان دماوند، فیروز کوه - تهران",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/d71/169902_393142_Thumbnail.jpeg"
+    ],
+    "hash_id": "d718c63b113e7b6d0586b20508543b73",
+    "poi_id": "poi_5826377",
+    "neshan_url": "https://neshan.org/maps/places/d718c63b113e7b6d0586b20508543b73",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5826377",
+     "title": "مرکز مخابرات سربندان",
+     "subtitle": "استان تهران، شهرستان دماوند، فیروز کوه - تهران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.3253482477578,
+      "y": 35.63549370208575
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d718c63b113e7b6d0586b20508543b73",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d71/169902_393142_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سربندان\",\"crowdId\":\"d718c63b113e7b6d0586b20508543b73\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.3253482477578,\"y\":35.63549370208575,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سربندان\",\"location\":{\"x\":52.3253482477578,\"y\":35.63549370208575,\"valid\":true},\"crowdId\":\"d718c63b113e7b6d0586b20508543b73\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سربندان\",\"crowdId\":\"d718c63b113e7b6d0586b20508543b73\",\"zoom\":18.0,\"location\":{\"x\":52.3253482477578,\"y\":35.63549370208575,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1984995,
+     35.5949993
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات زان",
+    "address": "استان تهران، شهرستان دماوند، اب سرد به زان، شهید حاج مرتضی طاهری",
+    "address_city": null,
+    "county": "Damavand",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/476/92589_205895_Thumbnail.jpeg"
+    ],
+    "hash_id": "476007d03b042949e3fc14e2af3d7895",
+    "poi_id": "poi_5650739",
+    "neshan_url": "https://neshan.org/maps/places/476007d03b042949e3fc14e2af3d7895",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5650739",
+     "title": "مرکز مخابرات زان",
+     "subtitle": "استان تهران، شهرستان دماوند، اب سرد به زان، شهید حاج مرتضی طاهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.1984995,
+      "y": 35.5949993
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "476007d03b042949e3fc14e2af3d7895",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/476/92589_205895_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات زان\",\"crowdId\":\"476007d03b042949e3fc14e2af3d7895\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.1984995,\"y\":35.5949993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات زان\",\"location\":{\"x\":52.1984995,\"y\":35.5949993,\"valid\":true},\"crowdId\":\"476007d03b042949e3fc14e2af3d7895\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات زان\",\"crowdId\":\"476007d03b042949e3fc14e2af3d7895\",\"zoom\":18.0,\"location\":{\"x\":52.1984995,\"y\":35.5949993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

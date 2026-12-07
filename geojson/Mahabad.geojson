@@ -1,0 +1,804 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mahabad",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.795Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7238356,
+     36.7628031
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بعثت",
+    "address": "آذربایجان غربی، مهاباد، امام خمینی، صلاح الدین ایوبی شرقی، سید نظام",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "بازار و مرکز خرید",
+    "category_id": "shopping_mall",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "eb4277d30fb30a28ecde6225872046a5",
+    "poi_id": "poi_171150",
+    "neshan_url": "https://neshan.org/maps/places/eb4277d30fb30a28ecde6225872046a5",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_171150",
+     "title": "مخابرات بعثت",
+     "subtitle": "آذربایجان غربی، مهاباد، امام خمینی، صلاح الدین ایوبی شرقی، سید نظام",
+     "category": "place",
+     "type": "shopping_mall",
+     "location": {
+      "x": 45.7238356,
+      "y": 36.7628031
+     },
+     "zoom": 16,
+     "iconUri": "64/shopping_mall.png",
+     "typeTitle": "بازار و مرکز خرید",
+     "crowdId": "eb4277d30fb30a28ecde6225872046a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shopping_mall.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"مخابرات بعثت\",\"crowdId\":\"eb4277d30fb30a28ecde6225872046a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.7238356,\"y\":36.7628031}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بعثت\",\"crowdId\":\"eb4277d30fb30a28ecde6225872046a5\",\"zoom\":16.0,\"location\":{\"x\":45.7238356,\"y\":36.7628031}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7186207,
+     36.7722051
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان غربی، مهاباد، سنجان اباد، توحید 6، مخابرات",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56762263_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56762263_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان غربی، مهاباد، سنجان اباد، توحید 6، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.718620736726905,
+      "y": 36.77220510928277
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.718620736726905,\"y\":36.77220510928277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":45.718620736726905,\"y\":36.77220510928277,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.718620736726905,\"y\":36.77220510928277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7193055,
+     36.7649676
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان مهاباد",
+    "address": "اذربایجان غربی، مهاباد، بلوار تربیت، طالقانی غربی",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984442223030",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b2f/1475548_5970790_Thumbnail.png"
+    ],
+    "hash_id": "b2fbddcb2487febd92365f0826998eca",
+    "poi_id": "poi_6695019",
+    "neshan_url": "https://neshan.org/maps/places/b2fbddcb2487febd92365f0826998eca",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6695019",
+     "title": "اداره مخابرات شهرستان مهاباد",
+     "subtitle": "اذربایجان غربی، مهاباد، بلوار تربیت، طالقانی غربی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.719305461197436,
+      "y": 36.76496762105275
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b2fbddcb2487febd92365f0826998eca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b2f/1475548_5970790_Thumbnail.png"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان مهاباد\",\"crowdId\":\"b2fbddcb2487febd92365f0826998eca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.719305461197436,\"y\":36.76496762105275,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+984442223030\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهاباد\",\"location\":{\"x\":45.719305461197436,\"y\":36.76496762105275,\"valid\":true},\"crowdId\":\"b2fbddcb2487febd92365f0826998eca\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان مهاباد\",\"crowdId\":\"b2fbddcb2487febd92365f0826998eca\",\"zoom\":18.0,\"location\":{\"x\":45.719305461197436,\"y\":36.76496762105275,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7235715,
+     36.7625992
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بعثت",
+    "address": "اذربایجان غربی، مهاباد، حافظ، جمهوری اسلامی، افشار",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6c9b58bf9652179ff4cdcb375ce50423",
+    "poi_id": "poi_6051836",
+    "neshan_url": "https://neshan.org/maps/places/6c9b58bf9652179ff4cdcb375ce50423",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6051836",
+     "title": "مخابرات بعثت",
+     "subtitle": "اذربایجان غربی، مهاباد، حافظ، جمهوری اسلامی، افشار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.72357153871232,
+      "y": 36.762599205291835
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6c9b58bf9652179ff4cdcb375ce50423",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بعثت\",\"crowdId\":\"6c9b58bf9652179ff4cdcb375ce50423\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.72357153871232,\"y\":36.762599205291835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بعثت\",\"location\":{\"x\":45.72357153871232,\"y\":36.762599205291835,\"valid\":true},\"crowdId\":\"6c9b58bf9652179ff4cdcb375ce50423\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بعثت\",\"crowdId\":\"6c9b58bf9652179ff4cdcb375ce50423\",\"zoom\":18.0,\"location\":{\"x\":45.72357153871232,\"y\":36.762599205291835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7181842,
+     36.7714265
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات فرهنگ",
+    "address": "اذربایجان غربی، مهاباد، بلوار خضر عمری، محمودکان",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c330aee4b7ff26e58e8b810fce60d7ac",
+    "poi_id": "poi_577296",
+    "neshan_url": "https://neshan.org/maps/places/c330aee4b7ff26e58e8b810fce60d7ac",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_577296",
+     "title": "مرکز مخابرات فرهنگ",
+     "subtitle": "اذربایجان غربی، مهاباد، بلوار خضر عمری، محمودکان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.718184226779236,
+      "y": 36.77142649912623
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c330aee4b7ff26e58e8b810fce60d7ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات فرهنگ\",\"crowdId\":\"c330aee4b7ff26e58e8b810fce60d7ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.718184226779236,\"y\":36.77142649912623,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات فرهنگ\",\"location\":{\"x\":45.718184226779236,\"y\":36.77142649912623,\"valid\":true},\"crowdId\":\"c330aee4b7ff26e58e8b810fce60d7ac\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات فرهنگ\",\"crowdId\":\"c330aee4b7ff26e58e8b810fce60d7ac\",\"zoom\":18.0,\"location\":{\"x\":45.718184226779236,\"y\":36.77142649912623,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7367592,
+     36.7693062
+    ]
+   },
+   "properties": {
+    "name": "مخابرات نور",
+    "address": "اذربایجان غربی، مهاباد، کشاورز",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "844c7bbf4c1b1fa6bc428ed78d431e5f",
+    "poi_id": "poi_5904312",
+    "neshan_url": "https://neshan.org/maps/places/844c7bbf4c1b1fa6bc428ed78d431e5f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.684Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5904312",
+     "title": "مخابرات نور",
+     "subtitle": "اذربایجان غربی، مهاباد، کشاورز",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 45.73675920452858,
+      "y": 36.7693061859302
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "844c7bbf4c1b1fa6bc428ed78d431e5f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات نور\",\"crowdId\":\"844c7bbf4c1b1fa6bc428ed78d431e5f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.73675920452858,\"y\":36.7693061859302,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات نور\",\"location\":{\"x\":45.73675920452858,\"y\":36.7693061859302,\"valid\":true},\"crowdId\":\"844c7bbf4c1b1fa6bc428ed78d431e5f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات نور\",\"crowdId\":\"844c7bbf4c1b1fa6bc428ed78d431e5f\",\"zoom\":18.0,\"location\":{\"x\":45.73675920452858,\"y\":36.7693061859302,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7186225,
+     36.7722706
+    ]
+   },
+   "properties": {
+    "name": "فروش خودپرداز روشنی",
+    "address": "اذربایجان غربی، مهاباد، سنجان اباد، توحید 6، مخابرات",
+    "address_city": null,
+    "county": "Mahabad",
+    "province": "آذربایجان غربی",
+    "category": "خودپرداز",
+    "category_id": "atm",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "01d627fdd9d3f403ddb0e61b5a760a66",
+    "poi_id": "poi_177072",
+    "neshan_url": "https://neshan.org/maps/places/01d627fdd9d3f403ddb0e61b5a760a66",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_177072",
+     "title": "فروش خودپرداز روشنی",
+     "subtitle": "اذربایجان غربی، مهاباد، سنجان اباد، توحید 6، مخابرات",
+     "category": "place",
+     "type": "atm",
+     "location": {
+      "x": 45.718622499999995,
+      "y": 36.77227059999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/atm.png",
+     "typeTitle": "خودپرداز",
+     "crowdId": "01d627fdd9d3f403ddb0e61b5a760a66",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/atm.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"فروش خودپرداز روشنی\",\"crowdId\":\"01d627fdd9d3f403ddb0e61b5a760a66\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.718622499999995,\"y\":36.77227059999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروش خودپرداز روشنی\",\"location\":{\"x\":45.718622499999995,\"y\":36.77227059999999,\"valid\":true},\"crowdId\":\"01d627fdd9d3f403ddb0e61b5a760a66\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروش خودپرداز روشنی\",\"crowdId\":\"01d627fdd9d3f403ddb0e61b5a760a66\",\"zoom\":17.5,\"location\":{\"x\":45.718622499999995,\"y\":36.77227059999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

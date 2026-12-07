@@ -1,0 +1,126 @@
+{
+ "type": "FeatureCollection",
+ "name": "Charam",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.895Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6698818,
+     30.7526861
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بردیان",
+    "address": "کهگیلویه و بویر احمد، شهرستان چرام",
+    "address_city": null,
+    "county": "Charam",
+    "province": "کهگیلویه و بویراحمد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "09378d12dfa574e65b52fe49abe5da69",
+    "poi_id": "poi_8702880",
+    "neshan_url": "https://neshan.org/maps/places/09378d12dfa574e65b52fe49abe5da69",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8702880",
+     "title": "مخابرات بردیان",
+     "subtitle": "کهگیلویه و بویر احمد، شهرستان چرام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.6698817908046,
+      "y": 30.75268612916947
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "09378d12dfa574e65b52fe49abe5da69",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بردیان\",\"crowdId\":\"09378d12dfa574e65b52fe49abe5da69\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.6698817908046,\"y\":30.75268612916947,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بردیان\",\"location\":{\"x\":50.6698817908046,\"y\":30.75268612916947,\"valid\":true},\"crowdId\":\"09378d12dfa574e65b52fe49abe5da69\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بردیان\",\"crowdId\":\"09378d12dfa574e65b52fe49abe5da69\",\"zoom\":18.0,\"location\":{\"x\":50.6698817908046,\"y\":30.75268612916947,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

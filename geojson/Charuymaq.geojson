@@ -1,0 +1,126 @@
+{
+ "type": "FeatureCollection",
+ "name": "Charuymaq",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.893Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9924861,
+     36.7883437
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گویجه قلعه چاراویماق",
+    "address": "آذربایجان شرقی، شهرستان چاراویماق، منطقه شکار ممنوع چاراویماق",
+    "address_city": null,
+    "county": "Charuymaq",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4a95cf43fb44dbc9e1615d0efda0743d",
+    "poi_id": "poi_7023109",
+    "neshan_url": "https://neshan.org/maps/places/4a95cf43fb44dbc9e1615d0efda0743d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7023109",
+     "title": "مخابرات گویجه قلعه چاراویماق",
+     "subtitle": "آذربایجان شرقی، شهرستان چاراویماق، منطقه شکار ممنوع چاراویماق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.99248605383654,
+      "y": 36.78834368043893
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4a95cf43fb44dbc9e1615d0efda0743d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گویجه قلعه چاراویماق\",\"crowdId\":\"4a95cf43fb44dbc9e1615d0efda0743d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.99248605383654,\"y\":36.78834368043893,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات گویجه قلعه چاراویماق\",\"location\":{\"x\":46.99248605383654,\"y\":36.78834368043893,\"valid\":true},\"crowdId\":\"4a95cf43fb44dbc9e1615d0efda0743d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گویجه قلعه چاراویماق\",\"crowdId\":\"4a95cf43fb44dbc9e1615d0efda0743d\",\"zoom\":18.0,\"location\":{\"x\":46.99248605383654,\"y\":36.78834368043893,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

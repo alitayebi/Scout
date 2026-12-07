@@ -1,0 +1,317 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saveh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.844Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.3580074,
+     35.0430866
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "مرکزی، ساوه، بلوار شهید رجایی، 30 متری سوم (محله باهنر)",
+    "address_city": null,
+    "county": "Saveh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "41bf0306c8b1ca123eae53f45a6c523c",
+    "poi_id": "poi_8170827",
+    "neshan_url": "https://neshan.org/maps/places/41bf0306c8b1ca123eae53f45a6c523c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8170827",
+     "title": "مخابرات ",
+     "subtitle": "مرکزی، ساوه، بلوار شهید رجایی، 30 متری سوم (محله باهنر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.35800737533132,
+      "y": 35.0430865597677
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "41bf0306c8b1ca123eae53f45a6c523c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"41bf0306c8b1ca123eae53f45a6c523c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.35800737533132,\"y\":35.0430865597677}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"41bf0306c8b1ca123eae53f45a6c523c\",\"zoom\":18.0,\"location\":{\"x\":50.35800737533132,\"y\":35.0430865597677}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.3600322,
+     35.0208048
+    ]
+   },
+   "properties": {
+    "name": "ساختمان مرکزی مخابرات  ساوه ",
+    "address": "مرکزی، ساوه، شریعتی، پیروزی، ارم (محله پیروزی)",
+    "address_city": null,
+    "county": "Saveh",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "e4a5b48f51b66173b16af45ab5579383",
+    "poi_id": "poi_6599981",
+    "neshan_url": "https://neshan.org/maps/places/e4a5b48f51b66173b16af45ab5579383",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6599981",
+     "title": "ساختمان مرکزی مخابرات  ساوه ",
+     "subtitle": "مرکزی، ساوه، شریعتی، پیروزی، ارم (محله پیروزی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.360032168961155,
+      "y": 35.020804766013406
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e4a5b48f51b66173b16af45ab5579383",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان مرکزی مخابرات  ساوه \",\"crowdId\":\"e4a5b48f51b66173b16af45ab5579383\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.360032168961155,\"y\":35.020804766013406}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان مرکزی مخابرات  ساوه \",\"crowdId\":\"e4a5b48f51b66173b16af45ab5579383\",\"zoom\":18.0,\"location\":{\"x\":50.360032168961155,\"y\":35.020804766013406}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5015405,
+     35.2460166
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، شهرستان ساوه، بخش نوبران، جاده کربر - مقصود اباد، مخابرات",
+    "address_city": null,
+    "county": "Saveh",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56850027_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56850027_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، شهرستان ساوه، بخش نوبران، جاده کربر - مقصود اباد، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.501540492430095,
+      "y": 35.24601661407673
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.501540492430095,\"y\":35.24601661407673,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.501540492430095,\"y\":35.24601661407673,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.501540492430095,\"y\":35.24601661407673,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

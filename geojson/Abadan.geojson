@@ -1,0 +1,1834 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abadan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.769Z",
+  "feature_count": 16
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3351583,
+     30.3078191
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهدای مخابرات",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56825715_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56825715_0",
+     "title": "خیابان شهدای مخابرات",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.33515830787045,
+      "y": 30.307819107449305
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهدای مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.33515830787045,\"y\":30.307819107449305,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهدای مخابرات\",\"location\":{\"x\":48.33515830787045,\"y\":30.307819107449305,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهدای مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.33515830787045,\"y\":30.307819107449305,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2605658,
+     30.3447767
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات ناحیه فنی آبادان",
+    "address": "خوزستان، ابادان، بلوار شهید یاسینی (محله دهکده بریم)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06153264737",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/33a/153064_344339_Thumbnail.jpeg"
+    ],
+    "hash_id": "33aaf486303223430900595a203935d1",
+    "poi_id": "poi_2266060",
+    "neshan_url": "https://neshan.org/maps/places/33aaf486303223430900595a203935d1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2266060",
+     "title": "شرکت خطوط لوله و مخابرات ناحیه فنی آبادان",
+     "subtitle": "خوزستان، ابادان، بلوار شهید یاسینی (محله دهکده بریم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.26056577887563,
+      "y": 30.34477669272622
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "33aaf486303223430900595a203935d1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/33a/153064_344339_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات ناحیه فنی آبادان\",\"crowdId\":\"33aaf486303223430900595a203935d1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.26056577887563,\"y\":30.34477669272622,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"06153264737\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات ناحیه فنی آبادان\",\"location\":{\"x\":48.26056577887563,\"y\":30.34477669272622,\"valid\":true},\"crowdId\":\"33aaf486303223430900595a203935d1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات ناحیه فنی آبادان\",\"crowdId\":\"33aaf486303223430900595a203935d1\",\"zoom\":18.0,\"location\":{\"x\":48.26056577887563,\"y\":30.34477669272622,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4235669,
+     30.1271342
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دهستان منیوحی",
+    "address": "خوزستان، شهرستان ابادان، بخش اروندکنار، اروندکنار - ابادان، گلستان 4",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "944e412d12975440dadc4a4553abafb0",
+    "poi_id": "poi_1225335",
+    "neshan_url": "https://neshan.org/maps/places/944e412d12975440dadc4a4553abafb0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1225335",
+     "title": "مخابرات دهستان منیوحی",
+     "subtitle": "خوزستان، شهرستان ابادان، بخش اروندکنار، اروندکنار - ابادان، گلستان 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.423566898264745,
+      "y": 30.127134197437027
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "944e412d12975440dadc4a4553abafb0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دهستان منیوحی\",\"crowdId\":\"944e412d12975440dadc4a4553abafb0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.423566898264745,\"y\":30.127134197437027,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دهستان منیوحی\",\"location\":{\"x\":48.423566898264745,\"y\":30.127134197437027,\"valid\":true},\"crowdId\":\"944e412d12975440dadc4a4553abafb0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دهستان منیوحی\",\"crowdId\":\"944e412d12975440dadc4a4553abafb0\",\"zoom\":18.0,\"location\":{\"x\":48.423566898264745,\"y\":30.127134197437027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2516152,
+     30.3721208
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزی",
+    "address": "خوزستان، ابادان، بلوار بهارستان (محله بهارستان)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "14a4ad2c8e99a83b985846624868c672",
+    "poi_id": "poi_29121",
+    "neshan_url": "https://neshan.org/maps/places/14a4ad2c8e99a83b985846624868c672",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_29121",
+     "title": "مخابرات مرکزی",
+     "subtitle": "خوزستان، ابادان، بلوار بهارستان (محله بهارستان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.25161519999999,
+      "y": 30.372120799999987
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "14a4ad2c8e99a83b985846624868c672",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزی\",\"crowdId\":\"14a4ad2c8e99a83b985846624868c672\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.25161519999999,\"y\":30.372120799999987,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزی\",\"location\":{\"x\":48.25161519999999,\"y\":30.372120799999987,\"valid\":true},\"crowdId\":\"14a4ad2c8e99a83b985846624868c672\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزی\",\"crowdId\":\"14a4ad2c8e99a83b985846624868c672\",\"zoom\":18.0,\"location\":{\"x\":48.25161519999999,\"y\":30.372120799999987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2861974,
+     30.3392909
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن مخابرات امام خمینی ره",
+    "address": "خوزستان، ابادان، شهرداری، رازی (محله امیری)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/731/301033_720609_Thumbnail.jpeg"
+    ],
+    "hash_id": "73117f77f5ccbc12ac899704a3a13c56",
+    "poi_id": "poi_2262405",
+    "neshan_url": "https://neshan.org/maps/places/73117f77f5ccbc12ac899704a3a13c56",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2262405",
+     "title": "مرکز تلفن مخابرات امام خمینی ره",
+     "subtitle": "خوزستان، ابادان، شهرداری، رازی (محله امیری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.286197429246094,
+      "y": 30.339290924403983
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "73117f77f5ccbc12ac899704a3a13c56",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/731/301033_720609_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن مخابرات امام خمینی ره\",\"crowdId\":\"73117f77f5ccbc12ac899704a3a13c56\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.286197429246094,\"y\":30.339290924403983,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن مخابرات امام خمینی ره\",\"location\":{\"x\":48.286197429246094,\"y\":30.339290924403983,\"valid\":true},\"crowdId\":\"73117f77f5ccbc12ac899704a3a13c56\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن مخابرات امام خمینی ره\",\"crowdId\":\"73117f77f5ccbc12ac899704a3a13c56\",\"zoom\":18.0,\"location\":{\"x\":48.286197429246094,\"y\":30.339290924403983,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2927279,
+     30.3533805
+    ]
+   },
+   "properties": {
+    "name": "شرکت لوله و مخابرات",
+    "address": "خوزستان، ابادان، کنارپلیت",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "391d44c220ae12c1c2b2fff156f1c04e",
+    "poi_id": "poi_7687952",
+    "neshan_url": "https://neshan.org/maps/places/391d44c220ae12c1c2b2fff156f1c04e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7687952",
+     "title": "شرکت لوله و مخابرات",
+     "subtitle": "خوزستان، ابادان، کنارپلیت",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.2927278670635,
+      "y": 30.353380476206897
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "391d44c220ae12c1c2b2fff156f1c04e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شرکت لوله و مخابرات\",\"crowdId\":\"391d44c220ae12c1c2b2fff156f1c04e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.2927278670635,\"y\":30.353380476206897,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت لوله و مخابرات\",\"location\":{\"x\":48.2927278670635,\"y\":30.353380476206897,\"valid\":true},\"crowdId\":\"391d44c220ae12c1c2b2fff156f1c04e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت لوله و مخابرات\",\"crowdId\":\"391d44c220ae12c1c2b2fff156f1c04e\",\"zoom\":19.0,\"location\":{\"x\":48.2927278670635,\"y\":30.353380476206897,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.251753,
+     30.3721714
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات آبادان",
+    "address": "خوزستان، ابادان، بلوار بهارستان (محله بهارستان)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8d57266067fee3083ea920144d8de17e",
+    "poi_id": "poi_630499",
+    "neshan_url": "https://neshan.org/maps/places/8d57266067fee3083ea920144d8de17e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_630499",
+     "title": "اداره مخابرات آبادان",
+     "subtitle": "خوزستان، ابادان، بلوار بهارستان (محله بهارستان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.251753,
+      "y": 30.372171400000006
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d57266067fee3083ea920144d8de17e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات آبادان\",\"crowdId\":\"8d57266067fee3083ea920144d8de17e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.251753,\"y\":30.372171400000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات آبادان\",\"location\":{\"x\":48.251753,\"y\":30.372171400000006,\"valid\":true},\"crowdId\":\"8d57266067fee3083ea920144d8de17e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات آبادان\",\"crowdId\":\"8d57266067fee3083ea920144d8de17e\",\"zoom\":18.0,\"location\":{\"x\":48.251753,\"y\":30.372171400000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3350578,
+     30.3133189
+    ]
+   },
+   "properties": {
+    "name": "مسجد وحسینیه المرحوم حاج یوسف النصاری",
+    "address": "خوزستان، شهرستان ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e931279fbaf69987aa38185e15c6d81a",
+    "poi_id": "poi_7212276",
+    "neshan_url": "https://neshan.org/maps/places/e931279fbaf69987aa38185e15c6d81a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7212276",
+     "title": "مسجد وحسینیه المرحوم حاج یوسف النصاری",
+     "subtitle": "خوزستان، شهرستان ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 48.335057776460545,
+      "y": 30.313318937909496
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "e931279fbaf69987aa38185e15c6d81a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد وحسینیه المرحوم حاج یوسف النصاری\",\"crowdId\":\"e931279fbaf69987aa38185e15c6d81a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.335057776460545,\"y\":30.313318937909496,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد وحسینیه المرحوم حاج یوسف النصاری\",\"location\":{\"x\":48.335057776460545,\"y\":30.313318937909496,\"valid\":true},\"crowdId\":\"e931279fbaf69987aa38185e15c6d81a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد وحسینیه المرحوم حاج یوسف النصاری\",\"crowdId\":\"e931279fbaf69987aa38185e15c6d81a\",\"zoom\":17.0,\"location\":{\"x\":48.335057776460545,\"y\":30.313318937909496,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2601544,
+     30.3508136
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "خوزستان، ابادان، بلوار شهید یاسینی، گلها (محله بریم)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "49de8e1ee361f70e932ec1861e0335d0",
+    "poi_id": "poi_6172868",
+    "neshan_url": "https://neshan.org/maps/places/49de8e1ee361f70e932ec1861e0335d0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6172868",
+     "title": "مرکز مخابرات",
+     "subtitle": "خوزستان، ابادان، بلوار شهید یاسینی، گلها (محله بریم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.2601544390538,
+      "y": 30.350813600799924
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "49de8e1ee361f70e932ec1861e0335d0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"49de8e1ee361f70e932ec1861e0335d0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.2601544390538,\"y\":30.350813600799924,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":48.2601544390538,\"y\":30.350813600799924,\"valid\":true},\"crowdId\":\"49de8e1ee361f70e932ec1861e0335d0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"49de8e1ee361f70e932ec1861e0335d0\",\"zoom\":18.0,\"location\":{\"x\":48.2601544390538,\"y\":30.350813600799924,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2312276,
+     30.3872049
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "خوزستان، ابادان، بلوار طالقانی، بلوار فاز 3 (محله هفتصد دستگاه)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/6d1/2674922_12109349_Thumbnail.jpeg"
+    ],
+    "hash_id": "3fec46c1b2ab2c4e3f0a54dce3258f6b",
+    "poi_id": "poi_6159755",
+    "neshan_url": "https://neshan.org/maps/places/3fec46c1b2ab2c4e3f0a54dce3258f6b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6159755",
+     "title": "مرکز مخابرات",
+     "subtitle": "خوزستان، ابادان، بلوار طالقانی، بلوار فاز 3 (محله هفتصد دستگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.231227639770836,
+      "y": 30.38720491182394
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3fec46c1b2ab2c4e3f0a54dce3258f6b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6d1/2674922_12109349_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"3fec46c1b2ab2c4e3f0a54dce3258f6b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.231227639770836,\"y\":30.38720491182394,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":48.231227639770836,\"y\":30.38720491182394,\"valid\":true},\"crowdId\":\"3fec46c1b2ab2c4e3f0a54dce3258f6b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"3fec46c1b2ab2c4e3f0a54dce3258f6b\",\"zoom\":18.0,\"location\":{\"x\":48.231227639770836,\"y\":30.38720491182394,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3373654,
+     30.3061513
+    ]
+   },
+   "properties": {
+    "name": "املاک امین اروند",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "40f0f529da2a1493ecfee91a1793063a",
+    "poi_id": "poi_92493",
+    "neshan_url": "https://neshan.org/maps/places/40f0f529da2a1493ecfee91a1793063a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_92493",
+     "title": "املاک امین اروند",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 48.33736539999999,
+      "y": 30.3061513
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "40f0f529da2a1493ecfee91a1793063a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"املاک امین اروند\",\"crowdId\":\"40f0f529da2a1493ecfee91a1793063a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.33736539999999,\"y\":30.3061513,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"املاک امین اروند\",\"location\":{\"x\":48.33736539999999,\"y\":30.3061513,\"valid\":true},\"crowdId\":\"40f0f529da2a1493ecfee91a1793063a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"املاک امین اروند\",\"crowdId\":\"40f0f529da2a1493ecfee91a1793063a\",\"zoom\":19.0,\"location\":{\"x\":48.33736539999999,\"y\":30.3061513,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3366589,
+     30.3131063
+    ]
+   },
+   "properties": {
+    "name": "سوپر مارکت",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "37a21eecd8536062a1c97ff6222f8f68",
+    "poi_id": "poi_7001822",
+    "neshan_url": "https://neshan.org/maps/places/37a21eecd8536062a1c97ff6222f8f68",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7001822",
+     "title": "سوپر مارکت",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.33665890282601,
+      "y": 30.313106293094755
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "37a21eecd8536062a1c97ff6222f8f68",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر مارکت\",\"crowdId\":\"37a21eecd8536062a1c97ff6222f8f68\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.33665890282601,\"y\":30.313106293094755,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر مارکت\",\"location\":{\"x\":48.33665890282601,\"y\":30.313106293094755,\"valid\":true},\"crowdId\":\"37a21eecd8536062a1c97ff6222f8f68\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر مارکت\",\"crowdId\":\"37a21eecd8536062a1c97ff6222f8f68\",\"zoom\":18.0,\"location\":{\"x\":48.33665890282601,\"y\":30.313106293094755,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3356819,
+     30.3088679
+    ]
+   },
+   "properties": {
+    "name": "مدرسه میعاد",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2e27377bc15e34df811b1f42cb701d10",
+    "poi_id": "poi_6133737",
+    "neshan_url": "https://neshan.org/maps/places/2e27377bc15e34df811b1f42cb701d10",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6133737",
+     "title": "مدرسه میعاد",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 48.33568187494301,
+      "y": 30.308867878934883
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "2e27377bc15e34df811b1f42cb701d10",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه میعاد\",\"crowdId\":\"2e27377bc15e34df811b1f42cb701d10\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.33568187494301,\"y\":30.308867878934883,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه میعاد\",\"location\":{\"x\":48.33568187494301,\"y\":30.308867878934883,\"valid\":true},\"crowdId\":\"2e27377bc15e34df811b1f42cb701d10\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه میعاد\",\"crowdId\":\"2e27377bc15e34df811b1f42cb701d10\",\"zoom\":19.0,\"location\":{\"x\":48.33568187494301,\"y\":30.308867878934883,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.339179,
+     30.3064159
+    ]
+   },
+   "properties": {
+    "name": "زمین چمن",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "810d8e0ad4f973d77e2b150eebf4608c",
+    "poi_id": "poi_8231377",
+    "neshan_url": "https://neshan.org/maps/places/810d8e0ad4f973d77e2b150eebf4608c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8231377",
+     "title": "زمین چمن",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 48.33917897041629,
+      "y": 30.306415861475
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "810d8e0ad4f973d77e2b150eebf4608c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"زمین چمن\",\"crowdId\":\"810d8e0ad4f973d77e2b150eebf4608c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.33917897041629,\"y\":30.306415861475,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"زمین چمن\",\"location\":{\"x\":48.33917897041629,\"y\":30.306415861475,\"valid\":true},\"crowdId\":\"810d8e0ad4f973d77e2b150eebf4608c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"زمین چمن\",\"crowdId\":\"810d8e0ad4f973d77e2b150eebf4608c\",\"zoom\":17.5,\"location\":{\"x\":48.33917897041629,\"y\":30.306415861475,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3357397,
+     30.3127244
+    ]
+   },
+   "properties": {
+    "name": "مدرسه آزادگان",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "224e79d71199e13b8cc6c5cc23702def",
+    "poi_id": "poi_1500440",
+    "neshan_url": "https://neshan.org/maps/places/224e79d71199e13b8cc6c5cc23702def",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1500440",
+     "title": "مدرسه آزادگان",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 48.335739711971556,
+      "y": 30.31272439078579
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "224e79d71199e13b8cc6c5cc23702def",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه آزادگان\",\"crowdId\":\"224e79d71199e13b8cc6c5cc23702def\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.335739711971556,\"y\":30.31272439078579,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه آزادگان\",\"location\":{\"x\":48.335739711971556,\"y\":30.31272439078579,\"valid\":true},\"crowdId\":\"224e79d71199e13b8cc6c5cc23702def\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه آزادگان\",\"crowdId\":\"224e79d71199e13b8cc6c5cc23702def\",\"zoom\":19.0,\"location\":{\"x\":48.335739711971556,\"y\":30.31272439078579,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3394307,
+     30.3066508
+    ]
+   },
+   "properties": {
+    "name": "پارک",
+    "address": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+    "address_city": null,
+    "county": "Abadan",
+    "province": "خوزستان",
+    "category": "بوستان",
+    "category_id": "park",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6fc70935381f7fc7d99a224854dbebef",
+    "poi_id": "poi_6913911",
+    "neshan_url": "https://neshan.org/maps/places/6fc70935381f7fc7d99a224854dbebef",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.679Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6913911",
+     "title": "پارک",
+     "subtitle": "خوزستان، ابادان، بلوار چهل متری ذوالفقاری، شهدای مخابرات (کوی میثاق)",
+     "category": "place",
+     "type": "park",
+     "location": {
+      "x": 48.3394306533403,
+      "y": 30.306650774852045
+     },
+     "zoom": 17.5,
+     "iconUri": "64/park.png",
+     "typeTitle": "بوستان",
+     "crowdId": "6fc70935381f7fc7d99a224854dbebef",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/park.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"پارک\",\"crowdId\":\"6fc70935381f7fc7d99a224854dbebef\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.3394306533403,\"y\":30.306650774852045,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارک\",\"location\":{\"x\":48.3394306533403,\"y\":30.306650774852045,\"valid\":true},\"crowdId\":\"6fc70935381f7fc7d99a224854dbebef\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارک\",\"crowdId\":\"6fc70935381f7fc7d99a224854dbebef\",\"zoom\":17.5,\"location\":{\"x\":48.3394306533403,\"y\":30.306650774852045,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

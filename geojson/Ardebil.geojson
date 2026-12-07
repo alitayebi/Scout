@@ -1,0 +1,4734 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ardebil",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.751Z",
+  "feature_count": 41
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2979065,
+     38.2584574
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله تازه میدان)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56776938",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56776938",
+     "title": "میدان مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله تازه میدان)",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 48.29790650461038,
+      "y": 38.25845736104354
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.5,\"title\":\"میدان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.29790650461038,\"y\":38.25845736104354}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"zoom\":16.5,\"location\":{\"x\":48.29790650461038,\"y\":38.25845736104354}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3425325,
+     38.2989945
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات استان اردبیل",
+    "address": "استان اردبیل، شهرستان اردبیل، بزرگراه شهید رحمان دادمان، جاده ورزشگاه",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8a610d19c0d02e89dc232891e5e977c6",
+    "poi_id": "poi_6634411",
+    "neshan_url": "https://neshan.org/maps/places/8a610d19c0d02e89dc232891e5e977c6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6634411",
+     "title": "انبار مخابرات استان اردبیل",
+     "subtitle": "استان اردبیل، شهرستان اردبیل، بزرگراه شهید رحمان دادمان، جاده ورزشگاه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.34253249395787,
+      "y": 38.29899452531839
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8a610d19c0d02e89dc232891e5e977c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"انبار مخابرات استان اردبیل\",\"crowdId\":\"8a610d19c0d02e89dc232891e5e977c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.34253249395787,\"y\":38.29899452531839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مخابرات استان اردبیل\",\"location\":{\"x\":48.34253249395787,\"y\":38.29899452531839,\"valid\":true},\"crowdId\":\"8a610d19c0d02e89dc232891e5e977c6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات استان اردبیل\",\"crowdId\":\"8a610d19c0d02e89dc232891e5e977c6\",\"zoom\":18.0,\"location\":{\"x\":48.34253249395787,\"y\":38.29899452531839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3099159,
+     38.319641
+    ]
+   },
+   "properties": {
+    "name": "مخابرات انزاب بالا",
+    "address": "استان اردبیل، شهرستان اردبیل، جاده کلخوران، جاده انزاب سفلی - انزاب علیا",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a8b35e837f1e697dd011d0786f04da1c",
+    "poi_id": "poi_7005911",
+    "neshan_url": "https://neshan.org/maps/places/a8b35e837f1e697dd011d0786f04da1c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7005911",
+     "title": "مخابرات انزاب بالا",
+     "subtitle": "استان اردبیل، شهرستان اردبیل، جاده کلخوران، جاده انزاب سفلی - انزاب علیا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.30991586448361,
+      "y": 38.319640967192164
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a8b35e837f1e697dd011d0786f04da1c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات انزاب بالا\",\"crowdId\":\"a8b35e837f1e697dd011d0786f04da1c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30991586448361,\"y\":38.319640967192164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات انزاب بالا\",\"location\":{\"x\":48.30991586448361,\"y\":38.319640967192164,\"valid\":true},\"crowdId\":\"a8b35e837f1e697dd011d0786f04da1c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات انزاب بالا\",\"crowdId\":\"a8b35e837f1e697dd011d0786f04da1c\",\"zoom\":18.0,\"location\":{\"x\":48.30991586448361,\"y\":38.319640967192164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2734008,
+     38.2733464
+    ]
+   },
+   "properties": {
+    "name": "مخابرات وحدت",
+    "address": "استان اردبیل، اردبیل، شهید فخرزاده (شهرک فراز)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "62cd03286f72e64ce1e7ca2245d7e7bc",
+    "poi_id": "poi_5714560",
+    "neshan_url": "https://neshan.org/maps/places/62cd03286f72e64ce1e7ca2245d7e7bc",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5714560",
+     "title": "مخابرات وحدت",
+     "subtitle": "استان اردبیل، اردبیل، شهید فخرزاده (شهرک فراز)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.2734007641956,
+      "y": 38.27334635408965
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "62cd03286f72e64ce1e7ca2245d7e7bc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات وحدت\",\"crowdId\":\"62cd03286f72e64ce1e7ca2245d7e7bc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.2734007641956,\"y\":38.27334635408965}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات وحدت\",\"crowdId\":\"62cd03286f72e64ce1e7ca2245d7e7bc\",\"zoom\":18.0,\"location\":{\"x\":48.2734007641956,\"y\":38.27334635408965}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.261028,
+     38.2226821
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان اردبیل",
+    "address": "استان اردبیل، اردبیل، گلستان، گلستان 1، شهید تاپدوق آذری (شهرک کارشناسان فاز ۱)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984533594220",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "a88fe3ad008f0f42a78c4ad741c84c17",
+    "poi_id": "poi_738050",
+    "neshan_url": "https://neshan.org/maps/places/a88fe3ad008f0f42a78c4ad741c84c17",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_738050",
+     "title": "مدیریت مخابرات شهرستان اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، گلستان، گلستان 1، شهید تاپدوق آذری (شهرک کارشناسان فاز ۱)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.26102800201625,
+      "y": 38.22268209488739
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a88fe3ad008f0f42a78c4ad741c84c17",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان اردبیل\",\"crowdId\":\"a88fe3ad008f0f42a78c4ad741c84c17\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.26102800201625,\"y\":38.22268209488739}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+984533594220\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان اردبیل\",\"crowdId\":\"a88fe3ad008f0f42a78c4ad741c84c17\",\"zoom\":18.0,\"location\":{\"x\":48.26102800201625,\"y\":38.22268209488739}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.268856,
+     38.2330079
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات حافظ",
+    "address": "استان اردبیل، اردبیل، بلوار حافظ، شهید هاشم شکری (شهرک رضوان)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "469b880fd611f1927331821f8ed46e68",
+    "poi_id": "poi_1183652",
+    "neshan_url": "https://neshan.org/maps/places/469b880fd611f1927331821f8ed46e68",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1183652",
+     "title": "مرکز مخابرات حافظ",
+     "subtitle": "استان اردبیل، اردبیل، بلوار حافظ، شهید هاشم شکری (شهرک رضوان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.26885597526566,
+      "y": 38.233007861948856
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "469b880fd611f1927331821f8ed46e68",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات حافظ\",\"crowdId\":\"469b880fd611f1927331821f8ed46e68\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.26885597526566,\"y\":38.233007861948856}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات حافظ\",\"crowdId\":\"469b880fd611f1927331821f8ed46e68\",\"zoom\":18.0,\"location\":{\"x\":48.26885597526566,\"y\":38.233007861948856}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2821185,
+     38.2573616
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات خاتم النبیین",
+    "address": "استان اردبیل، اردبیل، بلوار شهید سلیمانی، روشن (محله امیریه)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "81f8c4caf1450328d86f428728b2d029",
+    "poi_id": "poi_1184955",
+    "neshan_url": "https://neshan.org/maps/places/81f8c4caf1450328d86f428728b2d029",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1184955",
+     "title": "مرکز مخابرات خاتم النبیین",
+     "subtitle": "استان اردبیل، اردبیل، بلوار شهید سلیمانی، روشن (محله امیریه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.282118518770126,
+      "y": 38.25736164818422
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "81f8c4caf1450328d86f428728b2d029",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات خاتم النبیین\",\"crowdId\":\"81f8c4caf1450328d86f428728b2d029\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.282118518770126,\"y\":38.25736164818422}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات خاتم النبیین\",\"crowdId\":\"81f8c4caf1450328d86f428728b2d029\",\"zoom\":18.0,\"location\":{\"x\":48.282118518770126,\"y\":38.25736164818422}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3011939,
+     38.2749201
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سینا",
+    "address": "استان اردبیل، اردبیل، بزرگراه بسیج، شهید خدایاری، میدان مادر (محله دانش آباد)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.8,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "42add145984759a925a2315e1f37b57e",
+    "poi_id": "poi_5664688",
+    "neshan_url": "https://neshan.org/maps/places/42add145984759a925a2315e1f37b57e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5664688",
+     "title": "مخابرات سینا",
+     "subtitle": "استان اردبیل، اردبیل، بزرگراه بسیج، شهید خدایاری، میدان مادر (محله دانش آباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.30119387155786,
+      "y": 38.27492008641602
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "42add145984759a925a2315e1f37b57e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.8,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سینا\",\"crowdId\":\"42add145984759a925a2315e1f37b57e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30119387155786,\"y\":38.27492008641602}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سینا\",\"crowdId\":\"42add145984759a925a2315e1f37b57e\",\"zoom\":18.0,\"location\":{\"x\":48.30119387155786,\"y\":38.27492008641602}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.298409,
+     38.2579975
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات استان اردبیل",
+    "address": "استان اردبیل، اردبیل، جمهوری اسلامی، هفت تن (محله تازه میدان)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "4be3ab52609e2d73e54defd45ce95a7e",
+    "poi_id": "poi_50304",
+    "neshan_url": "https://neshan.org/maps/places/4be3ab52609e2d73e54defd45ce95a7e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_50304",
+     "title": "اداره کل مخابرات استان اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، جمهوری اسلامی، هفت تن (محله تازه میدان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.29840899999999,
+      "y": 38.25799750000002
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4be3ab52609e2d73e54defd45ce95a7e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات استان اردبیل\",\"crowdId\":\"4be3ab52609e2d73e54defd45ce95a7e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.29840899999999,\"y\":38.25799750000002}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان اردبیل\",\"crowdId\":\"4be3ab52609e2d73e54defd45ce95a7e\",\"zoom\":18.0,\"location\":{\"x\":48.29840899999999,\"y\":38.25799750000002}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2945198,
+     38.2424651
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی",
+    "address": "استان اردبیل، اردبیل، معلم، دادگستری، کلانتری (محله شریعتی)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d7d/927527_3373482_Thumbnail.png"
+    ],
+    "hash_id": "d7d28c05ac2546ddb17b18e08b35800b",
+    "poi_id": "poi_959355",
+    "neshan_url": "https://neshan.org/maps/places/d7d28c05ac2546ddb17b18e08b35800b",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_959355",
+     "title": "مرکز مخابرات شهید قندی",
+     "subtitle": "استان اردبیل، اردبیل، معلم، دادگستری، کلانتری (محله شریعتی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.29451978206634,
+      "y": 38.242465075574124
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d7d28c05ac2546ddb17b18e08b35800b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d7d/927527_3373482_Thumbnail.png"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"d7d28c05ac2546ddb17b18e08b35800b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.29451978206634,\"y\":38.242465075574124}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"d7d28c05ac2546ddb17b18e08b35800b\",\"zoom\":18.0,\"location\":{\"x\":48.29451978206634,\"y\":38.242465075574124}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3074949,
+     38.2383937
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بعثت",
+    "address": "استان اردبیل، اردبیل، بلوار برادران شهید عظیم پور (محله یوسف اباد)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+984532385496",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "70e1264c77b298f0466909dfe492493d",
+    "poi_id": "poi_1185435",
+    "neshan_url": "https://neshan.org/maps/places/70e1264c77b298f0466909dfe492493d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1185435",
+     "title": "اداره مخابرات بعثت",
+     "subtitle": "استان اردبیل، اردبیل، بلوار برادران شهید عظیم پور (محله یوسف اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.307494852024185,
+      "y": 38.23839367362186
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "70e1264c77b298f0466909dfe492493d",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بعثت\",\"crowdId\":\"70e1264c77b298f0466909dfe492493d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.307494852024185,\"y\":38.23839367362186,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+984532385496\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات بعثت\",\"location\":{\"x\":48.307494852024185,\"y\":38.23839367362186,\"valid\":true},\"crowdId\":\"70e1264c77b298f0466909dfe492493d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بعثت\",\"crowdId\":\"70e1264c77b298f0466909dfe492493d\",\"zoom\":18.0,\"location\":{\"x\":48.307494852024185,\"y\":38.23839367362186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3172772,
+     38.2687781
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اردبیل، اردبیل، بلوار جام جم (محله مقدس اردبیلی)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "02fa3742aa1dce5b650c9a197bb85e62",
+    "poi_id": "poi_8268725",
+    "neshan_url": "https://neshan.org/maps/places/02fa3742aa1dce5b650c9a197bb85e62",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8268725",
+     "title": "مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، بلوار جام جم (محله مقدس اردبیلی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.31727720010832,
+      "y": 38.26877812708837
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "02fa3742aa1dce5b650c9a197bb85e62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"02fa3742aa1dce5b650c9a197bb85e62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31727720010832,\"y\":38.26877812708837,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":48.31727720010832,\"y\":38.26877812708837,\"valid\":true},\"crowdId\":\"02fa3742aa1dce5b650c9a197bb85e62\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"02fa3742aa1dce5b650c9a197bb85e62\",\"zoom\":18.0,\"location\":{\"x\":48.31727720010832,\"y\":38.26877812708837,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2442961,
+     38.1908498
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهیدان مولازاده (مخابرات)",
+    "address": "استان اردبیل، شام اسبی، بلوار امام خمینی، شهیدان مولا زاده",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56801865_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56801865_1",
+     "title": "خیابان شهیدان مولازاده (مخابرات)",
+     "subtitle": "استان اردبیل، شام اسبی، بلوار امام خمینی، شهیدان مولا زاده",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 48.24429609697191,
+      "y": 38.19084983724097
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهیدان مولازاده (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.24429609697191,\"y\":38.19084983724097,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهیدان مولازاده (مخابرات)\",\"location\":{\"x\":48.24429609697191,\"y\":38.19084983724097,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهیدان مولازاده (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":48.24429609697191,\"y\":38.19084983724097,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.298138,
+     38.258824
+    ]
+   },
+   "properties": {
+    "name": "هفت شعبه مخابرات - اردبیل",
+    "address": "استان اردبیل، اردبیل، جمهوری اسلامی (محله راه انزاب)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1fbe4bd940ee729ef45b7329045d2063",
+    "poi_id": "poi_8700193",
+    "neshan_url": "https://neshan.org/maps/places/1fbe4bd940ee729ef45b7329045d2063",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8700193",
+     "title": "هفت شعبه مخابرات - اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، جمهوری اسلامی (محله راه انزاب)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 48.298138,
+      "y": 38.25882399999999
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "1fbe4bd940ee729ef45b7329045d2063",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هفت شعبه مخابرات - اردبیل\",\"crowdId\":\"1fbe4bd940ee729ef45b7329045d2063\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.298138,\"y\":38.25882399999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هفت شعبه مخابرات - اردبیل\",\"location\":{\"x\":48.298138,\"y\":38.25882399999999,\"valid\":true},\"crowdId\":\"1fbe4bd940ee729ef45b7329045d2063\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هفت شعبه مخابرات - اردبیل\",\"crowdId\":\"1fbe4bd940ee729ef45b7329045d2063\",\"zoom\":18.0,\"location\":{\"x\":48.298138,\"y\":38.25882399999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2910012,
+     38.2231947
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید باکری",
+    "address": "استان اردبیل، اردبیل، بلوار دانشگاه، دانشگاه 3 (محله عطایی)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9325e5928720cb28d4ddd8d53215da0e",
+    "poi_id": "poi_6146867",
+    "neshan_url": "https://neshan.org/maps/places/9325e5928720cb28d4ddd8d53215da0e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6146867",
+     "title": "مرکز مخابرات شهید باکری",
+     "subtitle": "استان اردبیل، اردبیل، بلوار دانشگاه، دانشگاه 3 (محله عطایی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.291001231971165,
+      "y": 38.22319470511967
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9325e5928720cb28d4ddd8d53215da0e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید باکری\",\"crowdId\":\"9325e5928720cb28d4ddd8d53215da0e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.291001231971165,\"y\":38.22319470511967,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید باکری\",\"location\":{\"x\":48.291001231971165,\"y\":38.22319470511967,\"valid\":true},\"crowdId\":\"9325e5928720cb28d4ddd8d53215da0e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید باکری\",\"crowdId\":\"9325e5928720cb28d4ddd8d53215da0e\",\"zoom\":18.0,\"location\":{\"x\":48.291001231971165,\"y\":38.22319470511967,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3051351,
+     38.2101247
+    ]
+   },
+   "properties": {
+    "name": "زمین بازی مخابرات",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، شهدا (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "زمین بازی کودکان",
+    "category_id": "kids_playground",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "e31e49b251746f481e46bda356ec6682",
+    "poi_id": "poi_6024231",
+    "neshan_url": "https://neshan.org/maps/places/e31e49b251746f481e46bda356ec6682",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6024231",
+     "title": "زمین بازی مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، شهدا (شهرک مخابرات)",
+     "category": "place",
+     "type": "kids_playground",
+     "location": {
+      "x": 48.30513510987874,
+      "y": 38.210124707489996
+     },
+     "zoom": 17,
+     "iconUri": "64/amusement_ride.png",
+     "typeTitle": "زمین بازی کودکان",
+     "crowdId": "e31e49b251746f481e46bda356ec6682",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/amusement_ride.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"زمین بازی مخابرات\",\"crowdId\":\"e31e49b251746f481e46bda356ec6682\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30513510987874,\"y\":38.210124707489996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"زمین بازی مخابرات\",\"location\":{\"x\":48.30513510987874,\"y\":38.210124707489996,\"valid\":true},\"crowdId\":\"e31e49b251746f481e46bda356ec6682\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"زمین بازی مخابرات\",\"crowdId\":\"e31e49b251746f481e46bda356ec6682\",\"zoom\":17.0,\"location\":{\"x\":48.30513510987874,\"y\":38.210124707489996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2977056,
+     38.2585072
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات اردبیل",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "میدان",
+    "category_id": "town_square",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8c5e2c5b3b46e4f21141d956a1053eb5",
+    "poi_id": "poi_5822801",
+    "neshan_url": "https://neshan.org/maps/places/8c5e2c5b3b46e4f21141d956a1053eb5",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5822801",
+     "title": "میدان مخابرات اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+     "category": "place",
+     "type": "town_square",
+     "location": {
+      "x": 48.29770561778126,
+      "y": 38.2585072490031
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "میدان",
+     "crowdId": "8c5e2c5b3b46e4f21141d956a1053eb5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"میدان مخابرات اردبیل\",\"crowdId\":\"8c5e2c5b3b46e4f21141d956a1053eb5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.29770561778126,\"y\":38.2585072490031,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان مخابرات اردبیل\",\"location\":{\"x\":48.29770561778126,\"y\":38.2585072490031,\"valid\":true},\"crowdId\":\"8c5e2c5b3b46e4f21141d956a1053eb5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات اردبیل\",\"crowdId\":\"8c5e2c5b3b46e4f21141d956a1053eb5\",\"zoom\":18.0,\"location\":{\"x\":48.29770561778126,\"y\":38.2585072490031,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3057556,
+     38.2102928
+    ]
+   },
+   "properties": {
+    "name": "افق کوروش (شهرک مخابرات 2)",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، شهدا (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e25/2368945_10518174_Thumbnail.jpeg"
+    ],
+    "hash_id": "e2560db856d6b29fdfe85170ebf78866",
+    "poi_id": "poi_7305192",
+    "neshan_url": "https://neshan.org/maps/places/e2560db856d6b29fdfe85170ebf78866",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7305192",
+     "title": "افق کوروش (شهرک مخابرات 2)",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، شهدا (شهرک مخابرات)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 48.30575561523438,
+      "y": 38.21029281616211
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "e2560db856d6b29fdfe85170ebf78866",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e25/2368945_10518174_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"افق کوروش (شهرک مخابرات 2)\",\"crowdId\":\"e2560db856d6b29fdfe85170ebf78866\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30575561523438,\"y\":38.21029281616211,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://okcs.com\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"افق کوروش (شهرک مخابرات 2)\",\"location\":{\"x\":48.30575561523438,\"y\":38.21029281616211,\"valid\":true},\"crowdId\":\"e2560db856d6b29fdfe85170ebf78866\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"افق کوروش (شهرک مخابرات 2)\",\"crowdId\":\"e2560db856d6b29fdfe85170ebf78866\",\"zoom\":18.0,\"location\":{\"x\":48.30575561523438,\"y\":38.21029281616211,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3078575,
+     38.2084007
+    ]
+   },
+   "properties": {
+    "name": "استخر پیام مخابرات اردبیل",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "تفریح و سرگرمی",
+    "category_id": "entertainment",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "f5f8719fe399213996213ca349573b8f",
+    "poi_id": "poi_1957095",
+    "neshan_url": "https://neshan.org/maps/places/f5f8719fe399213996213ca349573b8f",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1957095",
+     "title": "استخر پیام مخابرات اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه (شهرک مخابرات)",
+     "category": "place",
+     "type": "entertainment",
+     "location": {
+      "x": 48.307857513427734,
+      "y": 38.20840072631836
+     },
+     "zoom": 17,
+     "iconUri": "64/entertainment.png",
+     "typeTitle": "تفریح و سرگرمی",
+     "crowdId": "f5f8719fe399213996213ca349573b8f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/entertainment.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"استخر پیام مخابرات اردبیل\",\"crowdId\":\"f5f8719fe399213996213ca349573b8f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.307857513427734,\"y\":38.20840072631836,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر پیام مخابرات اردبیل\",\"location\":{\"x\":48.307857513427734,\"y\":38.20840072631836,\"valid\":true},\"crowdId\":\"f5f8719fe399213996213ca349573b8f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر پیام مخابرات اردبیل\",\"crowdId\":\"f5f8719fe399213996213ca349573b8f\",\"zoom\":17.0,\"location\":{\"x\":48.307857513427734,\"y\":38.20840072631836,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3079651,
+     38.2086461
+    ]
+   },
+   "properties": {
+    "name": "سالن ورزشی مخابرات",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8a9/811340_2853152_Thumbnail.jpeg"
+    ],
+    "hash_id": "8a9f394b2bb8a7635cf8b7c3114974b4",
+    "poi_id": "poi_6143580",
+    "neshan_url": "https://neshan.org/maps/places/8a9f394b2bb8a7635cf8b7c3114974b4",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6143580",
+     "title": "سالن ورزشی مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه (شهرک مخابرات)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 48.307965053245695,
+      "y": 38.208646064878025
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "8a9f394b2bb8a7635cf8b7c3114974b4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8a9/811340_2853152_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"8a9f394b2bb8a7635cf8b7c3114974b4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.307965053245695,\"y\":38.208646064878025,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"location\":{\"x\":48.307965053245695,\"y\":38.208646064878025,\"valid\":true},\"crowdId\":\"8a9f394b2bb8a7635cf8b7c3114974b4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"8a9f394b2bb8a7635cf8b7c3114974b4\",\"zoom\":17.5,\"location\":{\"x\":48.307965053245695,\"y\":38.208646064878025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3054745,
+     38.2092735
+    ]
+   },
+   "properties": {
+    "name": "شهرک مخابرات",
+    "address": "استان اردبیل، اردبیل، استان اردبیل، اردبیل",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "729e5901438ce146a5c0e739315ba6e4",
+    "poi_id": "poi_5760646",
+    "neshan_url": "https://neshan.org/maps/places/729e5901438ce146a5c0e739315ba6e4",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5760646",
+     "title": "شهرک مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، استان اردبیل، اردبیل",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 48.30547449327583,
+      "y": 38.20927349547132
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "729e5901438ce146a5c0e739315ba6e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"شهرک مخابرات\",\"crowdId\":\"729e5901438ce146a5c0e739315ba6e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30547449327583,\"y\":38.20927349547132,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"location\":{\"x\":48.30547449327583,\"y\":38.20927349547132,\"valid\":true},\"crowdId\":\"729e5901438ce146a5c0e739315ba6e4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک مخابرات\",\"crowdId\":\"729e5901438ce146a5c0e739315ba6e4\",\"zoom\":15.0,\"location\":{\"x\":48.30547449327583,\"y\":38.20927349547132,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3079147,
+     38.2082669
+    ]
+   },
+   "properties": {
+    "name": "استخر پیام مخابرات اردبیل",
+    "address": "استان اردبیل، اردبیل، فلکه دوم طلاییه، طلاییه (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "استخر شنا",
+    "category_id": "pool",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.1,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/32f/2303613_10181619_Thumbnail.jpeg"
+    ],
+    "hash_id": "32f6c0dff7a316d574f89bc688d44b41",
+    "poi_id": "poi_345110",
+    "neshan_url": "https://neshan.org/maps/places/32f6c0dff7a316d574f89bc688d44b41",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_345110",
+     "title": "استخر پیام مخابرات اردبیل",
+     "subtitle": "استان اردبیل، اردبیل، فلکه دوم طلاییه، طلاییه (شهرک مخابرات)",
+     "category": "place",
+     "type": "pool",
+     "location": {
+      "x": 48.30791473388672,
+      "y": 38.208266877841005
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pool.png",
+     "typeTitle": "استخر شنا",
+     "crowdId": "32f6c0dff7a316d574f89bc688d44b41",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pool.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.1,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/32f/2303613_10181619_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"استخر پیام مخابرات اردبیل\",\"crowdId\":\"32f6c0dff7a316d574f89bc688d44b41\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30791473388672,\"y\":38.208266877841005,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر پیام مخابرات اردبیل\",\"location\":{\"x\":48.30791473388672,\"y\":38.208266877841005,\"valid\":true},\"crowdId\":\"32f6c0dff7a316d574f89bc688d44b41\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر پیام مخابرات اردبیل\",\"crowdId\":\"32f6c0dff7a316d574f89bc688d44b41\",\"zoom\":17.5,\"location\":{\"x\":48.30791473388672,\"y\":38.208266877841005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.307446,
+     38.211067
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس شهرک مخابرات",
+    "address": "استان اردبیل، اردبیل، طلاییه (شهرک کشاورزی)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9ae5863202b85912e1151a8ac3e50266",
+    "poi_id": "poi_566661",
+    "neshan_url": "https://neshan.org/maps/places/9ae5863202b85912e1151a8ac3e50266",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_566661",
+     "title": "ایستگاه اتوبوس شهرک مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، طلاییه (شهرک کشاورزی)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.307446,
+      "y": 38.21106699999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "9ae5863202b85912e1151a8ac3e50266",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس شهرک مخابرات\",\"crowdId\":\"9ae5863202b85912e1151a8ac3e50266\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.307446,\"y\":38.21106699999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس شهرک مخابرات\",\"location\":{\"x\":48.307446,\"y\":38.21106699999999,\"valid\":true},\"crowdId\":\"9ae5863202b85912e1151a8ac3e50266\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس شهرک مخابرات\",\"crowdId\":\"9ae5863202b85912e1151a8ac3e50266\",\"zoom\":18.0,\"location\":{\"x\":48.307446,\"y\":38.21106699999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3077968,
+     38.2106376
+    ]
+   },
+   "properties": {
+    "name": "پایگاه سلامت ۳۰ مخابرات",
+    "address": "استان اردبیل، اردبیل، طلاییه (شهرک ولایت)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "مرکز بهداشت",
+    "category_id": "health_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0c5580a1c088bf24c119862ab4848663",
+    "poi_id": "poi_7246031",
+    "neshan_url": "https://neshan.org/maps/places/0c5580a1c088bf24c119862ab4848663",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7246031",
+     "title": "پایگاه سلامت ۳۰ مخابرات",
+     "subtitle": "استان اردبیل، اردبیل، طلاییه (شهرک ولایت)",
+     "category": "place",
+     "type": "health_center",
+     "location": {
+      "x": 48.307796775052644,
+      "y": 38.21063761755041
+     },
+     "zoom": 17.5,
+     "iconUri": "64/health_center.png",
+     "typeTitle": "مرکز بهداشت",
+     "crowdId": "0c5580a1c088bf24c119862ab4848663",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health_center.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"پایگاه سلامت ۳۰ مخابرات\",\"crowdId\":\"0c5580a1c088bf24c119862ab4848663\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.307796775052644,\"y\":38.21063761755041,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پایگاه سلامت ۳۰ مخابرات\",\"location\":{\"x\":48.307796775052644,\"y\":38.21063761755041,\"valid\":true},\"crowdId\":\"0c5580a1c088bf24c119862ab4848663\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پایگاه سلامت ۳۰ مخابرات\",\"crowdId\":\"0c5580a1c088bf24c119862ab4848663\",\"zoom\":17.5,\"location\":{\"x\":48.307796775052644,\"y\":38.21063761755041,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3074601,
+     38.215802
+    ]
+   },
+   "properties": {
+    "name": "طلائیه",
+    "address": null,
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56753562_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56753562_0",
+     "title": "طلائیه",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 48.30746005797575,
+      "y": 38.215801983809406
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"طلائیه\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.30746005797575,\"y\":38.215801983809406,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"طلائیه\",\"location\":{\"x\":48.30746005797575,\"y\":38.215801983809406,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"طلائیه\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":48.30746005797575,\"y\":38.215801983809406,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3098889,
+     38.2102778
+    ]
+   },
+   "properties": {
+    "name": "دیلی مارکت (مخابرات)",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه زنجیره‌ای",
+    "category_id": "department_store",
+    "category_group": "place",
+    "phone": "02157592000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "825034f92473d7570568223c0b8548cb",
+    "poi_id": "poi_8117016",
+    "neshan_url": "https://neshan.org/maps/places/825034f92473d7570568223c0b8548cb",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8117016",
+     "title": "دیلی مارکت (مخابرات)",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "department_store",
+     "location": {
+      "x": 48.3098889,
+      "y": 38.21027779999999
+     },
+     "zoom": 18,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "فروشگاه زنجیره‌ای",
+     "crowdId": "825034f92473d7570568223c0b8548cb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دیلی مارکت (مخابرات)\",\"crowdId\":\"825034f92473d7570568223c0b8548cb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.3098889,\"y\":38.21027779999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02157592000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://dailymarketstores.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دیلی مارکت (مخابرات)\",\"location\":{\"x\":48.3098889,\"y\":38.21027779999999,\"valid\":true},\"crowdId\":\"825034f92473d7570568223c0b8548cb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دیلی مارکت (مخابرات)\",\"crowdId\":\"825034f92473d7570568223c0b8548cb\",\"zoom\":18.0,\"location\":{\"x\":48.3098889,\"y\":38.21027779999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2979968,
+     38.2587526
+    ]
+   },
+   "properties": {
+    "name": "کالای برق تسلا",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه کالای برق",
+    "category_id": "electrician",
+    "category_group": "place",
+    "phone": "04533330372",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/118/2640763_11927260_Thumbnail.jpeg"
+    ],
+    "hash_id": "1181d845538ed7cda7f90f8efc1bb1b8",
+    "poi_id": "poi_7917049",
+    "neshan_url": "https://neshan.org/maps/places/1181d845538ed7cda7f90f8efc1bb1b8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7917049",
+     "title": "کالای برق تسلا",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+     "category": "place",
+     "type": "electrician",
+     "location": {
+      "x": 48.29799679570465,
+      "y": 38.25875257211903
+     },
+     "zoom": 20,
+     "iconUri": "64/repair.png",
+     "typeTitle": "فروشگاه کالای برق",
+     "crowdId": "1181d845538ed7cda7f90f8efc1bb1b8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/118/2640763_11927260_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کالای برق تسلا\",\"crowdId\":\"1181d845538ed7cda7f90f8efc1bb1b8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.29799679570465,\"y\":38.25875257211903,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04533330372\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کالای برق تسلا\",\"location\":{\"x\":48.29799679570465,\"y\":38.25875257211903,\"valid\":true},\"crowdId\":\"1181d845538ed7cda7f90f8efc1bb1b8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کالای برق تسلا\",\"crowdId\":\"1181d845538ed7cda7f90f8efc1bb1b8\",\"zoom\":20.0,\"location\":{\"x\":48.29799679570465,\"y\":38.25875257211903,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3100976,
+     38.2102755
+    ]
+   },
+   "properties": {
+    "name": "لبنیاتی آذربایجان",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "لبنیاتی",
+    "category_id": "dairy_store",
+    "category_group": "place",
+    "phone": "09147507712",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0a51152fbbf280f010f7e30616d1a0c2",
+    "poi_id": "poi_7072467",
+    "neshan_url": "https://neshan.org/maps/places/0a51152fbbf280f010f7e30616d1a0c2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7072467",
+     "title": "لبنیاتی آذربایجان",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "dairy_store",
+     "location": {
+      "x": 48.31009756866748,
+      "y": 38.21027554842597
+     },
+     "zoom": 18,
+     "iconUri": "64/dairy_store.png",
+     "typeTitle": "لبنیاتی",
+     "crowdId": "0a51152fbbf280f010f7e30616d1a0c2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/dairy_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"لبنیاتی آذربایجان\",\"crowdId\":\"0a51152fbbf280f010f7e30616d1a0c2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31009756866748,\"y\":38.21027554842597,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09147507712\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لبنیاتی آذربایجان\",\"location\":{\"x\":48.31009756866748,\"y\":38.21027554842597,\"valid\":true},\"crowdId\":\"0a51152fbbf280f010f7e30616d1a0c2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لبنیاتی آذربایجان\",\"crowdId\":\"0a51152fbbf280f010f7e30616d1a0c2\",\"zoom\":18.0,\"location\":{\"x\":48.31009756866748,\"y\":38.21027554842597,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3105441,
+     38.2102165
+    ]
+   },
+   "properties": {
+    "name": "شیرینی فروشی",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "شیرینی فروشی",
+    "category_id": "confectionery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8ef632c0147881f918e9d3fcb80aa610",
+    "poi_id": "poi_5687745",
+    "neshan_url": "https://neshan.org/maps/places/8ef632c0147881f918e9d3fcb80aa610",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5687745",
+     "title": "شیرینی فروشی",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "confectionery",
+     "location": {
+      "x": 48.31054412449366,
+      "y": 38.210216508893545
+     },
+     "zoom": 18,
+     "iconUri": "64/confectionery.png",
+     "typeTitle": "شیرینی فروشی",
+     "crowdId": "8ef632c0147881f918e9d3fcb80aa610",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/confectionery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شیرینی فروشی\",\"crowdId\":\"8ef632c0147881f918e9d3fcb80aa610\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31054412449366,\"y\":38.210216508893545,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شیرینی فروشی\",\"location\":{\"x\":48.31054412449366,\"y\":38.210216508893545,\"valid\":true},\"crowdId\":\"8ef632c0147881f918e9d3fcb80aa610\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شیرینی فروشی\",\"crowdId\":\"8ef632c0147881f918e9d3fcb80aa610\",\"zoom\":18.0,\"location\":{\"x\":48.31054412449366,\"y\":38.210216508893545,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3098812,
+     38.2103197
+    ]
+   },
+   "properties": {
+    "name": "تولیدی پوشاک مدست",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "09930661171",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/649/1826902_7677802_Thumbnail.jpeg"
+    ],
+    "hash_id": "649aa9b9e1c936d69f799333ac60fde9",
+    "poi_id": "poi_7315325",
+    "neshan_url": "https://neshan.org/maps/places/649aa9b9e1c936d69f799333ac60fde9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7315325",
+     "title": "تولیدی پوشاک مدست",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.309881171325316,
+      "y": 38.210319745237776
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "649aa9b9e1c936d69f799333ac60fde9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/649/1826902_7677802_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تولیدی پوشاک مدست\",\"crowdId\":\"649aa9b9e1c936d69f799333ac60fde9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.309881171325316,\"y\":38.210319745237776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09930661171\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.instagram.com/ir.modest?igsh=c2tsZDF1a3FjeDN4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تولیدی پوشاک مدست\",\"location\":{\"x\":48.309881171325316,\"y\":38.210319745237776,\"valid\":true},\"crowdId\":\"649aa9b9e1c936d69f799333ac60fde9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تولیدی پوشاک مدست\",\"crowdId\":\"649aa9b9e1c936d69f799333ac60fde9\",\"zoom\":19.0,\"location\":{\"x\":48.309881171325316,\"y\":38.210319745237776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3103211,
+     38.2102572
+    ]
+   },
+   "properties": {
+    "name": "سوپرمارکت سحر",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1eaed11b61888f49fd9d4866aa4f41a4",
+    "poi_id": "poi_6163869",
+    "neshan_url": "https://neshan.org/maps/places/1eaed11b61888f49fd9d4866aa4f41a4",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6163869",
+     "title": "سوپرمارکت سحر",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.31032112932972,
+      "y": 38.21025716161818
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "1eaed11b61888f49fd9d4866aa4f41a4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپرمارکت سحر\",\"crowdId\":\"1eaed11b61888f49fd9d4866aa4f41a4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31032112932972,\"y\":38.21025716161818,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپرمارکت سحر\",\"location\":{\"x\":48.31032112932972,\"y\":38.21025716161818,\"valid\":true},\"crowdId\":\"1eaed11b61888f49fd9d4866aa4f41a4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپرمارکت سحر\",\"crowdId\":\"1eaed11b61888f49fd9d4866aa4f41a4\",\"zoom\":18.0,\"location\":{\"x\":48.31032112932972,\"y\":38.21025716161818,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3102717,
+     38.2101693
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه شهروند طلائیه",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ed8/297010_710621_Thumbnail.jpeg"
+    ],
+    "hash_id": "ed8dfc43c555d597ba34679d7bf11276",
+    "poi_id": "poi_6007344",
+    "neshan_url": "https://neshan.org/maps/places/ed8dfc43c555d597ba34679d7bf11276",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6007344",
+     "title": "فروشگاه شهروند طلائیه",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.31027167394989,
+      "y": 38.21016928119443
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "ed8dfc43c555d597ba34679d7bf11276",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ed8/297010_710621_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه شهروند طلائیه\",\"crowdId\":\"ed8dfc43c555d597ba34679d7bf11276\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31027167394989,\"y\":38.21016928119443,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه شهروند طلائیه\",\"location\":{\"x\":48.31027167394989,\"y\":38.21016928119443,\"valid\":true},\"crowdId\":\"ed8dfc43c555d597ba34679d7bf11276\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه شهروند طلائیه\",\"crowdId\":\"ed8dfc43c555d597ba34679d7bf11276\",\"zoom\":18.0,\"location\":{\"x\":48.31027167394989,\"y\":38.21016928119443,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2976634,
+     38.2587437
+    ]
+   },
+   "properties": {
+    "name": "دکاپست اردبیل قیام",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "شرکت حمل و نقل و باربری",
+    "category_id": "moving_company",
+    "category_group": "place",
+    "phone": "04533350749",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/56e/2045629_8818908_Thumbnail.jpeg"
+    ],
+    "hash_id": "56ec97be291f2ad48b4de07b23ace722",
+    "poi_id": "poi_7493670",
+    "neshan_url": "https://neshan.org/maps/places/56ec97be291f2ad48b4de07b23ace722",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7493670",
+     "title": "دکاپست اردبیل قیام",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+     "category": "place",
+     "type": "moving_company",
+     "location": {
+      "x": 48.297663420495184,
+      "y": 38.258743712790164
+     },
+     "zoom": 19,
+     "iconUri": "64/moving_company.png",
+     "typeTitle": "شرکت حمل و نقل و باربری",
+     "crowdId": "56ec97be291f2ad48b4de07b23ace722",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/moving_company.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/56e/2045629_8818908_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دکاپست اردبیل قیام\",\"crowdId\":\"56ec97be291f2ad48b4de07b23ace722\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.297663420495184,\"y\":38.258743712790164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04533350749\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکاپست اردبیل قیام\",\"location\":{\"x\":48.297663420495184,\"y\":38.258743712790164,\"valid\":true},\"crowdId\":\"56ec97be291f2ad48b4de07b23ace722\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکاپست اردبیل قیام\",\"crowdId\":\"56ec97be291f2ad48b4de07b23ace722\",\"zoom\":19.0,\"location\":{\"x\":48.297663420495184,\"y\":38.258743712790164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2974872,
+     38.2587525
+    ]
+   },
+   "properties": {
+    "name": "سنگک پزی",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "6baf3997f441feed304594c43c70e45d",
+    "poi_id": "poi_1243478",
+    "neshan_url": "https://neshan.org/maps/places/6baf3997f441feed304594c43c70e45d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1243478",
+     "title": "سنگک پزی",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله جوادیه)",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 48.297487226709954,
+      "y": 38.258752524968834
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "6baf3997f441feed304594c43c70e45d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سنگک پزی\",\"crowdId\":\"6baf3997f441feed304594c43c70e45d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.297487226709954,\"y\":38.258752524968834,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سنگک پزی\",\"location\":{\"x\":48.297487226709954,\"y\":38.258752524968834,\"valid\":true},\"crowdId\":\"6baf3997f441feed304594c43c70e45d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سنگک پزی\",\"crowdId\":\"6baf3997f441feed304594c43c70e45d\",\"zoom\":17.5,\"location\":{\"x\":48.297487226709954,\"y\":38.258752524968834,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3105961,
+     38.2101926
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه بزرگ هایپر",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "441046ed42d0e414456657016ea20397",
+    "poi_id": "poi_5687744",
+    "neshan_url": "https://neshan.org/maps/places/441046ed42d0e414456657016ea20397",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5687744",
+     "title": "فروشگاه بزرگ هایپر",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 48.31059613722678,
+      "y": 38.21019255850937
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "441046ed42d0e414456657016ea20397",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه بزرگ هایپر\",\"crowdId\":\"441046ed42d0e414456657016ea20397\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.31059613722678,\"y\":38.21019255850937,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه بزرگ هایپر\",\"location\":{\"x\":48.31059613722678,\"y\":38.21019255850937,\"valid\":true},\"crowdId\":\"441046ed42d0e414456657016ea20397\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه بزرگ هایپر\",\"crowdId\":\"441046ed42d0e414456657016ea20397\",\"zoom\":18.0,\"location\":{\"x\":48.31059613722678,\"y\":38.21019255850937,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.309937,
+     38.210365
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس ولیعصر ۳",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3c6f5a2ee1b610694320da9709caaa22",
+    "poi_id": "poi_566905",
+    "neshan_url": "https://neshan.org/maps/places/3c6f5a2ee1b610694320da9709caaa22",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_566905",
+     "title": "ایستگاه اتوبوس ولیعصر ۳",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 48.309937,
+      "y": 38.210365
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "3c6f5a2ee1b610694320da9709caaa22",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس ولیعصر ۳\",\"crowdId\":\"3c6f5a2ee1b610694320da9709caaa22\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.309937,\"y\":38.210365,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس ولیعصر ۳\",\"location\":{\"x\":48.309937,\"y\":38.210365,\"valid\":true},\"crowdId\":\"3c6f5a2ee1b610694320da9709caaa22\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس ولیعصر ۳\",\"crowdId\":\"3c6f5a2ee1b610694320da9709caaa22\",\"zoom\":18.0,\"location\":{\"x\":48.309937,\"y\":38.210365,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2979611,
+     38.2587152
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه رنگ و ابزار قربانی",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": "04533330372",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "178ccccf2c03dee60deccf278aebcc58",
+    "poi_id": "poi_302726",
+    "neshan_url": "https://neshan.org/maps/places/178ccccf2c03dee60deccf278aebcc58",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_302726",
+     "title": "فروشگاه رنگ و ابزار قربانی",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 48.297961099999995,
+      "y": 38.25871519999999
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "178ccccf2c03dee60deccf278aebcc58",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه رنگ و ابزار قربانی\",\"crowdId\":\"178ccccf2c03dee60deccf278aebcc58\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.297961099999995,\"y\":38.25871519999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04533330372\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه رنگ و ابزار قربانی\",\"location\":{\"x\":48.297961099999995,\"y\":38.25871519999999,\"valid\":true},\"crowdId\":\"178ccccf2c03dee60deccf278aebcc58\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه رنگ و ابزار قربانی\",\"crowdId\":\"178ccccf2c03dee60deccf278aebcc58\",\"zoom\":18.0,\"location\":{\"x\":48.297961099999995,\"y\":38.25871519999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3099801,
+     38.2103004
+    ]
+   },
+   "properties": {
+    "name": "میوه فروشی صالح",
+    "address": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "میوه و سبزی فروشی",
+    "category_id": "greengrocer",
+    "category_group": "place",
+    "phone": "09143582698",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "c8f68b4da7f5defde68120257b46508d",
+    "poi_id": "poi_1170236",
+    "neshan_url": "https://neshan.org/maps/places/c8f68b4da7f5defde68120257b46508d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1170236",
+     "title": "میوه فروشی صالح",
+     "subtitle": "استان اردبیل، اردبیل، بلوار طلاییه، ولی عصر شمالی 3 (شهرک مخابرات)",
+     "category": "place",
+     "type": "greengrocer",
+     "location": {
+      "x": 48.30998012915038,
+      "y": 38.21030039035279
+     },
+     "zoom": 19,
+     "iconUri": "64/greengrocer.png",
+     "typeTitle": "میوه و سبزی فروشی",
+     "crowdId": "c8f68b4da7f5defde68120257b46508d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/greengrocer.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"میوه فروشی صالح\",\"crowdId\":\"c8f68b4da7f5defde68120257b46508d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.30998012915038,\"y\":38.21030039035279,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09143582698\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میوه فروشی صالح\",\"location\":{\"x\":48.30998012915038,\"y\":38.21030039035279,\"valid\":true},\"crowdId\":\"c8f68b4da7f5defde68120257b46508d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میوه فروشی صالح\",\"crowdId\":\"c8f68b4da7f5defde68120257b46508d\",\"zoom\":19.0,\"location\":{\"x\":48.30998012915038,\"y\":38.21030039035279,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5232751,
+     38.171661
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ایوریق",
+    "address": "استان اردبیل، شهرستان اردبیل، بخش هیر",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04533690333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "072e9b85ce6115e02bc0b161eddd58c6",
+    "poi_id": "poi_707910",
+    "neshan_url": "https://neshan.org/maps/places/072e9b85ce6115e02bc0b161eddd58c6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_707910",
+     "title": "مرکز مخابرات ایوریق",
+     "subtitle": "استان اردبیل، شهرستان اردبیل، بخش هیر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.523275067970125,
+      "y": 38.17166101839327
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "072e9b85ce6115e02bc0b161eddd58c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ایوریق\",\"crowdId\":\"072e9b85ce6115e02bc0b161eddd58c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.523275067970125,\"y\":38.17166101839327}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04533690333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ایوریق\",\"location\":{\"x\":48.523275067970125,\"y\":38.17166101839327},\"crowdId\":\"072e9b85ce6115e02bc0b161eddd58c6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ایوریق\",\"crowdId\":\"072e9b85ce6115e02bc0b161eddd58c6\",\"zoom\":18.0,\"location\":{\"x\":48.523275067970125,\"y\":38.17166101839327}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2948229,
+     38.2576152
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه لوازم مخابراتی علیزاده",
+    "address": "استان اردبیل، اردبیل، جمهوری اسلامی، حسینیه (محله زینبیه)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "04533334444",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0abdec7d64290872b99e16a8fbc0335e",
+    "poi_id": "poi_295107",
+    "neshan_url": "https://neshan.org/maps/places/0abdec7d64290872b99e16a8fbc0335e",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_295107",
+     "title": "فروشگاه لوازم مخابراتی علیزاده",
+     "subtitle": "استان اردبیل، اردبیل، جمهوری اسلامی، حسینیه (محله زینبیه)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 48.2948229,
+      "y": 38.25761519999999
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "0abdec7d64290872b99e16a8fbc0335e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه لوازم مخابراتی علیزاده\",\"crowdId\":\"0abdec7d64290872b99e16a8fbc0335e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.2948229,\"y\":38.25761519999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04533334444\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه لوازم مخابراتی علیزاده\",\"location\":{\"x\":48.2948229,\"y\":38.25761519999999,\"valid\":true},\"crowdId\":\"0abdec7d64290872b99e16a8fbc0335e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه لوازم مخابراتی علیزاده\",\"crowdId\":\"0abdec7d64290872b99e16a8fbc0335e\",\"zoom\":19.0,\"location\":{\"x\":48.2948229,\"y\":38.25761519999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2980028,
+     38.2586816
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه هفت",
+    "address": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+    "address_city": null,
+    "county": "Ardebil",
+    "province": "اردبیل",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "3f78b000a609e2728c6845d353bf3366",
+    "poi_id": "poi_1456480",
+    "neshan_url": "https://neshan.org/maps/places/3f78b000a609e2728c6845d353bf3366",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1456480",
+     "title": "فروشگاه هفت",
+     "subtitle": "استان اردبیل، اردبیل، میدان مخابرات (محله راه انزاب)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.298002788354246,
+      "y": 38.258681575176524
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "3f78b000a609e2728c6845d353bf3366",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه هفت\",\"crowdId\":\"3f78b000a609e2728c6845d353bf3366\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.298002788354246,\"y\":38.258681575176524,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه هفت\",\"location\":{\"x\":48.298002788354246,\"y\":38.258681575176524,\"valid\":true},\"crowdId\":\"3f78b000a609e2728c6845d353bf3366\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه هفت\",\"crowdId\":\"3f78b000a609e2728c6845d353bf3366\",\"zoom\":19.0,\"location\":{\"x\":48.298002788354246,\"y\":38.258681575176524,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

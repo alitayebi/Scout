@@ -1,0 +1,351 @@
+{
+ "type": "FeatureCollection",
+ "name": "Aligudarz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.845Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.685718,
+     33.4011732
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام خمینی",
+    "address": "لرستان، الیگودرز، امام خمینی (محله بازار)",
+    "address_city": null,
+    "county": "Aligudarz",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "42b74db0c6a5de024924f4aebcf8140a",
+    "poi_id": "poi_1388540",
+    "neshan_url": "https://neshan.org/maps/places/42b74db0c6a5de024924f4aebcf8140a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1388540",
+     "title": "مرکز مخابرات امام خمینی",
+     "subtitle": "لرستان، الیگودرز، امام خمینی (محله بازار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.685718009423894,
+      "y": 33.401173188206265
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "42b74db0c6a5de024924f4aebcf8140a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام خمینی\",\"crowdId\":\"42b74db0c6a5de024924f4aebcf8140a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.685718009423894,\"y\":33.401173188206265,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام خمینی\",\"location\":{\"x\":49.685718009423894,\"y\":33.401173188206265,\"valid\":true},\"crowdId\":\"42b74db0c6a5de024924f4aebcf8140a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام خمینی\",\"crowdId\":\"42b74db0c6a5de024924f4aebcf8140a\",\"zoom\":18.0,\"location\":{\"x\":49.685718009423894,\"y\":33.401173188206265,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6975688,
+     33.3965938
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان الیگودرز",
+    "address": "لرستان، الیگودرز، امام خمینی، هلال احمر (محله پونه زار)",
+    "address_city": null,
+    "county": "Aligudarz",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4afb1e7631e8e59ea06d27be5745f677",
+    "poi_id": "poi_6366281",
+    "neshan_url": "https://neshan.org/maps/places/4afb1e7631e8e59ea06d27be5745f677",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6366281",
+     "title": "مخابرات شهرستان الیگودرز",
+     "subtitle": "لرستان، الیگودرز، امام خمینی، هلال احمر (محله پونه زار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.697568833160055,
+      "y": 33.39659375415928
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4afb1e7631e8e59ea06d27be5745f677",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان الیگودرز\",\"crowdId\":\"4afb1e7631e8e59ea06d27be5745f677\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.697568833160055,\"y\":33.39659375415928,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان الیگودرز\",\"location\":{\"x\":49.697568833160055,\"y\":33.39659375415928,\"valid\":true},\"crowdId\":\"4afb1e7631e8e59ea06d27be5745f677\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان الیگودرز\",\"crowdId\":\"4afb1e7631e8e59ea06d27be5745f677\",\"zoom\":18.0,\"location\":{\"x\":49.697568833160055,\"y\":33.39659375415928,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6969158,
+     33.3965711
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان الیگودرز",
+    "address": "لرستان، الیگودرز، امام خمینی، امیر کبیر 1 (محله پونه زار)",
+    "address_city": null,
+    "county": "Aligudarz",
+    "province": "لرستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "210f97a528a61879eebb1c65c55dd91b",
+    "poi_id": "poi_576043",
+    "neshan_url": "https://neshan.org/maps/places/210f97a528a61879eebb1c65c55dd91b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_576043",
+     "title": "اداره مخابرات شهرستان الیگودرز",
+     "subtitle": "لرستان، الیگودرز، امام خمینی، امیر کبیر 1 (محله پونه زار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.69691576312111,
+      "y": 33.39657109553478
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "210f97a528a61879eebb1c65c55dd91b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان الیگودرز\",\"crowdId\":\"210f97a528a61879eebb1c65c55dd91b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.69691576312111,\"y\":33.39657109553478,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان الیگودرز\",\"location\":{\"x\":49.69691576312111,\"y\":33.39657109553478,\"valid\":true},\"crowdId\":\"210f97a528a61879eebb1c65c55dd91b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان الیگودرز\",\"crowdId\":\"210f97a528a61879eebb1c65c55dd91b\",\"zoom\":18.0,\"location\":{\"x\":49.69691576312111,\"y\":33.39657109553478,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

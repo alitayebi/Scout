@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bavi",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.871Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.8817463,
+     31.5818368
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان باوی",
+    "address": "خوزستان، ملاثانی، بزرگراه اهواز - شوشتر، بلوار فروردین، بلوار معلم (محله ملاثانی)",
+    "address_city": null,
+    "county": "Bavi",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c1cd7c828675c3c0f7e143e638c75f18",
+    "poi_id": "poi_7325358",
+    "neshan_url": "https://neshan.org/maps/places/c1cd7c828675c3c0f7e143e638c75f18",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7325358",
+     "title": "مخابرات شهرستان باوی",
+     "subtitle": "خوزستان، ملاثانی، بزرگراه اهواز - شوشتر، بلوار فروردین، بلوار معلم (محله ملاثانی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.88174629542275,
+      "y": 31.58183675777069
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c1cd7c828675c3c0f7e143e638c75f18",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان باوی\",\"crowdId\":\"c1cd7c828675c3c0f7e143e638c75f18\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.88174629542275,\"y\":31.58183675777069}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان باوی\",\"crowdId\":\"c1cd7c828675c3c0f7e143e638c75f18\",\"zoom\":18.0,\"location\":{\"x\":48.88174629542275,\"y\":31.58183675777069}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

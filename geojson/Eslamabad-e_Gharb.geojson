@@ -1,0 +1,486 @@
+{
+ "type": "FeatureCollection",
+ "name": "Eslamabad-e Gharb",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.822Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5259087,
+     34.1093129
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شاه‌آباد غرب",
+    "address": "استان کرمانشاه، اسلام ابادغرب، چمران",
+    "address_city": null,
+    "county": "Eslamabad-e Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "924cff1fe446763537722934a1993353",
+    "poi_id": "poi_16604",
+    "neshan_url": "https://neshan.org/maps/places/924cff1fe446763537722934a1993353",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_16604",
+     "title": "اداره مخابرات شاه‌آباد غرب",
+     "subtitle": "استان کرمانشاه، اسلام ابادغرب، چمران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.525908699999995,
+      "y": 34.1093129
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "924cff1fe446763537722934a1993353",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شاه‌آباد غرب\",\"crowdId\":\"924cff1fe446763537722934a1993353\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.525908699999995,\"y\":34.1093129,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://tck.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شاه‌آباد غرب\",\"location\":{\"x\":46.525908699999995,\"y\":34.1093129,\"valid\":true},\"crowdId\":\"924cff1fe446763537722934a1993353\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شاه‌آباد غرب\",\"crowdId\":\"924cff1fe446763537722934a1993353\",\"zoom\":18.0,\"location\":{\"x\":46.525908699999995,\"y\":34.1093129,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5702959,
+     34.0598467
+    ]
+   },
+   "properties": {
+    "name": "مرکزیت مخابرات روستاهای اطراف",
+    "address": "استان کرمانشاه، شهرستان اسلام اباد غرب، جاده اسلام اباد غرب - پلدختر، اسلام اباد غرب، جاده لر",
+    "address_city": null,
+    "county": "Eslamabad-e Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/8c7/529276_1508118_Thumbnail.jpeg"
+    ],
+    "hash_id": "1ca60bcb8f9d1b78edf84a3bf56e5449",
+    "poi_id": "poi_6328642",
+    "neshan_url": "https://neshan.org/maps/places/1ca60bcb8f9d1b78edf84a3bf56e5449",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6328642",
+     "title": "مرکزیت مخابرات روستاهای اطراف",
+     "subtitle": "استان کرمانشاه، شهرستان اسلام اباد غرب، جاده اسلام اباد غرب - پلدختر، اسلام اباد غرب، جاده لر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.57029585807131,
+      "y": 34.05984673550855
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1ca60bcb8f9d1b78edf84a3bf56e5449",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8c7/529276_1508118_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکزیت مخابرات روستاهای اطراف\",\"crowdId\":\"1ca60bcb8f9d1b78edf84a3bf56e5449\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.57029585807131,\"y\":34.05984673550855,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکزیت مخابرات روستاهای اطراف\",\"location\":{\"x\":46.57029585807131,\"y\":34.05984673550855,\"valid\":true},\"crowdId\":\"1ca60bcb8f9d1b78edf84a3bf56e5449\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکزیت مخابرات روستاهای اطراف\",\"crowdId\":\"1ca60bcb8f9d1b78edf84a3bf56e5449\",\"zoom\":18.0,\"location\":{\"x\":46.57029585807131,\"y\":34.05984673550855,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.5218494,
+     34.0654899
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابرات شرکت نفت",
+    "address": "استان کرمانشاه، شهرستان اسلام اباد غرب",
+    "address_city": null,
+    "county": "Eslamabad-e Gharb",
+    "province": "کرمانشاه",
+    "category": "متفرقه",
+    "category_id": "misc",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ba48802bb9d3fa0dcfe7ef34f7bcb1ba",
+    "poi_id": "poi_364303",
+    "neshan_url": "https://neshan.org/maps/places/ba48802bb9d3fa0dcfe7ef34f7bcb1ba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.656Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_364303",
+     "title": "ایستگاه مخابرات شرکت نفت",
+     "subtitle": "استان کرمانشاه، شهرستان اسلام اباد غرب",
+     "category": "place",
+     "type": "misc",
+     "location": {
+      "x": 46.5218494,
+      "y": 34.065489899999996
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "متفرقه",
+     "crowdId": "ba48802bb9d3fa0dcfe7ef34f7bcb1ba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابرات شرکت نفت\",\"crowdId\":\"ba48802bb9d3fa0dcfe7ef34f7bcb1ba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.5218494,\"y\":34.065489899999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابرات شرکت نفت\",\"location\":{\"x\":46.5218494,\"y\":34.065489899999996,\"valid\":true},\"crowdId\":\"ba48802bb9d3fa0dcfe7ef34f7bcb1ba\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابرات شرکت نفت\",\"crowdId\":\"ba48802bb9d3fa0dcfe7ef34f7bcb1ba\",\"zoom\":18.0,\"location\":{\"x\":46.5218494,\"y\":34.065489899999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4412145,
+     34.1354596
+    ]
+   },
+   "properties": {
+    "name": "مخابرات علی آباد",
+    "address": "استان کرمانشاه، شهرستان اسلام آباد غرب، کرند غرب - اسلام آباد، چالاوبکر",
+    "address_city": null,
+    "county": "Eslamabad-e Gharb",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "25e4b4e8c8c85263457e06ae5e520854",
+    "poi_id": "poi_2036530",
+    "neshan_url": "https://neshan.org/maps/places/25e4b4e8c8c85263457e06ae5e520854",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2036530",
+     "title": "مخابرات علی آباد",
+     "subtitle": "استان کرمانشاه، شهرستان اسلام آباد غرب، کرند غرب - اسلام آباد، چالاوبکر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.44121451085467,
+      "y": 34.13545957126972
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "25e4b4e8c8c85263457e06ae5e520854",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات علی آباد\",\"crowdId\":\"25e4b4e8c8c85263457e06ae5e520854\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.44121451085467,\"y\":34.13545957126972}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات علی آباد\",\"location\":{\"x\":46.44121451085467,\"y\":34.13545957126972},\"crowdId\":\"25e4b4e8c8c85263457e06ae5e520854\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات علی آباد\",\"crowdId\":\"25e4b4e8c8c85263457e06ae5e520854\",\"zoom\":18.0,\"location\":{\"x\":46.44121451085467,\"y\":34.13545957126972}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,454 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bavanat",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.831Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.6328246,
+     30.4652909
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بوانات ",
+    "address": "فارس، سوریان، بلوار امام خمینی، بلوار قائم",
+    "address_city": null,
+    "county": "Bavanat",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b6b4a1bfbfe4736bc19fd6065c71e649",
+    "poi_id": "poi_8179254",
+    "neshan_url": "https://neshan.org/maps/places/b6b4a1bfbfe4736bc19fd6065c71e649",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8179254",
+     "title": "اداره مخابرات شهرستان بوانات ",
+     "subtitle": "فارس، سوریان، بلوار امام خمینی، بلوار قائم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.6328246209531,
+      "y": 30.465290919297157
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b6b4a1bfbfe4736bc19fd6065c71e649",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بوانات \",\"crowdId\":\"b6b4a1bfbfe4736bc19fd6065c71e649\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.6328246209531,\"y\":30.465290919297157}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بوانات \",\"location\":{\"x\":53.6328246209531,\"y\":30.465290919297157},\"crowdId\":\"b6b4a1bfbfe4736bc19fd6065c71e649\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بوانات \",\"crowdId\":\"b6b4a1bfbfe4736bc19fd6065c71e649\",\"zoom\":18.0,\"location\":{\"x\":53.6328246209531,\"y\":30.465290919297157}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.7162966,
+     30.0248898
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان سرچهان",
+    "address": "فارس، کره ای، بلوار امام خمینی، بلوار دکتر حسابی، کشاورز، رودکی",
+    "address_city": null,
+    "county": "Bavanat",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e654ec88e688f8fab2bf6f93cf9f9297",
+    "poi_id": "poi_7566661",
+    "neshan_url": "https://neshan.org/maps/places/e654ec88e688f8fab2bf6f93cf9f9297",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7566661",
+     "title": "مخابرات شهرستان سرچهان",
+     "subtitle": "فارس، کره ای، بلوار امام خمینی، بلوار دکتر حسابی، کشاورز، رودکی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.7162966125808,
+      "y": 30.024889816904512
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e654ec88e688f8fab2bf6f93cf9f9297",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان سرچهان\",\"crowdId\":\"e654ec88e688f8fab2bf6f93cf9f9297\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.7162966125808,\"y\":30.024889816904512}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان سرچهان\",\"crowdId\":\"e654ec88e688f8fab2bf6f93cf9f9297\",\"zoom\":18.0,\"location\":{\"x\":53.7162966125808,\"y\":30.024889816904512}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5871302,
+     30.2877013
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دهستان کوپان",
+    "address": "فارس، شهرستان سرچهان، کمربندی کوپان، شهید رییسی، بلوار پیامبر اعظم",
+    "address_city": null,
+    "county": "Bavanat",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4573eb0473ddef37f617c38edaa1de3d",
+    "poi_id": "poi_7538753",
+    "neshan_url": "https://neshan.org/maps/places/4573eb0473ddef37f617c38edaa1de3d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7538753",
+     "title": "مرکز مخابرات دهستان کوپان",
+     "subtitle": "فارس، شهرستان سرچهان، کمربندی کوپان، شهید رییسی، بلوار پیامبر اعظم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.58713017196763,
+      "y": 30.28770131553571
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4573eb0473ddef37f617c38edaa1de3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دهستان کوپان\",\"crowdId\":\"4573eb0473ddef37f617c38edaa1de3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.58713017196763,\"y\":30.28770131553571,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دهستان کوپان\",\"location\":{\"x\":53.58713017196763,\"y\":30.28770131553571,\"valid\":true},\"crowdId\":\"4573eb0473ddef37f617c38edaa1de3d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دهستان کوپان\",\"crowdId\":\"4573eb0473ddef37f617c38edaa1de3d\",\"zoom\":18.0,\"location\":{\"x\":53.58713017196763,\"y\":30.28770131553571,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.4883146,
+     30.3921873
+    ]
+   },
+   "properties": {
+    "name": "مخابرات فنجان",
+    "address": "فارس، شهرستان بوانات، جاده فنجان - باغ صفا",
+    "address_city": null,
+    "county": "Bavanat",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ab9e4cfde419a32ba1e07708ef56988c",
+    "poi_id": "poi_5919823",
+    "neshan_url": "https://neshan.org/maps/places/ab9e4cfde419a32ba1e07708ef56988c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5919823",
+     "title": "مخابرات فنجان",
+     "subtitle": "فارس، شهرستان بوانات، جاده فنجان - باغ صفا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.488314632065624,
+      "y": 30.392187343644764
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ab9e4cfde419a32ba1e07708ef56988c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات فنجان\",\"crowdId\":\"ab9e4cfde419a32ba1e07708ef56988c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.488314632065624,\"y\":30.392187343644764,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات فنجان\",\"location\":{\"x\":53.488314632065624,\"y\":30.392187343644764,\"valid\":true},\"crowdId\":\"ab9e4cfde419a32ba1e07708ef56988c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات فنجان\",\"crowdId\":\"ab9e4cfde419a32ba1e07708ef56988c\",\"zoom\":18.0,\"location\":{\"x\":53.488314632065624,\"y\":30.392187343644764,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

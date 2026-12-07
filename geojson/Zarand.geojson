@@ -1,0 +1,811 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zarand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.791Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.7769047,
+     30.7177741
+    ]
+   },
+   "properties": {
+    "name": "دفتر خدمات پستی و مخابرات خانوک",
+    "address": "استان کرمان، خانوک، شهدا",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/99f/2536418_11390464_Thumbnail.jpeg"
+    ],
+    "hash_id": "99f2ecc65a2a6c38117859258e7c3ae4",
+    "poi_id": "poi_6252477",
+    "neshan_url": "https://neshan.org/maps/places/99f2ecc65a2a6c38117859258e7c3ae4",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6252477",
+     "title": "دفتر خدمات پستی و مخابرات خانوک",
+     "subtitle": "استان کرمان، خانوک، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.77690467839474,
+      "y": 30.71777414945495
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "99f2ecc65a2a6c38117859258e7c3ae4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/99f/2536418_11390464_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر خدمات پستی و مخابرات خانوک\",\"crowdId\":\"99f2ecc65a2a6c38117859258e7c3ae4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.77690467839474,\"y\":30.71777414945495}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر خدمات پستی و مخابرات خانوک\",\"location\":{\"x\":56.77690467839474,\"y\":30.71777414945495},\"crowdId\":\"99f2ecc65a2a6c38117859258e7c3ae4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر خدمات پستی و مخابرات خانوک\",\"crowdId\":\"99f2ecc65a2a6c38117859258e7c3ae4\",\"zoom\":18.0,\"location\":{\"x\":56.77690467839474,\"y\":30.71777414945495}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.5693187,
+     30.8075459
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/410/1309741_5183048_Thumbnail.jpeg"
+    ],
+    "hash_id": "e535b6217cf0c31ff38e455a01e23a9a",
+    "poi_id": "poi_2007080",
+    "neshan_url": "https://neshan.org/maps/places/e535b6217cf0c31ff38e455a01e23a9a",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2007080",
+     "title": "مخابرات",
+     "subtitle": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 56.56931866860548,
+      "y": 30.807545905672747
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e535b6217cf0c31ff38e455a01e23a9a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/410/1309741_5183048_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e535b6217cf0c31ff38e455a01e23a9a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.56931866860548,\"y\":30.807545905672747}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":56.56931866860548,\"y\":30.807545905672747},\"crowdId\":\"e535b6217cf0c31ff38e455a01e23a9a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e535b6217cf0c31ff38e455a01e23a9a\",\"zoom\":18.0,\"location\":{\"x\":56.56931866860548,\"y\":30.807545905672747}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.9739142,
+     31.0209533
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان کرمان، شهرستان زرند، بخش یزدان آباد، جاده بافق - سیریز - زرند",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2abda7f82d16c16489f354bad14e4fd3",
+    "poi_id": "poi_8073280",
+    "neshan_url": "https://neshan.org/maps/places/2abda7f82d16c16489f354bad14e4fd3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8073280",
+     "title": "مخابرات ",
+     "subtitle": "استان کرمان، شهرستان زرند، بخش یزدان آباد، جاده بافق - سیریز - زرند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.97391418037181,
+      "y": 31.02095330104849
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2abda7f82d16c16489f354bad14e4fd3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"2abda7f82d16c16489f354bad14e4fd3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.97391418037181,\"y\":31.02095330104849}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"2abda7f82d16c16489f354bad14e4fd3\",\"zoom\":18.0,\"location\":{\"x\":55.97391418037181,\"y\":31.02095330104849}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.5696956,
+     30.8070892
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهدا مخابرات",
+    "address": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57207903_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57207903_0",
+     "title": "خیابان شهدا مخابرات",
+     "subtitle": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 56.56969562243205,
+      "y": 30.80708920283961
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهدا مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":56.56969562243205,\"y\":30.80708920283961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهدا مخابرات\",\"location\":{\"x\":56.56969562243205,\"y\":30.80708920283961,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهدا مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":56.56969562243205,\"y\":30.80708920283961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.5698531,
+     30.8067743
+    ]
+   },
+   "properties": {
+    "name": "کابینت سازی خانه نو",
+    "address": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "خدمات و کارگاه صنعتی",
+    "category_id": "workshop",
+    "category_group": "place",
+    "phone": "09136762713",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e96b662fad0ce4f60e320013672c4f8f",
+    "poi_id": "poi_7021200",
+    "neshan_url": "https://neshan.org/maps/places/e96b662fad0ce4f60e320013672c4f8f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7021200",
+     "title": "کابینت سازی خانه نو",
+     "subtitle": "استان کرمان، زرند، توکلی، شهدا مخابرات",
+     "category": "place",
+     "type": "workshop",
+     "location": {
+      "x": 56.56985311288359,
+      "y": 30.806774337800846
+     },
+     "zoom": 20,
+     "iconUri": "64/workshop.png",
+     "typeTitle": "خدمات و کارگاه صنعتی",
+     "crowdId": "e96b662fad0ce4f60e320013672c4f8f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/workshop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کابینت سازی خانه نو\",\"crowdId\":\"e96b662fad0ce4f60e320013672c4f8f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.56985311288359,\"y\":30.806774337800846,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09136762713\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کابینت سازی خانه نو\",\"location\":{\"x\":56.56985311288359,\"y\":30.806774337800846,\"valid\":true},\"crowdId\":\"e96b662fad0ce4f60e320013672c4f8f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کابینت سازی خانه نو\",\"crowdId\":\"e96b662fad0ce4f60e320013672c4f8f\",\"zoom\":20.0,\"location\":{\"x\":56.56985311288359,\"y\":30.806774337800846,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.7273614,
+     30.7386312
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات و پست ریحانشهر",
+    "address": "استان کرمان، شهرستان زرند، روستای ریحان شهر، بلوار امام خمینی، میدان امام خمینی",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "897c2bbd4f3361d2aa0802ed40cbf339",
+    "poi_id": "poi_6544471",
+    "neshan_url": "https://neshan.org/maps/places/897c2bbd4f3361d2aa0802ed40cbf339",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6544471",
+     "title": "مرکز مخابرات و پست ریحانشهر",
+     "subtitle": "استان کرمان، شهرستان زرند، روستای ریحان شهر، بلوار امام خمینی، میدان امام خمینی",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 56.72736138571749,
+      "y": 30.73863119507836
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "897c2bbd4f3361d2aa0802ed40cbf339",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات و پست ریحانشهر\",\"crowdId\":\"897c2bbd4f3361d2aa0802ed40cbf339\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":56.72736138571749,\"y\":30.73863119507836,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست ریحانشهر\",\"location\":{\"x\":56.72736138571749,\"y\":30.73863119507836,\"valid\":true},\"crowdId\":\"897c2bbd4f3361d2aa0802ed40cbf339\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست ریحانشهر\",\"crowdId\":\"897c2bbd4f3361d2aa0802ed40cbf339\",\"zoom\":18.0,\"location\":{\"x\":56.72736138571749,\"y\":30.73863119507836,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     56.5704018,
+     30.8061521
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهدا مخابرات",
+    "address": "استان کرمان، زرند، خیابان شهدا مخابرات",
+    "address_city": null,
+    "county": "Zarand",
+    "province": "کرمان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57207903",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.702Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57207903",
+     "title": "خیابان شهدا مخابرات",
+     "subtitle": "استان کرمان، زرند، خیابان شهدا مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 56.5704018,
+      "y": 30.8061521
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان شهدا مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":56.5704018,\"y\":30.8061521}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهدا مخابرات\",\"location\":{\"x\":56.5704018,\"y\":30.8061521}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهدا مخابرات\",\"zoom\":17.0,\"location\":{\"x\":56.5704018,\"y\":30.8061521}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

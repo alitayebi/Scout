@@ -1,0 +1,345 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ardestan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.840Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3933284,
+     33.4662298
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کچورستاق",
+    "address": "استان اصفهان، شهرستان اردستان، بخش زواره، بلوار امام خامنه ای، ولی عصر",
+    "address_city": null,
+    "county": "Ardestan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "59504c0f0f7a4800e42897f88789c615",
+    "poi_id": "poi_882415",
+    "neshan_url": "https://neshan.org/maps/places/59504c0f0f7a4800e42897f88789c615",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_882415",
+     "title": "مرکز مخابرات کچورستاق",
+     "subtitle": "استان اصفهان، شهرستان اردستان، بخش زواره، بلوار امام خامنه ای، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.39332840355811,
+      "y": 33.46622982883923
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "59504c0f0f7a4800e42897f88789c615",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کچورستاق\",\"crowdId\":\"59504c0f0f7a4800e42897f88789c615\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.39332840355811,\"y\":33.46622982883923,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات کچورستاق\",\"location\":{\"x\":52.39332840355811,\"y\":33.46622982883923,\"valid\":true},\"crowdId\":\"59504c0f0f7a4800e42897f88789c615\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کچورستاق\",\"crowdId\":\"59504c0f0f7a4800e42897f88789c615\",\"zoom\":18.0,\"location\":{\"x\":52.39332840355811,\"y\":33.46622982883923,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.3678787,
+     33.3676044
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان اردستان",
+    "address": "استان اصفهان، اردستان، امام خمینی",
+    "address_city": null,
+    "county": "Ardestan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ed109982b9d271733d844a7117603135",
+    "poi_id": "poi_5787059",
+    "neshan_url": "https://neshan.org/maps/places/ed109982b9d271733d844a7117603135",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5787059",
+     "title": "اداره مخابرات شهرستان اردستان",
+     "subtitle": "استان اصفهان، اردستان، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.36787870134473,
+      "y": 33.36760435669131
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ed109982b9d271733d844a7117603135",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان اردستان\",\"crowdId\":\"ed109982b9d271733d844a7117603135\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.36787870134473,\"y\":33.36760435669131,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اردستان\",\"location\":{\"x\":52.36787870134473,\"y\":33.36760435669131,\"valid\":true},\"crowdId\":\"ed109982b9d271733d844a7117603135\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان اردستان\",\"crowdId\":\"ed109982b9d271733d844a7117603135\",\"zoom\":18.0,\"location\":{\"x\":52.36787870134473,\"y\":33.36760435669131,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5148356,
+     33.3353265
+    ]
+   },
+   "properties": {
+    "name": "مخابرات درباغ ",
+    "address": "استان اصفهان، شهرستان اردستان",
+    "address_city": null,
+    "county": "Ardestan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c78ce83fddde76f4368c645a1835c619",
+    "poi_id": "poi_5642906",
+    "neshan_url": "https://neshan.org/maps/places/c78ce83fddde76f4368c645a1835c619",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5642906",
+     "title": "مخابرات درباغ ",
+     "subtitle": "استان اصفهان، شهرستان اردستان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.5148356115311,
+      "y": 33.335326532503416
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c78ce83fddde76f4368c645a1835c619",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات درباغ \",\"crowdId\":\"c78ce83fddde76f4368c645a1835c619\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.5148356115311,\"y\":33.335326532503416}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات درباغ \",\"crowdId\":\"c78ce83fddde76f4368c645a1835c619\",\"zoom\":18.0,\"location\":{\"x\":52.5148356115311,\"y\":33.335326532503416}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

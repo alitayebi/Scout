@@ -1,0 +1,766 @@
+{
+ "type": "FeatureCollection",
+ "name": "Eqlid",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.798Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6461647,
+     30.5696626
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "فارس، شهرستان اقلید، چشمه رعنا - کافتر",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "875af2aeb708af0f2c555ac4137c94b4",
+    "poi_id": "poi_5686360",
+    "neshan_url": "https://neshan.org/maps/places/875af2aeb708af0f2c555ac4137c94b4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5686360",
+     "title": "مرکز مخابرات",
+     "subtitle": "فارس، شهرستان اقلید، چشمه رعنا - کافتر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.646164673374244,
+      "y": 30.569662601964964
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "875af2aeb708af0f2c555ac4137c94b4",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"875af2aeb708af0f2c555ac4137c94b4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.646164673374244,\"y\":30.569662601964964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":52.646164673374244,\"y\":30.569662601964964,\"valid\":true},\"crowdId\":\"875af2aeb708af0f2c555ac4137c94b4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"875af2aeb708af0f2c555ac4137c94b4\",\"zoom\":18.0,\"location\":{\"x\":52.646164673374244,\"y\":30.569662601964964,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4840887,
+     30.7054324
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "فارس، شهرستان اقلید، روستای اب باریک، مخابرات",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57188000_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57188000_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "فارس، شهرستان اقلید، روستای اب باریک، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 52.48408872013133,
+      "y": 30.70543235597822
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":52.48408872013133,\"y\":30.70543235597822,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":52.48408872013133,\"y\":30.70543235597822,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":52.48408872013133,\"y\":30.70543235597822,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.1803713,
+     30.7122236
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، سده، اقلید - یاسوج، معلم",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1027893fb574cf1290887e4ced7ad002",
+    "poi_id": "poi_6223972",
+    "neshan_url": "https://neshan.org/maps/places/1027893fb574cf1290887e4ced7ad002",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6223972",
+     "title": "مخابرات",
+     "subtitle": "فارس، سده، اقلید - یاسوج، معلم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.18037126428145,
+      "y": 30.712223559267905
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1027893fb574cf1290887e4ced7ad002",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"1027893fb574cf1290887e4ced7ad002\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.18037126428145,\"y\":30.712223559267905,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":52.18037126428145,\"y\":30.712223559267905,\"valid\":true},\"crowdId\":\"1027893fb574cf1290887e4ced7ad002\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"1027893fb574cf1290887e4ced7ad002\",\"zoom\":18.0,\"location\":{\"x\":52.18037126428145,\"y\":30.712223559267905,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6901542,
+     30.8915651
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ملاصدرا",
+    "address": "فارس، اقلید، چمران، شهید علیرضا یونسیان",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "495379944b11433fde70f88b85bf8e22",
+    "poi_id": "poi_755680",
+    "neshan_url": "https://neshan.org/maps/places/495379944b11433fde70f88b85bf8e22",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_755680",
+     "title": "مخابرات ملاصدرا",
+     "subtitle": "فارس، اقلید، چمران، شهید علیرضا یونسیان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.69015418401396,
+      "y": 30.89156511450833
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "495379944b11433fde70f88b85bf8e22",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ملاصدرا\",\"crowdId\":\"495379944b11433fde70f88b85bf8e22\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69015418401396,\"y\":30.89156511450833,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ملاصدرا\",\"location\":{\"x\":52.69015418401396,\"y\":30.89156511450833,\"valid\":true},\"crowdId\":\"495379944b11433fde70f88b85bf8e22\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ملاصدرا\",\"crowdId\":\"495379944b11433fde70f88b85bf8e22\",\"zoom\":18.0,\"location\":{\"x\":52.69015418401396,\"y\":30.89156511450833,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.7191112,
+     30.908922
+    ]
+   },
+   "properties": {
+    "name": "مخابرات امام حسین",
+    "address": "فارس، اقلید، بلوار ایت الله ابطحی، بلوار بابا عبداله (شهرک امام حسین)",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0aa7fb1b9385e3dc453b9534693688e0",
+    "poi_id": "poi_752320",
+    "neshan_url": "https://neshan.org/maps/places/0aa7fb1b9385e3dc453b9534693688e0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_752320",
+     "title": "مخابرات امام حسین",
+     "subtitle": "فارس، اقلید، بلوار ایت الله ابطحی، بلوار بابا عبداله (شهرک امام حسین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.719111190832685,
+      "y": 30.9089220110746
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0aa7fb1b9385e3dc453b9534693688e0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات امام حسین\",\"crowdId\":\"0aa7fb1b9385e3dc453b9534693688e0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.719111190832685,\"y\":30.9089220110746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات امام حسین\",\"location\":{\"x\":52.719111190832685,\"y\":30.9089220110746,\"valid\":true},\"crowdId\":\"0aa7fb1b9385e3dc453b9534693688e0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات امام حسین\",\"crowdId\":\"0aa7fb1b9385e3dc453b9534693688e0\",\"zoom\":18.0,\"location\":{\"x\":52.719111190832685,\"y\":30.9089220110746,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6806744,
+     30.877116
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات اقلید",
+    "address": "فارس، اقلید، بلوار مطهری",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "63ba99c1832553b9479c3f3472fbadab",
+    "poi_id": "poi_1298685",
+    "neshan_url": "https://neshan.org/maps/places/63ba99c1832553b9479c3f3472fbadab",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.715Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1298685",
+     "title": "اداره مخابرات اقلید",
+     "subtitle": "فارس، اقلید، بلوار مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6806743597317,
+      "y": 30.87711601404904
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "63ba99c1832553b9479c3f3472fbadab",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات اقلید\",\"crowdId\":\"63ba99c1832553b9479c3f3472fbadab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6806743597317,\"y\":30.87711601404904,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات اقلید\",\"location\":{\"x\":52.6806743597317,\"y\":30.87711601404904,\"valid\":true},\"crowdId\":\"63ba99c1832553b9479c3f3472fbadab\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات اقلید\",\"crowdId\":\"63ba99c1832553b9479c3f3472fbadab\",\"zoom\":18.0,\"location\":{\"x\":52.6806743597317,\"y\":30.87711601404904,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.9571771,
+     30.7176
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات شهر دژکرد ",
+    "address": "فارس، شهرستان اقلید، بخش سده، مسیر مورپهن، مسیر دژکرد",
+    "address_city": null,
+    "county": "Eqlid",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "369dee2a6f3b393c5722a17a4ebb51cb",
+    "poi_id": "poi_8106733",
+    "neshan_url": "https://neshan.org/maps/places/369dee2a6f3b393c5722a17a4ebb51cb",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8106733",
+     "title": "شرکت مخابرات شهر دژکرد ",
+     "subtitle": "فارس، شهرستان اقلید، بخش سده، مسیر مورپهن، مسیر دژکرد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.95717707245254,
+      "y": 30.71760002783517
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "369dee2a6f3b393c5722a17a4ebb51cb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات شهر دژکرد \",\"crowdId\":\"369dee2a6f3b393c5722a17a4ebb51cb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.95717707245254,\"y\":30.71760002783517}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات شهر دژکرد \",\"crowdId\":\"369dee2a6f3b393c5722a17a4ebb51cb\",\"zoom\":18.0,\"location\":{\"x\":51.95717707245254,\"y\":30.71760002783517}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

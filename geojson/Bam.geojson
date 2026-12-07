@@ -1,0 +1,284 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bam",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.857Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3429449,
+     29.1080192
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بم",
+    "address": "استان کرمان، بم، بلوار بهشتی، بهشتی 5 (محله عباس علی)",
+    "address_city": null,
+    "county": "Bam",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b7a/448566_1149800_Thumbnail.jpeg",
+     "https://static.neshanmap.ir/places/images/b7a/448566_1149798_Thumbnail.jpeg"
+    ],
+    "hash_id": "b7afc340485af060810e99805bebc260",
+    "poi_id": "poi_6242629",
+    "neshan_url": "https://neshan.org/maps/places/b7afc340485af060810e99805bebc260",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6242629",
+     "title": "اداره مخابرات شهرستان بم",
+     "subtitle": "استان کرمان، بم، بلوار بهشتی، بهشتی 5 (محله عباس علی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.342944931463016,
+      "y": 29.108019155441507
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b7afc340485af060810e99805bebc260",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b7a/448566_1149800_Thumbnail.jpeg",
+       "https://static.neshanmap.ir/places/images/b7a/448566_1149798_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بم\",\"crowdId\":\"b7afc340485af060810e99805bebc260\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.342944931463016,\"y\":29.108019155441507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بم\",\"location\":{\"x\":58.342944931463016,\"y\":29.108019155441507,\"valid\":true},\"crowdId\":\"b7afc340485af060810e99805bebc260\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بم\",\"crowdId\":\"b7afc340485af060810e99805bebc260\",\"zoom\":18.0,\"location\":{\"x\":58.342944931463016,\"y\":29.108019155441507,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.4040513,
+     29.0675783
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی بروات",
+    "address": "استان کرمان، بروات، بلوار ازادی",
+    "address_city": null,
+    "county": "Bam",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+983444233000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/b1f/423586_1039776_Thumbnail.jpeg",
+     "https://static.neshanmap.ir/places/images/b1f/423586_1039780_Thumbnail.jpeg"
+    ],
+    "hash_id": "b1f7048962b04df286bfa7511657584e",
+    "poi_id": "poi_6215095",
+    "neshan_url": "https://neshan.org/maps/places/b1f7048962b04df286bfa7511657584e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6215095",
+     "title": "مرکز مخابراتی بروات",
+     "subtitle": "استان کرمان، بروات، بلوار ازادی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.404051285345545,
+      "y": 29.067578260561856
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b1f7048962b04df286bfa7511657584e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b1f/423586_1039776_Thumbnail.jpeg",
+       "https://static.neshanmap.ir/places/images/b1f/423586_1039780_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "MAP",
+       "ON_MAP",
+       "ROUTING",
+       "NAVIGATION"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی بروات\",\"crowdId\":\"b1f7048962b04df286bfa7511657584e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.404051285345545,\"y\":29.067578260561856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983444233000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی بروات\",\"location\":{\"x\":58.404051285345545,\"y\":29.067578260561856,\"valid\":true},\"crowdId\":\"b1f7048962b04df286bfa7511657584e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی بروات\",\"crowdId\":\"b1f7048962b04df286bfa7511657584e\",\"zoom\":18.0,\"location\":{\"x\":58.404051285345545,\"y\":29.067578260561856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

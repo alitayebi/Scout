@@ -1,0 +1,938 @@
+{
+ "type": "FeatureCollection",
+ "name": "Shabestar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.784Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.2124525,
+     38.3330693
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چشمه کنان",
+    "address": "آذربایجان شرقی، شهرستان شبستر، بخش تسوج، جاده سلماس-شبستر",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "06e01a17dd0f8dd7aaa04cbb531fe165",
+    "poi_id": "poi_8439708",
+    "neshan_url": "https://neshan.org/maps/places/06e01a17dd0f8dd7aaa04cbb531fe165",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8439708",
+     "title": "مخابرات چشمه کنان",
+     "subtitle": "آذربایجان شرقی، شهرستان شبستر، بخش تسوج، جاده سلماس-شبستر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.21245252000001,
+      "y": 38.333069329999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "06e01a17dd0f8dd7aaa04cbb531fe165",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چشمه کنان\",\"crowdId\":\"06e01a17dd0f8dd7aaa04cbb531fe165\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.21245252000001,\"y\":38.333069329999994}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چشمه کنان\",\"crowdId\":\"06e01a17dd0f8dd7aaa04cbb531fe165\",\"zoom\":18.0,\"location\":{\"x\":45.21245252000001,\"y\":38.333069329999994}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.3575841,
+     38.2682644
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، شهرستان شبستر، بخش تسوج",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e9008bfea117722c604118f742d3fd39",
+    "poi_id": "poi_7907128",
+    "neshan_url": "https://neshan.org/maps/places/e9008bfea117722c604118f742d3fd39",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7907128",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، شهرستان شبستر، بخش تسوج",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.35758414490688,
+      "y": 38.268264443896186
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e9008bfea117722c604118f742d3fd39",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e9008bfea117722c604118f742d3fd39\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.35758414490688,\"y\":38.268264443896186}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e9008bfea117722c604118f742d3fd39\",\"zoom\":18.0,\"location\":{\"x\":45.35758414490688,\"y\":38.268264443896186}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.4875062,
+     38.1748744
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شرفخانه",
+    "address": "آذربایجان شرقی، شرفخانه، بلوار آزادی، امام خمینی",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "42e1f2410632f2270d2bd9b1f2be903e",
+    "poi_id": "poi_884395",
+    "neshan_url": "https://neshan.org/maps/places/42e1f2410632f2270d2bd9b1f2be903e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_884395",
+     "title": "مخابرات شرفخانه",
+     "subtitle": "آذربایجان شرقی، شرفخانه، بلوار آزادی، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.48750623306935,
+      "y": 38.17487438011883
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "42e1f2410632f2270d2bd9b1f2be903e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شرفخانه\",\"crowdId\":\"42e1f2410632f2270d2bd9b1f2be903e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.48750623306935,\"y\":38.17487438011883}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شرفخانه\",\"crowdId\":\"42e1f2410632f2270d2bd9b1f2be903e\",\"zoom\":18.0,\"location\":{\"x\":45.48750623306935,\"y\":38.17487438011883}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.3599596,
+     38.3154318
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات تسوج",
+    "address": "آذربایجان شرقی، طسوج، جاده سلماس-شبستر، بلوار شهید مطهری",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e67d7a1fd6414d0ae31ff8e201995d7c",
+    "poi_id": "poi_2067075",
+    "neshan_url": "https://neshan.org/maps/places/e67d7a1fd6414d0ae31ff8e201995d7c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2067075",
+     "title": "مرکز مخابرات تسوج",
+     "subtitle": "آذربایجان شرقی، طسوج، جاده سلماس-شبستر، بلوار شهید مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.35995956842585,
+      "y": 38.31543175714096
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e67d7a1fd6414d0ae31ff8e201995d7c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات تسوج\",\"crowdId\":\"e67d7a1fd6414d0ae31ff8e201995d7c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.35995956842585,\"y\":38.31543175714096}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات تسوج\",\"crowdId\":\"e67d7a1fd6414d0ae31ff8e201995d7c\",\"zoom\":18.0,\"location\":{\"x\":45.35995956842585,\"y\":38.31543175714096}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.3729192,
+     38.309401
+    ]
+   },
+   "properties": {
+    "name": "مخابرات تسوج",
+    "address": "آذربایجان شرقی، طسوج، امام خمینی، بلوار شهرداری",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/147/180118_419324_Thumbnail.jpeg"
+    ],
+    "hash_id": "147aa56c1df5122872d50d9b0550b522",
+    "poi_id": "poi_5840520",
+    "neshan_url": "https://neshan.org/maps/places/147aa56c1df5122872d50d9b0550b522",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5840520",
+     "title": "مخابرات تسوج",
+     "subtitle": "آذربایجان شرقی، طسوج، امام خمینی، بلوار شهرداری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.372919227459114,
+      "y": 38.309401047565565
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "147aa56c1df5122872d50d9b0550b522",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/147/180118_419324_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات تسوج\",\"crowdId\":\"147aa56c1df5122872d50d9b0550b522\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.372919227459114,\"y\":38.309401047565565}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات تسوج\",\"crowdId\":\"147aa56c1df5122872d50d9b0550b522\",\"zoom\":18.0,\"location\":{\"x\":45.372919227459114,\"y\":38.309401047565565}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7139136,
+     38.2237778
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات ",
+    "address": "آذربایجان شرقی، شهرستان شبستر",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "edba5f17ca54db1af4642290529bb078",
+    "poi_id": "poi_7771796",
+    "neshan_url": "https://neshan.org/maps/places/edba5f17ca54db1af4642290529bb078",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7771796",
+     "title": "اداره مخابرات ",
+     "subtitle": "آذربایجان شرقی، شهرستان شبستر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.713913582494285,
+      "y": 38.2237777646864
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "edba5f17ca54db1af4642290529bb078",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات \",\"crowdId\":\"edba5f17ca54db1af4642290529bb078\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.713913582494285,\"y\":38.2237777646864}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات \",\"location\":{\"x\":45.713913582494285,\"y\":38.2237777646864},\"crowdId\":\"edba5f17ca54db1af4642290529bb078\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات \",\"crowdId\":\"edba5f17ca54db1af4642290529bb078\",\"zoom\":18.0,\"location\":{\"x\":45.713913582494285,\"y\":38.2237777646864}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7296524,
+     38.2124947
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بنیس",
+    "address": "آذربایجان شرقی، شهرستان شبستر",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "95a3eadff0db5d8d8cb88f4674e11384",
+    "poi_id": "poi_7115477",
+    "neshan_url": "https://neshan.org/maps/places/95a3eadff0db5d8d8cb88f4674e11384",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7115477",
+     "title": "مخابرات بنیس",
+     "subtitle": "آذربایجان شرقی، شهرستان شبستر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.72965239388233,
+      "y": 38.21249466056779
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "95a3eadff0db5d8d8cb88f4674e11384",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بنیس\",\"crowdId\":\"95a3eadff0db5d8d8cb88f4674e11384\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.72965239388233,\"y\":38.21249466056779}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بنیس\",\"location\":{\"x\":45.72965239388233,\"y\":38.21249466056779},\"crowdId\":\"95a3eadff0db5d8d8cb88f4674e11384\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بنیس\",\"crowdId\":\"95a3eadff0db5d8d8cb88f4674e11384\",\"zoom\":18.0,\"location\":{\"x\":45.72965239388233,\"y\":38.21249466056779}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7022805,
+     38.1806896
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شبستر",
+    "address": "آذربایجان شرقی، شبستر، بزرگراه شبستر - سلماس، بلوار امام خمینی، فجر",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "34b57c067c38c016cdba4c44ea9142c5",
+    "poi_id": "poi_5868276",
+    "neshan_url": "https://neshan.org/maps/places/34b57c067c38c016cdba4c44ea9142c5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5868276",
+     "title": "اداره مخابرات شبستر",
+     "subtitle": "آذربایجان شرقی، شبستر، بزرگراه شبستر - سلماس، بلوار امام خمینی، فجر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.70228047758552,
+      "y": 38.18068959200456
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "34b57c067c38c016cdba4c44ea9142c5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شبستر\",\"crowdId\":\"34b57c067c38c016cdba4c44ea9142c5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.70228047758552,\"y\":38.18068959200456}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شبستر\",\"location\":{\"x\":45.70228047758552,\"y\":38.18068959200456},\"crowdId\":\"34b57c067c38c016cdba4c44ea9142c5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شبستر\",\"crowdId\":\"34b57c067c38c016cdba4c44ea9142c5\",\"zoom\":18.0,\"location\":{\"x\":45.70228047758552,\"y\":38.18068959200456}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.7053972,
+     38.1789345
+    ]
+   },
+   "properties": {
+    "name": "مرکز ارتباطات زیرساخت مخابرات",
+    "address": "آذربایجان شرقی، شبستر، بزرگراه شبستر - سلماس، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Shabestar",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d93b8e3380ecc0a7eb04e35c251e973f",
+    "poi_id": "poi_5900411",
+    "neshan_url": "https://neshan.org/maps/places/d93b8e3380ecc0a7eb04e35c251e973f",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5900411",
+     "title": "مرکز ارتباطات زیرساخت مخابرات",
+     "subtitle": "آذربایجان شرقی، شبستر، بزرگراه شبستر - سلماس، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.70539721895841,
+      "y": 38.17893451780056
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d93b8e3380ecc0a7eb04e35c251e973f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز ارتباطات زیرساخت مخابرات\",\"crowdId\":\"d93b8e3380ecc0a7eb04e35c251e973f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.70539721895841,\"y\":38.17893451780056}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز ارتباطات زیرساخت مخابرات\",\"location\":{\"x\":45.70539721895841,\"y\":38.17893451780056},\"crowdId\":\"d93b8e3380ecc0a7eb04e35c251e973f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز ارتباطات زیرساخت مخابرات\",\"crowdId\":\"d93b8e3380ecc0a7eb04e35c251e973f\",\"zoom\":18.0,\"location\":{\"x\":45.70539721895841,\"y\":38.17893451780056}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

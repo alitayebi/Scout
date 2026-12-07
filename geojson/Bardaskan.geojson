@@ -1,0 +1,451 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bardaskan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.823Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.7960676,
+     35.3296832
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کلاته جمعه",
+    "address": "خراسان رضوی، شهرستان بردسکن، بخش انابد",
+    "address_city": null,
+    "county": "Bardaskan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b3562da0ffa706b473713e92f86f7476",
+    "poi_id": "poi_1221251",
+    "neshan_url": "https://neshan.org/maps/places/b3562da0ffa706b473713e92f86f7476",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1221251",
+     "title": "مخابرات کلاته جمعه",
+     "subtitle": "خراسان رضوی، شهرستان بردسکن، بخش انابد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.79606760803486,
+      "y": 35.32968315586194
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b3562da0ffa706b473713e92f86f7476",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کلاته جمعه\",\"crowdId\":\"b3562da0ffa706b473713e92f86f7476\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.79606760803486,\"y\":35.32968315586194}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کلاته جمعه\",\"location\":{\"x\":57.79606760803486,\"y\":35.32968315586194},\"crowdId\":\"b3562da0ffa706b473713e92f86f7476\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کلاته جمعه\",\"crowdId\":\"b3562da0ffa706b473713e92f86f7476\",\"zoom\":18.0,\"location\":{\"x\":57.79606760803486,\"y\":35.32968315586194}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.9406746,
+     35.3785519
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هدک ",
+    "address": "خراسان رضوی، شهرستان بردسکن",
+    "address_city": null,
+    "county": "Bardaskan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3e0595bfffe50c4a5aaf9a3ec67ee854",
+    "poi_id": "poi_5978137",
+    "neshan_url": "https://neshan.org/maps/places/3e0595bfffe50c4a5aaf9a3ec67ee854",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5978137",
+     "title": "مخابرات هدک ",
+     "subtitle": "خراسان رضوی، شهرستان بردسکن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.94067464170916,
+      "y": 35.37855188464264
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3e0595bfffe50c4a5aaf9a3ec67ee854",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هدک \",\"crowdId\":\"3e0595bfffe50c4a5aaf9a3ec67ee854\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.94067464170916,\"y\":35.37855188464264}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هدک \",\"location\":{\"x\":57.94067464170916,\"y\":35.37855188464264},\"crowdId\":\"3e0595bfffe50c4a5aaf9a3ec67ee854\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هدک \",\"crowdId\":\"3e0595bfffe50c4a5aaf9a3ec67ee854\",\"zoom\":18.0,\"location\":{\"x\":57.94067464170916,\"y\":35.37855188464264}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.9658466,
+     35.2573636
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، بردسکن، قایم",
+    "address_city": null,
+    "county": "Bardaskan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "34f91994ffe749975fa2c5aa8e749ed7",
+    "poi_id": "poi_521170",
+    "neshan_url": "https://neshan.org/maps/places/34f91994ffe749975fa2c5aa8e749ed7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_521170",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، بردسکن، قایم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.96584658503738,
+      "y": 35.25736364288004
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "34f91994ffe749975fa2c5aa8e749ed7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"34f91994ffe749975fa2c5aa8e749ed7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.96584658503738,\"y\":35.25736364288004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":57.96584658503738,\"y\":35.25736364288004,\"valid\":true},\"crowdId\":\"34f91994ffe749975fa2c5aa8e749ed7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"34f91994ffe749975fa2c5aa8e749ed7\",\"zoom\":18.0,\"location\":{\"x\":57.96584658503738,\"y\":35.25736364288004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.9241838,
+     35.1317507
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زنگینه",
+    "address": "خراسان رضوی، شهرستان بردسکن، بخش شهرآباد، شهید توکلی، مالک اشتر",
+    "address_city": null,
+    "county": "Bardaskan",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "021785a94cb97eb7a1acf2134101df72",
+    "poi_id": "poi_6004091",
+    "neshan_url": "https://neshan.org/maps/places/021785a94cb97eb7a1acf2134101df72",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6004091",
+     "title": "مخابرات زنگینه",
+     "subtitle": "خراسان رضوی، شهرستان بردسکن، بخش شهرآباد، شهید توکلی، مالک اشتر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.92418383175058,
+      "y": 35.131750719632
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "021785a94cb97eb7a1acf2134101df72",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زنگینه\",\"crowdId\":\"021785a94cb97eb7a1acf2134101df72\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.92418383175058,\"y\":35.131750719632}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زنگینه\",\"crowdId\":\"021785a94cb97eb7a1acf2134101df72\",\"zoom\":18.0,\"location\":{\"x\":57.92418383175058,\"y\":35.131750719632}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

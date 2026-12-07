@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "name": "Golpayegan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.883Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.4052136,
+     33.4979176
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای سراود",
+    "address": "استان اصفهان، شهرستان گلپایگان، گلپایگان اصفهان، شهدا",
+    "address_city": null,
+    "county": "Golpayegan",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4f9f4eb988329212e5e44a57f53896f6",
+    "poi_id": "poi_6764299",
+    "neshan_url": "https://neshan.org/maps/places/4f9f4eb988329212e5e44a57f53896f6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6764299",
+     "title": "مخابرات روستای سراود",
+     "subtitle": "استان اصفهان، شهرستان گلپایگان، گلپایگان اصفهان، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.4052135641735,
+      "y": 33.49791759029459
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4f9f4eb988329212e5e44a57f53896f6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای سراود\",\"crowdId\":\"4f9f4eb988329212e5e44a57f53896f6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.4052135641735,\"y\":33.49791759029459}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای سراود\",\"crowdId\":\"4f9f4eb988329212e5e44a57f53896f6\",\"zoom\":18.0,\"location\":{\"x\":50.4052135641735,\"y\":33.49791759029459}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

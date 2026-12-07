@@ -1,0 +1,472 @@
+{
+ "type": "FeatureCollection",
+ "name": "Miandorud",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.829Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2141562,
+     36.6292435
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اسلام آباد",
+    "address": "مازندران، شهرستان میاندورود، جاده اسلام اباد، جاده گهرباران",
+    "address_city": null,
+    "county": "Miandorud",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/071/1108621_4182929_Thumbnail.jpeg"
+    ],
+    "hash_id": "071749b80fc2b7a5e33f044b3e361b22",
+    "poi_id": "poi_6764651",
+    "neshan_url": "https://neshan.org/maps/places/071749b80fc2b7a5e33f044b3e361b22",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6764651",
+     "title": "مخابرات اسلام آباد",
+     "subtitle": "مازندران، شهرستان میاندورود، جاده اسلام اباد، جاده گهرباران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.21415615804873,
+      "y": 36.629243477368576
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "071749b80fc2b7a5e33f044b3e361b22",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/071/1108621_4182929_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اسلام آباد\",\"crowdId\":\"071749b80fc2b7a5e33f044b3e361b22\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.21415615804873,\"y\":36.629243477368576,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اسلام آباد\",\"location\":{\"x\":53.21415615804873,\"y\":36.629243477368576,\"valid\":true},\"crowdId\":\"071749b80fc2b7a5e33f044b3e361b22\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اسلام آباد\",\"crowdId\":\"071749b80fc2b7a5e33f044b3e361b22\",\"zoom\":18.0,\"location\":{\"x\":53.21415615804873,\"y\":36.629243477368576,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2028688,
+     36.7612929
+    ]
+   },
+   "properties": {
+    "name": "مخابرات طبقده",
+    "address": "مازندران، شهرستان میاندورود، بخش گهرباران، جاده گهرباران، امداد، فن اوری",
+    "address_city": null,
+    "county": "Miandorud",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "585ffea8a3d437ec1bdd02db51f97e1a",
+    "poi_id": "poi_7465675",
+    "neshan_url": "https://neshan.org/maps/places/585ffea8a3d437ec1bdd02db51f97e1a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7465675",
+     "title": "مخابرات طبقده",
+     "subtitle": "مازندران، شهرستان میاندورود، بخش گهرباران، جاده گهرباران، امداد، فن اوری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.202868837583495,
+      "y": 36.76129285241464
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "585ffea8a3d437ec1bdd02db51f97e1a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات طبقده\",\"crowdId\":\"585ffea8a3d437ec1bdd02db51f97e1a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.202868837583495,\"y\":36.76129285241464,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات طبقده\",\"location\":{\"x\":53.202868837583495,\"y\":36.76129285241464,\"valid\":true},\"crowdId\":\"585ffea8a3d437ec1bdd02db51f97e1a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات طبقده\",\"crowdId\":\"585ffea8a3d437ec1bdd02db51f97e1a\",\"zoom\":18.0,\"location\":{\"x\":53.202868837583495,\"y\":36.76129285241464,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1958093,
+     36.6754326
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستایی",
+    "address": "مازندران، شهرستان میاندورود، بخش گهرباران، جاده گهرباران، جاده ورکلا",
+    "address_city": null,
+    "county": "Miandorud",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/0da/2163725_9438334_Thumbnail.jpeg"
+    ],
+    "hash_id": "0dad63ac445a63fa69ad21f618447302",
+    "poi_id": "poi_7575022",
+    "neshan_url": "https://neshan.org/maps/places/0dad63ac445a63fa69ad21f618447302",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7575022",
+     "title": "مرکز مخابرات روستایی",
+     "subtitle": "مازندران، شهرستان میاندورود، بخش گهرباران، جاده گهرباران، جاده ورکلا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.19580931464956,
+      "y": 36.67543262700326
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0dad63ac445a63fa69ad21f618447302",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0da/2163725_9438334_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستایی\",\"crowdId\":\"0dad63ac445a63fa69ad21f618447302\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.19580931464956,\"y\":36.67543262700326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات روستایی\",\"location\":{\"x\":53.19580931464956,\"y\":36.67543262700326,\"valid\":true},\"crowdId\":\"0dad63ac445a63fa69ad21f618447302\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستایی\",\"crowdId\":\"0dad63ac445a63fa69ad21f618447302\",\"zoom\":18.0,\"location\":{\"x\":53.19580931464956,\"y\":36.67543262700326,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.214157,
+     36.5952851
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سورک",
+    "address": "مازندران، سورک، نکا - ساری، شهید بهشتی",
+    "address_city": null,
+    "county": "Miandorud",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "eb6d60b9d9add8cb4c6b634f73a4bf36",
+    "poi_id": "poi_2158095",
+    "neshan_url": "https://neshan.org/maps/places/eb6d60b9d9add8cb4c6b634f73a4bf36",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.713Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2158095",
+     "title": "اداره مخابرات سورک",
+     "subtitle": "مازندران، سورک، نکا - ساری، شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.21415703111706,
+      "y": 36.59528507595224
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eb6d60b9d9add8cb4c6b634f73a4bf36",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سورک\",\"crowdId\":\"eb6d60b9d9add8cb4c6b634f73a4bf36\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.21415703111706,\"y\":36.59528507595224}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سورک\",\"crowdId\":\"eb6d60b9d9add8cb4c6b634f73a4bf36\",\"zoom\":18.0,\"location\":{\"x\":53.21415703111706,\"y\":36.59528507595224}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

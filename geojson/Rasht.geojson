@@ -1,0 +1,2450 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rasht",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.764Z",
+  "feature_count": 20
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6595419,
+     37.3902667
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات خمام",
+    "address": "گیلان، خمام، امام خمینی، چمساز",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981334424093",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "979eccb3cc383b20bd6de08aaacb86c4",
+    "poi_id": "poi_228743",
+    "neshan_url": "https://neshan.org/maps/places/979eccb3cc383b20bd6de08aaacb86c4",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_228743",
+     "title": "اداره مخابرات خمام",
+     "subtitle": "گیلان، خمام، امام خمینی، چمساز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.6595419,
+      "y": 37.39026669999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "979eccb3cc383b20bd6de08aaacb86c4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات خمام\",\"crowdId\":\"979eccb3cc383b20bd6de08aaacb86c4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.6595419,\"y\":37.39026669999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981334424093\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات خمام\",\"location\":{\"x\":49.6595419,\"y\":37.39026669999999},\"crowdId\":\"979eccb3cc383b20bd6de08aaacb86c4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات خمام\",\"crowdId\":\"979eccb3cc383b20bd6de08aaacb86c4\",\"zoom\":18.0,\"location\":{\"x\":49.6595419,\"y\":37.39026669999999}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7127105,
+     37.3916909
+    ]
+   },
+   "properties": {
+    "name": "مخابرات تسیه",
+    "address": "گیلان، شهرستان رشت، بخش خمام، خمام - خشکبیجار، نادر نژادی، جاده روستای تسیه",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/e78/294095_703196_Thumbnail.jpeg"
+    ],
+    "hash_id": "9b1ec2b80f3f0610f82307943ef75db3",
+    "poi_id": "poi_5993284",
+    "neshan_url": "https://neshan.org/maps/places/9b1ec2b80f3f0610f82307943ef75db3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5993284",
+     "title": "مخابرات تسیه",
+     "subtitle": "گیلان، شهرستان رشت، بخش خمام، خمام - خشکبیجار، نادر نژادی، جاده روستای تسیه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.71271054884523,
+      "y": 37.39169093598706
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9b1ec2b80f3f0610f82307943ef75db3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e78/294095_703196_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات تسیه\",\"crowdId\":\"9b1ec2b80f3f0610f82307943ef75db3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.71271054884523,\"y\":37.39169093598706}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات تسیه\",\"location\":{\"x\":49.71271054884523,\"y\":37.39169093598706},\"crowdId\":\"9b1ec2b80f3f0610f82307943ef75db3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات تسیه\",\"crowdId\":\"9b1ec2b80f3f0610f82307943ef75db3\",\"zoom\":18.0,\"location\":{\"x\":49.71271054884523,\"y\":37.39169093598706}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6330967,
+     37.3265853
+    ]
+   },
+   "properties": {
+    "name": "تربیت بدنی شرکت مخابرات",
+    "address": "گیلان، شهرستان رشت، رشت - انزلی، شهید محمود اخوند زاده",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b1fb2bf7e385314bc64be35f1fa6c6af",
+    "poi_id": "poi_932790",
+    "neshan_url": "https://neshan.org/maps/places/b1fb2bf7e385314bc64be35f1fa6c6af",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_932790",
+     "title": "تربیت بدنی شرکت مخابرات",
+     "subtitle": "گیلان، شهرستان رشت، رشت - انزلی، شهید محمود اخوند زاده",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.633096715101736,
+      "y": 37.32658532616942
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b1fb2bf7e385314bc64be35f1fa6c6af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"تربیت بدنی شرکت مخابرات\",\"crowdId\":\"b1fb2bf7e385314bc64be35f1fa6c6af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.633096715101736,\"y\":37.32658532616942}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تربیت بدنی شرکت مخابرات\",\"location\":{\"x\":49.633096715101736,\"y\":37.32658532616942},\"crowdId\":\"b1fb2bf7e385314bc64be35f1fa6c6af\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تربیت بدنی شرکت مخابرات\",\"crowdId\":\"b1fb2bf7e385314bc64be35f1fa6c6af\",\"zoom\":18.0,\"location\":{\"x\":49.633096715101736,\"y\":37.32658532616942}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6023844,
+     37.419658
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، شهرستان رشت، بخش خمام، شهید لطفی، مخابرات",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56538155_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56538155_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، شهرستان رشت، بخش خمام، شهید لطفی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.602384400000005,
+      "y": 37.41965795
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.602384400000005,\"y\":37.41965795,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.602384400000005,\"y\":37.41965795,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.602384400000005,\"y\":37.41965795,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6400788,
+     37.3553696
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، شهرستان رشت، بخش خمام، رشت - انزلی، شهدا، مخابرات",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56923093_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56923093_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، شهرستان رشت، بخش خمام، رشت - انزلی، شهدا، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.64007876026438,
+      "y": 37.35536962892469
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.64007876026438,\"y\":37.35536962892469,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.64007876026438,\"y\":37.35536962892469,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.64007876026438,\"y\":37.35536962892469,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5901671,
+     37.2925644
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات",
+    "address": "گیلان، رشت، بلوار گلسار (محله بوسار)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0b8/556986_1629217_Thumbnail.jpeg"
+    ],
+    "hash_id": "0b85830e3a8989c43f2f910a4662f5b2",
+    "poi_id": "poi_525053",
+    "neshan_url": "https://neshan.org/maps/places/0b85830e3a8989c43f2f910a4662f5b2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_525053",
+     "title": "شرکت مخابرات",
+     "subtitle": "گیلان، رشت، بلوار گلسار (محله بوسار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.59016705713487,
+      "y": 37.29256442271375
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0b85830e3a8989c43f2f910a4662f5b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0b8/556986_1629217_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات\",\"crowdId\":\"0b85830e3a8989c43f2f910a4662f5b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.59016705713487,\"y\":37.29256442271375,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"location\":{\"x\":49.59016705713487,\"y\":37.29256442271375,\"valid\":true},\"crowdId\":\"0b85830e3a8989c43f2f910a4662f5b2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"crowdId\":\"0b85830e3a8989c43f2f910a4662f5b2\",\"zoom\":18.0,\"location\":{\"x\":49.59016705713487,\"y\":37.29256442271375,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6125744,
+     37.2497894
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید روبیانی",
+    "address": "گیلان، رشت، بلوار امام خمینی، شریعت، فروردین (محله باهنر)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981333605000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "294b60efd67ba995a622d785bfdcc01f",
+    "poi_id": "poi_6263325",
+    "neshan_url": "https://neshan.org/maps/places/294b60efd67ba995a622d785bfdcc01f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6263325",
+     "title": "مرکز مخابرات شهید روبیانی",
+     "subtitle": "گیلان، رشت، بلوار امام خمینی، شریعت، فروردین (محله باهنر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.61257437275559,
+      "y": 37.24978937444388
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "294b60efd67ba995a622d785bfdcc01f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید روبیانی\",\"crowdId\":\"294b60efd67ba995a622d785bfdcc01f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.61257437275559,\"y\":37.24978937444388,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981333605000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید روبیانی\",\"location\":{\"x\":49.61257437275559,\"y\":37.24978937444388,\"valid\":true},\"crowdId\":\"294b60efd67ba995a622d785bfdcc01f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید روبیانی\",\"crowdId\":\"294b60efd67ba995a622d785bfdcc01f\",\"zoom\":18.0,\"location\":{\"x\":49.61257437275559,\"y\":37.24978937444388,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6033587,
+     37.3021604
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات مرکز ۷ شهید محبی",
+    "address": "گیلان، رشت، بلوار شهید انصاری، ولی عصر 1 (شهرک بهشتی)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01333737177",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.1,
+    "votes": "8 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/ac3/86372_192365_Thumbnail.jpeg"
+    ],
+    "hash_id": "ac30c817e30707b928474e743167583b",
+    "poi_id": "poi_5638512",
+    "neshan_url": "https://neshan.org/maps/places/ac30c817e30707b928474e743167583b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5638512",
+     "title": "مدیریت مخابرات مرکز ۷ شهید محبی",
+     "subtitle": "گیلان، رشت، بلوار شهید انصاری، ولی عصر 1 (شهرک بهشتی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.6033587,
+      "y": 37.3021604
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ac30c817e30707b928474e743167583b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.1,
+      "vote": "8 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/ac3/86372_192365_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات مرکز ۷ شهید محبی\",\"crowdId\":\"ac30c817e30707b928474e743167583b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.6033587,\"y\":37.3021604,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01333737177\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات مرکز ۷ شهید محبی\",\"location\":{\"x\":49.6033587,\"y\":37.3021604,\"valid\":true},\"crowdId\":\"ac30c817e30707b928474e743167583b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات مرکز ۷ شهید محبی\",\"crowdId\":\"ac30c817e30707b928474e743167583b\",\"zoom\":18.0,\"location\":{\"x\":49.6033587,\"y\":37.3021604,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.594601,
+     37.2684426
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهرستان رشت مرکز شهید قندی3",
+    "address": "گیلان، رشت، بلوار امام خمینی (محله فرهنگ)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/29f/4028567_14995142_Thumbnail.jpeg"
+    ],
+    "hash_id": "29f31a8304ee85e773dee8457ff81af7",
+    "poi_id": "poi_7037725",
+    "neshan_url": "https://neshan.org/maps/places/29f31a8304ee85e773dee8457ff81af7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7037725",
+     "title": "مدیریت مخابرات شهرستان رشت مرکز شهید قندی3",
+     "subtitle": "گیلان، رشت، بلوار امام خمینی (محله فرهنگ)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.59460099812953,
+      "y": 37.26844259416842
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "29f31a8304ee85e773dee8457ff81af7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/29f/4028567_14995142_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهرستان رشت مرکز شهید قندی3\",\"crowdId\":\"29f31a8304ee85e773dee8457ff81af7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.59460099812953,\"y\":37.26844259416842,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان رشت مرکز شهید قندی3\",\"location\":{\"x\":49.59460099812953,\"y\":37.26844259416842,\"valid\":true},\"crowdId\":\"29f31a8304ee85e773dee8457ff81af7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهرستان رشت مرکز شهید قندی3\",\"crowdId\":\"29f31a8304ee85e773dee8457ff81af7\",\"zoom\":18.0,\"location\":{\"x\":49.59460099812953,\"y\":37.26844259416842,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6558216,
+     37.2806579
+    ]
+   },
+   "properties": {
+    "name": "مركز مخابرات لچه گوراب",
+    "address": "گیلان، شهرستان رشت، بلوار امام رضا، اقا دو برادران",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e7eeafc018aa9a753123530136af0edb",
+    "poi_id": "poi_6647952",
+    "neshan_url": "https://neshan.org/maps/places/e7eeafc018aa9a753123530136af0edb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6647952",
+     "title": "مركز مخابرات لچه گوراب",
+     "subtitle": "گیلان، شهرستان رشت، بلوار امام رضا، اقا دو برادران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.6558215636146,
+      "y": 37.28065791945001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e7eeafc018aa9a753123530136af0edb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مركز مخابرات لچه گوراب\",\"crowdId\":\"e7eeafc018aa9a753123530136af0edb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.6558215636146,\"y\":37.28065791945001,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مركز مخابرات لچه گوراب\",\"location\":{\"x\":49.6558215636146,\"y\":37.28065791945001,\"valid\":true},\"crowdId\":\"e7eeafc018aa9a753123530136af0edb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مركز مخابرات لچه گوراب\",\"crowdId\":\"e7eeafc018aa9a753123530136af0edb\",\"zoom\":18.0,\"location\":{\"x\":49.6558215636146,\"y\":37.28065791945001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6162257,
+     37.2816126
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید فلاح محمدی(۸)",
+    "address": "گیلان، رشت، بلوار شهدا، حسینی (محله فلسطین)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981333855858",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/074/1718918_7143195_Thumbnail.jpeg"
+    ],
+    "hash_id": "074f191f43d68c01c5973f34313074a8",
+    "poi_id": "poi_7237253",
+    "neshan_url": "https://neshan.org/maps/places/074f191f43d68c01c5973f34313074a8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7237253",
+     "title": "مرکز مخابرات شهید فلاح محمدی(۸)",
+     "subtitle": "گیلان، رشت، بلوار شهدا، حسینی (محله فلسطین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.616225715726614,
+      "y": 37.28161260019987
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "074f191f43d68c01c5973f34313074a8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/074/1718918_7143195_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید فلاح محمدی(۸)\",\"crowdId\":\"074f191f43d68c01c5973f34313074a8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.616225715726614,\"y\":37.28161260019987,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981333855858\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید فلاح محمدی(۸)\",\"location\":{\"x\":49.616225715726614,\"y\":37.28161260019987,\"valid\":true},\"crowdId\":\"074f191f43d68c01c5973f34313074a8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید فلاح محمدی(۸)\",\"crowdId\":\"074f191f43d68c01c5973f34313074a8\",\"zoom\":18.0,\"location\":{\"x\":49.616225715726614,\"y\":37.28161260019987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6166916,
+     37.1702638
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر صنعتی",
+    "address": "گیلان، شهرستان رشت، چهار راه کانال، صنعت 2، سوم",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "767b91def1e16385d4e1d30229b20e2a",
+    "poi_id": "poi_1762705",
+    "neshan_url": "https://neshan.org/maps/places/767b91def1e16385d4e1d30229b20e2a",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1762705",
+     "title": "مخابرات شهر صنعتی",
+     "subtitle": "گیلان، شهرستان رشت، چهار راه کانال، صنعت 2، سوم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.61669161674369,
+      "y": 37.17026384632442
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "767b91def1e16385d4e1d30229b20e2a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر صنعتی\",\"crowdId\":\"767b91def1e16385d4e1d30229b20e2a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.61669161674369,\"y\":37.17026384632442,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر صنعتی\",\"location\":{\"x\":49.61669161674369,\"y\":37.17026384632442,\"valid\":true},\"crowdId\":\"767b91def1e16385d4e1d30229b20e2a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر صنعتی\",\"crowdId\":\"767b91def1e16385d4e1d30229b20e2a\",\"zoom\":18.0,\"location\":{\"x\":49.61669161674369,\"y\":37.17026384632442,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.559476,
+     37.2745291
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شماره 5",
+    "address": "گیلان، رشت، میدان شهدای گمنام (محله شهریاران)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01333512021",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/453/553830_1616566_Thumbnail.jpeg"
+    ],
+    "hash_id": "453d57000f9a875f5a5f1341eb41aa1e",
+    "poi_id": "poi_303642",
+    "neshan_url": "https://neshan.org/maps/places/453d57000f9a875f5a5f1341eb41aa1e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_303642",
+     "title": "مرکز مخابرات شماره 5",
+     "subtitle": "گیلان، رشت، میدان شهدای گمنام (محله شهریاران)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.559475965118594,
+      "y": 37.274529094809004
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "453d57000f9a875f5a5f1341eb41aa1e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/453/553830_1616566_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شماره 5\",\"crowdId\":\"453d57000f9a875f5a5f1341eb41aa1e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.559475965118594,\"y\":37.274529094809004,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01333512021\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 5\",\"location\":{\"x\":49.559475965118594,\"y\":37.274529094809004,\"valid\":true},\"crowdId\":\"453d57000f9a875f5a5f1341eb41aa1e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 5\",\"crowdId\":\"453d57000f9a875f5a5f1341eb41aa1e\",\"zoom\":18.0,\"location\":{\"x\":49.559475965118594,\"y\":37.274529094809004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5811895,
+     37.3074058
+    ]
+   },
+   "properties": {
+    "name": "اماکن رفاهی مخابرات رشت",
+    "address": "گیلان، رشت، بلوار گیلان، خیابان 163 (محله گلسار)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5ad66bf8d9b7079af2c1e76dd48b69be",
+    "poi_id": "poi_557686",
+    "neshan_url": "https://neshan.org/maps/places/5ad66bf8d9b7079af2c1e76dd48b69be",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_557686",
+     "title": "اماکن رفاهی مخابرات رشت",
+     "subtitle": "گیلان، رشت، بلوار گیلان، خیابان 163 (محله گلسار)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 49.5811895,
+      "y": 37.3074058
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "5ad66bf8d9b7079af2c1e76dd48b69be",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"اماکن رفاهی مخابرات رشت\",\"crowdId\":\"5ad66bf8d9b7079af2c1e76dd48b69be\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.5811895,\"y\":37.3074058,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اماکن رفاهی مخابرات رشت\",\"location\":{\"x\":49.5811895,\"y\":37.3074058,\"valid\":true},\"crowdId\":\"5ad66bf8d9b7079af2c1e76dd48b69be\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اماکن رفاهی مخابرات رشت\",\"crowdId\":\"5ad66bf8d9b7079af2c1e76dd48b69be\",\"zoom\":19.0,\"location\":{\"x\":49.5811895,\"y\":37.3074058,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5663089,
+     37.2646043
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای شهید بهشتی مخابرات",
+    "address": "گیلان، رشت، بلوار شهید بهشتی، استقامت دوم، گلها (شهرک شهید مفتح)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/362/1544663_6300698_Thumbnail.jpeg"
+    ],
+    "hash_id": "362877075188c9ea6691a68a28913b88",
+    "poi_id": "poi_288464",
+    "neshan_url": "https://neshan.org/maps/places/362877075188c9ea6691a68a28913b88",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_288464",
+     "title": "مهمانسرای شهید بهشتی مخابرات",
+     "subtitle": "گیلان، رشت، بلوار شهید بهشتی، استقامت دوم، گلها (شهرک شهید مفتح)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 49.566308885830125,
+      "y": 37.264604337998136
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "362877075188c9ea6691a68a28913b88",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/362/1544663_6300698_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای شهید بهشتی مخابرات\",\"crowdId\":\"362877075188c9ea6691a68a28913b88\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.566308885830125,\"y\":37.264604337998136,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای شهید بهشتی مخابرات\",\"location\":{\"x\":49.566308885830125,\"y\":37.264604337998136,\"valid\":true},\"crowdId\":\"362877075188c9ea6691a68a28913b88\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای شهید بهشتی مخابرات\",\"crowdId\":\"362877075188c9ea6691a68a28913b88\",\"zoom\":19.0,\"location\":{\"x\":49.566308885830125,\"y\":37.264604337998136,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.58343,
+     37.2793324
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شماره 2 رشت ساختمان شهدا",
+    "address": "گیلان، رشت، استادسرا، نشاط (محله استاد سرا)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01312240010",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "8b73744ae0623595ccc6ea5f2c5fb3d8",
+    "poi_id": "poi_725335",
+    "neshan_url": "https://neshan.org/maps/places/8b73744ae0623595ccc6ea5f2c5fb3d8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_725335",
+     "title": "مرکز مخابرات شماره 2 رشت ساختمان شهدا",
+     "subtitle": "گیلان، رشت، استادسرا، نشاط (محله استاد سرا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.58342999999999,
+      "y": 37.2793324
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8b73744ae0623595ccc6ea5f2c5fb3d8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شماره 2 رشت ساختمان شهدا\",\"crowdId\":\"8b73744ae0623595ccc6ea5f2c5fb3d8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.58342999999999,\"y\":37.2793324,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01312240010\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 2 رشت ساختمان شهدا\",\"location\":{\"x\":49.58342999999999,\"y\":37.2793324,\"valid\":true},\"crowdId\":\"8b73744ae0623595ccc6ea5f2c5fb3d8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 2 رشت ساختمان شهدا\",\"crowdId\":\"8b73744ae0623595ccc6ea5f2c5fb3d8\",\"zoom\":18.0,\"location\":{\"x\":49.58342999999999,\"y\":37.2793324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6135291,
+     37.2492947
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات 6",
+    "address": "گیلان، رشت، بلوار امام خمینی (محله باهنر)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "9838b87f686d0f0a2e7e4cbcf8d135e4",
+    "poi_id": "poi_5656249",
+    "neshan_url": "https://neshan.org/maps/places/9838b87f686d0f0a2e7e4cbcf8d135e4",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5656249",
+     "title": "مرکز مخابرات 6",
+     "subtitle": "گیلان، رشت، بلوار امام خمینی (محله باهنر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.61352911305775,
+      "y": 37.24929465825027
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9838b87f686d0f0a2e7e4cbcf8d135e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات 6\",\"crowdId\":\"9838b87f686d0f0a2e7e4cbcf8d135e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.61352911305775,\"y\":37.24929465825027,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات 6\",\"location\":{\"x\":49.61352911305775,\"y\":37.24929465825027,\"valid\":true},\"crowdId\":\"9838b87f686d0f0a2e7e4cbcf8d135e4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات 6\",\"crowdId\":\"9838b87f686d0f0a2e7e4cbcf8d135e4\",\"zoom\":18.0,\"location\":{\"x\":49.61352911305775,\"y\":37.24929465825027,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5797784,
+     37.2765632
+    ]
+   },
+   "properties": {
+    "name": "دفتر فروش اینترنت مخابرات استان گیلان (آشنای اول)",
+    "address": "گیلان، رشت، سبزه میدان (محله سبزه میدان)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "خدمات نرم‌افزاری",
+    "category_id": "software",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ce1ac25922492c19ea9efc244048eb7e",
+    "poi_id": "poi_8387863",
+    "neshan_url": "https://neshan.org/maps/places/ce1ac25922492c19ea9efc244048eb7e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8387863",
+     "title": "دفتر فروش اینترنت مخابرات استان گیلان (آشنای اول)",
+     "subtitle": "گیلان، رشت، سبزه میدان (محله سبزه میدان)",
+     "category": "place",
+     "type": "software",
+     "location": {
+      "x": 49.579778442995035,
+      "y": 37.27656324890647
+     },
+     "zoom": 18,
+     "iconUri": "64/software.png",
+     "typeTitle": "خدمات نرم‌افزاری",
+     "crowdId": "ce1ac25922492c19ea9efc244048eb7e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/software.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر فروش اینترنت مخابرات استان گیلان (آشنای اول)\",\"crowdId\":\"ce1ac25922492c19ea9efc244048eb7e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.579778442995035,\"y\":37.27656324890647,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر فروش اینترنت مخابرات استان گیلان (آشنای اول)\",\"location\":{\"x\":49.579778442995035,\"y\":37.27656324890647,\"valid\":true},\"crowdId\":\"ce1ac25922492c19ea9efc244048eb7e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر فروش اینترنت مخابرات استان گیلان (آشنای اول)\",\"crowdId\":\"ce1ac25922492c19ea9efc244048eb7e\",\"zoom\":18.0,\"location\":{\"x\":49.579778442995035,\"y\":37.27656324890647,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5755878,
+     37.24229
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شماره 4 رشت (شهید قناد)",
+    "address": "گیلان، رشت، بلوار شهدای مدافع حرم، شهید دکتر طهرانچی، مخابرات اول (شهرک 208 گلها)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01333430000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.2,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "4216c9d97eb6bda5704fe008bfc78602",
+    "poi_id": "poi_276515",
+    "neshan_url": "https://neshan.org/maps/places/4216c9d97eb6bda5704fe008bfc78602",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_276515",
+     "title": "مرکز مخابرات شماره 4 رشت (شهید قناد)",
+     "subtitle": "گیلان، رشت، بلوار شهدای مدافع حرم، شهید دکتر طهرانچی، مخابرات اول (شهرک 208 گلها)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.5755878,
+      "y": 37.242290000000004
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4216c9d97eb6bda5704fe008bfc78602",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.2,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شماره 4 رشت (شهید قناد)\",\"crowdId\":\"4216c9d97eb6bda5704fe008bfc78602\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.5755878,\"y\":37.242290000000004,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01333430000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 4 رشت (شهید قناد)\",\"location\":{\"x\":49.5755878,\"y\":37.242290000000004,\"valid\":true},\"crowdId\":\"4216c9d97eb6bda5704fe008bfc78602\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شماره 4 رشت (شهید قناد)\",\"crowdId\":\"4216c9d97eb6bda5704fe008bfc78602\",\"zoom\":18.0,\"location\":{\"x\":49.5755878,\"y\":37.242290000000004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5919429,
+     37.2701138
+    ]
+   },
+   "properties": {
+    "name": "مهمان سرای قدس شرکت مخابرات گیلان",
+    "address": "گیلان، رشت، امام خمینی، نرجس خانعلی زاده (محله فرهنگ)",
+    "address_city": null,
+    "county": "Rasht",
+    "province": "گیلان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.1,
+    "votes": "7 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fc2/797216_2791747_Thumbnail.jpeg"
+    ],
+    "hash_id": "fc2ac5719ccb586e06f1c78801dc6a08",
+    "poi_id": "poi_1210026",
+    "neshan_url": "https://neshan.org/maps/places/fc2ac5719ccb586e06f1c78801dc6a08",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1210026",
+     "title": "مهمان سرای قدس شرکت مخابرات گیلان",
+     "subtitle": "گیلان، رشت، امام خمینی، نرجس خانعلی زاده (محله فرهنگ)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 49.591942878877305,
+      "y": 37.270113812945645
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "fc2ac5719ccb586e06f1c78801dc6a08",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.1,
+      "vote": "7 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fc2/797216_2791747_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمان سرای قدس شرکت مخابرات گیلان\",\"crowdId\":\"fc2ac5719ccb586e06f1c78801dc6a08\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.591942878877305,\"y\":37.270113812945645,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمان سرای قدس شرکت مخابرات گیلان\",\"location\":{\"x\":49.591942878877305,\"y\":37.270113812945645,\"valid\":true},\"crowdId\":\"fc2ac5719ccb586e06f1c78801dc6a08\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمان سرای قدس شرکت مخابرات گیلان\",\"crowdId\":\"fc2ac5719ccb586e06f1c78801dc6a08\",\"zoom\":19.0,\"location\":{\"x\":49.591942878877305,\"y\":37.270113812945645,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

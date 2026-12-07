@@ -1,0 +1,709 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mahneshan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.802Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6202776,
+     36.5512207
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان زنجان، دندی",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ca88bf4d8db995e7252df26690fcec5c",
+    "poi_id": "poi_5681392",
+    "neshan_url": "https://neshan.org/maps/places/ca88bf4d8db995e7252df26690fcec5c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5681392",
+     "title": "مخابرات",
+     "subtitle": "استان زنجان، دندی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.62027762058204,
+      "y": 36.55122066154447
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ca88bf4d8db995e7252df26690fcec5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"ca88bf4d8db995e7252df26690fcec5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.62027762058204,\"y\":36.55122066154447}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.62027762058204,\"y\":36.55122066154447},\"crowdId\":\"ca88bf4d8db995e7252df26690fcec5c\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"ca88bf4d8db995e7252df26690fcec5c\",\"zoom\":18.0,\"location\":{\"x\":47.62027762058204,\"y\":36.55122066154447}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.4906914,
+     36.6857296
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابراتی قره ناس",
+    "address": "استان زنجان، شهرستان ماه نشان، بخش انگوران",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "85d514c76405b5ee66a3679987fa6f13",
+    "poi_id": "poi_588498",
+    "neshan_url": "https://neshan.org/maps/places/85d514c76405b5ee66a3679987fa6f13",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_588498",
+     "title": "ایستگاه مخابراتی قره ناس",
+     "subtitle": "استان زنجان، شهرستان ماه نشان، بخش انگوران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.4906914391298,
+      "y": 36.68572957027361
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "85d514c76405b5ee66a3679987fa6f13",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابراتی قره ناس\",\"crowdId\":\"85d514c76405b5ee66a3679987fa6f13\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.4906914391298,\"y\":36.68572957027361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی قره ناس\",\"location\":{\"x\":47.4906914391298,\"y\":36.68572957027361,\"valid\":true},\"crowdId\":\"85d514c76405b5ee66a3679987fa6f13\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی قره ناس\",\"crowdId\":\"85d514c76405b5ee66a3679987fa6f13\",\"zoom\":18.0,\"location\":{\"x\":47.4906914391298,\"y\":36.68572957027361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.5310912,
+     36.7117856
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابراتی آلمالو",
+    "address": "استان زنجان، شهرستان ماه نشان",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fc0bc55f040df4e8f04f92c01fa2404b",
+    "poi_id": "poi_524316",
+    "neshan_url": "https://neshan.org/maps/places/fc0bc55f040df4e8f04f92c01fa2404b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_524316",
+     "title": "ایستگاه مخابراتی آلمالو",
+     "subtitle": "استان زنجان، شهرستان ماه نشان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.53109124441898,
+      "y": 36.71178561163802
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fc0bc55f040df4e8f04f92c01fa2404b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابراتی آلمالو\",\"crowdId\":\"fc0bc55f040df4e8f04f92c01fa2404b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.53109124441898,\"y\":36.71178561163802,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی آلمالو\",\"location\":{\"x\":47.53109124441898,\"y\":36.71178561163802,\"valid\":true},\"crowdId\":\"fc0bc55f040df4e8f04f92c01fa2404b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی آلمالو\",\"crowdId\":\"fc0bc55f040df4e8f04f92c01fa2404b\",\"zoom\":18.0,\"location\":{\"x\":47.53109124441898,\"y\":36.71178561163802,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6848856,
+     36.73942
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ماهنشان",
+    "address": "استان زنجان، ماهنشان، جاده ماه نشان",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "468bad8e7758ae57189cc45bdb6b45d9",
+    "poi_id": "poi_5656893",
+    "neshan_url": "https://neshan.org/maps/places/468bad8e7758ae57189cc45bdb6b45d9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5656893",
+     "title": "مخابرات ماهنشان",
+     "subtitle": "استان زنجان، ماهنشان، جاده ماه نشان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.68488561334415,
+      "y": 36.73941996705736
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "468bad8e7758ae57189cc45bdb6b45d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ماهنشان\",\"crowdId\":\"468bad8e7758ae57189cc45bdb6b45d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.68488561334415,\"y\":36.73941996705736,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ماهنشان\",\"location\":{\"x\":47.68488561334415,\"y\":36.73941996705736,\"valid\":true},\"crowdId\":\"468bad8e7758ae57189cc45bdb6b45d9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ماهنشان\",\"crowdId\":\"468bad8e7758ae57189cc45bdb6b45d9\",\"zoom\":18.0,\"location\":{\"x\":47.68488561334415,\"y\":36.73941996705736,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.8494832,
+     36.4235702
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه تلویزیونی",
+    "address": "استان زنجان، شهرستان ماه نشان، بخش انگوران، پل قلعه جوق، شهید سلیمانی",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "c0de55f635b05bf6f4c4999360518184",
+    "poi_id": "poi_300641",
+    "neshan_url": "https://neshan.org/maps/places/c0de55f635b05bf6f4c4999360518184",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_300641",
+     "title": "ایستگاه تلویزیونی",
+     "subtitle": "استان زنجان، شهرستان ماه نشان، بخش انگوران، پل قلعه جوق، شهید سلیمانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.8494832105615,
+      "y": 36.42357020805559
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c0de55f635b05bf6f4c4999360518184",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه تلویزیونی\",\"crowdId\":\"c0de55f635b05bf6f4c4999360518184\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.8494832105615,\"y\":36.42357020805559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه تلویزیونی\",\"location\":{\"x\":47.8494832105615,\"y\":36.42357020805559,\"valid\":true},\"crowdId\":\"c0de55f635b05bf6f4c4999360518184\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه تلویزیونی\",\"crowdId\":\"c0de55f635b05bf6f4c4999360518184\",\"zoom\":18.0,\"location\":{\"x\":47.8494832105615,\"y\":36.42357020805559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.8466192,
+     36.4199795
+    ]
+   },
+   "properties": {
+    "name": "باجه مخابرات (بسته شده)",
+    "address": "استان زنجان، شهرستان ماه نشان، بخش انگوران، شهید سلیمانی",
+    "address_city": null,
+    "county": "Mahneshan",
+    "province": "زنجان",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d538ffe07e9d7d3dfa998199e1f5fb4",
+    "poi_id": "poi_7767664",
+    "neshan_url": "https://neshan.org/maps/places/0d538ffe07e9d7d3dfa998199e1f5fb4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7767664",
+     "title": "باجه مخابرات (بسته شده)",
+     "subtitle": "استان زنجان، شهرستان ماه نشان، بخش انگوران، شهید سلیمانی",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 47.84661922944213,
+      "y": 36.41997954297355
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "0d538ffe07e9d7d3dfa998199e1f5fb4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"باجه مخابرات (بسته شده)\",\"crowdId\":\"0d538ffe07e9d7d3dfa998199e1f5fb4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.84661922944213,\"y\":36.41997954297355,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باجه مخابرات (بسته شده)\",\"location\":{\"x\":47.84661922944213,\"y\":36.41997954297355,\"valid\":true},\"crowdId\":\"0d538ffe07e9d7d3dfa998199e1f5fb4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باجه مخابرات (بسته شده)\",\"crowdId\":\"0d538ffe07e9d7d3dfa998199e1f5fb4\",\"zoom\":18.0,\"location\":{\"x\":47.84661922944213,\"y\":36.41997954297355,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

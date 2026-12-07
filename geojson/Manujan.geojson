@@ -1,0 +1,110 @@
+{
+ "type": "FeatureCollection",
+ "name": "Manujan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.877Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.4173596,
+     27.6875952
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای کندر مخا",
+    "address": "استان کرمان، شهرستان منوجان، بخش آسمینون",
+    "address_city": null,
+    "county": "Manujan",
+    "province": "کرمان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f9275a33c2a7c89698ea964ebd2962c2",
+    "poi_id": "poi_8359619",
+    "neshan_url": "https://neshan.org/maps/places/f9275a33c2a7c89698ea964ebd2962c2",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8359619",
+     "title": "مخابرات روستای کندر مخا",
+     "subtitle": "استان کرمان، شهرستان منوجان، بخش آسمینون",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.417359646211274,
+      "y": 27.68759515493146
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f9275a33c2a7c89698ea964ebd2962c2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای کندر مخا\",\"crowdId\":\"f9275a33c2a7c89698ea964ebd2962c2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.417359646211274,\"y\":27.68759515493146}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای کندر مخا\",\"crowdId\":\"f9275a33c2a7c89698ea964ebd2962c2\",\"zoom\":18.0,\"location\":{\"x\":57.417359646211274,\"y\":27.68759515493146}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

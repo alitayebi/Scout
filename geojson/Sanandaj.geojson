@@ -1,0 +1,1338 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sanandaj",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.779Z",
+  "feature_count": 11
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.8336137,
+     35.28944
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "کردستان، شهرستان سنندج، گرماش",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "33763f1d0123d2e4f85449d0a9f920d5",
+    "poi_id": "poi_6479974",
+    "neshan_url": "https://neshan.org/maps/places/33763f1d0123d2e4f85449d0a9f920d5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6479974",
+     "title": "مخابرات",
+     "subtitle": "کردستان، شهرستان سنندج، گرماش",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 46.83361370259494,
+      "y": 35.28943995280955
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "33763f1d0123d2e4f85449d0a9f920d5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"33763f1d0123d2e4f85449d0a9f920d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.83361370259494,\"y\":35.28943995280955,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.83361370259494,\"y\":35.28943995280955,\"valid\":true},\"crowdId\":\"33763f1d0123d2e4f85449d0a9f920d5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"33763f1d0123d2e4f85449d0a9f920d5\",\"zoom\":18.0,\"location\":{\"x\":46.83361370259494,\"y\":35.28943995280955,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9965232,
+     35.3134898
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "کردستان، سنندج، فلسطین، فردوسی (محله قطارچیان)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5985ad96595bd3f3d25e08524d2c0b81",
+    "poi_id": "poi_1483810",
+    "neshan_url": "https://neshan.org/maps/places/5985ad96595bd3f3d25e08524d2c0b81",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1483810",
+     "title": "اداره مخابرات",
+     "subtitle": "کردستان، سنندج، فلسطین، فردوسی (محله قطارچیان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.99652317550166,
+      "y": 35.31348984126805
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5985ad96595bd3f3d25e08524d2c0b81",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"5985ad96595bd3f3d25e08524d2c0b81\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.99652317550166,\"y\":35.31348984126805,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":46.99652317550166,\"y\":35.31348984126805,\"valid\":true},\"crowdId\":\"5985ad96595bd3f3d25e08524d2c0b81\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"5985ad96595bd3f3d25e08524d2c0b81\",\"zoom\":18.0,\"location\":{\"x\":46.99652317550166,\"y\":35.31348984126805,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9995278,
+     35.2677938
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دکتر هشترودی",
+    "address": "کردستان، سنندج، بلوار زکریای رازی، بلوار 22 بهمن، هشترودی (شهرک بهاران)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c8959b467b9aa22b116cef370a781e78",
+    "poi_id": "poi_1504210",
+    "neshan_url": "https://neshan.org/maps/places/c8959b467b9aa22b116cef370a781e78",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1504210",
+     "title": "مرکز مخابرات دکتر هشترودی",
+     "subtitle": "کردستان، سنندج، بلوار زکریای رازی، بلوار 22 بهمن، هشترودی (شهرک بهاران)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.99952778754374,
+      "y": 35.267793796997424
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c8959b467b9aa22b116cef370a781e78",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دکتر هشترودی\",\"crowdId\":\"c8959b467b9aa22b116cef370a781e78\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.99952778754374,\"y\":35.267793796997424,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دکتر هشترودی\",\"location\":{\"x\":46.99952778754374,\"y\":35.267793796997424,\"valid\":true},\"crowdId\":\"c8959b467b9aa22b116cef370a781e78\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دکتر هشترودی\",\"crowdId\":\"c8959b467b9aa22b116cef370a781e78\",\"zoom\":18.0,\"location\":{\"x\":46.99952778754374,\"y\":35.267793796997424,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0010084,
+     35.2950004
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان کردستان",
+    "address": "کردستان، سنندج، بلوار پاسداران، بلوار جام جم (محله ملت)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08733612621",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.2,
+    "votes": "10 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/552/310641_743671_Thumbnail.jpeg"
+    ],
+    "hash_id": "451d2e7baec650a06fa234ff543c0831",
+    "poi_id": "poi_145994",
+    "neshan_url": "https://neshan.org/maps/places/451d2e7baec650a06fa234ff543c0831",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_145994",
+     "title": "شرکت مخابرات استان کردستان",
+     "subtitle": "کردستان، سنندج، بلوار پاسداران، بلوار جام جم (محله ملت)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.001008399999996,
+      "y": 35.29500039999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "451d2e7baec650a06fa234ff543c0831",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.2,
+      "vote": "10 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/552/310641_743671_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان کردستان\",\"crowdId\":\"451d2e7baec650a06fa234ff543c0831\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.001008399999996,\"y\":35.29500039999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08733612621\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://kurdestan.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات استان کردستان\",\"location\":{\"x\":47.001008399999996,\"y\":35.29500039999999,\"valid\":true},\"crowdId\":\"451d2e7baec650a06fa234ff543c0831\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان کردستان\",\"crowdId\":\"451d2e7baec650a06fa234ff543c0831\",\"zoom\":18.0,\"location\":{\"x\":47.001008399999996,\"y\":35.29500039999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0223051,
+     35.3137157
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شبکه و سخت افزار محدوده عباس آباد پایین",
+    "address": "کردستان، سنندج، بزرگراه حسینی، علی اصغر کردستانی",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "545aaa4fcbca53af78157137645f6f54",
+    "poi_id": "poi_66094",
+    "neshan_url": "https://neshan.org/maps/places/545aaa4fcbca53af78157137645f6f54",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_66094",
+     "title": "مخابرات شبکه و سخت افزار محدوده عباس آباد پایین",
+     "subtitle": "کردستان، سنندج، بزرگراه حسینی، علی اصغر کردستانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.022305100000004,
+      "y": 35.31371569999998
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "545aaa4fcbca53af78157137645f6f54",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شبکه و سخت افزار محدوده عباس آباد پایین\",\"crowdId\":\"545aaa4fcbca53af78157137645f6f54\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.022305100000004,\"y\":35.31371569999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شبکه و سخت افزار محدوده عباس آباد پایین\",\"location\":{\"x\":47.022305100000004,\"y\":35.31371569999998,\"valid\":true},\"crowdId\":\"545aaa4fcbca53af78157137645f6f54\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شبکه و سخت افزار محدوده عباس آباد پایین\",\"crowdId\":\"545aaa4fcbca53af78157137645f6f54\",\"zoom\":18.0,\"location\":{\"x\":47.022305100000004,\"y\":35.31371569999998,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9979283,
+     35.3126664
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "کردستان، سنندج، بلوار کردستان، کوی مطهر 5، کوچ (محله اقا زمان)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "1bf173a79391e07b728b4d9d152acf87",
+    "poi_id": "poi_132029",
+    "neshan_url": "https://neshan.org/maps/places/1bf173a79391e07b728b4d9d152acf87",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_132029",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "کردستان، سنندج، بلوار کردستان، کوی مطهر 5، کوچ (محله اقا زمان)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 46.99792829350177,
+      "y": 35.3126664212345
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "1bf173a79391e07b728b4d9d152acf87",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"1bf173a79391e07b728b4d9d152acf87\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.99792829350177,\"y\":35.3126664212345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":46.99792829350177,\"y\":35.3126664212345,\"valid\":true},\"crowdId\":\"1bf173a79391e07b728b4d9d152acf87\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"1bf173a79391e07b728b4d9d152acf87\",\"zoom\":19.0,\"location\":{\"x\":46.99792829350177,\"y\":35.3126664212345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0024675,
+     35.3095111
+    ]
+   },
+   "properties": {
+    "name": "روژ سیستم نمایندگی فروش اینترنت مخابرات",
+    "address": "کردستان، سنندج، بلوار سید قطب، فلسطین (محله ادب)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "08713291950",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b5112c78ea1c7b341b4035da229f997d",
+    "poi_id": "poi_201357",
+    "neshan_url": "https://neshan.org/maps/places/b5112c78ea1c7b341b4035da229f997d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_201357",
+     "title": "روژ سیستم نمایندگی فروش اینترنت مخابرات",
+     "subtitle": "کردستان، سنندج، بلوار سید قطب، فلسطین (محله ادب)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 47.002467499999995,
+      "y": 35.30951109999999
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "b5112c78ea1c7b341b4035da229f997d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"روژ سیستم نمایندگی فروش اینترنت مخابرات\",\"crowdId\":\"b5112c78ea1c7b341b4035da229f997d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.002467499999995,\"y\":35.30951109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08713291950\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"روژ سیستم نمایندگی فروش اینترنت مخابرات\",\"location\":{\"x\":47.002467499999995,\"y\":35.30951109999999,\"valid\":true},\"crowdId\":\"b5112c78ea1c7b341b4035da229f997d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"روژ سیستم نمایندگی فروش اینترنت مخابرات\",\"crowdId\":\"b5112c78ea1c7b341b4035da229f997d\",\"zoom\":19.0,\"location\":{\"x\":47.002467499999995,\"y\":35.30951109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9980623,
+     35.2954003
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مسکونی مخابرات",
+    "address": "کردستان، سنندج، بلوار جام جم، مهران، سنایی",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bb46b85cb8ae75453727f0fbcc4ef256",
+    "poi_id": "poi_8355756",
+    "neshan_url": "https://neshan.org/maps/places/bb46b85cb8ae75453727f0fbcc4ef256",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8355756",
+     "title": "مجتمع مسکونی مخابرات",
+     "subtitle": "کردستان، سنندج، بلوار جام جم، مهران، سنایی",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 46.998062323314144,
+      "y": 35.295400295078025
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "bb46b85cb8ae75453727f0fbcc4ef256",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مسکونی مخابرات\",\"crowdId\":\"bb46b85cb8ae75453727f0fbcc4ef256\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.998062323314144,\"y\":35.295400295078025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مسکونی مخابرات\",\"location\":{\"x\":46.998062323314144,\"y\":35.295400295078025,\"valid\":true},\"crowdId\":\"bb46b85cb8ae75453727f0fbcc4ef256\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مسکونی مخابرات\",\"crowdId\":\"bb46b85cb8ae75453727f0fbcc4ef256\",\"zoom\":18.0,\"location\":{\"x\":46.998062323314144,\"y\":35.295400295078025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.9942047,
+     35.3197045
+    ]
+   },
+   "properties": {
+    "name": "مخابرات امام خمینی",
+    "address": "کردستان، سنندج، امام خمینی (محله شیخان)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "84cf2bb3beeb9ec38320565f555f3191",
+    "poi_id": "poi_8348056",
+    "neshan_url": "https://neshan.org/maps/places/84cf2bb3beeb9ec38320565f555f3191",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8348056",
+     "title": "مخابرات امام خمینی",
+     "subtitle": "کردستان، سنندج، امام خمینی (محله شیخان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.9942047101652,
+      "y": 35.319704480359675
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "84cf2bb3beeb9ec38320565f555f3191",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات امام خمینی\",\"crowdId\":\"84cf2bb3beeb9ec38320565f555f3191\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.9942047101652,\"y\":35.319704480359675,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات امام خمینی\",\"location\":{\"x\":46.9942047101652,\"y\":35.319704480359675,\"valid\":true},\"crowdId\":\"84cf2bb3beeb9ec38320565f555f3191\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات امام خمینی\",\"crowdId\":\"84cf2bb3beeb9ec38320565f555f3191\",\"zoom\":18.0,\"location\":{\"x\":46.9942047101652,\"y\":35.319704480359675,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.0077122,
+     35.3260101
+    ]
+   },
+   "properties": {
+    "name": "انبار جعفرآباد (انبار مرکزی مخابرات منطقه کردستان)",
+    "address": "کردستان، سنندج، بلوار ارشاد",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08733164093",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1d4/2722259_12360157_Thumbnail.jpeg"
+    ],
+    "hash_id": "1d450a8ce3a4cbebb5bc0acc631a9b2c",
+    "poi_id": "poi_7973403",
+    "neshan_url": "https://neshan.org/maps/places/1d450a8ce3a4cbebb5bc0acc631a9b2c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7973403",
+     "title": "انبار جعفرآباد (انبار مرکزی مخابرات منطقه کردستان)",
+     "subtitle": "کردستان، سنندج، بلوار ارشاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.00771224999999,
+      "y": 35.32601014
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1d450a8ce3a4cbebb5bc0acc631a9b2c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1d4/2722259_12360157_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"انبار جعفرآباد (انبار مرکزی مخابرات منطقه کردستان)\",\"crowdId\":\"1d450a8ce3a4cbebb5bc0acc631a9b2c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.00771224999999,\"y\":35.32601014,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08733164093\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار جعفرآباد (انبار مرکزی مخابرات منطقه کردستان)\",\"location\":{\"x\":47.00771224999999,\"y\":35.32601014,\"valid\":true},\"crowdId\":\"1d450a8ce3a4cbebb5bc0acc631a9b2c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار جعفرآباد (انبار مرکزی مخابرات منطقه کردستان)\",\"crowdId\":\"1d450a8ce3a4cbebb5bc0acc631a9b2c\",\"zoom\":18.0,\"location\":{\"x\":47.00771224999999,\"y\":35.32601014,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.000708,
+     35.3100824
+    ]
+   },
+   "properties": {
+    "name": "یکتاپرداز نمایندگی فروش ایترنت مخابرات",
+    "address": "کردستان، سنندج، بلوار سید قطب (محله ادب)",
+    "address_city": null,
+    "county": "Sanandaj",
+    "province": "کردستان",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "08733245278",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "8d3861418c60f15f6ed2b4bc2878718e",
+    "poi_id": "poi_95853",
+    "neshan_url": "https://neshan.org/maps/places/8d3861418c60f15f6ed2b4bc2878718e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.666Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_95853",
+     "title": "یکتاپرداز نمایندگی فروش ایترنت مخابرات",
+     "subtitle": "کردستان، سنندج، بلوار سید قطب (محله ادب)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 47.000707999999996,
+      "y": 35.3100824
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "8d3861418c60f15f6ed2b4bc2878718e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"یکتاپرداز نمایندگی فروش ایترنت مخابرات\",\"crowdId\":\"8d3861418c60f15f6ed2b4bc2878718e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.000707999999996,\"y\":35.3100824,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08733245278\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"یکتاپرداز نمایندگی فروش ایترنت مخابرات\",\"location\":{\"x\":47.000707999999996,\"y\":35.3100824,\"valid\":true},\"crowdId\":\"8d3861418c60f15f6ed2b4bc2878718e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"یکتاپرداز نمایندگی فروش ایترنت مخابرات\",\"crowdId\":\"8d3861418c60f15f6ed2b4bc2878718e\",\"zoom\":19.0,\"location\":{\"x\":47.000707999999996,\"y\":35.3100824,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

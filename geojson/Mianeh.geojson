@@ -1,0 +1,1560 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mianeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.775Z",
+  "feature_count": 13
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.3923237,
+     37.5783647
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "میدان معلم",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04152421631",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/12e/2679289_12133020_Thumbnail.jpeg"
+    ],
+    "hash_id": "12ee3c885dbf4b46b0739058aba12216",
+    "poi_id": "poi_1222602",
+    "neshan_url": "https://neshan.org/maps/places/12ee3c885dbf4b46b0739058aba12216",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1222602",
+     "title": "مرکز مخابرات",
+     "subtitle": "میدان معلم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.39232365357119,
+      "y": 37.578364723245905
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12ee3c885dbf4b46b0739058aba12216",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/12e/2679289_12133020_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"12ee3c885dbf4b46b0739058aba12216\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.39232365357119,\"y\":37.578364723245905,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04152421631\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"location\":{\"x\":47.39232365357119,\"y\":37.578364723245905,\"valid\":true},\"crowdId\":\"12ee3c885dbf4b46b0739058aba12216\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"12ee3c885dbf4b46b0739058aba12216\",\"zoom\":18.0,\"location\":{\"x\":47.39232365357119,\"y\":37.578364723245905,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7226477,
+     37.408768
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر (عج)",
+    "address": "اذربایجان شرقی، میانه، امام خمینی",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3f6/154560_348695_Thumbnail.jpeg"
+    ],
+    "hash_id": "5086eb21e528775f9c7fc1e9ecf37269",
+    "poi_id": "poi_536366",
+    "neshan_url": "https://neshan.org/maps/places/5086eb21e528775f9c7fc1e9ecf37269",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_536366",
+     "title": "مرکز مخابرات ولیعصر (عج)",
+     "subtitle": "اذربایجان شرقی، میانه، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.722647670214336,
+      "y": 37.40876802203607
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5086eb21e528775f9c7fc1e9ecf37269",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3f6/154560_348695_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر (عج)\",\"crowdId\":\"5086eb21e528775f9c7fc1e9ecf37269\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.722647670214336,\"y\":37.40876802203607,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر (عج)\",\"location\":{\"x\":47.722647670214336,\"y\":37.40876802203607,\"valid\":true},\"crowdId\":\"5086eb21e528775f9c7fc1e9ecf37269\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر (عج)\",\"crowdId\":\"5086eb21e528775f9c7fc1e9ecf37269\",\"zoom\":18.0,\"location\":{\"x\":47.722647670214336,\"y\":37.40876802203607,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7074065,
+     37.4308842
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "اذربایجان شرقی، میانه، شهید مطهری، مصدق",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04152232288",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "aa2f83c17541e773261b81d360e8b9a8",
+    "poi_id": "poi_536078",
+    "neshan_url": "https://neshan.org/maps/places/aa2f83c17541e773261b81d360e8b9a8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_536078",
+     "title": "اداره مخابرات",
+     "subtitle": "اذربایجان شرقی، میانه، شهید مطهری، مصدق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.70740652552695,
+      "y": 37.43088420661545
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "aa2f83c17541e773261b81d360e8b9a8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"aa2f83c17541e773261b81d360e8b9a8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.70740652552695,\"y\":37.43088420661545,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04152232288\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://eatc.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":47.70740652552695,\"y\":37.43088420661545,\"valid\":true},\"crowdId\":\"aa2f83c17541e773261b81d360e8b9a8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"aa2f83c17541e773261b81d360e8b9a8\",\"zoom\":18.0,\"location\":{\"x\":47.70740652552695,\"y\":37.43088420661545,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6046285,
+     37.3682536
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شیخدرآباد",
+    "address": "اذربایجان شرقی، شهرستان میانه، جاده شیخدراباد، امام خمینی",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "534626f29de0e97f343def2b0a85abe9",
+    "poi_id": "poi_6826106",
+    "neshan_url": "https://neshan.org/maps/places/534626f29de0e97f343def2b0a85abe9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6826106",
+     "title": "مخابرات شیخدرآباد",
+     "subtitle": "اذربایجان شرقی، شهرستان میانه، جاده شیخدراباد، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.60462846161862,
+      "y": 37.368253645382566
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "534626f29de0e97f343def2b0a85abe9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شیخدرآباد\",\"crowdId\":\"534626f29de0e97f343def2b0a85abe9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.60462846161862,\"y\":37.368253645382566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شیخدرآباد\",\"location\":{\"x\":47.60462846161862,\"y\":37.368253645382566,\"valid\":true},\"crowdId\":\"534626f29de0e97f343def2b0a85abe9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شیخدرآباد\",\"crowdId\":\"534626f29de0e97f343def2b0a85abe9\",\"zoom\":18.0,\"location\":{\"x\":47.60462846161862,\"y\":37.368253645382566,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7138709,
+     37.4235891
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی",
+    "address": "اذربایجان شرقی، میانه، امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5a5ed5df860c8484890959b21c6f24e1",
+    "poi_id": "poi_536337",
+    "neshan_url": "https://neshan.org/maps/places/5a5ed5df860c8484890959b21c6f24e1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_536337",
+     "title": "مرکز مخابرات شهید قندی",
+     "subtitle": "اذربایجان شرقی، میانه، امام خمینی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.71387087800564,
+      "y": 37.42358907859231
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5a5ed5df860c8484890959b21c6f24e1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"5a5ed5df860c8484890959b21c6f24e1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.71387087800564,\"y\":37.42358907859231,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"location\":{\"x\":47.71387087800564,\"y\":37.42358907859231,\"valid\":true},\"crowdId\":\"5a5ed5df860c8484890959b21c6f24e1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی\",\"crowdId\":\"5a5ed5df860c8484890959b21c6f24e1\",\"zoom\":18.0,\"location\":{\"x\":47.71387087800564,\"y\":37.42358907859231,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7137754,
+     37.4237241
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، میانه، امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57108980_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57108980_0",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، میانه، امام خمینی، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 47.7137754,
+      "y": 37.423724050000004
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.7137754,\"y\":37.423724050000004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":47.7137754,\"y\":37.423724050000004,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":47.7137754,\"y\":37.423724050000004,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7931122,
+     37.3940768
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57173275_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57173275_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 47.79311222419529,
+      "y": 37.39407679662631
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":47.79311222419529,\"y\":37.39407679662631,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":47.79311222419529,\"y\":37.39407679662631,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":47.79311222419529,\"y\":37.39407679662631,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7193952,
+     37.4200592
+    ]
+   },
+   "properties": {
+    "name": "نمایندگی دستگاهای مخابراتی و ارتباطی پاناسونیک",
+    "address": "اذربایجان شرقی، میانه، شهید سران جام",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "04152230103",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "6a80e8e86a2634f03247d438f59af0d4",
+    "poi_id": "poi_114981",
+    "neshan_url": "https://neshan.org/maps/places/6a80e8e86a2634f03247d438f59af0d4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_114981",
+     "title": "نمایندگی دستگاهای مخابراتی و ارتباطی پاناسونیک",
+     "subtitle": "اذربایجان شرقی، میانه، شهید سران جام",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 47.7193952,
+      "y": 37.4200592
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "6a80e8e86a2634f03247d438f59af0d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"نمایندگی دستگاهای مخابراتی و ارتباطی پاناسونیک\",\"crowdId\":\"6a80e8e86a2634f03247d438f59af0d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.7193952,\"y\":37.4200592,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04152230103\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نمایندگی دستگاهای مخابراتی و ارتباطی پاناسونیک\",\"location\":{\"x\":47.7193952,\"y\":37.4200592,\"valid\":true},\"crowdId\":\"6a80e8e86a2634f03247d438f59af0d4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نمایندگی دستگاهای مخابراتی و ارتباطی پاناسونیک\",\"crowdId\":\"6a80e8e86a2634f03247d438f59af0d4\",\"zoom\":19.0,\"location\":{\"x\":47.7193952,\"y\":37.4200592,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7367473,
+     37.4032292
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مخابرات",
+    "address": "اذربایجان شرقی، شهرستان میانه، گلستان اول، اول، گلستان دوم، خیابان 30 متری ولیعصر، سی متری ولی عصر",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6362d031a31133e8ba1c1dfec9db8585",
+    "poi_id": "poi_5705725",
+    "neshan_url": "https://neshan.org/maps/places/6362d031a31133e8ba1c1dfec9db8585",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5705725",
+     "title": "مجتمع مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان میانه، گلستان اول، اول، گلستان دوم، خیابان 30 متری ولیعصر، سی متری ولی عصر",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 47.73674729549628,
+      "y": 37.40322918786419
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "6362d031a31133e8ba1c1dfec9db8585",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مخابرات\",\"crowdId\":\"6362d031a31133e8ba1c1dfec9db8585\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.73674729549628,\"y\":37.40322918786419,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"location\":{\"x\":47.73674729549628,\"y\":37.40322918786419,\"valid\":true},\"crowdId\":\"6362d031a31133e8ba1c1dfec9db8585\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"crowdId\":\"6362d031a31133e8ba1c1dfec9db8585\",\"zoom\":18.0,\"location\":{\"x\":47.73674729549628,\"y\":37.40322918786419,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7371935,
+     37.4027103
+    ]
+   },
+   "properties": {
+    "name": "مجتمع مخابرات",
+    "address": "اذربایجان شرقی، شهرستان میانه، گلستان اول، اول، گلستان دوم، خیابان 30 متری ولیعصر، سی متری ولی عصر",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "03186ee594f2ff6e0ffccfe5f65dc845",
+    "poi_id": "poi_6199232",
+    "neshan_url": "https://neshan.org/maps/places/03186ee594f2ff6e0ffccfe5f65dc845",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6199232",
+     "title": "مجتمع مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان میانه، گلستان اول، اول، گلستان دوم، خیابان 30 متری ولیعصر، سی متری ولی عصر",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 47.73719352110878,
+      "y": 37.40271029988973
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "03186ee594f2ff6e0ffccfe5f65dc845",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع مخابرات\",\"crowdId\":\"03186ee594f2ff6e0ffccfe5f65dc845\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.73719352110878,\"y\":37.40271029988973,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"location\":{\"x\":47.73719352110878,\"y\":37.40271029988973,\"valid\":true},\"crowdId\":\"03186ee594f2ff6e0ffccfe5f65dc845\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع مخابرات\",\"crowdId\":\"03186ee594f2ff6e0ffccfe5f65dc845\",\"zoom\":18.0,\"location\":{\"x\":47.73719352110878,\"y\":37.40271029988973,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7937225,
+     37.3944017
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه فرد",
+    "address": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "سوپرمارکت و هایپرمارکت",
+    "category_id": "supermarket",
+    "category_group": "place",
+    "phone": "04152272114",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "13380f32ec2ad7f672e552c040f131a1",
+    "poi_id": "poi_366099",
+    "neshan_url": "https://neshan.org/maps/places/13380f32ec2ad7f672e552c040f131a1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_366099",
+     "title": "فروشگاه فرد",
+     "subtitle": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+     "category": "place",
+     "type": "supermarket",
+     "location": {
+      "x": 47.7937225,
+      "y": 37.39440169999999
+     },
+     "zoom": 18,
+     "iconUri": "64/supermarket.png",
+     "typeTitle": "سوپرمارکت و هایپرمارکت",
+     "crowdId": "13380f32ec2ad7f672e552c040f131a1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/supermarket.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه فرد\",\"crowdId\":\"13380f32ec2ad7f672e552c040f131a1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.7937225,\"y\":37.39440169999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04152272114\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه فرد\",\"location\":{\"x\":47.7937225,\"y\":37.39440169999999,\"valid\":true},\"crowdId\":\"13380f32ec2ad7f672e552c040f131a1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه فرد\",\"crowdId\":\"13380f32ec2ad7f672e552c040f131a1\",\"zoom\":18.0,\"location\":{\"x\":47.7937225,\"y\":37.39440169999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7937382,
+     37.3942404
+    ]
+   },
+   "properties": {
+    "name": "تعمیر پمپ و سوزن های نیسان دیزل",
+    "address": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "تعمیرگاه و خدمات خودرو",
+    "category_id": "car_repair",
+    "category_group": "place",
+    "phone": "09149247280",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "60f23301badb6f796871722f00add1aa",
+    "poi_id": "poi_7781507",
+    "neshan_url": "https://neshan.org/maps/places/60f23301badb6f796871722f00add1aa",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7781507",
+     "title": "تعمیر پمپ و سوزن های نیسان دیزل",
+     "subtitle": "اذربایجان شرقی، اچاچی، زنجان - میانه، ترانزیت، مخابرات",
+     "category": "place",
+     "type": "car_repair",
+     "location": {
+      "x": 47.79373815754538,
+      "y": 37.39424035531897
+     },
+     "zoom": 19,
+     "iconUri": "64/car_repair.png",
+     "typeTitle": "تعمیرگاه و خدمات خودرو",
+     "crowdId": "60f23301badb6f796871722f00add1aa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعمیر پمپ و سوزن های نیسان دیزل\",\"crowdId\":\"60f23301badb6f796871722f00add1aa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.79373815754538,\"y\":37.39424035531897,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09149247280\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعمیر پمپ و سوزن های نیسان دیزل\",\"location\":{\"x\":47.79373815754538,\"y\":37.39424035531897,\"valid\":true},\"crowdId\":\"60f23301badb6f796871722f00add1aa\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعمیر پمپ و سوزن های نیسان دیزل\",\"crowdId\":\"60f23301badb6f796871722f00add1aa\",\"zoom\":19.0,\"location\":{\"x\":47.79373815754538,\"y\":37.39424035531897,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.7999024,
+     37.7341849
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای آوین ",
+    "address": "آذربایجان شرقی، شهرستان میانه، بخش کندوان",
+    "address_city": null,
+    "county": "Mianeh",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "62e4c23405848760be7d734d07bde8d4",
+    "poi_id": "poi_7493279",
+    "neshan_url": "https://neshan.org/maps/places/62e4c23405848760be7d734d07bde8d4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7493279",
+     "title": "مخابرات روستای آوین ",
+     "subtitle": "آذربایجان شرقی، شهرستان میانه، بخش کندوان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.7999023984515,
+      "y": 37.73418485400548
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "62e4c23405848760be7d734d07bde8d4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای آوین \",\"crowdId\":\"62e4c23405848760be7d734d07bde8d4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.7999023984515,\"y\":37.73418485400548}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای آوین \",\"location\":{\"x\":47.7999023984515,\"y\":37.73418485400548},\"crowdId\":\"62e4c23405848760be7d734d07bde8d4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای آوین \",\"crowdId\":\"62e4c23405848760be7d734d07bde8d4\",\"zoom\":18.0,\"location\":{\"x\":47.7999023984515,\"y\":37.73418485400548}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

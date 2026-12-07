@@ -1,0 +1,4311 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sarakhs",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.753Z",
+  "feature_count": 37
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1592806,
+     36.5396744
+    ]
+   },
+   "properties": {
+    "name": "سی متری مخابرات",
+    "address": "خراسان رضوی، سرخس، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56931386",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56931386",
+     "title": "سی متری مخابرات",
+     "subtitle": "خراسان رضوی، سرخس، سی متری مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 61.159280568977955,
+      "y": 36.53967443474348
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"سی متری مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":61.159280568977955,\"y\":36.53967443474348}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سی متری مخابرات\",\"zoom\":15.0,\"location\":{\"x\":61.159280568977955,\"y\":36.53967443474348}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.826361,
+     36.4045479
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات الله نظر",
+    "address": "خراسان رضوی، شهرستان سرخس، مشهد - سرخس، کلاته الله نظر",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "135e2668049be2d78b0041096667ba07",
+    "poi_id": "poi_7278196",
+    "neshan_url": "https://neshan.org/maps/places/135e2668049be2d78b0041096667ba07",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7278196",
+     "title": "اداره مخابرات الله نظر",
+     "subtitle": "خراسان رضوی، شهرستان سرخس، مشهد - سرخس، کلاته الله نظر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.82636099068016,
+      "y": 36.40454785283151
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "135e2668049be2d78b0041096667ba07",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات الله نظر\",\"crowdId\":\"135e2668049be2d78b0041096667ba07\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.82636099068016,\"y\":36.40454785283151,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات الله نظر\",\"location\":{\"x\":60.82636099068016,\"y\":36.40454785283151,\"valid\":true},\"crowdId\":\"135e2668049be2d78b0041096667ba07\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات الله نظر\",\"crowdId\":\"135e2668049be2d78b0041096667ba07\",\"zoom\":18.0,\"location\":{\"x\":60.82636099068016,\"y\":36.40454785283151,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1567103,
+     36.5403609
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان سرخس",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، معلم، میدان امام حسین",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a9b0f80ce743214730f9aa109a47c270",
+    "poi_id": "poi_5800523",
+    "neshan_url": "https://neshan.org/maps/places/a9b0f80ce743214730f9aa109a47c270",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5800523",
+     "title": "اداره مخابرات شهرستان سرخس",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، معلم، میدان امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.15671026175214,
+      "y": 36.54036090004277
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a9b0f80ce743214730f9aa109a47c270",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان سرخس\",\"crowdId\":\"a9b0f80ce743214730f9aa109a47c270\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15671026175214,\"y\":36.54036090004277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سرخس\",\"location\":{\"x\":61.15671026175214,\"y\":36.54036090004277,\"valid\":true},\"crowdId\":\"a9b0f80ce743214730f9aa109a47c270\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان سرخس\",\"crowdId\":\"a9b0f80ce743214730f9aa109a47c270\",\"zoom\":18.0,\"location\":{\"x\":61.15671026175214,\"y\":36.54036090004277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1590194,
+     36.5396682
+    ]
+   },
+   "properties": {
+    "name": "فیزیوتراپی کاظمی نیک",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "بهداشت و درمان",
+    "category_id": "health",
+    "category_group": "place",
+    "phone": "05134521002",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "928eb7438363ed0b8cfa257716ee8283",
+    "poi_id": "poi_1946265",
+    "neshan_url": "https://neshan.org/maps/places/928eb7438363ed0b8cfa257716ee8283",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1946265",
+     "title": "فیزیوتراپی کاظمی نیک",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "health",
+     "location": {
+      "x": 61.15901935928018,
+      "y": 36.53966819481352
+     },
+     "zoom": 17,
+     "iconUri": "64/health.png",
+     "typeTitle": "بهداشت و درمان",
+     "crowdId": "928eb7438363ed0b8cfa257716ee8283",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"فیزیوتراپی کاظمی نیک\",\"crowdId\":\"928eb7438363ed0b8cfa257716ee8283\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15901935928018,\"y\":36.53966819481352,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134521002\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فیزیوتراپی کاظمی نیک\",\"location\":{\"x\":61.15901935928018,\"y\":36.53966819481352,\"valid\":true},\"crowdId\":\"928eb7438363ed0b8cfa257716ee8283\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فیزیوتراپی کاظمی نیک\",\"crowdId\":\"928eb7438363ed0b8cfa257716ee8283\",\"zoom\":17.0,\"location\":{\"x\":61.15901935928018,\"y\":36.53966819481352,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1589089,
+     36.5397439
+    ]
+   },
+   "properties": {
+    "name": "پروتئینی دهکده",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2e5c04f006b31507f9c0bce9827f210a",
+    "poi_id": "poi_406455",
+    "neshan_url": "https://neshan.org/maps/places/2e5c04f006b31507f9c0bce9827f210a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_406455",
+     "title": "پروتئینی دهکده",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 61.1589089,
+      "y": 36.5397439
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "2e5c04f006b31507f9c0bce9827f210a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پروتئینی دهکده\",\"crowdId\":\"2e5c04f006b31507f9c0bce9827f210a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.1589089,\"y\":36.5397439,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پروتئینی دهکده\",\"location\":{\"x\":61.1589089,\"y\":36.5397439,\"valid\":true},\"crowdId\":\"2e5c04f006b31507f9c0bce9827f210a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پروتئینی دهکده\",\"crowdId\":\"2e5c04f006b31507f9c0bce9827f210a\",\"zoom\":18.0,\"location\":{\"x\":61.1589089,\"y\":36.5397439,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1585163,
+     36.539705
+    ]
+   },
+   "properties": {
+    "name": "مجتمع نان ریحانی",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "258e846377493c7f427d2b53d3ecfe3d",
+    "poi_id": "poi_555187",
+    "neshan_url": "https://neshan.org/maps/places/258e846377493c7f427d2b53d3ecfe3d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_555187",
+     "title": "مجتمع نان ریحانی",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 61.15851628096263,
+      "y": 36.53970500407076
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "258e846377493c7f427d2b53d3ecfe3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مجتمع نان ریحانی\",\"crowdId\":\"258e846377493c7f427d2b53d3ecfe3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15851628096263,\"y\":36.53970500407076,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع نان ریحانی\",\"location\":{\"x\":61.15851628096263,\"y\":36.53970500407076,\"valid\":true},\"crowdId\":\"258e846377493c7f427d2b53d3ecfe3d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع نان ریحانی\",\"crowdId\":\"258e846377493c7f427d2b53d3ecfe3d\",\"zoom\":17.5,\"location\":{\"x\":61.15851628096263,\"y\":36.53970500407076,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1604055,
+     36.5396243
+    ]
+   },
+   "properties": {
+    "name": "نانوایی موحدی",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "66d1847cfd3fa0fe39811d908e464eb2",
+    "poi_id": "poi_633171",
+    "neshan_url": "https://neshan.org/maps/places/66d1847cfd3fa0fe39811d908e464eb2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_633171",
+     "title": "نانوایی موحدی",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 61.16040552206239,
+      "y": 36.53962431956839
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "66d1847cfd3fa0fe39811d908e464eb2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی موحدی\",\"crowdId\":\"66d1847cfd3fa0fe39811d908e464eb2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16040552206239,\"y\":36.53962431956839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی موحدی\",\"location\":{\"x\":61.16040552206239,\"y\":36.53962431956839,\"valid\":true},\"crowdId\":\"66d1847cfd3fa0fe39811d908e464eb2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی موحدی\",\"crowdId\":\"66d1847cfd3fa0fe39811d908e464eb2\",\"zoom\":17.5,\"location\":{\"x\":61.16040552206239,\"y\":36.53962431956839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1596756,
+     36.5395241
+    ]
+   },
+   "properties": {
+    "name": "قهوه درویش",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "کافی‌شاپ",
+    "category_id": "cafe",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8644983136f5e5cbb29ec99986f4141b",
+    "poi_id": "poi_7649846",
+    "neshan_url": "https://neshan.org/maps/places/8644983136f5e5cbb29ec99986f4141b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7649846",
+     "title": "قهوه درویش",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+     "category": "place",
+     "type": "cafe",
+     "location": {
+      "x": 61.159675598144524,
+      "y": 36.53952407836913
+     },
+     "zoom": 17,
+     "iconUri": "64/cafe.png",
+     "typeTitle": "کافی‌شاپ",
+     "crowdId": "8644983136f5e5cbb29ec99986f4141b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cafe.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"قهوه درویش\",\"crowdId\":\"8644983136f5e5cbb29ec99986f4141b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.159675598144524,\"y\":36.53952407836913,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قهوه درویش\",\"location\":{\"x\":61.159675598144524,\"y\":36.53952407836913,\"valid\":true},\"crowdId\":\"8644983136f5e5cbb29ec99986f4141b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قهوه درویش\",\"crowdId\":\"8644983136f5e5cbb29ec99986f4141b\",\"zoom\":17.0,\"location\":{\"x\":61.159675598144524,\"y\":36.53952407836913,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1585434,
+     36.5397965
+    ]
+   },
+   "properties": {
+    "name": "ابزار آلات دلارامی",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/e5d/2287247_10095959_Thumbnail.jpeg"
+    ],
+    "hash_id": "e5dd0a75d27a3999cb99f65de219b144",
+    "poi_id": "poi_554790",
+    "neshan_url": "https://neshan.org/maps/places/e5dd0a75d27a3999cb99f65de219b144",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_554790",
+     "title": "ابزار آلات دلارامی",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 61.1585434242123,
+      "y": 36.53979651971
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "e5dd0a75d27a3999cb99f65de219b144",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e5d/2287247_10095959_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ابزار آلات دلارامی\",\"crowdId\":\"e5dd0a75d27a3999cb99f65de219b144\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.1585434242123,\"y\":36.53979651971,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزار آلات دلارامی\",\"location\":{\"x\":61.1585434242123,\"y\":36.53979651971,\"valid\":true},\"crowdId\":\"e5dd0a75d27a3999cb99f65de219b144\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزار آلات دلارامی\",\"crowdId\":\"e5dd0a75d27a3999cb99f65de219b144\",\"zoom\":18.0,\"location\":{\"x\":61.1585434242123,\"y\":36.53979651971,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1609799,
+     36.5394965
+    ]
+   },
+   "properties": {
+    "name": "سوپر گوشت مهدی",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": "05134523135",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5885aa1d6c5e9667c10fdbed68d2c4ad",
+    "poi_id": "poi_6450157",
+    "neshan_url": "https://neshan.org/maps/places/5885aa1d6c5e9667c10fdbed68d2c4ad",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6450157",
+     "title": "سوپر گوشت مهدی",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 61.16097987633396,
+      "y": 36.53949652019546
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "5885aa1d6c5e9667c10fdbed68d2c4ad",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپر گوشت مهدی\",\"crowdId\":\"5885aa1d6c5e9667c10fdbed68d2c4ad\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16097987633396,\"y\":36.53949652019546,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134523135\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر گوشت مهدی\",\"location\":{\"x\":61.16097987633396,\"y\":36.53949652019546,\"valid\":true},\"crowdId\":\"5885aa1d6c5e9667c10fdbed68d2c4ad\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر گوشت مهدی\",\"crowdId\":\"5885aa1d6c5e9667c10fdbed68d2c4ad\",\"zoom\":18.0,\"location\":{\"x\":61.16097987633396,\"y\":36.53949652019546,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1592881,
+     36.5397805
+    ]
+   },
+   "properties": {
+    "name": "کارواش دهمرده",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "کارواش",
+    "category_id": "car_wash",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2284b196a77bbd351301d26183b6ee53",
+    "poi_id": "poi_554975",
+    "neshan_url": "https://neshan.org/maps/places/2284b196a77bbd351301d26183b6ee53",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.672Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_554975",
+     "title": "کارواش دهمرده",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+     "category": "place",
+     "type": "car_wash",
+     "location": {
+      "x": 61.15928807440498,
+      "y": 36.53978051481411
+     },
+     "zoom": 19,
+     "iconUri": "64/car_wash.png",
+     "typeTitle": "کارواش",
+     "crowdId": "2284b196a77bbd351301d26183b6ee53",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/car_wash.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کارواش دهمرده\",\"crowdId\":\"2284b196a77bbd351301d26183b6ee53\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15928807440498,\"y\":36.53978051481411,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارواش دهمرده\",\"location\":{\"x\":61.15928807440498,\"y\":36.53978051481411,\"valid\":true},\"crowdId\":\"2284b196a77bbd351301d26183b6ee53\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارواش دهمرده\",\"crowdId\":\"2284b196a77bbd351301d26183b6ee53\",\"zoom\":19.0,\"location\":{\"x\":61.15928807440498,\"y\":36.53978051481411,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1600405,
+     36.5394975
+    ]
+   },
+   "properties": {
+    "name": "لوازم تحریر",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "لوازم‌التحریر و نوشت‌افزار",
+    "category_id": "stationery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8c24379f3b5192aaf44a3d54afceef4f",
+    "poi_id": "poi_1235238",
+    "neshan_url": "https://neshan.org/maps/places/8c24379f3b5192aaf44a3d54afceef4f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1235238",
+     "title": "لوازم تحریر",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "stationery",
+     "location": {
+      "x": 61.16004050632348,
+      "y": 36.539497472980116
+     },
+     "zoom": 19,
+     "iconUri": "64/stationery.png",
+     "typeTitle": "لوازم‌التحریر و نوشت‌افزار",
+     "crowdId": "8c24379f3b5192aaf44a3d54afceef4f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/stationery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوازم تحریر\",\"crowdId\":\"8c24379f3b5192aaf44a3d54afceef4f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16004050632348,\"y\":36.539497472980116,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم تحریر\",\"location\":{\"x\":61.16004050632348,\"y\":36.539497472980116,\"valid\":true},\"crowdId\":\"8c24379f3b5192aaf44a3d54afceef4f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم تحریر\",\"crowdId\":\"8c24379f3b5192aaf44a3d54afceef4f\",\"zoom\":19.0,\"location\":{\"x\":61.16004050632348,\"y\":36.539497472980116,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1590218,
+     36.5396802
+    ]
+   },
+   "properties": {
+    "name": "کامپیوتر هشت",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه رایانه و لوازم جانبی",
+    "category_id": "hardware_store",
+    "category_group": "place",
+    "phone": "05134522999",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f577e88bdbd74c6b40bbb83703c29a8a",
+    "poi_id": "poi_1946275",
+    "neshan_url": "https://neshan.org/maps/places/f577e88bdbd74c6b40bbb83703c29a8a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1946275",
+     "title": "کامپیوتر هشت",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "hardware_store",
+     "location": {
+      "x": 61.159021830813295,
+      "y": 36.53968021408175
+     },
+     "zoom": 18,
+     "iconUri": "64/hardware_store.png",
+     "typeTitle": "فروشگاه رایانه و لوازم جانبی",
+     "crowdId": "f577e88bdbd74c6b40bbb83703c29a8a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/hardware_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کامپیوتر هشت\",\"crowdId\":\"f577e88bdbd74c6b40bbb83703c29a8a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.159021830813295,\"y\":36.53968021408175,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134522999\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کامپیوتر هشت\",\"location\":{\"x\":61.159021830813295,\"y\":36.53968021408175,\"valid\":true},\"crowdId\":\"f577e88bdbd74c6b40bbb83703c29a8a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کامپیوتر هشت\",\"crowdId\":\"f577e88bdbd74c6b40bbb83703c29a8a\",\"zoom\":18.0,\"location\":{\"x\":61.159021830813295,\"y\":36.53968021408175,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1600414,
+     36.5394521
+    ]
+   },
+   "properties": {
+    "name": "کتابفروشی رهبریان",
+    "address": "انتهای سی متری مخابرات، نرسیده به تقاطع شهید حسینی",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "کتاب فروشی",
+    "category_id": "book_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "bbbc63545a3dfed70f65ef78d75d7a25",
+    "poi_id": "poi_1238379",
+    "neshan_url": "https://neshan.org/maps/places/bbbc63545a3dfed70f65ef78d75d7a25",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1238379",
+     "title": "کتابفروشی رهبریان",
+     "subtitle": "انتهای سی متری مخابرات، نرسیده به تقاطع شهید حسینی",
+     "category": "place",
+     "type": "book_store",
+     "location": {
+      "x": 61.16004143083937,
+      "y": 36.53945206170085
+     },
+     "zoom": 17.5,
+     "iconUri": "64/book_store.png",
+     "typeTitle": "کتاب فروشی",
+     "crowdId": "bbbc63545a3dfed70f65ef78d75d7a25",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/book_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"کتابفروشی رهبریان\",\"crowdId\":\"bbbc63545a3dfed70f65ef78d75d7a25\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16004143083937,\"y\":36.53945206170085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کتابفروشی رهبریان\",\"location\":{\"x\":61.16004143083937,\"y\":36.53945206170085,\"valid\":true},\"crowdId\":\"bbbc63545a3dfed70f65ef78d75d7a25\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کتابفروشی رهبریان\",\"crowdId\":\"bbbc63545a3dfed70f65ef78d75d7a25\",\"zoom\":17.5,\"location\":{\"x\":61.16004143083937,\"y\":36.53945206170085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.159719,
+     36.5394705
+    ]
+   },
+   "properties": {
+    "name": "خیاطی احمد",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "خیاطی",
+    "category_id": "tailor",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "ed3dd7d9e2625f59c3582deb1ccce50e",
+    "poi_id": "poi_555049",
+    "neshan_url": "https://neshan.org/maps/places/ed3dd7d9e2625f59c3582deb1ccce50e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_555049",
+     "title": "خیاطی احمد",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+     "category": "place",
+     "type": "tailor",
+     "location": {
+      "x": 61.159718965363744,
+      "y": 36.53947052859219
+     },
+     "zoom": 18,
+     "iconUri": "64/tailor.png",
+     "typeTitle": "خیاطی",
+     "crowdId": "ed3dd7d9e2625f59c3582deb1ccce50e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tailor.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"خیاطی احمد\",\"crowdId\":\"ed3dd7d9e2625f59c3582deb1ccce50e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.159718965363744,\"y\":36.53947052859219,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیاطی احمد\",\"location\":{\"x\":61.159718965363744,\"y\":36.53947052859219,\"valid\":true},\"crowdId\":\"ed3dd7d9e2625f59c3582deb1ccce50e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیاطی احمد\",\"crowdId\":\"ed3dd7d9e2625f59c3582deb1ccce50e\",\"zoom\":18.0,\"location\":{\"x\":61.159718965363744,\"y\":36.53947052859219,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1587686,
+     36.5398789
+    ]
+   },
+   "properties": {
+    "name": "لوکس فروشی دانیال",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f9f2a4017e5d57427116f7c98b35d014",
+    "poi_id": "poi_554915",
+    "neshan_url": "https://neshan.org/maps/places/f9f2a4017e5d57427116f7c98b35d014",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_554915",
+     "title": "لوکس فروشی دانیال",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 61.15876860090803,
+      "y": 36.53987886352016
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "f9f2a4017e5d57427116f7c98b35d014",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"لوکس فروشی دانیال\",\"crowdId\":\"f9f2a4017e5d57427116f7c98b35d014\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15876860090803,\"y\":36.53987886352016,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوکس فروشی دانیال\",\"location\":{\"x\":61.15876860090803,\"y\":36.53987886352016,\"valid\":true},\"crowdId\":\"f9f2a4017e5d57427116f7c98b35d014\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوکس فروشی دانیال\",\"crowdId\":\"f9f2a4017e5d57427116f7c98b35d014\",\"zoom\":19.0,\"location\":{\"x\":61.15876860090803,\"y\":36.53987886352016,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1588402,
+     36.539575
+    ]
+   },
+   "properties": {
+    "name": "لبنیات و فروشگاه حیدری",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "لبنیاتی",
+    "category_id": "dairy_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ef204b153d996e9b41cdfe33c6a53ee1",
+    "poi_id": "poi_7297546",
+    "neshan_url": "https://neshan.org/maps/places/ef204b153d996e9b41cdfe33c6a53ee1",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7297546",
+     "title": "لبنیات و فروشگاه حیدری",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "dairy_store",
+     "location": {
+      "x": 61.15884016423932,
+      "y": 36.53957500017836
+     },
+     "zoom": 18,
+     "iconUri": "64/dairy_store.png",
+     "typeTitle": "لبنیاتی",
+     "crowdId": "ef204b153d996e9b41cdfe33c6a53ee1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/dairy_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"لبنیات و فروشگاه حیدری\",\"crowdId\":\"ef204b153d996e9b41cdfe33c6a53ee1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15884016423932,\"y\":36.53957500017836,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لبنیات و فروشگاه حیدری\",\"location\":{\"x\":61.15884016423932,\"y\":36.53957500017836,\"valid\":true},\"crowdId\":\"ef204b153d996e9b41cdfe33c6a53ee1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لبنیات و فروشگاه حیدری\",\"crowdId\":\"ef204b153d996e9b41cdfe33c6a53ee1\",\"zoom\":18.0,\"location\":{\"x\":61.15884016423932,\"y\":36.53957500017836,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1612398,
+     36.5393695
+    ]
+   },
+   "properties": {
+    "name": "سوپرگوشت مهدی",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/aca/690575_2291619_Thumbnail.jpeg"
+    ],
+    "hash_id": "aca4805a9441b2b2e6e87497584b7df3",
+    "poi_id": "poi_5648886",
+    "neshan_url": "https://neshan.org/maps/places/aca4805a9441b2b2e6e87497584b7df3",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5648886",
+     "title": "سوپرگوشت مهدی",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 61.16123979154445,
+      "y": 36.53936946882247
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "aca4805a9441b2b2e6e87497584b7df3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/aca/690575_2291619_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سوپرگوشت مهدی\",\"crowdId\":\"aca4805a9441b2b2e6e87497584b7df3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16123979154445,\"y\":36.53936946882247,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپرگوشت مهدی\",\"location\":{\"x\":61.16123979154445,\"y\":36.53936946882247,\"valid\":true},\"crowdId\":\"aca4805a9441b2b2e6e87497584b7df3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپرگوشت مهدی\",\"crowdId\":\"aca4805a9441b2b2e6e87497584b7df3\",\"zoom\":18.0,\"location\":{\"x\":61.16123979154445,\"y\":36.53936946882247,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1582806,
+     36.5396518
+    ]
+   },
+   "properties": {
+    "name": "ابزارصنعت حیدری",
+    "address": "استان خراسان رضوی، شهرستان سرخس، سرخس، خیابان ثارالله، سی متری مخابرات، پلاک 36",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه تجهیزات صنعتی",
+    "category_id": "industrial_tools_shop",
+    "category_group": "place",
+    "phone": "05134524790",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f8da1e92076a986a0af1863763d69daf",
+    "poi_id": "poi_147667",
+    "neshan_url": "https://neshan.org/maps/places/f8da1e92076a986a0af1863763d69daf",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_147667",
+     "title": "ابزارصنعت حیدری",
+     "subtitle": "استان خراسان رضوی، شهرستان سرخس، سرخس، خیابان ثارالله، سی متری مخابرات، پلاک 36",
+     "category": "place",
+     "type": "industrial_tools_shop",
+     "location": {
+      "x": 61.158280600000005,
+      "y": 36.53965180000001
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه تجهیزات صنعتی",
+     "crowdId": "f8da1e92076a986a0af1863763d69daf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"ابزارصنعت حیدری\",\"crowdId\":\"f8da1e92076a986a0af1863763d69daf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.158280600000005,\"y\":36.53965180000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134524790\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزارصنعت حیدری\",\"location\":{\"x\":61.158280600000005,\"y\":36.53965180000001,\"valid\":true},\"crowdId\":\"f8da1e92076a986a0af1863763d69daf\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزارصنعت حیدری\",\"crowdId\":\"f8da1e92076a986a0af1863763d69daf\",\"zoom\":19.0,\"location\":{\"x\":61.158280600000005,\"y\":36.53965180000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1599453,
+     36.5394867
+    ]
+   },
+   "properties": {
+    "name": "موبایل فروشی فون استور",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": "09024245877",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3a4/1362869_5439922_Thumbnail.jpeg"
+    ],
+    "hash_id": "3a411969389506bfe9286a827b491386",
+    "poi_id": "poi_6907621",
+    "neshan_url": "https://neshan.org/maps/places/3a411969389506bfe9286a827b491386",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6907621",
+     "title": "موبایل فروشی فون استور",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 61.15994533373616,
+      "y": 36.53948673819747
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "3a411969389506bfe9286a827b491386",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3a4/1362869_5439922_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"موبایل فروشی فون استور\",\"crowdId\":\"3a411969389506bfe9286a827b491386\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15994533373616,\"y\":36.53948673819747,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09024245877\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موبایل فروشی فون استور\",\"location\":{\"x\":61.15994533373616,\"y\":36.53948673819747,\"valid\":true},\"crowdId\":\"3a411969389506bfe9286a827b491386\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موبایل فروشی فون استور\",\"crowdId\":\"3a411969389506bfe9286a827b491386\",\"zoom\":19.0,\"location\":{\"x\":61.15994533373616,\"y\":36.53948673819747,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1585547,
+     36.5396981
+    ]
+   },
+   "properties": {
+    "name": "شرکت کارآفرینان مدرن آریا",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "05134523020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1c6250ace3c780783b667749997326bc",
+    "poi_id": "poi_6884957",
+    "neshan_url": "https://neshan.org/maps/places/1c6250ace3c780783b667749997326bc",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6884957",
+     "title": "شرکت کارآفرینان مدرن آریا",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 61.158554687001406,
+      "y": 36.539698094729694
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "1c6250ace3c780783b667749997326bc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت کارآفرینان مدرن آریا\",\"crowdId\":\"1c6250ace3c780783b667749997326bc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.158554687001406,\"y\":36.539698094729694,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05134523020\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت کارآفرینان مدرن آریا\",\"location\":{\"x\":61.158554687001406,\"y\":36.539698094729694,\"valid\":true},\"crowdId\":\"1c6250ace3c780783b667749997326bc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت کارآفرینان مدرن آریا\",\"crowdId\":\"1c6250ace3c780783b667749997326bc\",\"zoom\":20.0,\"location\":{\"x\":61.158554687001406,\"y\":36.539698094729694,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.158286,
+     36.5397701
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه کوثر",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f73ab1b3a36e7f54b1d3b3ba04b294b6",
+    "poi_id": "poi_5958318",
+    "neshan_url": "https://neshan.org/maps/places/f73ab1b3a36e7f54b1d3b3ba04b294b6",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5958318",
+     "title": "فروشگاه کوثر",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 61.15828599879955,
+      "y": 36.53977014457885
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "f73ab1b3a36e7f54b1d3b3ba04b294b6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فروشگاه کوثر\",\"crowdId\":\"f73ab1b3a36e7f54b1d3b3ba04b294b6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15828599879955,\"y\":36.53977014457885,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه کوثر\",\"location\":{\"x\":61.15828599879955,\"y\":36.53977014457885,\"valid\":true},\"crowdId\":\"f73ab1b3a36e7f54b1d3b3ba04b294b6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه کوثر\",\"crowdId\":\"f73ab1b3a36e7f54b1d3b3ba04b294b6\",\"zoom\":19.0,\"location\":{\"x\":61.15828599879955,\"y\":36.53977014457885,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1592587,
+     36.539592
+    ]
+   },
+   "properties": {
+    "name": "پروتئین تهران",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": "+989159157158",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/d03/912808_3308921_Thumbnail.jpeg"
+    ],
+    "hash_id": "d03cbaa5548bd1fabf031bc680ece8ea",
+    "poi_id": "poi_6624048",
+    "neshan_url": "https://neshan.org/maps/places/d03cbaa5548bd1fabf031bc680ece8ea",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6624048",
+     "title": "پروتئین تهران",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 61.15925872699011,
+      "y": 36.539591951933744
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "d03cbaa5548bd1fabf031bc680ece8ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d03/912808_3308921_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پروتئین تهران\",\"crowdId\":\"d03cbaa5548bd1fabf031bc680ece8ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15925872699011,\"y\":36.539591951933744,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989159157158\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پروتئین تهران\",\"location\":{\"x\":61.15925872699011,\"y\":36.539591951933744,\"valid\":true},\"crowdId\":\"d03cbaa5548bd1fabf031bc680ece8ea\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پروتئین تهران\",\"crowdId\":\"d03cbaa5548bd1fabf031bc680ece8ea\",\"zoom\":18.0,\"location\":{\"x\":61.15925872699011,\"y\":36.539591951933744,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1584454,
+     36.5396398
+    ]
+   },
+   "properties": {
+    "name": "سوپر میوه ثارالله",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "میوه و سبزی فروشی",
+    "category_id": "greengrocer",
+    "category_group": "place",
+    "phone": "09929918361",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e2269066f9a5c85c1537b825b5e54ac6",
+    "poi_id": "poi_7789918",
+    "neshan_url": "https://neshan.org/maps/places/e2269066f9a5c85c1537b825b5e54ac6",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7789918",
+     "title": "سوپر میوه ثارالله",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "greengrocer",
+     "location": {
+      "x": 61.158445368763566,
+      "y": 36.53963978597211
+     },
+     "zoom": 19,
+     "iconUri": "64/greengrocer.png",
+     "typeTitle": "میوه و سبزی فروشی",
+     "crowdId": "e2269066f9a5c85c1537b825b5e54ac6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/greengrocer.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سوپر میوه ثارالله\",\"crowdId\":\"e2269066f9a5c85c1537b825b5e54ac6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.158445368763566,\"y\":36.53963978597211,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09929918361\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سوپر میوه ثارالله\",\"location\":{\"x\":61.158445368763566,\"y\":36.53963978597211,\"valid\":true},\"crowdId\":\"e2269066f9a5c85c1537b825b5e54ac6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سوپر میوه ثارالله\",\"crowdId\":\"e2269066f9a5c85c1537b825b5e54ac6\",\"zoom\":19.0,\"location\":{\"x\":61.158445368763566,\"y\":36.53963978597211,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1589546,
+     36.5396796
+    ]
+   },
+   "properties": {
+    "name": "شیرین عسل",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه مواد غذایی",
+    "category_id": "convenience_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/28c/3984720_14761730_Thumbnail.jpeg"
+    ],
+    "hash_id": "28c63e915d9cdd36708ee93225476174",
+    "poi_id": "poi_7297544",
+    "neshan_url": "https://neshan.org/maps/places/28c63e915d9cdd36708ee93225476174",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7297544",
+     "title": "شیرین عسل",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "convenience_store",
+     "location": {
+      "x": 61.15895463289627,
+      "y": 36.53967955114495
+     },
+     "zoom": 18,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه مواد غذایی",
+     "crowdId": "28c63e915d9cdd36708ee93225476174",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/28c/3984720_14761730_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شیرین عسل\",\"crowdId\":\"28c63e915d9cdd36708ee93225476174\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15895463289627,\"y\":36.53967955114495,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شیرین عسل\",\"location\":{\"x\":61.15895463289627,\"y\":36.53967955114495,\"valid\":true},\"crowdId\":\"28c63e915d9cdd36708ee93225476174\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شیرین عسل\",\"crowdId\":\"28c63e915d9cdd36708ee93225476174\",\"zoom\":18.0,\"location\":{\"x\":61.15895463289627,\"y\":36.53967955114495,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1582151,
+     36.5396398
+    ]
+   },
+   "properties": {
+    "name": "لباس فروشی آیدا",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه لباس زنانه",
+    "category_id": "women_clothing_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "948a1fc208431ddeb6ee3a8ec04592ed",
+    "poi_id": "poi_7930672",
+    "neshan_url": "https://neshan.org/maps/places/948a1fc208431ddeb6ee3a8ec04592ed",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7930672",
+     "title": "لباس فروشی آیدا",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "women_clothing_store",
+     "location": {
+      "x": 61.15821509594416,
+      "y": 36.53963975803328
+     },
+     "zoom": 18.5,
+     "iconUri": "64/women_clothing_store.png",
+     "typeTitle": "فروشگاه لباس زنانه",
+     "crowdId": "948a1fc208431ddeb6ee3a8ec04592ed",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/women_clothing_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.5,\"uri\":\"/i\",\"title\":\"لباس فروشی آیدا\",\"crowdId\":\"948a1fc208431ddeb6ee3a8ec04592ed\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15821509594416,\"y\":36.53963975803328,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لباس فروشی آیدا\",\"location\":{\"x\":61.15821509594416,\"y\":36.53963975803328,\"valid\":true},\"crowdId\":\"948a1fc208431ddeb6ee3a8ec04592ed\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لباس فروشی آیدا\",\"crowdId\":\"948a1fc208431ddeb6ee3a8ec04592ed\",\"zoom\":18.5,\"location\":{\"x\":61.15821509594416,\"y\":36.53963975803328,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1602673,
+     36.5394441
+    ]
+   },
+   "properties": {
+    "name": "ظروف یکبار مصرف سامان",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه ظروف یکبار مصرف",
+    "category_id": "disposable_containers_store",
+    "category_group": "place",
+    "phone": "09155024908",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "22b4b267e3e61b55e9da4e14ecff744c",
+    "poi_id": "poi_7930388",
+    "neshan_url": "https://neshan.org/maps/places/22b4b267e3e61b55e9da4e14ecff744c",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7930388",
+     "title": "ظروف یکبار مصرف سامان",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "disposable_containers_store",
+     "location": {
+      "x": 61.160267320072855,
+      "y": 36.5394441038738
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه ظروف یکبار مصرف",
+     "crowdId": "22b4b267e3e61b55e9da4e14ecff744c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"ظروف یکبار مصرف سامان\",\"crowdId\":\"22b4b267e3e61b55e9da4e14ecff744c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.160267320072855,\"y\":36.5394441038738,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09155024908\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ظروف یکبار مصرف سامان\",\"location\":{\"x\":61.160267320072855,\"y\":36.5394441038738,\"valid\":true},\"crowdId\":\"22b4b267e3e61b55e9da4e14ecff744c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ظروف یکبار مصرف سامان\",\"crowdId\":\"22b4b267e3e61b55e9da4e14ecff744c\",\"zoom\":19.0,\"location\":{\"x\":61.160267320072855,\"y\":36.5394441038738,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1610379,
+     36.5393564
+    ]
+   },
+   "properties": {
+    "name": "نانوایی آزاد پزی فرزین",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": "09154216616",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e94d8b900f24c016732f973b50398d8d",
+    "poi_id": "poi_7037561",
+    "neshan_url": "https://neshan.org/maps/places/e94d8b900f24c016732f973b50398d8d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7037561",
+     "title": "نانوایی آزاد پزی فرزین",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 61.161037917905475,
+      "y": 36.53935640218839
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "e94d8b900f24c016732f973b50398d8d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی آزاد پزی فرزین\",\"crowdId\":\"e94d8b900f24c016732f973b50398d8d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.161037917905475,\"y\":36.53935640218839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09154216616\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی آزاد پزی فرزین\",\"location\":{\"x\":61.161037917905475,\"y\":36.53935640218839,\"valid\":true},\"crowdId\":\"e94d8b900f24c016732f973b50398d8d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی آزاد پزی فرزین\",\"crowdId\":\"e94d8b900f24c016732f973b50398d8d\",\"zoom\":17.5,\"location\":{\"x\":61.161037917905475,\"y\":36.53935640218839,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1601684,
+     36.5394834
+    ]
+   },
+   "properties": {
+    "name": "گالری پوشاک کودک و نوجوان وروجک",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه لباس",
+    "category_id": "clothing_store",
+    "category_group": "place",
+    "phone": "09374814889",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8e143986f54e3d433178549c3173c98a",
+    "poi_id": "poi_7558401",
+    "neshan_url": "https://neshan.org/maps/places/8e143986f54e3d433178549c3173c98a",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7558401",
+     "title": "گالری پوشاک کودک و نوجوان وروجک",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "clothing_store",
+     "location": {
+      "x": 61.160168408626966,
+      "y": 36.53948342969408
+     },
+     "zoom": 18,
+     "iconUri": "64/clothes.png",
+     "typeTitle": "فروشگاه لباس",
+     "crowdId": "8e143986f54e3d433178549c3173c98a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/clothes.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"گالری پوشاک کودک و نوجوان وروجک\",\"crowdId\":\"8e143986f54e3d433178549c3173c98a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.160168408626966,\"y\":36.53948342969408,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09374814889\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گالری پوشاک کودک و نوجوان وروجک\",\"location\":{\"x\":61.160168408626966,\"y\":36.53948342969408,\"valid\":true},\"crowdId\":\"8e143986f54e3d433178549c3173c98a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گالری پوشاک کودک و نوجوان وروجک\",\"crowdId\":\"8e143986f54e3d433178549c3173c98a\",\"zoom\":18.0,\"location\":{\"x\":61.160168408626966,\"y\":36.53948342969408,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1596854,
+     36.5395524
+    ]
+   },
+   "properties": {
+    "name": "مرغ بریان رویال",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فست فود",
+    "category_id": "fast_food",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b59873d3012e330e775f66f865781cf0",
+    "poi_id": "poi_993165",
+    "neshan_url": "https://neshan.org/maps/places/b59873d3012e330e775f66f865781cf0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_993165",
+     "title": "مرغ بریان رویال",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 14، سی متری مخابرات",
+     "category": "place",
+     "type": "fast_food",
+     "location": {
+      "x": 61.1596853609587,
+      "y": 36.539552376287055
+     },
+     "zoom": 17.5,
+     "iconUri": "64/fast_food.png",
+     "typeTitle": "فست فود",
+     "crowdId": "b59873d3012e330e775f66f865781cf0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/fast_food.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مرغ بریان رویال\",\"crowdId\":\"b59873d3012e330e775f66f865781cf0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.1596853609587,\"y\":36.539552376287055,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرغ بریان رویال\",\"location\":{\"x\":61.1596853609587,\"y\":36.539552376287055,\"valid\":true},\"crowdId\":\"b59873d3012e330e775f66f865781cf0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرغ بریان رویال\",\"crowdId\":\"b59873d3012e330e775f66f865781cf0\",\"zoom\":17.5,\"location\":{\"x\":61.1596853609587,\"y\":36.539552376287055,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1580162,
+     36.5397797
+    ]
+   },
+   "properties": {
+    "name": "زیبایی دیاناگل",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "سالن آرایش و زیبایی",
+    "category_id": "beauty_salon",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c3c89ad3c51eff31415e0905b3de4b3d",
+    "poi_id": "poi_7649548",
+    "neshan_url": "https://neshan.org/maps/places/c3c89ad3c51eff31415e0905b3de4b3d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7649548",
+     "title": "زیبایی دیاناگل",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "beauty_salon",
+     "location": {
+      "x": 61.158016204833984,
+      "y": 36.53977966308593
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "سالن آرایش و زیبایی",
+     "crowdId": "c3c89ad3c51eff31415e0905b3de4b3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"زیبایی دیاناگل\",\"crowdId\":\"c3c89ad3c51eff31415e0905b3de4b3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.158016204833984,\"y\":36.53977966308593,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"زیبایی دیاناگل\",\"location\":{\"x\":61.158016204833984,\"y\":36.53977966308593,\"valid\":true},\"crowdId\":\"c3c89ad3c51eff31415e0905b3de4b3d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"زیبایی دیاناگل\",\"crowdId\":\"c3c89ad3c51eff31415e0905b3de4b3d\",\"zoom\":19.0,\"location\":{\"x\":61.158016204833984,\"y\":36.53977966308593,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1582828,
+     36.5396918
+    ]
+   },
+   "properties": {
+    "name": "طباخی قاسمی سرخس",
+    "address": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "طباخی",
+    "category_id": "tabbakhi",
+    "category_group": "place",
+    "phone": "+985134527313",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "fad586841458d3e0aa15dba16c3a50b0",
+    "poi_id": "poi_7793039",
+    "neshan_url": "https://neshan.org/maps/places/fad586841458d3e0aa15dba16c3a50b0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7793039",
+     "title": "طباخی قاسمی سرخس",
+     "subtitle": "خراسان رضوی، سرخس، بلوار امام رضا، امام رضا 18، سی متری مخابرات",
+     "category": "place",
+     "type": "tabbakhi",
+     "location": {
+      "x": 61.15828280000001,
+      "y": 36.5396918
+     },
+     "zoom": 17,
+     "iconUri": "64/tabbakhi.png",
+     "typeTitle": "طباخی",
+     "crowdId": "fad586841458d3e0aa15dba16c3a50b0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tabbakhi.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"طباخی قاسمی سرخس\",\"crowdId\":\"fad586841458d3e0aa15dba16c3a50b0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.15828280000001,\"y\":36.5396918,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985134527313\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"طباخی قاسمی سرخس\",\"location\":{\"x\":61.15828280000001,\"y\":36.5396918,\"valid\":true},\"crowdId\":\"fad586841458d3e0aa15dba16c3a50b0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"طباخی قاسمی سرخس\",\"crowdId\":\"fad586841458d3e0aa15dba16c3a50b0\",\"zoom\":17.0,\"location\":{\"x\":61.15828280000001,\"y\":36.5396918,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1601626,
+     36.5394204
+    ]
+   },
+   "properties": {
+    "name": "فست فود دانشجو",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فست فود",
+    "category_id": "fast_food",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "861a614b785e8eff0b537fdd773b8108",
+    "poi_id": "poi_7940447",
+    "neshan_url": "https://neshan.org/maps/places/861a614b785e8eff0b537fdd773b8108",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7940447",
+     "title": "فست فود دانشجو",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "fast_food",
+     "location": {
+      "x": 61.160162616866806,
+      "y": 36.53942035839593
+     },
+     "zoom": 17.5,
+     "iconUri": "64/fast_food.png",
+     "typeTitle": "فست فود",
+     "crowdId": "861a614b785e8eff0b537fdd773b8108",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/fast_food.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"فست فود دانشجو\",\"crowdId\":\"861a614b785e8eff0b537fdd773b8108\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.160162616866806,\"y\":36.53942035839593,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فست فود دانشجو\",\"location\":{\"x\":61.160162616866806,\"y\":36.53942035839593,\"valid\":true},\"crowdId\":\"861a614b785e8eff0b537fdd773b8108\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فست فود دانشجو\",\"crowdId\":\"861a614b785e8eff0b537fdd773b8108\",\"zoom\":17.5,\"location\":{\"x\":61.160162616866806,\"y\":36.53942035839593,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.0310477,
+     36.6039874
+    ]
+   },
+   "properties": {
+    "name": "مخابرات یاس تپه",
+    "address": "خراسان رضوی، شهرستان سرخس",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7e9b6fd9a7e93ba61ec01e0535727c26",
+    "poi_id": "poi_6285157",
+    "neshan_url": "https://neshan.org/maps/places/7e9b6fd9a7e93ba61ec01e0535727c26",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6285157",
+     "title": "مخابرات یاس تپه",
+     "subtitle": "خراسان رضوی، شهرستان سرخس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.031047674847265,
+      "y": 36.60398735117129
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7e9b6fd9a7e93ba61ec01e0535727c26",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات یاس تپه\",\"crowdId\":\"7e9b6fd9a7e93ba61ec01e0535727c26\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.031047674847265,\"y\":36.60398735117129}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات یاس تپه\",\"crowdId\":\"7e9b6fd9a7e93ba61ec01e0535727c26\",\"zoom\":18.0,\"location\":{\"x\":61.031047674847265,\"y\":36.60398735117129}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1612208,
+     36.5395988
+    ]
+   },
+   "properties": {
+    "name": "پوشاک رادین",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فروشگاه لباس و سیسمونی کودک",
+    "category_id": "kids_clothing_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "74083b7c8994031787f5921094b0023f",
+    "poi_id": "poi_5648883",
+    "neshan_url": "https://neshan.org/maps/places/74083b7c8994031787f5921094b0023f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابرات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.687Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5648883",
+     "title": "پوشاک رادین",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "kids_clothing_store",
+     "location": {
+      "x": 61.16122076693103,
+      "y": 36.539598841699984
+     },
+     "zoom": 18,
+     "iconUri": "64/clothes_kids.png",
+     "typeTitle": "فروشگاه لباس و سیسمونی کودک",
+     "crowdId": "74083b7c8994031787f5921094b0023f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/clothes_kids.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پوشاک رادین\",\"crowdId\":\"74083b7c8994031787f5921094b0023f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16122076693103,\"y\":36.539598841699984,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پوشاک رادین\",\"location\":{\"x\":61.16122076693103,\"y\":36.539598841699984,\"valid\":true},\"crowdId\":\"74083b7c8994031787f5921094b0023f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پوشاک رادین\",\"crowdId\":\"74083b7c8994031787f5921094b0023f\",\"zoom\":18.0,\"location\":{\"x\":61.16122076693103,\"y\":36.539598841699984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1616448,
+     36.539419
+    ]
+   },
+   "properties": {
+    "name": "گالری خدابخشی",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "دکوراسیون داخلی",
+    "category_id": "interior_decoration",
+    "category_group": "place",
+    "phone": "09301039018",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dd2259edb830b36049c57b6859691143",
+    "poi_id": "poi_8219328",
+    "neshan_url": "https://neshan.org/maps/places/dd2259edb830b36049c57b6859691143",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8219328",
+     "title": "گالری خدابخشی",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "interior_decoration",
+     "location": {
+      "x": 61.16164478884233,
+      "y": 36.53941904448835
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "دکوراسیون داخلی",
+     "crowdId": "dd2259edb830b36049c57b6859691143",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"گالری خدابخشی\",\"crowdId\":\"dd2259edb830b36049c57b6859691143\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16164478884233,\"y\":36.53941904448835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09301039018\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گالری خدابخشی\",\"location\":{\"x\":61.16164478884233,\"y\":36.53941904448835,\"valid\":true},\"crowdId\":\"dd2259edb830b36049c57b6859691143\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گالری خدابخشی\",\"crowdId\":\"dd2259edb830b36049c57b6859691143\",\"zoom\":19.0,\"location\":{\"x\":61.16164478884233,\"y\":36.53941904448835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.1610086,
+     36.5396331
+    ]
+   },
+   "properties": {
+    "name": "فست فود عالیجناب",
+    "address": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+    "address_city": null,
+    "county": "Sarakhs",
+    "province": "خراسان رضوی",
+    "category": "فست فود",
+    "category_id": "fast_food",
+    "category_group": "place",
+    "phone": "09397089695",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a26b0a4588f89f3f78f3c66d3ce9a54b",
+    "poi_id": "poi_8298704",
+    "neshan_url": "https://neshan.org/maps/places/a26b0a4588f89f3f78f3c66d3ce9a54b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8298704",
+     "title": "فست فود عالیجناب",
+     "subtitle": "خراسان رضوی، سرخس، امام خمینی، امام خمینی 12، سی متری مخابرات",
+     "category": "place",
+     "type": "fast_food",
+     "location": {
+      "x": 61.16100855480923,
+      "y": 36.53963314569034
+     },
+     "zoom": 17.5,
+     "iconUri": "64/fast_food.png",
+     "typeTitle": "فست فود",
+     "crowdId": "a26b0a4588f89f3f78f3c66d3ce9a54b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/fast_food.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"فست فود عالیجناب\",\"crowdId\":\"a26b0a4588f89f3f78f3c66d3ce9a54b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.16100855480923,\"y\":36.53963314569034,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09397089695\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فست فود عالیجناب\",\"location\":{\"x\":61.16100855480923,\"y\":36.53963314569034,\"valid\":true},\"crowdId\":\"a26b0a4588f89f3f78f3c66d3ce9a54b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فست فود عالیجناب\",\"crowdId\":\"a26b0a4588f89f3f78f3c66d3ce9a54b\",\"zoom\":17.5,\"location\":{\"x\":61.16100855480923,\"y\":36.53963314569034,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

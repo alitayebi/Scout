@@ -1,0 +1,117 @@
+{
+ "type": "FeatureCollection",
+ "name": "Estahban",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.893Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0381569,
+     29.123922
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان استهبان",
+    "address": "فارس، استهبان، بلوار قائم، امام خمینی، 5",
+    "address_city": null,
+    "county": "Estahban",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2664c901dfe703aa21d2638144f1ee5d",
+    "poi_id": "poi_736105",
+    "neshan_url": "https://neshan.org/maps/places/2664c901dfe703aa21d2638144f1ee5d",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.716Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_736105",
+     "title": "اداره مخابرات شهرستان استهبان",
+     "subtitle": "فارس، استهبان، بلوار قائم، امام خمینی، 5",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.03815686237068,
+      "y": 29.123922022770476
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2664c901dfe703aa21d2638144f1ee5d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان استهبان\",\"crowdId\":\"2664c901dfe703aa21d2638144f1ee5d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.03815686237068,\"y\":29.123922022770476}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان استهبان\",\"crowdId\":\"2664c901dfe703aa21d2638144f1ee5d\",\"zoom\":18.0,\"location\":{\"x\":54.03815686237068,\"y\":29.123922022770476}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

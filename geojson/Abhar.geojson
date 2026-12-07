@@ -1,0 +1,731 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abhar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.801Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.06061,
+     36.157235
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کینه ورس",
+    "address": "استان زنجان، شهرستان ابهر، جاده اسپاس - کینه ورس",
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b07e4bae5869e79542079664977e78ad",
+    "poi_id": "poi_8542611",
+    "neshan_url": "https://neshan.org/maps/places/b07e4bae5869e79542079664977e78ad",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8542611",
+     "title": "مخابرات کینه ورس",
+     "subtitle": "استان زنجان، شهرستان ابهر، جاده اسپاس - کینه ورس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.06060999317071,
+      "y": 36.1572349956361
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b07e4bae5869e79542079664977e78ad",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کینه ورس\",\"crowdId\":\"b07e4bae5869e79542079664977e78ad\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.06060999317071,\"y\":36.1572349956361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کینه ورس\",\"location\":{\"x\":49.06060999317071,\"y\":36.1572349956361,\"valid\":true},\"crowdId\":\"b07e4bae5869e79542079664977e78ad\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کینه ورس\",\"crowdId\":\"b07e4bae5869e79542079664977e78ad\",\"zoom\":18.0,\"location\":{\"x\":49.06060999317071,\"y\":36.1572349956361,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.139344,
+     36.134959
+    ]
+   },
+   "properties": {
+    "name": "مخابرات میموندره",
+    "address": "استان زنجان، شهرستان ابهر، جاده ابهر - قیدار، جاده میموندره",
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "96f26d2310079ed08f68409e0ea07420",
+    "poi_id": "poi_8665530",
+    "neshan_url": "https://neshan.org/maps/places/96f26d2310079ed08f68409e0ea07420",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8665530",
+     "title": "مخابرات میموندره",
+     "subtitle": "استان زنجان، شهرستان ابهر، جاده ابهر - قیدار، جاده میموندره",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.13934399315975,
+      "y": 36.13495899563797
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "96f26d2310079ed08f68409e0ea07420",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات میموندره\",\"crowdId\":\"96f26d2310079ed08f68409e0ea07420\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.13934399315975,\"y\":36.13495899563797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات میموندره\",\"location\":{\"x\":49.13934399315975,\"y\":36.13495899563797,\"valid\":true},\"crowdId\":\"96f26d2310079ed08f68409e0ea07420\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات میموندره\",\"crowdId\":\"96f26d2310079ed08f68409e0ea07420\",\"zoom\":18.0,\"location\":{\"x\":49.13934399315975,\"y\":36.13495899563797,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0787364,
+     36.3072389
+    ]
+   },
+   "properties": {
+    "name": "خیابان 12 متری جانبازان (مخابرات)",
+    "address": null,
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56952615_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56952615_1",
+     "title": "خیابان 12 متری جانبازان (مخابرات)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.07873639848654,
+      "y": 36.307238906416195
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان 12 متری جانبازان (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.07873639848654,\"y\":36.307238906416195,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان 12 متری جانبازان (مخابرات)\",\"location\":{\"x\":49.07873639848654,\"y\":36.307238906416195,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 12 متری جانبازان (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.07873639848654,\"y\":36.307238906416195,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.2234916,
+     36.1481213
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ابهر",
+    "address": "استان زنجان، ابهر، میدان اسیاب",
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982435234257",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "475585c47a81bad51934ebfc86f66299",
+    "poi_id": "poi_5801359",
+    "neshan_url": "https://neshan.org/maps/places/475585c47a81bad51934ebfc86f66299",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5801359",
+     "title": "مخابرات ابهر",
+     "subtitle": "استان زنجان، ابهر، میدان اسیاب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.22349155481756,
+      "y": 36.14812131775424
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "475585c47a81bad51934ebfc86f66299",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ابهر\",\"crowdId\":\"475585c47a81bad51934ebfc86f66299\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.22349155481756,\"y\":36.14812131775424,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982435234257\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ابهر\",\"location\":{\"x\":49.22349155481756,\"y\":36.14812131775424,\"valid\":true},\"crowdId\":\"475585c47a81bad51934ebfc86f66299\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ابهر\",\"crowdId\":\"475585c47a81bad51934ebfc86f66299\",\"zoom\":18.0,\"location\":{\"x\":49.22349155481756,\"y\":36.14812131775424,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1302846,
+     36.2527923
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هیدج",
+    "address": "استان زنجان، هیدج، امام خمینی، قندی شرقی",
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/eb3/350562_844168_Thumbnail.jpeg"
+    ],
+    "hash_id": "61523785b447a02bd2f706b3a1cd865a",
+    "poi_id": "poi_5970287",
+    "neshan_url": "https://neshan.org/maps/places/61523785b447a02bd2f706b3a1cd865a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5970287",
+     "title": "مخابرات هیدج",
+     "subtitle": "استان زنجان، هیدج، امام خمینی، قندی شرقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.13028464881372,
+      "y": 36.252792284243334
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "61523785b447a02bd2f706b3a1cd865a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eb3/350562_844168_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هیدج\",\"crowdId\":\"61523785b447a02bd2f706b3a1cd865a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.13028464881372,\"y\":36.252792284243334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هیدج\",\"location\":{\"x\":49.13028464881372,\"y\":36.252792284243334,\"valid\":true},\"crowdId\":\"61523785b447a02bd2f706b3a1cd865a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هیدج\",\"crowdId\":\"61523785b447a02bd2f706b3a1cd865a\",\"zoom\":18.0,\"location\":{\"x\":49.13028464881372,\"y\":36.252792284243334,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.9641381,
+     36.3647625
+    ]
+   },
+   "properties": {
+    "name": "مخابرات عمیدآباد",
+    "address": "استان زنجان، شهرستان ابهر، شهدا",
+    "address_city": null,
+    "county": "Abhar",
+    "province": "زنجان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e2903c6d0202dcda0d9842de90066580",
+    "poi_id": "poi_7249671",
+    "neshan_url": "https://neshan.org/maps/places/e2903c6d0202dcda0d9842de90066580",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7249671",
+     "title": "مخابرات عمیدآباد",
+     "subtitle": "استان زنجان، شهرستان ابهر، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.96413812955645,
+      "y": 36.36476252162302
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e2903c6d0202dcda0d9842de90066580",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات عمیدآباد\",\"crowdId\":\"e2903c6d0202dcda0d9842de90066580\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.96413812955645,\"y\":36.36476252162302}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات عمیدآباد\",\"location\":{\"x\":48.96413812955645,\"y\":36.36476252162302},\"crowdId\":\"e2903c6d0202dcda0d9842de90066580\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات عمیدآباد\",\"crowdId\":\"e2903c6d0202dcda0d9842de90066580\",\"zoom\":18.0,\"location\":{\"x\":48.96413812955645,\"y\":36.36476252162302}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sahneh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.890Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     47.6854357,
+     34.4819244
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان صحنه",
+    "address": "استان کرمانشاه، صحنه، مولوی، اقاقیا 4",
+    "address_city": null,
+    "county": "Sahneh",
+    "province": "کرمانشاه",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "08318333393",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a0b/2065277_8927909_Thumbnail.jpeg"
+    ],
+    "hash_id": "a0bd281d9387496896af9cb0b6eb8efa",
+    "poi_id": "poi_305117",
+    "neshan_url": "https://neshan.org/maps/places/a0bd281d9387496896af9cb0b6eb8efa",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_305117",
+     "title": "اداره مخابرات شهرستان صحنه",
+     "subtitle": "استان کرمانشاه، صحنه، مولوی، اقاقیا 4",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 47.68543569999999,
+      "y": 34.48192439999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a0bd281d9387496896af9cb0b6eb8efa",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a0b/2065277_8927909_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان صحنه\",\"crowdId\":\"a0bd281d9387496896af9cb0b6eb8efa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":47.68543569999999,\"y\":34.48192439999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"08318333393\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان صحنه\",\"location\":{\"x\":47.68543569999999,\"y\":34.48192439999999,\"valid\":true},\"crowdId\":\"a0bd281d9387496896af9cb0b6eb8efa\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان صحنه\",\"crowdId\":\"a0bd281d9387496896af9cb0b6eb8efa\",\"zoom\":18.0,\"location\":{\"x\":47.68543569999999,\"y\":34.48192439999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

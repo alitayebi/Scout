@@ -1,0 +1,483 @@
+{
+ "type": "FeatureCollection",
+ "name": "Alborz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.830Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1825465,
+     36.2219783
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات محمدیه",
+    "address": "استان قزوین، محمدیه، بلوار امام حسین، والفجر 6 (محله زیبا شهر)",
+    "address_city": null,
+    "county": "Alborz",
+    "province": "قزوین",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/97c/2738004_12446210_Thumbnail.jpeg"
+    ],
+    "hash_id": "97cb6250fda3615e54204b6e0190f2c6",
+    "poi_id": "poi_7847931",
+    "neshan_url": "https://neshan.org/maps/places/97cb6250fda3615e54204b6e0190f2c6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7847931",
+     "title": "اداره مخابرات محمدیه",
+     "subtitle": "استان قزوین، محمدیه، بلوار امام حسین، والفجر 6 (محله زیبا شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.18254652465428,
+      "y": 36.221978254693354
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "97cb6250fda3615e54204b6e0190f2c6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/97c/2738004_12446210_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات محمدیه\",\"crowdId\":\"97cb6250fda3615e54204b6e0190f2c6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.18254652465428,\"y\":36.221978254693354,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات محمدیه\",\"location\":{\"x\":50.18254652465428,\"y\":36.221978254693354,\"valid\":true},\"crowdId\":\"97cb6250fda3615e54204b6e0190f2c6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات محمدیه\",\"crowdId\":\"97cb6250fda3615e54204b6e0190f2c6\",\"zoom\":18.0,\"location\":{\"x\":50.18254652465428,\"y\":36.221978254693354,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2191109,
+     36.2498544
+    ]
+   },
+   "properties": {
+    "name": "مخابرات باورس",
+    "address": "استان قزوین، شهرستان البرز، بخش محمدیه، شترک - مهرگان",
+    "address_city": null,
+    "county": "Alborz",
+    "province": "قزوین",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3e69878cf3cf5f773d081179a1073003",
+    "poi_id": "poi_5950201",
+    "neshan_url": "https://neshan.org/maps/places/3e69878cf3cf5f773d081179a1073003",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5950201",
+     "title": "مخابرات باورس",
+     "subtitle": "استان قزوین، شهرستان البرز، بخش محمدیه، شترک - مهرگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.219110921281114,
+      "y": 36.2498544375185
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3e69878cf3cf5f773d081179a1073003",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات باورس\",\"crowdId\":\"3e69878cf3cf5f773d081179a1073003\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.219110921281114,\"y\":36.2498544375185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات باورس\",\"location\":{\"x\":50.219110921281114,\"y\":36.2498544375185,\"valid\":true},\"crowdId\":\"3e69878cf3cf5f773d081179a1073003\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات باورس\",\"crowdId\":\"3e69878cf3cf5f773d081179a1073003\",\"zoom\":18.0,\"location\":{\"x\":50.219110921281114,\"y\":36.2498544375185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1500782,
+     36.2107421
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شریفیه",
+    "address": "استان قزوین، شریف آباد، جاده قزوین، بلوار شهید بهشتی، باغ اربابی، شهدا (محله شریف آباد)",
+    "address_city": null,
+    "county": "Alborz",
+    "province": "قزوین",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02832373200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2463ffb064bf170c9787f0f5a2a42683",
+    "poi_id": "poi_7237414",
+    "neshan_url": "https://neshan.org/maps/places/2463ffb064bf170c9787f0f5a2a42683",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7237414",
+     "title": "اداره مخابرات شریفیه",
+     "subtitle": "استان قزوین، شریف آباد، جاده قزوین، بلوار شهید بهشتی، باغ اربابی، شهدا (محله شریف آباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.15007817740731,
+      "y": 36.21074211788893
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2463ffb064bf170c9787f0f5a2a42683",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شریفیه\",\"crowdId\":\"2463ffb064bf170c9787f0f5a2a42683\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.15007817740731,\"y\":36.21074211788893}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02832373200\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شریفیه\",\"location\":{\"x\":50.15007817740731,\"y\":36.21074211788893},\"crowdId\":\"2463ffb064bf170c9787f0f5a2a42683\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شریفیه\",\"crowdId\":\"2463ffb064bf170c9787f0f5a2a42683\",\"zoom\":18.0,\"location\":{\"x\":50.15007817740731,\"y\":36.21074211788893}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.070491,
+     36.1861294
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان البرز",
+    "address": "استان قزوین، الوند، سهروردی، میرداماد غربی (محله الوند)",
+    "address_city": null,
+    "county": "Alborz",
+    "province": "قزوین",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "60ba9e0a5c2e5c9c385cb26593c9f8dd",
+    "poi_id": "poi_871610",
+    "neshan_url": "https://neshan.org/maps/places/60ba9e0a5c2e5c9c385cb26593c9f8dd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.696Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_871610",
+     "title": "اداره مخابرات شهرستان البرز",
+     "subtitle": "استان قزوین، الوند، سهروردی، میرداماد غربی (محله الوند)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.07049104214584,
+      "y": 36.186129425523795
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60ba9e0a5c2e5c9c385cb26593c9f8dd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان البرز\",\"crowdId\":\"60ba9e0a5c2e5c9c385cb26593c9f8dd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.07049104214584,\"y\":36.186129425523795}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان البرز\",\"location\":{\"x\":50.07049104214584,\"y\":36.186129425523795},\"crowdId\":\"60ba9e0a5c2e5c9c385cb26593c9f8dd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان البرز\",\"crowdId\":\"60ba9e0a5c2e5c9c385cb26593c9f8dd\",\"zoom\":18.0,\"location\":{\"x\":50.07049104214584,\"y\":36.186129425523795}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

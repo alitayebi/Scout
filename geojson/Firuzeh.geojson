@@ -1,0 +1,521 @@
+{
+ "type": "FeatureCollection",
+ "name": "Firuzeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.812Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5254173,
+     36.1359035
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "خراسان رضوی، شهرستان فیروزه، نیشابور - سبزوار",
+    "address_city": null,
+    "county": "Firuzeh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5ad16d7bdeabd7764a221ec1ff08e1d5",
+    "poi_id": "poi_5780099",
+    "neshan_url": "https://neshan.org/maps/places/5ad16d7bdeabd7764a221ec1ff08e1d5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5780099",
+     "title": "مخابرات ",
+     "subtitle": "خراسان رضوی، شهرستان فیروزه، نیشابور - سبزوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.52541725478372,
+      "y": 36.135903530210015
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5ad16d7bdeabd7764a221ec1ff08e1d5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"5ad16d7bdeabd7764a221ec1ff08e1d5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.52541725478372,\"y\":36.135903530210015}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"5ad16d7bdeabd7764a221ec1ff08e1d5\",\"zoom\":18.0,\"location\":{\"x\":58.52541725478372,\"y\":36.135903530210015}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.5880809,
+     36.2864091
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان فیروزه",
+    "address": "معلم، بین ولایت 5 و 7",
+    "address_city": null,
+    "county": "Firuzeh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c30/1408321_5652322_Thumbnail.jpeg"
+    ],
+    "hash_id": "c3004c6d956cfce2b919685c0e709f0a",
+    "poi_id": "poi_6665444",
+    "neshan_url": "https://neshan.org/maps/places/c3004c6d956cfce2b919685c0e709f0a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.700Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6665444",
+     "title": "اداره مخابرات شهرستان فیروزه",
+     "subtitle": "معلم، بین ولایت 5 و 7",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.58808094240131,
+      "y": 36.286409063297036
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c3004c6d956cfce2b919685c0e709f0a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c30/1408321_5652322_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان فیروزه\",\"crowdId\":\"c3004c6d956cfce2b919685c0e709f0a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.58808094240131,\"y\":36.286409063297036,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فیروزه\",\"location\":{\"x\":58.58808094240131,\"y\":36.286409063297036,\"valid\":true},\"crowdId\":\"c3004c6d956cfce2b919685c0e709f0a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان فیروزه\",\"crowdId\":\"c3004c6d956cfce2b919685c0e709f0a\",\"zoom\":18.0,\"location\":{\"x\":58.58808094240131,\"y\":36.286409063297036,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.2917084,
+     36.3347329
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای قره باغ",
+    "address": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه، جاده قدیم سبزوار -نیشابور، جاده قره باغ",
+    "address_city": null,
+    "county": "Firuzeh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "b8f36cee17f4a398cd9ecece1ee93e1d",
+    "poi_id": "poi_8138603",
+    "neshan_url": "https://neshan.org/maps/places/b8f36cee17f4a398cd9ecece1ee93e1d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8138603",
+     "title": "مخابرات روستای قره باغ",
+     "subtitle": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه، جاده قدیم سبزوار -نیشابور، جاده قره باغ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.2917083758921,
+      "y": 36.33473289259144
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b8f36cee17f4a398cd9ecece1ee93e1d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای قره باغ\",\"crowdId\":\"b8f36cee17f4a398cd9ecece1ee93e1d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.2917083758921,\"y\":36.33473289259144}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای قره باغ\",\"crowdId\":\"b8f36cee17f4a398cd9ecece1ee93e1d\",\"zoom\":18.0,\"location\":{\"x\":58.2917083758921,\"y\":36.33473289259144}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3064902,
+     36.2976582
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای قلعه یزدان ",
+    "address": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه",
+    "address_city": null,
+    "county": "Firuzeh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0e56dce07589fc626e8180ad11fde681",
+    "poi_id": "poi_6794106",
+    "neshan_url": "https://neshan.org/maps/places/0e56dce07589fc626e8180ad11fde681",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6794106",
+     "title": "مخابرات روستای قلعه یزدان ",
+     "subtitle": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.306490230882076,
+      "y": 36.297658202782664
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0e56dce07589fc626e8180ad11fde681",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای قلعه یزدان \",\"crowdId\":\"0e56dce07589fc626e8180ad11fde681\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.306490230882076,\"y\":36.297658202782664}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای قلعه یزدان \",\"crowdId\":\"0e56dce07589fc626e8180ad11fde681\",\"zoom\":18.0,\"location\":{\"x\":58.306490230882076,\"y\":36.297658202782664}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.3166397,
+     36.2268028
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شورگشت",
+    "address": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه",
+    "address_city": null,
+    "county": "Firuzeh",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "340f308ea80cee51e2f99eb87024cc3e",
+    "poi_id": "poi_6923971",
+    "neshan_url": "https://neshan.org/maps/places/340f308ea80cee51e2f99eb87024cc3e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.701Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6923971",
+     "title": "مخابرات شورگشت",
+     "subtitle": "خراسان رضوی، شهرستان فیروزه، بخش طاغنکوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.31663971423615,
+      "y": 36.22680278346711
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "340f308ea80cee51e2f99eb87024cc3e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شورگشت\",\"crowdId\":\"340f308ea80cee51e2f99eb87024cc3e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.31663971423615,\"y\":36.22680278346711}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شورگشت\",\"crowdId\":\"340f308ea80cee51e2f99eb87024cc3e\",\"zoom\":18.0,\"location\":{\"x\":58.31663971423615,\"y\":36.22680278346711}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

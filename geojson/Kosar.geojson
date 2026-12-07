@@ -1,0 +1,124 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kosar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.894Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2033502,
+     37.7015074
+    ]
+   },
+   "properties": {
+    "name": "مخابرات، پست وپیشخوان دولت",
+    "address": "استان اردبیل، شهرستان کوثر",
+    "address_city": null,
+    "county": "Kosar",
+    "province": "اردبیل",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d7ae1da79da1522ac0fefbaa4ccc0ac6",
+    "poi_id": "poi_1553485",
+    "neshan_url": "https://neshan.org/maps/places/d7ae1da79da1522ac0fefbaa4ccc0ac6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1553485",
+     "title": "مخابرات، پست وپیشخوان دولت",
+     "subtitle": "استان اردبیل، شهرستان کوثر",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 48.20335016573103,
+      "y": 37.70150742777542
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "d7ae1da79da1522ac0fefbaa4ccc0ac6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات، پست وپیشخوان دولت\",\"crowdId\":\"d7ae1da79da1522ac0fefbaa4ccc0ac6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.20335016573103,\"y\":37.70150742777542}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات، پست وپیشخوان دولت\",\"location\":{\"x\":48.20335016573103,\"y\":37.70150742777542},\"crowdId\":\"d7ae1da79da1522ac0fefbaa4ccc0ac6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات، پست وپیشخوان دولت\",\"crowdId\":\"d7ae1da79da1522ac0fefbaa4ccc0ac6\",\"zoom\":18.0,\"location\":{\"x\":48.20335016573103,\"y\":37.70150742777542}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

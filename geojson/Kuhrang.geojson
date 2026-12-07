@@ -1,0 +1,114 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kuhrang",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.891Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1287995,
+     32.467407
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات کوهرنگ",
+    "address": "چهارمحال و بختیاری، چلگرد، شهید استکی، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Kuhrang",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f3a786837fb4a03f003373d6851d8852",
+    "poi_id": "poi_1168950",
+    "neshan_url": "https://neshan.org/maps/places/f3a786837fb4a03f003373d6851d8852",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1168950",
+     "title": "اداره مخابرات کوهرنگ",
+     "subtitle": "چهارمحال و بختیاری، چلگرد، شهید استکی، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.12879951365006,
+      "y": 32.4674069572779
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f3a786837fb4a03f003373d6851d8852",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات کوهرنگ\",\"crowdId\":\"f3a786837fb4a03f003373d6851d8852\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.12879951365006,\"y\":32.4674069572779}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات کوهرنگ\",\"crowdId\":\"f3a786837fb4a03f003373d6851d8852\",\"zoom\":18.0,\"location\":{\"x\":50.12879951365006,\"y\":32.4674069572779}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

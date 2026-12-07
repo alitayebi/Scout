@@ -1,0 +1,822 @@
+{
+ "type": "FeatureCollection",
+ "name": "Noshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.792Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3901725,
+     36.3821526
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سماء کجور",
+    "address": "مازندران، شهرستان نوشهر، بخش کجور",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "بازار و مرکز خرید",
+    "category_id": "shopping_mall",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "ff35d56a8f9565a5f4ddb0ed751c7063",
+    "poi_id": "poi_361706",
+    "neshan_url": "https://neshan.org/maps/places/ff35d56a8f9565a5f4ddb0ed751c7063",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_361706",
+     "title": "مرکز مخابرات سماء کجور",
+     "subtitle": "مازندران، شهرستان نوشهر، بخش کجور",
+     "category": "place",
+     "type": "shopping_mall",
+     "location": {
+      "x": 51.3901725,
+      "y": 36.3821526
+     },
+     "zoom": 16,
+     "iconUri": "64/shopping_mall.png",
+     "typeTitle": "بازار و مرکز خرید",
+     "crowdId": "ff35d56a8f9565a5f4ddb0ed751c7063",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shopping_mall.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سماء کجور\",\"crowdId\":\"ff35d56a8f9565a5f4ddb0ed751c7063\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.3901725,\"y\":36.3821526}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سماء کجور\",\"crowdId\":\"ff35d56a8f9565a5f4ddb0ed751c7063\",\"zoom\":16.0,\"location\":{\"x\":51.3901725,\"y\":36.3821526}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.483889,
+     36.631538
+    ]
+   },
+   "properties": {
+    "name": "خیابان پردیس (مخابرات)",
+    "address": "مازندران، شهرستان نوشهر، بزرگراه شهید سلیمانی، بلوار شهید شیخ خیریان، پردیس",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56994373_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56994373_1",
+     "title": "خیابان پردیس (مخابرات)",
+     "subtitle": "مازندران، شهرستان نوشهر، بزرگراه شهید سلیمانی، بلوار شهید شیخ خیریان، پردیس",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.48388896772464,
+      "y": 36.63153803302569
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان پردیس (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.48388896772464,\"y\":36.63153803302569,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان پردیس (مخابرات)\",\"location\":{\"x\":51.48388896772464,\"y\":36.63153803302569,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان پردیس (مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.48388896772464,\"y\":36.63153803302569,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4812559,
+     36.6576757
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کرکرودسر",
+    "address": "مازندران، نوشهر، شهید کریمی",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5adf7ddf46acf30b15ea4cffa93ba2b2",
+    "poi_id": "poi_1416515",
+    "neshan_url": "https://neshan.org/maps/places/5adf7ddf46acf30b15ea4cffa93ba2b2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1416515",
+     "title": "مخابرات کرکرودسر",
+     "subtitle": "مازندران، نوشهر، شهید کریمی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.481255858364115,
+      "y": 36.657675738724954
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5adf7ddf46acf30b15ea4cffa93ba2b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کرکرودسر\",\"crowdId\":\"5adf7ddf46acf30b15ea4cffa93ba2b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.481255858364115,\"y\":36.657675738724954,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کرکرودسر\",\"location\":{\"x\":51.481255858364115,\"y\":36.657675738724954,\"valid\":true},\"crowdId\":\"5adf7ddf46acf30b15ea4cffa93ba2b2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کرکرودسر\",\"crowdId\":\"5adf7ddf46acf30b15ea4cffa93ba2b2\",\"zoom\":18.0,\"location\":{\"x\":51.481255858364115,\"y\":36.657675738724954,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4849492,
+     36.6298188
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات حضرت ابوالفضل (ع) خیرسر",
+    "address": "مازندران، شهرستان نوشهر، بزرگراه شهید سلیمانی، بلوار شهید شیخ خیریان",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "5351a01f9682ad6a3f68c4f4914812a8",
+    "poi_id": "poi_546861",
+    "neshan_url": "https://neshan.org/maps/places/5351a01f9682ad6a3f68c4f4914812a8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_546861",
+     "title": "مرکز مخابرات حضرت ابوالفضل (ع) خیرسر",
+     "subtitle": "مازندران، شهرستان نوشهر، بزرگراه شهید سلیمانی، بلوار شهید شیخ خیریان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.48494915454204,
+      "y": 36.629818804446984
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5351a01f9682ad6a3f68c4f4914812a8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات حضرت ابوالفضل (ع) خیرسر\",\"crowdId\":\"5351a01f9682ad6a3f68c4f4914812a8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.48494915454204,\"y\":36.629818804446984,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات حضرت ابوالفضل (ع) خیرسر\",\"location\":{\"x\":51.48494915454204,\"y\":36.629818804446984,\"valid\":true},\"crowdId\":\"5351a01f9682ad6a3f68c4f4914812a8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات حضرت ابوالفضل (ع) خیرسر\",\"crowdId\":\"5351a01f9682ad6a3f68c4f4914812a8\",\"zoom\":18.0,\"location\":{\"x\":51.48494915454204,\"y\":36.629818804446984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5069687,
+     36.6506747
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات نوشهر",
+    "address": "مازندران، نوشهر، سعدی، پورسینا",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01152330000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0c9a7d430bb1572215de383bf8bdd368",
+    "poi_id": "poi_74958",
+    "neshan_url": "https://neshan.org/maps/places/0c9a7d430bb1572215de383bf8bdd368",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_74958",
+     "title": "مرکز مخابرات نوشهر",
+     "subtitle": "مازندران، نوشهر، سعدی، پورسینا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.5069687354844,
+      "y": 36.65067467448184
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0c9a7d430bb1572215de383bf8bdd368",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات نوشهر\",\"crowdId\":\"0c9a7d430bb1572215de383bf8bdd368\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.5069687354844,\"y\":36.65067467448184,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01152330000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات نوشهر\",\"location\":{\"x\":51.5069687354844,\"y\":36.65067467448184,\"valid\":true},\"crowdId\":\"0c9a7d430bb1572215de383bf8bdd368\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات نوشهر\",\"crowdId\":\"0c9a7d430bb1572215de383bf8bdd368\",\"zoom\":18.0,\"location\":{\"x\":51.5069687354844,\"y\":36.65067467448184,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.7198618,
+     36.588659
+    ]
+   },
+   "properties": {
+    "name": "مجتمع خدمات رفاهی مخابرات",
+    "address": "مازندران، شهرستان نوشهر، ولی عصر، جاده ساحلی",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "01152013015",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "11 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1e3/1759783_7339042_Thumbnail.jpeg"
+    ],
+    "hash_id": "1e3de0607c77acd64edb53855ee6e097",
+    "poi_id": "poi_164016",
+    "neshan_url": "https://neshan.org/maps/places/1e3de0607c77acd64edb53855ee6e097",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_164016",
+     "title": "مجتمع خدمات رفاهی مخابرات",
+     "subtitle": "مازندران، شهرستان نوشهر، ولی عصر، جاده ساحلی",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 51.719861776332806,
+      "y": 36.5886589516785
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "1e3de0607c77acd64edb53855ee6e097",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "11 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1e3/1759783_7339042_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مجتمع خدمات رفاهی مخابرات\",\"crowdId\":\"1e3de0607c77acd64edb53855ee6e097\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.719861776332806,\"y\":36.5886589516785,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01152013015\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع خدمات رفاهی مخابرات\",\"location\":{\"x\":51.719861776332806,\"y\":36.5886589516785,\"valid\":true},\"crowdId\":\"1e3de0607c77acd64edb53855ee6e097\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع خدمات رفاهی مخابرات\",\"crowdId\":\"1e3de0607c77acd64edb53855ee6e097\",\"zoom\":19.0,\"location\":{\"x\":51.719861776332806,\"y\":36.5886589516785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6865624,
+     36.5779932
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات چلندر",
+    "address": "مازندران، شهرستان نوشهر، جاده ساحلی، شهید بهبودی فر، چلندر",
+    "address_city": null,
+    "county": "Noshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e9abeb9371c8d621eb386a03ca13735b",
+    "poi_id": "poi_7442418",
+    "neshan_url": "https://neshan.org/maps/places/e9abeb9371c8d621eb386a03ca13735b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7442418",
+     "title": "اداره مخابرات چلندر",
+     "subtitle": "مازندران، شهرستان نوشهر، جاده ساحلی، شهید بهبودی فر، چلندر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.68656241480451,
+      "y": 36.577993238918346
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e9abeb9371c8d621eb386a03ca13735b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات چلندر\",\"crowdId\":\"e9abeb9371c8d621eb386a03ca13735b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.68656241480451,\"y\":36.577993238918346,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات چلندر\",\"location\":{\"x\":51.68656241480451,\"y\":36.577993238918346,\"valid\":true},\"crowdId\":\"e9abeb9371c8d621eb386a03ca13735b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات چلندر\",\"crowdId\":\"e9abeb9371c8d621eb386a03ca13735b\",\"zoom\":18.0,\"location\":{\"x\":51.68656241480451,\"y\":36.577993238918346,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

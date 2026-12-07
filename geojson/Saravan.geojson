@@ -1,0 +1,688 @@
+{
+ "type": "FeatureCollection",
+ "name": "Saravan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.798Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     61.9561506,
+     27.7913679
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "سیستان و بلوچستان، گشت، شیخ الحدیث",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9b5031f6ba13b3103bd3146dff57bdb7",
+    "poi_id": "poi_522993",
+    "neshan_url": "https://neshan.org/maps/places/9b5031f6ba13b3103bd3146dff57bdb7",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.652Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_522993",
+     "title": "اداره مخابرات",
+     "subtitle": "سیستان و بلوچستان، گشت، شیخ الحدیث",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 61.95615056331138,
+      "y": 27.791367921584
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9b5031f6ba13b3103bd3146dff57bdb7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"9b5031f6ba13b3103bd3146dff57bdb7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":61.95615056331138,\"y\":27.791367921584}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":61.95615056331138,\"y\":27.791367921584},\"crowdId\":\"9b5031f6ba13b3103bd3146dff57bdb7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"9b5031f6ba13b3103bd3146dff57bdb7\",\"zoom\":18.0,\"location\":{\"x\":61.95615056331138,\"y\":27.791367921584}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.711708,
+     27.602455
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "سیستان و بلوچستان، جالق، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3aa6eda2b6d5f05d409fecba54b6b695",
+    "poi_id": "poi_8475017",
+    "neshan_url": "https://neshan.org/maps/places/3aa6eda2b6d5f05d409fecba54b6b695",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8475017",
+     "title": "اداره مخابرات",
+     "subtitle": "سیستان و بلوچستان، جالق، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.71170799127046,
+      "y": 27.602454996455094
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3aa6eda2b6d5f05d409fecba54b6b695",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"3aa6eda2b6d5f05d409fecba54b6b695\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.71170799127046,\"y\":27.602454996455094}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":62.71170799127046,\"y\":27.602454996455094},\"crowdId\":\"3aa6eda2b6d5f05d409fecba54b6b695\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"3aa6eda2b6d5f05d409fecba54b6b695\",\"zoom\":18.0,\"location\":{\"x\":62.71170799127046,\"y\":27.602454996455094}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.332908,
+     27.372212
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکزتلفن نبوت",
+    "address": "سیستان و بلوچستان، سراوان، شهیدبهشتی، سید قطب",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3cb0e02921910f34c0dc61b223c3985e",
+    "poi_id": "poi_8585265",
+    "neshan_url": "https://neshan.org/maps/places/3cb0e02921910f34c0dc61b223c3985e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8585265",
+     "title": "مخابرات مرکزتلفن نبوت",
+     "subtitle": "سیستان و بلوچستان، سراوان، شهیدبهشتی، سید قطب",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.332907991323204,
+      "y": 27.372211996479795
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3cb0e02921910f34c0dc61b223c3985e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکزتلفن نبوت\",\"crowdId\":\"3cb0e02921910f34c0dc61b223c3985e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.332907991323204,\"y\":27.372211996479795}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات مرکزتلفن نبوت\",\"location\":{\"x\":62.332907991323204,\"y\":27.372211996479795},\"crowdId\":\"3cb0e02921910f34c0dc61b223c3985e\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکزتلفن نبوت\",\"crowdId\":\"3cb0e02921910f34c0dc61b223c3985e\",\"zoom\":18.0,\"location\":{\"x\":62.332907991323204,\"y\":27.372211996479795}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.3819329,
+     27.3201284
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قدیم دشتوک",
+    "address": "سیستان و بلوچستان، شهرستان سراوان، آسپیچ- دشتوک، توحید، عاشور، شهید آرام",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0ce8221abcaf85dd77e8bcd083102102",
+    "poi_id": "poi_8124745",
+    "neshan_url": "https://neshan.org/maps/places/0ce8221abcaf85dd77e8bcd083102102",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8124745",
+     "title": "مخابرات قدیم دشتوک",
+     "subtitle": "سیستان و بلوچستان، شهرستان سراوان، آسپیچ- دشتوک، توحید، عاشور، شهید آرام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.381932884252436,
+      "y": 27.320128372276713
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0ce8221abcaf85dd77e8bcd083102102",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قدیم دشتوک\",\"crowdId\":\"0ce8221abcaf85dd77e8bcd083102102\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.381932884252436,\"y\":27.320128372276713}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات قدیم دشتوک\",\"location\":{\"x\":62.381932884252436,\"y\":27.320128372276713},\"crowdId\":\"0ce8221abcaf85dd77e8bcd083102102\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قدیم دشتوک\",\"crowdId\":\"0ce8221abcaf85dd77e8bcd083102102\",\"zoom\":18.0,\"location\":{\"x\":62.381932884252436,\"y\":27.320128372276713}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.3264562,
+     27.3706377
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "سیستان و بلوچستان، سراوان، امام خمینی",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8d8163aa5a78ab069e500739ee330fd5",
+    "poi_id": "poi_5681346",
+    "neshan_url": "https://neshan.org/maps/places/8d8163aa5a78ab069e500739ee330fd5",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.654Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5681346",
+     "title": "مخابرات",
+     "subtitle": "سیستان و بلوچستان، سراوان، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.326456249485126,
+      "y": 27.37063772715097
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d8163aa5a78ab069e500739ee330fd5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8d8163aa5a78ab069e500739ee330fd5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.326456249485126,\"y\":27.37063772715097}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":62.326456249485126,\"y\":27.37063772715097},\"crowdId\":\"8d8163aa5a78ab069e500739ee330fd5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8d8163aa5a78ab069e500739ee330fd5\",\"zoom\":18.0,\"location\":{\"x\":62.326456249485126,\"y\":27.37063772715097}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     62.3857664,
+     27.3303771
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان محمدی آسپیچ",
+    "address": "سیستان و بلوچستان، محمدی، بزرگراه مولوی ساداتی، حافظ",
+    "address_city": null,
+    "county": "Saravan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a628a89a770705c2438778c81315f551",
+    "poi_id": "poi_7763740",
+    "neshan_url": "https://neshan.org/maps/places/a628a89a770705c2438778c81315f551",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7763740",
+     "title": "مخابرات شهرستان محمدی آسپیچ",
+     "subtitle": "سیستان و بلوچستان، محمدی، بزرگراه مولوی ساداتی، حافظ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 62.38576637616701,
+      "y": 27.330377138433228
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a628a89a770705c2438778c81315f551",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان محمدی آسپیچ\",\"crowdId\":\"a628a89a770705c2438778c81315f551\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":62.38576637616701,\"y\":27.330377138433228,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان محمدی آسپیچ\",\"location\":{\"x\":62.38576637616701,\"y\":27.330377138433228,\"valid\":true},\"crowdId\":\"a628a89a770705c2438778c81315f551\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان محمدی آسپیچ\",\"crowdId\":\"a628a89a770705c2438778c81315f551\",\"zoom\":18.0,\"location\":{\"x\":62.38576637616701,\"y\":27.330377138433228,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

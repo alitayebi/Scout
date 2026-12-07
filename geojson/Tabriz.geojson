@@ -1,0 +1,5128 @@
+{
+ "type": "FeatureCollection",
+ "name": "Tabriz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.744Z",
+  "feature_count": 45
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2410121,
+     38.0944364
+    ]
+   },
+   "properties": {
+    "name": "خیابان 18 متری مخابرات",
+    "address": "آذربایجان شرقی، تبریز، ۱۸ متری مخابرات (محله نظام پزشکی)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57176163",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57176163",
+     "title": "خیابان 18 متری مخابرات",
+     "subtitle": "آذربایجان شرقی، تبریز، ۱۸ متری مخابرات (محله نظام پزشکی)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.241012095248855,
+      "y": 38.0944363878663
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان 18 متری مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.241012095248855,\"y\":38.0944363878663}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 18 متری مخابرات\",\"zoom\":17.0,\"location\":{\"x\":46.241012095248855,\"y\":38.0944363878663}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3645378,
+     38.0562714
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، تبریز، مخابرات (محله ولیعصر)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "primary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56632591",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56632591",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، تبریز، مخابرات (محله ولیعصر)",
+     "category": "municipal",
+     "type": "primary",
+     "location": {
+      "x": 46.3645378341854,
+      "y": 38.0562714102159
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":14.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.3645378341854,\"y\":38.0562714102159}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":14.0,\"location\":{\"x\":46.3645378341854,\"y\":38.0562714102159}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3584111,
+     38.0565102
+    ]
+   },
+   "properties": {
+    "name": "فلکه مخابرات",
+    "address": "آذربایجان شرقی، تبریز، فلکه مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56656575",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56656575",
+     "title": "فلکه مخابرات",
+     "subtitle": "آذربایجان شرقی، تبریز، فلکه مخابرات",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 46.3584110673616,
+      "y": 38.05651018907275
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.5,\"title\":\"فلکه مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.3584110673616,\"y\":38.05651018907275}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فلکه مخابرات\",\"zoom\":16.5,\"location\":{\"x\":46.3584110673616,\"y\":38.05651018907275}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2336996,
+     38.0619568
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "آذربایجان شرقی، تبریز، میدان مخابرات (محله شهید باکری)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56645286",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.662Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56645286",
+     "title": "میدان مخابرات",
+     "subtitle": "آذربایجان شرقی، تبریز، میدان مخابرات (محله شهید باکری)",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 46.23369955850685,
+      "y": 38.06195675814485
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.5,\"title\":\"میدان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.23369955850685,\"y\":38.06195675814485}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"zoom\":16.5,\"location\":{\"x\":46.23369955850685,\"y\":38.06195675814485}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4730246,
+     37.9967174
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، باسمنج، مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56763472",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56763472",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، باسمنج، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 46.47302462162694,
+      "y": 37.99671741785257
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.47302462162694,\"y\":37.99671741785257}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":46.47302462162694,\"y\":37.99671741785257}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.4771808,
+     38.008134
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات کندرود",
+    "address": "آذربایجان شرقی، کندرود، تبریز - بستان آباد، طالقانی، ولیعصر",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/2e8/132691_292978_Thumbnail.jpeg"
+    ],
+    "hash_id": "2e8f6611bc44fca7c57907f2d97841fc",
+    "poi_id": "poi_5768121",
+    "neshan_url": "https://neshan.org/maps/places/2e8f6611bc44fca7c57907f2d97841fc",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5768121",
+     "title": "مرکز مخابرات کندرود",
+     "subtitle": "آذربایجان شرقی، کندرود، تبریز - بستان آباد، طالقانی، ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.4771808,
+      "y": 38.008134
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2e8f6611bc44fca7c57907f2d97841fc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/2e8/132691_292978_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات کندرود\",\"crowdId\":\"2e8f6611bc44fca7c57907f2d97841fc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.4771808,\"y\":38.008134}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات کندرود\",\"crowdId\":\"2e8f6611bc44fca7c57907f2d97841fc\",\"zoom\":18.0,\"location\":{\"x\":46.4771808,\"y\":38.008134}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1023134,
+     38.0443725
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، شهرستان تبریز، مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56702062",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56702062",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، شهرستان تبریز، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 46.10231336689275,
+      "y": 38.04437252531824
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.10231336689275,\"y\":38.04437252531824}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":46.10231336689275,\"y\":38.04437252531824}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2687862,
+     38.0874019
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان شرقی، تبریز، مخابرات (محله بهار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56600853",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56600853",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان شرقی، تبریز، مخابرات (محله بهار)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 46.26878619611206,
+      "y": 38.08740191808696
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.26878619611206,\"y\":38.08740191808696}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":46.26878619611206,\"y\":38.08740191808696}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3640034,
+     38.0564076
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، تبریز، مخابرات (محله ولی عصر)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "primary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56632591_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.709Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56632591_0",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، مخابرات (محله ولی عصر)",
+     "category": "municipal",
+     "type": "primary",
+     "location": {
+      "x": 46.36400339960357,
+      "y": 38.05640756916664
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.36400339960357,\"y\":38.05640756916664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.36400339960357,\"y\":38.05640756916664,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":46.36400339960357,\"y\":38.05640756916664,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3417393,
+     38.2827348
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، شهرستان تبریز، جاده اسپیران، امام خمینی، میدان امام حسین",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "43ea3d1f59696f79af80f103bca8453c",
+    "poi_id": "poi_5661938",
+    "neshan_url": "https://neshan.org/maps/places/43ea3d1f59696f79af80f103bca8453c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5661938",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان تبریز، جاده اسپیران، امام خمینی، میدان امام حسین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.34173930440182,
+      "y": 38.28273478690486
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "43ea3d1f59696f79af80f103bca8453c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"43ea3d1f59696f79af80f103bca8453c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.34173930440182,\"y\":38.28273478690486,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.34173930440182,\"y\":38.28273478690486,\"valid\":true},\"crowdId\":\"43ea3d1f59696f79af80f103bca8453c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"43ea3d1f59696f79af80f103bca8453c\",\"zoom\":18.0,\"location\":{\"x\":46.34173930440182,\"y\":38.28273478690486,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.319228,
+     38.0671608
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید رجایی",
+    "address": "اذربایجان شرقی، تبریز، امام خمینی، امیر کبیر (محله 13 ابان)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+989035635851",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.2,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f34/1258233_4933276_Thumbnail.jpeg"
+    ],
+    "hash_id": "f347bd26ec10b5f9e9b6dc0413f27235",
+    "poi_id": "poi_1046395",
+    "neshan_url": "https://neshan.org/maps/places/f347bd26ec10b5f9e9b6dc0413f27235",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1046395",
+     "title": "مرکز مخابرات شهید رجایی",
+     "subtitle": "اذربایجان شرقی، تبریز، امام خمینی، امیر کبیر (محله 13 ابان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.319227996627035,
+      "y": 38.06716081187495
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f347bd26ec10b5f9e9b6dc0413f27235",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.2,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f34/1258233_4933276_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید رجایی\",\"crowdId\":\"f347bd26ec10b5f9e9b6dc0413f27235\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.319227996627035,\"y\":38.06716081187495,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989035635851\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید رجایی\",\"location\":{\"x\":46.319227996627035,\"y\":38.06716081187495,\"valid\":true},\"crowdId\":\"f347bd26ec10b5f9e9b6dc0413f27235\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید رجایی\",\"crowdId\":\"f347bd26ec10b5f9e9b6dc0413f27235\",\"zoom\":18.0,\"location\":{\"x\":46.319227996627035,\"y\":38.06716081187495,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2693139,
+     38.086809
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بهار",
+    "address": "اذربایجان شرقی، تبریز، بهار، مخابرات (محله بهار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04132812222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "9 رای",
+    "images": [],
+    "hash_id": "e51a5dca8a6dd7121b100d40cb88fa5c",
+    "poi_id": "poi_1387565",
+    "neshan_url": "https://neshan.org/maps/places/e51a5dca8a6dd7121b100d40cb88fa5c",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1387565",
+     "title": "مرکز مخابرات بهار",
+     "subtitle": "اذربایجان شرقی، تبریز، بهار، مخابرات (محله بهار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.26931394636318,
+      "y": 38.086809024108284
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e51a5dca8a6dd7121b100d40cb88fa5c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "9 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بهار\",\"crowdId\":\"e51a5dca8a6dd7121b100d40cb88fa5c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.26931394636318,\"y\":38.086809024108284,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132812222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات بهار\",\"location\":{\"x\":46.26931394636318,\"y\":38.086809024108284,\"valid\":true},\"crowdId\":\"e51a5dca8a6dd7121b100d40cb88fa5c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بهار\",\"crowdId\":\"e51a5dca8a6dd7121b100d40cb88fa5c\",\"zoom\":18.0,\"location\":{\"x\":46.26931394636318,\"y\":38.086809024108284,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3519843,
+     38.052663
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیعصر",
+    "address": "اذربایجان شرقی، تبریز، بلوار 29 بهمن",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "843882c5cbf97eec75594dbb286e033b",
+    "poi_id": "poi_5672777",
+    "neshan_url": "https://neshan.org/maps/places/843882c5cbf97eec75594dbb286e033b",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5672777",
+     "title": "مرکز مخابرات ولیعصر",
+     "subtitle": "اذربایجان شرقی، تبریز، بلوار 29 بهمن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.351984332871986,
+      "y": 38.05266297688477
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "843882c5cbf97eec75594dbb286e033b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"843882c5cbf97eec75594dbb286e033b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.351984332871986,\"y\":38.05266297688477,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"location\":{\"x\":46.351984332871986,\"y\":38.05266297688477,\"valid\":true},\"crowdId\":\"843882c5cbf97eec75594dbb286e033b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیعصر\",\"crowdId\":\"843882c5cbf97eec75594dbb286e033b\",\"zoom\":18.0,\"location\":{\"x\":46.351984332871986,\"y\":38.05266297688477,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3761897,
+     38.0583366
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، تبریز، عمران ملی، مخابرات (محله بارنج)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56776849_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56776849_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، عمران ملی، مخابرات (محله بارنج)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.37618972288352,
+      "y": 38.05833662323448
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.37618972288352,\"y\":38.05833662323448,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.37618972288352,\"y\":38.05833662323448,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.37618972288352,\"y\":38.05833662323448,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3567057,
+     38.0433894
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، تبریز، بلوار سینا، مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56670345_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56670345_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، بلوار سینا، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.356705745213375,
+      "y": 38.04338943687116
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.356705745213375,\"y\":38.04338943687116,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.356705745213375,\"y\":38.04338943687116,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.356705745213375,\"y\":38.04338943687116,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2555957,
+     38.0731824
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، تبریز، بزرگراه ازادی، فیروز، مخابرات (محله نصف راه)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56848200_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56848200_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، بزرگراه ازادی، فیروز، مخابرات (محله نصف راه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.2555957,
+      "y": 38.0731824
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.2555957,\"y\":38.0731824,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.2555957,\"y\":38.0731824,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.2555957,\"y\":38.0731824,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3961044,
+     38.0421111
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مرزداران",
+    "address": "اذربایجان شرقی، تبریز، ستارخان (محله مرزداران)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04133399419",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "6 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/dcf/120962_266125_Thumbnail.jpeg"
+    ],
+    "hash_id": "dcf2e6ab25685bd9865d4533a2e667ca",
+    "poi_id": "poi_5701420",
+    "neshan_url": "https://neshan.org/maps/places/dcf2e6ab25685bd9865d4533a2e667ca",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5701420",
+     "title": "مرکز مخابرات مرزداران",
+     "subtitle": "اذربایجان شرقی، تبریز، ستارخان (محله مرزداران)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.39610436923423,
+      "y": 38.04211106412447
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dcf2e6ab25685bd9865d4533a2e667ca",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "6 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/dcf/120962_266125_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مرزداران\",\"crowdId\":\"dcf2e6ab25685bd9865d4533a2e667ca\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.39610436923423,\"y\":38.04211106412447,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04133399419\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مرزداران\",\"location\":{\"x\":46.39610436923423,\"y\":38.04211106412447,\"valid\":true},\"crowdId\":\"dcf2e6ab25685bd9865d4533a2e667ca\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مرزداران\",\"crowdId\":\"dcf2e6ab25685bd9865d4533a2e667ca\",\"zoom\":18.0,\"location\":{\"x\":46.39610436923423,\"y\":38.04211106412447,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1520058,
+     38.0268722
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، سردرود، امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57147358_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57147358_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، سردرود، امام خمینی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.152005800000005,
+      "y": 38.0268722
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.152005800000005,\"y\":38.0268722,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.152005800000005,\"y\":38.0268722,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.152005800000005,\"y\":38.0268722,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3911207,
+     37.9833898
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، شهرستان تبریز، مخابرات",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57139035_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57139035_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان تبریز، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.39112074466331,
+      "y": 37.98338978407959
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.39112074466331,\"y\":37.98338978407959,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.39112074466331,\"y\":37.98338978407959,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.39112074466331,\"y\":37.98338978407959,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1926089,
+     38.0394583
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، تبریز، امام خمینی، مخابرات (محله اخماقیه)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57084083_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.710Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57084083_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، امام خمینی، مخابرات (محله اخماقیه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.19260892165944,
+      "y": 38.03945828082612
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.19260892165944,\"y\":38.03945828082612,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.19260892165944,\"y\":38.03945828082612,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.19260892165944,\"y\":38.03945828082612,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1917248,
+     38.0386453
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، تبریز، امام خمینی، کوی تعاون - شرکت نفت، مخابرات (محله اخماقیه)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56774183_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56774183_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، امام خمینی، کوی تعاون - شرکت نفت، مخابرات (محله اخماقیه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.1917248,
+      "y": 38.038645349999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.1917248,\"y\":38.038645349999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.1917248,\"y\":38.038645349999996,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.1917248,\"y\":38.038645349999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1950023,
+     38.0392947
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید چمران",
+    "address": "اذربایجان شرقی، تبریز، شهید سعیدی، 20، مهران، کوی تعاون - شرکت نفت، امام خمینی (محله اخماقیه)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "d9b484557bcc60b5ba32beb32cf748c3",
+    "poi_id": "poi_6045151",
+    "neshan_url": "https://neshan.org/maps/places/d9b484557bcc60b5ba32beb32cf748c3",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6045151",
+     "title": "مرکز مخابرات شهید چمران",
+     "subtitle": "اذربایجان شرقی، تبریز، شهید سعیدی، 20، مهران، کوی تعاون - شرکت نفت، امام خمینی (محله اخماقیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.19500233274535,
+      "y": 38.03929468209498
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d9b484557bcc60b5ba32beb32cf748c3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید چمران\",\"crowdId\":\"d9b484557bcc60b5ba32beb32cf748c3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.19500233274535,\"y\":38.03929468209498,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید چمران\",\"location\":{\"x\":46.19500233274535,\"y\":38.03929468209498,\"valid\":true},\"crowdId\":\"d9b484557bcc60b5ba32beb32cf748c3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید چمران\",\"crowdId\":\"d9b484557bcc60b5ba32beb32cf748c3\",\"zoom\":18.0,\"location\":{\"x\":46.19500233274535,\"y\":38.03929468209498,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3560298,
+     38.0428147
+    ]
+   },
+   "properties": {
+    "name": "محله مخابرات",
+    "address": "اذربایجان شرقی، تبریز، استان اذربایجان شرقی، تبریز",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "beaab93bf8886c9092e4aec224ede0a1",
+    "poi_id": "poi_5757836",
+    "neshan_url": "https://neshan.org/maps/places/beaab93bf8886c9092e4aec224ede0a1",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5757836",
+     "title": "محله مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، استان اذربایجان شرقی، تبریز",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 46.356029793547194,
+      "y": 38.04281469548421
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "beaab93bf8886c9092e4aec224ede0a1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"محله مخابرات\",\"crowdId\":\"beaab93bf8886c9092e4aec224ede0a1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.356029793547194,\"y\":38.04281469548421,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"محله مخابرات\",\"location\":{\"x\":46.356029793547194,\"y\":38.04281469548421,\"valid\":true},\"crowdId\":\"beaab93bf8886c9092e4aec224ede0a1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"محله مخابرات\",\"crowdId\":\"beaab93bf8886c9092e4aec224ede0a1\",\"zoom\":15.0,\"location\":{\"x\":46.356029793547194,\"y\":38.04281469548421,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3759674,
+     38.0741668
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید فهمیده",
+    "address": "اذربایجان شرقی، تبریز، بلوار باغمیشه (محله باغمیشه)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04136692222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.6,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "7fa80354f346bc65e9594b40bbe87c88",
+    "poi_id": "poi_5675680",
+    "neshan_url": "https://neshan.org/maps/places/7fa80354f346bc65e9594b40bbe87c88",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5675680",
+     "title": "مرکز مخابرات شهید فهمیده",
+     "subtitle": "اذربایجان شرقی، تبریز، بلوار باغمیشه (محله باغمیشه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.375967436723634,
+      "y": 38.07416680194171
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7fa80354f346bc65e9594b40bbe87c88",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.6,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید فهمیده\",\"crowdId\":\"7fa80354f346bc65e9594b40bbe87c88\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.375967436723634,\"y\":38.07416680194171,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04136692222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید فهمیده\",\"location\":{\"x\":46.375967436723634,\"y\":38.07416680194171,\"valid\":true},\"crowdId\":\"7fa80354f346bc65e9594b40bbe87c88\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید فهمیده\",\"crowdId\":\"7fa80354f346bc65e9594b40bbe87c88\",\"zoom\":18.0,\"location\":{\"x\":46.375967436723634,\"y\":38.07416680194171,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3448655,
+     38.0547717
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات آذربایجان شرقی",
+    "address": "اذربایجان شرقی، تبریز، زعفرانیه",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04133321414",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.4,
+    "votes": "17 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/08e/111358_244664_Thumbnail.jpeg"
+    ],
+    "hash_id": "08ebd71fc9e1bb74c095c3b6209fa36e",
+    "poi_id": "poi_43701",
+    "neshan_url": "https://neshan.org/maps/places/08ebd71fc9e1bb74c095c3b6209fa36e",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_43701",
+     "title": "شرکت مخابرات آذربایجان شرقی",
+     "subtitle": "اذربایجان شرقی، تبریز، زعفرانیه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.344865526378946,
+      "y": 38.05477172414961
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "08ebd71fc9e1bb74c095c3b6209fa36e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.4,
+      "vote": "17 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/08e/111358_244664_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات آذربایجان شرقی\",\"crowdId\":\"08ebd71fc9e1bb74c095c3b6209fa36e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.344865526378946,\"y\":38.05477172414961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04133321414\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.eatc.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات آذربایجان شرقی\",\"location\":{\"x\":46.344865526378946,\"y\":38.05477172414961,\"valid\":true},\"crowdId\":\"08ebd71fc9e1bb74c095c3b6209fa36e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات آذربایجان شرقی\",\"crowdId\":\"08ebd71fc9e1bb74c095c3b6209fa36e\",\"zoom\":18.0,\"location\":{\"x\":46.344865526378946,\"y\":38.05477172414961,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3167984,
+     38.0824671
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات صدرالشعرا",
+    "address": "اذربایجان شرقی، تبریز، ایده لی، صدرالشعرا، احمد اباد (محله احمد اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/1b6/111076_244118_Thumbnail.jpeg"
+    ],
+    "hash_id": "1b69554988517e941b01ca3eea925215",
+    "poi_id": "poi_5679484",
+    "neshan_url": "https://neshan.org/maps/places/1b69554988517e941b01ca3eea925215",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5679484",
+     "title": "مرکز مخابرات صدرالشعرا",
+     "subtitle": "اذربایجان شرقی، تبریز، ایده لی، صدرالشعرا، احمد اباد (محله احمد اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.31679835764031,
+      "y": 38.08246713169277
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1b69554988517e941b01ca3eea925215",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/1b6/111076_244118_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات صدرالشعرا\",\"crowdId\":\"1b69554988517e941b01ca3eea925215\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.31679835764031,\"y\":38.08246713169277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات صدرالشعرا\",\"location\":{\"x\":46.31679835764031,\"y\":38.08246713169277,\"valid\":true},\"crowdId\":\"1b69554988517e941b01ca3eea925215\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات صدرالشعرا\",\"crowdId\":\"1b69554988517e941b01ca3eea925215\",\"zoom\":18.0,\"location\":{\"x\":46.31679835764031,\"y\":38.08246713169277,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2393861,
+     38.0940811
+    ]
+   },
+   "properties": {
+    "name": "مخابرات علامه طباطبایی تبریز",
+    "address": "اذربایجان شرقی، تبریز، شهید حیدری، 18 متری مخابرات (محله نظام پزشکی)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04132884444",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/7b0/166375_384623_Thumbnail.jpeg"
+    ],
+    "hash_id": "1542d969ab331be0c841e07200570820",
+    "poi_id": "poi_163115",
+    "neshan_url": "https://neshan.org/maps/places/1542d969ab331be0c841e07200570820",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_163115",
+     "title": "مخابرات علامه طباطبایی تبریز",
+     "subtitle": "اذربایجان شرقی، تبریز، شهید حیدری، 18 متری مخابرات (محله نظام پزشکی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.239386100000004,
+      "y": 38.09408109999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1542d969ab331be0c841e07200570820",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7b0/166375_384623_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات علامه طباطبایی تبریز\",\"crowdId\":\"1542d969ab331be0c841e07200570820\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.239386100000004,\"y\":38.09408109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132884444\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات علامه طباطبایی تبریز\",\"location\":{\"x\":46.239386100000004,\"y\":38.09408109999999,\"valid\":true},\"crowdId\":\"1542d969ab331be0c841e07200570820\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات علامه طباطبایی تبریز\",\"crowdId\":\"1542d969ab331be0c841e07200570820\",\"zoom\":18.0,\"location\":{\"x\":46.239386100000004,\"y\":38.09408109999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2330177,
+     38.0626315
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید باکری",
+    "address": "اذربایجان شرقی، تبریز، بهاران نور، اخوان (محله شهید باکری)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/de7/2123783_9235750_Thumbnail.jpeg"
+    ],
+    "hash_id": "de793be663b4408651c0280a77e33d4a",
+    "poi_id": "poi_883505",
+    "neshan_url": "https://neshan.org/maps/places/de793be663b4408651c0280a77e33d4a",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_883505",
+     "title": "مخابرات شهید باکری",
+     "subtitle": "اذربایجان شرقی، تبریز، بهاران نور، اخوان (محله شهید باکری)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.23301768325363,
+      "y": 38.06263154343247
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "de793be663b4408651c0280a77e33d4a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/de7/2123783_9235750_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید باکری\",\"crowdId\":\"de793be663b4408651c0280a77e33d4a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.23301768325363,\"y\":38.06263154343247,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید باکری\",\"location\":{\"x\":46.23301768325363,\"y\":38.06263154343247,\"valid\":true},\"crowdId\":\"de793be663b4408651c0280a77e33d4a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید باکری\",\"crowdId\":\"de793be663b4408651c0280a77e33d4a\",\"zoom\":18.0,\"location\":{\"x\":46.23301768325363,\"y\":38.06263154343247,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3259861,
+     38.0785728
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات استاد شهریار تبریز",
+    "address": "اذربایجان شرقی، تبریز، پل هفت تیر (محله عباسی)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04136573333",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "37fb1f8a56692aac8cd2e2d259051dbf",
+    "poi_id": "poi_777000",
+    "neshan_url": "https://neshan.org/maps/places/37fb1f8a56692aac8cd2e2d259051dbf",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_777000",
+     "title": "مرکز مخابرات استاد شهریار تبریز",
+     "subtitle": "اذربایجان شرقی، تبریز، پل هفت تیر (محله عباسی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.32598605647574,
+      "y": 38.07857276270472
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "37fb1f8a56692aac8cd2e2d259051dbf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات استاد شهریار تبریز\",\"crowdId\":\"37fb1f8a56692aac8cd2e2d259051dbf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.32598605647574,\"y\":38.07857276270472,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04136573333\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://33.122.246.219/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات استاد شهریار تبریز\",\"location\":{\"x\":46.32598605647574,\"y\":38.07857276270472,\"valid\":true},\"crowdId\":\"37fb1f8a56692aac8cd2e2d259051dbf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات استاد شهریار تبریز\",\"crowdId\":\"37fb1f8a56692aac8cd2e2d259051dbf\",\"zoom\":18.0,\"location\":{\"x\":46.32598605647574,\"y\":38.07857276270472,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2992199,
+     38.0801658
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی شهید رحیمیان",
+    "address": "اذربایجان شرقی، تبریز، شفاییه (محله بازار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f78/4084691_15301826_Thumbnail.jpeg"
+    ],
+    "hash_id": "f784f3a4f246dc5b511bc2144f3c1cf4",
+    "poi_id": "poi_1905000",
+    "neshan_url": "https://neshan.org/maps/places/f784f3a4f246dc5b511bc2144f3c1cf4",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1905000",
+     "title": "مرکز مخابراتی شهید رحیمیان",
+     "subtitle": "اذربایجان شرقی، تبریز، شفاییه (محله بازار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.299219895749964,
+      "y": 38.08016581072432
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f784f3a4f246dc5b511bc2144f3c1cf4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f78/4084691_15301826_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی شهید رحیمیان\",\"crowdId\":\"f784f3a4f246dc5b511bc2144f3c1cf4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.299219895749964,\"y\":38.08016581072432,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید رحیمیان\",\"location\":{\"x\":46.299219895749964,\"y\":38.08016581072432,\"valid\":true},\"crowdId\":\"f784f3a4f246dc5b511bc2144f3c1cf4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی شهید رحیمیان\",\"crowdId\":\"f784f3a4f246dc5b511bc2144f3c1cf4\",\"zoom\":18.0,\"location\":{\"x\":46.299219895749964,\"y\":38.08016581072432,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2241461,
+     38.1764903
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اوغلی",
+    "address": "اذربایجان شرقی، شهرستان تبریز، جاده انا خاتون، انا خاتون",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04132691112",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e6b9e56b974c3ee97e06e0946e256aaa",
+    "poi_id": "poi_7987326",
+    "neshan_url": "https://neshan.org/maps/places/e6b9e56b974c3ee97e06e0946e256aaa",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7987326",
+     "title": "مخابرات اوغلی",
+     "subtitle": "اذربایجان شرقی، شهرستان تبریز، جاده انا خاتون، انا خاتون",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.22414612704289,
+      "y": 38.17649030638737
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e6b9e56b974c3ee97e06e0946e256aaa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اوغلی\",\"crowdId\":\"e6b9e56b974c3ee97e06e0946e256aaa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.22414612704289,\"y\":38.17649030638737,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132691112\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اوغلی\",\"location\":{\"x\":46.22414612704289,\"y\":38.17649030638737,\"valid\":true},\"crowdId\":\"e6b9e56b974c3ee97e06e0946e256aaa\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اوغلی\",\"crowdId\":\"e6b9e56b974c3ee97e06e0946e256aaa\",\"zoom\":18.0,\"location\":{\"x\":46.22414612704289,\"y\":38.17649030638737,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2759242,
+     38.1079072
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات باقرخان",
+    "address": "اذربایجان شرقی، تبریز، پاسداران (کوی شهید قره باغی)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fdd31510225f3f50ca9c1462f71d35cd",
+    "poi_id": "poi_5696184",
+    "neshan_url": "https://neshan.org/maps/places/fdd31510225f3f50ca9c1462f71d35cd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.711Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5696184",
+     "title": "مرکز مخابرات باقرخان",
+     "subtitle": "اذربایجان شرقی، تبریز، پاسداران (کوی شهید قره باغی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.2759242401523,
+      "y": 38.107907202213696
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fdd31510225f3f50ca9c1462f71d35cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات باقرخان\",\"crowdId\":\"fdd31510225f3f50ca9c1462f71d35cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.2759242401523,\"y\":38.107907202213696,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات باقرخان\",\"location\":{\"x\":46.2759242401523,\"y\":38.107907202213696,\"valid\":true},\"crowdId\":\"fdd31510225f3f50ca9c1462f71d35cd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات باقرخان\",\"crowdId\":\"fdd31510225f3f50ca9c1462f71d35cd\",\"zoom\":18.0,\"location\":{\"x\":46.2759242401523,\"y\":38.107907202213696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3632461,
+     38.0773474
+    ]
+   },
+   "properties": {
+    "name": "کافی‌نت رشدیه نماینده اینترنت مخابرات",
+    "address": "اذربایجان شرقی، تبریز، بلوار کوهسار",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "کافی‌نت",
+    "category_id": "internet_cafe",
+    "category_group": "place",
+    "phone": "09381323615",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "4516aa128e6529e716c07fb6806f6581",
+    "poi_id": "poi_2251310",
+    "neshan_url": "https://neshan.org/maps/places/4516aa128e6529e716c07fb6806f6581",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2251310",
+     "title": "کافی‌نت رشدیه نماینده اینترنت مخابرات",
+     "subtitle": "اذربایجان شرقی، تبریز، بلوار کوهسار",
+     "category": "place",
+     "type": "internet_cafe",
+     "location": {
+      "x": 46.363246141623506,
+      "y": 38.07734737456782
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "کافی‌نت",
+     "crowdId": "4516aa128e6529e716c07fb6806f6581",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کافی‌نت رشدیه نماینده اینترنت مخابرات\",\"crowdId\":\"4516aa128e6529e716c07fb6806f6581\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.363246141623506,\"y\":38.07734737456782,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09381323615\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کافی‌نت رشدیه نماینده اینترنت مخابرات\",\"location\":{\"x\":46.363246141623506,\"y\":38.07734737456782,\"valid\":true},\"crowdId\":\"4516aa128e6529e716c07fb6806f6581\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کافی‌نت رشدیه نماینده اینترنت مخابرات\",\"crowdId\":\"4516aa128e6529e716c07fb6806f6581\",\"zoom\":20.0,\"location\":{\"x\":46.363246141623506,\"y\":38.07734737456782,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2989348,
+     38.0946943
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید قاضی طباطبائی",
+    "address": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04132332222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d12a4b3d4e3c62be63642330387f9e8d",
+    "poi_id": "poi_78798",
+    "neshan_url": "https://neshan.org/maps/places/d12a4b3d4e3c62be63642330387f9e8d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_78798",
+     "title": "مخابرات شهید قاضی طباطبائی",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.29893483975072,
+      "y": 38.094694293648416
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d12a4b3d4e3c62be63642330387f9e8d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید قاضی طباطبائی\",\"crowdId\":\"d12a4b3d4e3c62be63642330387f9e8d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.29893483975072,\"y\":38.094694293648416,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132332222\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید قاضی طباطبائی\",\"location\":{\"x\":46.29893483975072,\"y\":38.094694293648416,\"valid\":true},\"crowdId\":\"d12a4b3d4e3c62be63642330387f9e8d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید قاضی طباطبائی\",\"crowdId\":\"d12a4b3d4e3c62be63642330387f9e8d\",\"zoom\":18.0,\"location\":{\"x\":46.29893483975072,\"y\":38.094694293648416,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3017088,
+     38.0947369
+    ]
+   },
+   "properties": {
+    "name": "تاکسی تلفنی ادیب",
+    "address": "اذربایجان شرقی، تبریز، لیلابی، اتحاد، ده متری مخابرات، قنادی (محله کوثر)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "تاکسی تلفنی",
+    "category_id": "taxi_service",
+    "category_group": "place",
+    "phone": "04132372183",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "9f6dcff6f66ef541ec6b2d3fc5efbafd",
+    "poi_id": "poi_5849076",
+    "neshan_url": "https://neshan.org/maps/places/9f6dcff6f66ef541ec6b2d3fc5efbafd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5849076",
+     "title": "تاکسی تلفنی ادیب",
+     "subtitle": "اذربایجان شرقی، تبریز، لیلابی، اتحاد، ده متری مخابرات، قنادی (محله کوثر)",
+     "category": "place",
+     "type": "taxi_service",
+     "location": {
+      "x": 46.30170877038384,
+      "y": 38.094736936712295
+     },
+     "zoom": 20,
+     "iconUri": "64/taxi_service.png",
+     "typeTitle": "تاکسی تلفنی",
+     "crowdId": "9f6dcff6f66ef541ec6b2d3fc5efbafd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/taxi_service.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"تاکسی تلفنی ادیب\",\"crowdId\":\"9f6dcff6f66ef541ec6b2d3fc5efbafd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.30170877038384,\"y\":38.094736936712295,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132372183\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تاکسی تلفنی ادیب\",\"location\":{\"x\":46.30170877038384,\"y\":38.094736936712295,\"valid\":true},\"crowdId\":\"9f6dcff6f66ef541ec6b2d3fc5efbafd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تاکسی تلفنی ادیب\",\"crowdId\":\"9f6dcff6f66ef541ec6b2d3fc5efbafd\",\"zoom\":20.0,\"location\":{\"x\":46.30170877038384,\"y\":38.094736936712295,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1865177,
+     38.1649595
+    ]
+   },
+   "properties": {
+    "name": "انبار مخابرات همراه اول",
+    "address": "اذربایجان شرقی، شهرستان تبریز، بزرگراه تبریز - صوفیان - مرند",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "41de752007828a0cb0172e9449b1719d",
+    "poi_id": "poi_5791045",
+    "neshan_url": "https://neshan.org/maps/places/41de752007828a0cb0172e9449b1719d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5791045",
+     "title": "انبار مخابرات همراه اول",
+     "subtitle": "اذربایجان شرقی، شهرستان تبریز، بزرگراه تبریز - صوفیان - مرند",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 46.18651770573495,
+      "y": 38.16495948769218
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "41de752007828a0cb0172e9449b1719d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"انبار مخابرات همراه اول\",\"crowdId\":\"41de752007828a0cb0172e9449b1719d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.18651770573495,\"y\":38.16495948769218,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"انبار مخابرات همراه اول\",\"location\":{\"x\":46.18651770573495,\"y\":38.16495948769218,\"valid\":true},\"crowdId\":\"41de752007828a0cb0172e9449b1719d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مخابرات همراه اول\",\"crowdId\":\"41de752007828a0cb0172e9449b1719d\",\"zoom\":19.0,\"location\":{\"x\":46.18651770573495,\"y\":38.16495948769218,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2671262,
+     38.0886448
+    ]
+   },
+   "properties": {
+    "name": "کتاب فروشی ساحل ثانی",
+    "address": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "کتاب فروشی",
+    "category_id": "book_store",
+    "category_group": "place",
+    "phone": "04132819375",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "d1882025a004ffce0211ebc4fe9b8002",
+    "poi_id": "poi_268447",
+    "neshan_url": "https://neshan.org/maps/places/d1882025a004ffce0211ebc4fe9b8002",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_268447",
+     "title": "کتاب فروشی ساحل ثانی",
+     "subtitle": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+     "category": "place",
+     "type": "book_store",
+     "location": {
+      "x": 46.2671262,
+      "y": 38.08864479999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/book_store.png",
+     "typeTitle": "کتاب فروشی",
+     "crowdId": "d1882025a004ffce0211ebc4fe9b8002",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/book_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"کتاب فروشی ساحل ثانی\",\"crowdId\":\"d1882025a004ffce0211ebc4fe9b8002\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.2671262,\"y\":38.08864479999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04132819375\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کتاب فروشی ساحل ثانی\",\"location\":{\"x\":46.2671262,\"y\":38.08864479999999,\"valid\":true},\"crowdId\":\"d1882025a004ffce0211ebc4fe9b8002\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کتاب فروشی ساحل ثانی\",\"crowdId\":\"d1882025a004ffce0211ebc4fe9b8002\",\"zoom\":17.5,\"location\":{\"x\":46.2671262,\"y\":38.08864479999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3005027,
+     38.0939327
+    ]
+   },
+   "properties": {
+    "name": "موبایل نارون",
+    "address": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "82b06da2cee7ac297e9aa7da9269b055",
+    "poi_id": "poi_8553237",
+    "neshan_url": "https://neshan.org/maps/places/82b06da2cee7ac297e9aa7da9269b055",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8553237",
+     "title": "موبایل نارون",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 46.30050269045738,
+      "y": 38.09393272037778
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "82b06da2cee7ac297e9aa7da9269b055",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"موبایل نارون\",\"crowdId\":\"82b06da2cee7ac297e9aa7da9269b055\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.30050269045738,\"y\":38.09393272037778,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"موبایل نارون\",\"location\":{\"x\":46.30050269045738,\"y\":38.09393272037778,\"valid\":true},\"crowdId\":\"82b06da2cee7ac297e9aa7da9269b055\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"موبایل نارون\",\"crowdId\":\"82b06da2cee7ac297e9aa7da9269b055\",\"zoom\":19.0,\"location\":{\"x\":46.30050269045738,\"y\":38.09393272037778,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3757671,
+     38.0604663
+    ]
+   },
+   "properties": {
+    "name": "ابزار المهدی",
+    "address": "اذربایجان شرقی، تبریز، عمران ملی، مخابرات (محله بارنج)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "فروشگاه رنگ و ابزار",
+    "category_id": "tools_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "3d9d9294115a96581e8b06b988701ad0",
+    "poi_id": "poi_270056",
+    "neshan_url": "https://neshan.org/maps/places/3d9d9294115a96581e8b06b988701ad0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_270056",
+     "title": "ابزار المهدی",
+     "subtitle": "اذربایجان شرقی، تبریز، عمران ملی، مخابرات (محله بارنج)",
+     "category": "place",
+     "type": "tools_shop",
+     "location": {
+      "x": 46.3757671,
+      "y": 38.0604663
+     },
+     "zoom": 18,
+     "iconUri": "64/tools_shop.png",
+     "typeTitle": "فروشگاه رنگ و ابزار",
+     "crowdId": "3d9d9294115a96581e8b06b988701ad0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tools_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ابزار المهدی\",\"crowdId\":\"3d9d9294115a96581e8b06b988701ad0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.3757671,\"y\":38.0604663,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ابزار المهدی\",\"location\":{\"x\":46.3757671,\"y\":38.0604663,\"valid\":true},\"crowdId\":\"3d9d9294115a96581e8b06b988701ad0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ابزار المهدی\",\"crowdId\":\"3d9d9294115a96581e8b06b988701ad0\",\"zoom\":18.0,\"location\":{\"x\":46.3757671,\"y\":38.0604663,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3001221,
+     38.0944421
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات 117",
+    "address": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6cb96a328460d11f6156150b251dbff0",
+    "poi_id": "poi_570999",
+    "neshan_url": "https://neshan.org/maps/places/6cb96a328460d11f6156150b251dbff0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_570999",
+     "title": "ایستگاه اتوبوس مخابرات 117",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 46.300122094624,
+      "y": 38.09444213425833
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "6cb96a328460d11f6156150b251dbff0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"crowdId\":\"6cb96a328460d11f6156150b251dbff0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.300122094624,\"y\":38.09444213425833,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"location\":{\"x\":46.300122094624,\"y\":38.09444213425833,\"valid\":true},\"crowdId\":\"6cb96a328460d11f6156150b251dbff0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"crowdId\":\"6cb96a328460d11f6156150b251dbff0\",\"zoom\":18.0,\"location\":{\"x\":46.300122094624,\"y\":38.09444213425833,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.267087,
+     38.0888473
+    ]
+   },
+   "properties": {
+    "name": "دبیرستان دوره دوم استعداد های درخشان علامه جعفری",
+    "address": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e76/1933166_8230422_Thumbnail.jpeg"
+    ],
+    "hash_id": "e764a1c5e2000da77247d720471d1644",
+    "poi_id": "poi_2124780",
+    "neshan_url": "https://neshan.org/maps/places/e764a1c5e2000da77247d720471d1644",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2124780",
+     "title": "دبیرستان دوره دوم استعداد های درخشان علامه جعفری",
+     "subtitle": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 46.2670870042406,
+      "y": 38.08884726342575
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "e764a1c5e2000da77247d720471d1644",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e76/1933166_8230422_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبیرستان دوره دوم استعداد های درخشان علامه جعفری\",\"crowdId\":\"e764a1c5e2000da77247d720471d1644\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.2670870042406,\"y\":38.08884726342575,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبیرستان دوره دوم استعداد های درخشان علامه جعفری\",\"location\":{\"x\":46.2670870042406,\"y\":38.08884726342575,\"valid\":true},\"crowdId\":\"e764a1c5e2000da77247d720471d1644\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبیرستان دوره دوم استعداد های درخشان علامه جعفری\",\"crowdId\":\"e764a1c5e2000da77247d720471d1644\",\"zoom\":19.0,\"location\":{\"x\":46.2670870042406,\"y\":38.08884726342575,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3004699,
+     38.0941739
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات 117",
+    "address": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4cebc4d78139f6b476675cdc89ff0686",
+    "poi_id": "poi_1874605",
+    "neshan_url": "https://neshan.org/maps/places/4cebc4d78139f6b476675cdc89ff0686",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1874605",
+     "title": "ایستگاه اتوبوس مخابرات 117",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد (محله شاه اباد)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 46.30046987725336,
+      "y": 38.09417386603358
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "4cebc4d78139f6b476675cdc89ff0686",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"crowdId\":\"4cebc4d78139f6b476675cdc89ff0686\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.30046987725336,\"y\":38.09417386603358,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"location\":{\"x\":46.30046987725336,\"y\":38.09417386603358,\"valid\":true},\"crowdId\":\"4cebc4d78139f6b476675cdc89ff0686\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات 117\",\"crowdId\":\"4cebc4d78139f6b476675cdc89ff0686\",\"zoom\":18.0,\"location\":{\"x\":46.30046987725336,\"y\":38.09417386603358,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2675925,
+     38.0884431
+    ]
+   },
+   "properties": {
+    "name": "دبیرستان علامه جعفری(دوره ی اول)",
+    "address": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/811/2708326_12285212_Thumbnail.jpeg"
+    ],
+    "hash_id": "811d0d0342668a9173f48996cd5ea958",
+    "poi_id": "poi_5710437",
+    "neshan_url": "https://neshan.org/maps/places/811d0d0342668a9173f48996cd5ea958",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5710437",
+     "title": "دبیرستان علامه جعفری(دوره ی اول)",
+     "subtitle": "اذربایجان شرقی، تبریز، بهار، قطران جدید، مخابرات (محله بهار)",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 46.26759253716071,
+      "y": 38.0884430793381
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "811d0d0342668a9173f48996cd5ea958",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/811/2708326_12285212_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دبیرستان علامه جعفری(دوره ی اول)\",\"crowdId\":\"811d0d0342668a9173f48996cd5ea958\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.26759253716071,\"y\":38.0884430793381,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دبیرستان علامه جعفری(دوره ی اول)\",\"location\":{\"x\":46.26759253716071,\"y\":38.0884430793381,\"valid\":true},\"crowdId\":\"811d0d0342668a9173f48996cd5ea958\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دبیرستان علامه جعفری(دوره ی اول)\",\"crowdId\":\"811d0d0342668a9173f48996cd5ea958\",\"zoom\":19.0,\"location\":{\"x\":46.26759253716071,\"y\":38.0884430793381,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.2982592,
+     38.0945186
+    ]
+   },
+   "properties": {
+    "name": "مسجد حاج رفیع",
+    "address": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "9110a5917611082bb0476998081c42b2",
+    "poi_id": "poi_144341",
+    "neshan_url": "https://neshan.org/maps/places/9110a5917611082bb0476998081c42b2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_144341",
+     "title": "مسجد حاج رفیع",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 46.2982592,
+      "y": 38.0945186
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "9110a5917611082bb0476998081c42b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد حاج رفیع\",\"crowdId\":\"9110a5917611082bb0476998081c42b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.2982592,\"y\":38.0945186,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد حاج رفیع\",\"location\":{\"x\":46.2982592,\"y\":38.0945186,\"valid\":true},\"crowdId\":\"9110a5917611082bb0476998081c42b2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد حاج رفیع\",\"crowdId\":\"9110a5917611082bb0476998081c42b2\",\"zoom\":17.0,\"location\":{\"x\":46.2982592,\"y\":38.0945186,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.3000416,
+     38.0940431
+    ]
+   },
+   "properties": {
+    "name": "آرایشگاه پریماه",
+    "address": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+    "address_city": null,
+    "county": "Tabriz",
+    "province": "آذربایجان شرقی",
+    "category": "آرایشگاه",
+    "category_id": "hair_care",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2dbca22449db3d01b618e5b7242323f7",
+    "poi_id": "poi_327753",
+    "neshan_url": "https://neshan.org/maps/places/2dbca22449db3d01b618e5b7242323f7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.712Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_327753",
+     "title": "آرایشگاه پریماه",
+     "subtitle": "اذربایجان شرقی، تبریز، اتحاد، ده متری مخابرات (محله شاه اباد)",
+     "category": "place",
+     "type": "hair_care",
+     "location": {
+      "x": 46.3000416,
+      "y": 38.0940431
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "آرایشگاه",
+     "crowdId": "2dbca22449db3d01b618e5b7242323f7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"آرایشگاه پریماه\",\"crowdId\":\"2dbca22449db3d01b618e5b7242323f7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.3000416,\"y\":38.0940431,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آرایشگاه پریماه\",\"location\":{\"x\":46.3000416,\"y\":38.0940431,\"valid\":true},\"crowdId\":\"2dbca22449db3d01b618e5b7242323f7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آرایشگاه پریماه\",\"crowdId\":\"2dbca22449db3d01b618e5b7242323f7\",\"zoom\":19.0,\"location\":{\"x\":46.3000416,\"y\":38.0940431,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

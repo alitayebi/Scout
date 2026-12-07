@@ -1,0 +1,1024 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bojnurd",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.782Z",
+  "feature_count": 9
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.32883,
+     37.477563
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان شمالی، بجنورد، طالقانی غربی (محله صفا)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "تقاطع",
+    "category_id": "intersection",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57211736",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57211736",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان شمالی، بجنورد، طالقانی غربی (محله صفا)",
+     "category": "municipal",
+     "type": "intersection",
+     "location": {
+      "x": 57.32883,
+      "y": 37.477563
+     },
+     "zoom": 16,
+     "iconUri": "64/municipal_intersection.png",
+     "typeTitle": "تقاطع",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_intersection.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.0,\"title\":\"چهارراه مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":57.32883,\"y\":37.477563}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"zoom\":16.0,\"location\":{\"x\":57.32883,\"y\":37.477563}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.3096214,
+     37.4765435
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شاهد",
+    "address": "خراسان شمالی، بجنورد، بلوار امام خمینی غربی (شهرک شاهد)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+985832310000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "c2f77f9e39a48d8f0563cdeadb0fecbe",
+    "poi_id": "poi_1058430",
+    "neshan_url": "https://neshan.org/maps/places/c2f77f9e39a48d8f0563cdeadb0fecbe",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1058430",
+     "title": "مرکز مخابرات شاهد",
+     "subtitle": "خراسان شمالی، بجنورد، بلوار امام خمینی غربی (شهرک شاهد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.309621400000005,
+      "y": 37.476543549999995
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c2f77f9e39a48d8f0563cdeadb0fecbe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شاهد\",\"crowdId\":\"c2f77f9e39a48d8f0563cdeadb0fecbe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.309621400000005,\"y\":37.476543549999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985832310000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شاهد\",\"location\":{\"x\":57.309621400000005,\"y\":37.476543549999995,\"valid\":true},\"crowdId\":\"c2f77f9e39a48d8f0563cdeadb0fecbe\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شاهد\",\"crowdId\":\"c2f77f9e39a48d8f0563cdeadb0fecbe\",\"zoom\":18.0,\"location\":{\"x\":57.309621400000005,\"y\":37.476543549999995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.339984,
+     37.4683903
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام علی",
+    "address": "خراسان شمالی، بجنورد، بلوار استقلال (محله میرزا کوچک خان)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "463db8554dfef56659a44466216145dc",
+    "poi_id": "poi_8635298",
+    "neshan_url": "https://neshan.org/maps/places/463db8554dfef56659a44466216145dc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8635298",
+     "title": "مرکز مخابرات امام علی",
+     "subtitle": "خراسان شمالی، بجنورد، بلوار استقلال (محله میرزا کوچک خان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.33998401485648,
+      "y": 37.46839029008962
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "463db8554dfef56659a44466216145dc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام علی\",\"crowdId\":\"463db8554dfef56659a44466216145dc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.33998401485648,\"y\":37.46839029008962,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام علی\",\"location\":{\"x\":57.33998401485648,\"y\":37.46839029008962,\"valid\":true},\"crowdId\":\"463db8554dfef56659a44466216145dc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام علی\",\"crowdId\":\"463db8554dfef56659a44466216145dc\",\"zoom\":18.0,\"location\":{\"x\":57.33998401485648,\"y\":37.46839029008962,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.3288163,
+     37.4775665
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان شمالی، بجنورد، طالقانی غربی",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/bc0/129523_285508_Thumbnail.jpeg"
+    ],
+    "hash_id": "bc0204942f31ec2012d19de3ba94d70a",
+    "poi_id": "poi_2078185",
+    "neshan_url": "https://neshan.org/maps/places/bc0204942f31ec2012d19de3ba94d70a",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2078185",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان شمالی، بجنورد، طالقانی غربی",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 57.328816334474645,
+      "y": 37.47756650508896
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "bc0204942f31ec2012d19de3ba94d70a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bc0/129523_285508_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"bc0204942f31ec2012d19de3ba94d70a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.328816334474645,\"y\":37.47756650508896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":57.328816334474645,\"y\":37.47756650508896,\"valid\":true},\"crowdId\":\"bc0204942f31ec2012d19de3ba94d70a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"bc0204942f31ec2012d19de3ba94d70a\",\"zoom\":18.0,\"location\":{\"x\":57.328816334474645,\"y\":37.47756650508896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.321969,
+     37.4796197
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بجنورد",
+    "address": "خراسان شمالی، بجنورد، نادر (محله نادر)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "d1d330b74d000567f1ec2911add8095f",
+    "poi_id": "poi_316980",
+    "neshan_url": "https://neshan.org/maps/places/d1d330b74d000567f1ec2911add8095f",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_316980",
+     "title": "اداره مخابرات شهرستان بجنورد",
+     "subtitle": "خراسان شمالی، بجنورد، نادر (محله نادر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.321968954445865,
+      "y": 37.47961972095015
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d1d330b74d000567f1ec2911add8095f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بجنورد\",\"crowdId\":\"d1d330b74d000567f1ec2911add8095f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.321968954445865,\"y\":37.47961972095015,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بجنورد\",\"location\":{\"x\":57.321968954445865,\"y\":37.47961972095015,\"valid\":true},\"crowdId\":\"d1d330b74d000567f1ec2911add8095f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بجنورد\",\"crowdId\":\"d1d330b74d000567f1ec2911add8095f\",\"zoom\":18.0,\"location\":{\"x\":57.321968954445865,\"y\":37.47961972095015,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.3288152,
+     37.4775602
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان شمالی، بجنورد، طالقانی غربی (محله امیریه)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "69529a162ae9b12d4d2a1ce7687882b0",
+    "poi_id": "poi_5857243",
+    "neshan_url": "https://neshan.org/maps/places/69529a162ae9b12d4d2a1ce7687882b0",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5857243",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان شمالی، بجنورد، طالقانی غربی (محله امیریه)",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 57.32881518748363,
+      "y": 37.477560201768895
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "69529a162ae9b12d4d2a1ce7687882b0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"69529a162ae9b12d4d2a1ce7687882b0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.32881518748363,\"y\":37.477560201768895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":57.32881518748363,\"y\":37.477560201768895,\"valid\":true},\"crowdId\":\"69529a162ae9b12d4d2a1ce7687882b0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"69529a162ae9b12d4d2a1ce7687882b0\",\"zoom\":18.0,\"location\":{\"x\":57.32881518748363,\"y\":37.477560201768895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.3284633,
+     37.4774317
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان بجنورد",
+    "address": "خراسان شمالی، بجنورد، شریعتی (محله امیریه)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e87/1512353_6145479_Thumbnail.jpeg"
+    ],
+    "hash_id": "e87dd7db9a8178d786c06d6149f03475",
+    "poi_id": "poi_820000",
+    "neshan_url": "https://neshan.org/maps/places/e87dd7db9a8178d786c06d6149f03475",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_820000",
+     "title": "اداره مخابرات شهرستان بجنورد",
+     "subtitle": "خراسان شمالی، بجنورد، شریعتی (محله امیریه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.328463270416066,
+      "y": 37.47743168272813
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e87dd7db9a8178d786c06d6149f03475",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e87/1512353_6145479_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان بجنورد\",\"crowdId\":\"e87dd7db9a8178d786c06d6149f03475\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.328463270416066,\"y\":37.47743168272813,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بجنورد\",\"location\":{\"x\":57.328463270416066,\"y\":37.47743168272813,\"valid\":true},\"crowdId\":\"e87dd7db9a8178d786c06d6149f03475\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان بجنورد\",\"crowdId\":\"e87dd7db9a8178d786c06d6149f03475\",\"zoom\":18.0,\"location\":{\"x\":57.328463270416066,\"y\":37.47743168272813,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.340186,
+     37.4688189
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "خراسان شمالی، بجنورد، ایمان، ایمان 3 زیارت (محله میرزا کوچک خان)",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "40bd469a9141ea554a0a2d4e928afd0e",
+    "poi_id": "poi_8527455",
+    "neshan_url": "https://neshan.org/maps/places/40bd469a9141ea554a0a2d4e928afd0e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8527455",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "خراسان شمالی، بجنورد، ایمان، ایمان 3 زیارت (محله میرزا کوچک خان)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 57.3401860006684,
+      "y": 37.468818897157846
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "40bd469a9141ea554a0a2d4e928afd0e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"40bd469a9141ea554a0a2d4e928afd0e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.3401860006684,\"y\":37.468818897157846,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":57.3401860006684,\"y\":37.468818897157846,\"valid\":true},\"crowdId\":\"40bd469a9141ea554a0a2d4e928afd0e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"40bd469a9141ea554a0a2d4e928afd0e\",\"zoom\":19.0,\"location\":{\"x\":57.3401860006684,\"y\":37.468818897157846,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.5413643,
+     37.3964733
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان شمالی، چناران",
+    "address_city": null,
+    "county": "Bojnurd",
+    "province": "خراسان شمالی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a71ab480c46d290366bccfdb55bf32fe",
+    "poi_id": "poi_5872006",
+    "neshan_url": "https://neshan.org/maps/places/a71ab480c46d290366bccfdb55bf32fe",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5872006",
+     "title": "مخابرات",
+     "subtitle": "خراسان شمالی، چناران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.5413642516376,
+      "y": 37.39647330789464
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a71ab480c46d290366bccfdb55bf32fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"a71ab480c46d290366bccfdb55bf32fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.5413642516376,\"y\":37.39647330789464}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"a71ab480c46d290366bccfdb55bf32fe\",\"zoom\":18.0,\"location\":{\"x\":57.5413642516376,\"y\":37.39647330789464}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

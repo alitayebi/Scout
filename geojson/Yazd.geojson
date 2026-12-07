@@ -1,0 +1,3526 @@
+{
+ "type": "FeatureCollection",
+ "name": "Yazd",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.756Z",
+  "feature_count": 30
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3414227,
+     31.882441
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید صدوقی",
+    "address": "استان یزد، یزد، شهید صدوقی جنوبی، صدوقی 19 (محله امیر المومنین)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "12b7165f2b35de8ebd6188d10ac15ac4",
+    "poi_id": "poi_1621475",
+    "neshan_url": "https://neshan.org/maps/places/12b7165f2b35de8ebd6188d10ac15ac4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1621475",
+     "title": "مرکز مخابرات شهید صدوقی",
+     "subtitle": "استان یزد، یزد، شهید صدوقی جنوبی، صدوقی 19 (محله امیر المومنین)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.34142269938645,
+      "y": 31.88244101013687
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "12b7165f2b35de8ebd6188d10ac15ac4",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"12b7165f2b35de8ebd6188d10ac15ac4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.34142269938645,\"y\":31.88244101013687,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"location\":{\"x\":54.34142269938645,\"y\":31.88244101013687,\"valid\":true},\"crowdId\":\"12b7165f2b35de8ebd6188d10ac15ac4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید صدوقی\",\"crowdId\":\"12b7165f2b35de8ebd6188d10ac15ac4\",\"zoom\":18.0,\"location\":{\"x\":54.34142269938645,\"y\":31.88244101013687,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4266227,
+     31.7728294
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56975122_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56975122_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 54.42662271920897,
+      "y": 31.77282937907472
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":54.42662271920897,\"y\":31.77282937907472,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":54.42662271920897,\"y\":31.77282937907472,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":54.42662271920897,\"y\":31.77282937907472,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3513522,
+     31.8729485
+    ]
+   },
+   "properties": {
+    "name": "مخابرات استان یزد",
+    "address": "استان یزد، یزد، ویلا، ویلا 26، مهدویه، بلوار امام جعفر صادق، بلوار شهید بهشتی (محله خرم شاه)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "dd8294ce702259e0529d7b2eb8a71bdb",
+    "poi_id": "poi_8338276",
+    "neshan_url": "https://neshan.org/maps/places/dd8294ce702259e0529d7b2eb8a71bdb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8338276",
+     "title": "مخابرات استان یزد",
+     "subtitle": "استان یزد، یزد، ویلا، ویلا 26، مهدویه، بلوار امام جعفر صادق، بلوار شهید بهشتی (محله خرم شاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.35135222854802,
+      "y": 31.87294853226274
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dd8294ce702259e0529d7b2eb8a71bdb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات استان یزد\",\"crowdId\":\"dd8294ce702259e0529d7b2eb8a71bdb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.35135222854802,\"y\":31.87294853226274,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات استان یزد\",\"location\":{\"x\":54.35135222854802,\"y\":31.87294853226274,\"valid\":true},\"crowdId\":\"dd8294ce702259e0529d7b2eb8a71bdb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات استان یزد\",\"crowdId\":\"dd8294ce702259e0529d7b2eb8a71bdb\",\"zoom\":18.0,\"location\":{\"x\":54.35135222854802,\"y\":31.87294853226274,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3737174,
+     31.8798695
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان یزد",
+    "address": "استان یزد، یزد، ایت الله کاشانی (محله اکبر اباد)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f46/179624_417930_Thumbnail.jpeg"
+    ],
+    "hash_id": "f46cde47616d71b013d80cb93ab7e2d9",
+    "poi_id": "poi_5839921",
+    "neshan_url": "https://neshan.org/maps/places/f46cde47616d71b013d80cb93ab7e2d9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5839921",
+     "title": "اداره مخابرات شهرستان یزد",
+     "subtitle": "استان یزد، یزد، ایت الله کاشانی (محله اکبر اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.37371737402194,
+      "y": 31.87986950422025
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f46cde47616d71b013d80cb93ab7e2d9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f46/179624_417930_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان یزد\",\"crowdId\":\"f46cde47616d71b013d80cb93ab7e2d9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.37371737402194,\"y\":31.87986950422025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان یزد\",\"location\":{\"x\":54.37371737402194,\"y\":31.87986950422025,\"valid\":true},\"crowdId\":\"f46cde47616d71b013d80cb93ab7e2d9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان یزد\",\"crowdId\":\"f46cde47616d71b013d80cb93ab7e2d9\",\"zoom\":18.0,\"location\":{\"x\":54.37371737402194,\"y\":31.87986950422025,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3086439,
+     31.8734213
+    ]
+   },
+   "properties": {
+    "name": "مخابرات آزادشهر",
+    "address": "استان یزد، یزد، بلوار شهید واعظ، جمهوری اسلامی- 20 دهقان منشادی- 26 واعظ، جمهوری اسلامی 2 (محله ازاد شهر)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03536280910",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "75179649ed3a0f881b78abbd1dfe192e",
+    "poi_id": "poi_336772",
+    "neshan_url": "https://neshan.org/maps/places/75179649ed3a0f881b78abbd1dfe192e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_336772",
+     "title": "مخابرات آزادشهر",
+     "subtitle": "استان یزد، یزد، بلوار شهید واعظ، جمهوری اسلامی- 20 دهقان منشادی- 26 واعظ، جمهوری اسلامی 2 (محله ازاد شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.3086439,
+      "y": 31.8734213
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "75179649ed3a0f881b78abbd1dfe192e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات آزادشهر\",\"crowdId\":\"75179649ed3a0f881b78abbd1dfe192e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3086439,\"y\":31.8734213,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03536280910\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات آزادشهر\",\"location\":{\"x\":54.3086439,\"y\":31.8734213,\"valid\":true},\"crowdId\":\"75179649ed3a0f881b78abbd1dfe192e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات آزادشهر\",\"crowdId\":\"75179649ed3a0f881b78abbd1dfe192e\",\"zoom\":18.0,\"location\":{\"x\":54.3086439,\"y\":31.8734213,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3483343,
+     31.8524773
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید مفتح",
+    "address": "استان یزد، یزد، بلوار فردوسی، فروغ (محله قاسم اباد)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "74d842c860af34518a52d40337dbc863",
+    "poi_id": "poi_230074",
+    "neshan_url": "https://neshan.org/maps/places/74d842c860af34518a52d40337dbc863",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_230074",
+     "title": "مخابرات شهید مفتح",
+     "subtitle": "استان یزد، یزد، بلوار فردوسی، فروغ (محله قاسم اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.3483343,
+      "y": 31.852477299999997
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "74d842c860af34518a52d40337dbc863",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید مفتح\",\"crowdId\":\"74d842c860af34518a52d40337dbc863\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3483343,\"y\":31.852477299999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید مفتح\",\"location\":{\"x\":54.3483343,\"y\":31.852477299999997,\"valid\":true},\"crowdId\":\"74d842c860af34518a52d40337dbc863\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید مفتح\",\"crowdId\":\"74d842c860af34518a52d40337dbc863\",\"zoom\":18.0,\"location\":{\"x\":54.3483343,\"y\":31.852477299999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3905425,
+     31.8188843
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کوثر",
+    "address": "استان یزد، یزد، بلوار پاسداران، محراب (محله پاسداران)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03538220000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/819/2482064_11107737_Thumbnail.jpeg"
+    ],
+    "hash_id": "8197a48bde44b1e943ac98a8ad674a20",
+    "poi_id": "poi_41910",
+    "neshan_url": "https://neshan.org/maps/places/8197a48bde44b1e943ac98a8ad674a20",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_41910",
+     "title": "مخابرات کوثر",
+     "subtitle": "استان یزد، یزد، بلوار پاسداران، محراب (محله پاسداران)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.390542499999995,
+      "y": 31.81888429999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8197a48bde44b1e943ac98a8ad674a20",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/819/2482064_11107737_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کوثر\",\"crowdId\":\"8197a48bde44b1e943ac98a8ad674a20\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.390542499999995,\"y\":31.81888429999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03538220000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات کوثر\",\"location\":{\"x\":54.390542499999995,\"y\":31.81888429999999,\"valid\":true},\"crowdId\":\"8197a48bde44b1e943ac98a8ad674a20\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کوثر\",\"crowdId\":\"8197a48bde44b1e943ac98a8ad674a20\",\"zoom\":18.0,\"location\":{\"x\":54.390542499999995,\"y\":31.81888429999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3557851,
+     31.8344756
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دانشگاه یزد",
+    "address": "استان یزد، یزد، بلوار شهیدان اشرف، بلوار ایرج افشار (محله دانشگاه)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "دانشگاه و موسسه آموزش عالی",
+    "category_id": "university",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0c6d294229c7ad96922c232bdd6ed778",
+    "poi_id": "poi_6168347",
+    "neshan_url": "https://neshan.org/maps/places/0c6d294229c7ad96922c232bdd6ed778",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6168347",
+     "title": "مخابرات دانشگاه یزد",
+     "subtitle": "استان یزد، یزد، بلوار شهیدان اشرف، بلوار ایرج افشار (محله دانشگاه)",
+     "category": "place",
+     "type": "university",
+     "location": {
+      "x": 54.35578512620003,
+      "y": 31.834475577610107
+     },
+     "zoom": 16,
+     "iconUri": "64/university.png",
+     "typeTitle": "دانشگاه و موسسه آموزش عالی",
+     "crowdId": "0c6d294229c7ad96922c232bdd6ed778",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/university.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"مخابرات دانشگاه یزد\",\"crowdId\":\"0c6d294229c7ad96922c232bdd6ed778\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.35578512620003,\"y\":31.834475577610107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دانشگاه یزد\",\"location\":{\"x\":54.35578512620003,\"y\":31.834475577610107,\"valid\":true},\"crowdId\":\"0c6d294229c7ad96922c232bdd6ed778\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دانشگاه یزد\",\"crowdId\":\"0c6d294229c7ad96922c232bdd6ed778\",\"zoom\":16.0,\"location\":{\"x\":54.35578512620003,\"y\":31.834475577610107,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.382033,
+     31.871098
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "استان یزد، یزد، مسکن (محله نیایش)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "03537333131",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.8,
+    "votes": "6 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/877/525932_1492562_Thumbnail.jpeg"
+    ],
+    "hash_id": "877f1c04d69f533ee2dbad0f53910a62",
+    "poi_id": "poi_76868",
+    "neshan_url": "https://neshan.org/maps/places/877f1c04d69f533ee2dbad0f53910a62",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_76868",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "استان یزد، یزد، مسکن (محله نیایش)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 54.38203300000001,
+      "y": 31.871097999999993
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "877f1c04d69f533ee2dbad0f53910a62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.8,
+      "vote": "6 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/877/525932_1492562_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"877f1c04d69f533ee2dbad0f53910a62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.38203300000001,\"y\":31.871097999999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03537333131\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":54.38203300000001,\"y\":31.871097999999993,\"valid\":true},\"crowdId\":\"877f1c04d69f533ee2dbad0f53910a62\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"877f1c04d69f533ee2dbad0f53910a62\",\"zoom\":19.0,\"location\":{\"x\":54.38203300000001,\"y\":31.871097999999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2966469,
+     31.8743235
+    ]
+   },
+   "properties": {
+    "name": "اینترنت پرسرعت مخابرات",
+    "address": "استان یزد، یزد، شهید دهقان، موسی بن جعفر، فردوسی (محله ازاد شهر)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/11c/1019158_3788727_Thumbnail.jpeg"
+    ],
+    "hash_id": "11cbdf5e7dd8371e8a152396184b6be0",
+    "poi_id": "poi_6704659",
+    "neshan_url": "https://neshan.org/maps/places/11cbdf5e7dd8371e8a152396184b6be0",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6704659",
+     "title": "اینترنت پرسرعت مخابرات",
+     "subtitle": "استان یزد، یزد، شهید دهقان، موسی بن جعفر، فردوسی (محله ازاد شهر)",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 54.296646944623866,
+      "y": 31.874323489387454
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "11cbdf5e7dd8371e8a152396184b6be0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/11c/1019158_3788727_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اینترنت پرسرعت مخابرات\",\"crowdId\":\"11cbdf5e7dd8371e8a152396184b6be0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.296646944623866,\"y\":31.874323489387454,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اینترنت پرسرعت مخابرات\",\"location\":{\"x\":54.296646944623866,\"y\":31.874323489387454,\"valid\":true},\"crowdId\":\"11cbdf5e7dd8371e8a152396184b6be0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اینترنت پرسرعت مخابرات\",\"crowdId\":\"11cbdf5e7dd8371e8a152396184b6be0\",\"zoom\":18.0,\"location\":{\"x\":54.296646944623866,\"y\":31.874323489387454,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3853874,
+     31.8521636
+    ]
+   },
+   "properties": {
+    "name": "شرکت سپهر سپنتا نماینده فروش اینترنت مخابرات",
+    "address": "استان یزد، یزد، آیت الله علاقه بند 2، ابرار، بین یاس و صدر، ساختمان کوثر، شرکت سپهر سپنتا، نماینده فروش اینترنت مخابرات",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "+983538312020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bd14013e24c36de520db54654dad7f36",
+    "poi_id": "poi_7769767",
+    "neshan_url": "https://neshan.org/maps/places/bd14013e24c36de520db54654dad7f36",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7769767",
+     "title": "شرکت سپهر سپنتا نماینده فروش اینترنت مخابرات",
+     "subtitle": "استان یزد، یزد، آیت الله علاقه بند 2، ابرار، بین یاس و صدر، ساختمان کوثر، شرکت سپهر سپنتا، نماینده فروش اینترنت مخابرات",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 54.385387434211566,
+      "y": 31.85216360949255
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "bd14013e24c36de520db54654dad7f36",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت سپهر سپنتا نماینده فروش اینترنت مخابرات\",\"crowdId\":\"bd14013e24c36de520db54654dad7f36\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.385387434211566,\"y\":31.85216360949255,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983538312020\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت سپهر سپنتا نماینده فروش اینترنت مخابرات\",\"location\":{\"x\":54.385387434211566,\"y\":31.85216360949255,\"valid\":true},\"crowdId\":\"bd14013e24c36de520db54654dad7f36\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت سپهر سپنتا نماینده فروش اینترنت مخابرات\",\"crowdId\":\"bd14013e24c36de520db54654dad7f36\",\"zoom\":20.0,\"location\":{\"x\":54.385387434211566,\"y\":31.85216360949255,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4259,
+     31.7722
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس کوچه مخابرات محمد آباد",
+    "address": "استان یزد، شهرستان یزد، شهید مطهری",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e23c54acb8fa6e90d1e8c89588142be7",
+    "poi_id": "poi_7737589",
+    "neshan_url": "https://neshan.org/maps/places/e23c54acb8fa6e90d1e8c89588142be7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737589",
+     "title": "ایستگاه اتوبوس کوچه مخابرات محمد آباد",
+     "subtitle": "استان یزد، شهرستان یزد، شهید مطهری",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.4259,
+      "y": 31.77219999999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "e23c54acb8fa6e90d1e8c89588142be7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس کوچه مخابرات محمد آباد\",\"crowdId\":\"e23c54acb8fa6e90d1e8c89588142be7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.4259,\"y\":31.77219999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس کوچه مخابرات محمد آباد\",\"location\":{\"x\":54.4259,\"y\":31.77219999999999,\"valid\":true},\"crowdId\":\"e23c54acb8fa6e90d1e8c89588142be7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس کوچه مخابرات محمد آباد\",\"crowdId\":\"e23c54acb8fa6e90d1e8c89588142be7\",\"zoom\":18.0,\"location\":{\"x\":54.4259,\"y\":31.77219999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3826636,
+     31.8570149
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرستان یزد",
+    "address": "استان یزد، یزد، ایت الله کاشانی، حبیب گل (محله مهدی اباد)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "bd1f953bd638c59283631c06fc968736",
+    "poi_id": "poi_714420",
+    "neshan_url": "https://neshan.org/maps/places/bd1f953bd638c59283631c06fc968736",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_714420",
+     "title": "مخابرات شهرستان یزد",
+     "subtitle": "استان یزد، یزد، ایت الله کاشانی، حبیب گل (محله مهدی اباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.38266355550433,
+      "y": 31.857014875894915
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bd1f953bd638c59283631c06fc968736",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرستان یزد\",\"crowdId\":\"bd1f953bd638c59283631c06fc968736\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.38266355550433,\"y\":31.857014875894915,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهرستان یزد\",\"location\":{\"x\":54.38266355550433,\"y\":31.857014875894915,\"valid\":true},\"crowdId\":\"bd1f953bd638c59283631c06fc968736\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرستان یزد\",\"crowdId\":\"bd1f953bd638c59283631c06fc968736\",\"zoom\":18.0,\"location\":{\"x\":54.38266355550433,\"y\":31.857014875894915,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2780506,
+     31.9433255
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان یزد، شاهدیه، بلوار دانشوران، بلوار امام خمینی، نصرالله جلیلی",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "efba63f2ff82e7bf638e261fa4908c12",
+    "poi_id": "poi_2132670",
+    "neshan_url": "https://neshan.org/maps/places/efba63f2ff82e7bf638e261fa4908c12",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2132670",
+     "title": "مخابرات",
+     "subtitle": "استان یزد، شاهدیه، بلوار دانشوران، بلوار امام خمینی، نصرالله جلیلی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.27805055,
+      "y": 31.943325499999993
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "efba63f2ff82e7bf638e261fa4908c12",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"efba63f2ff82e7bf638e261fa4908c12\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.27805055,\"y\":31.943325499999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":54.27805055,\"y\":31.943325499999993,\"valid\":true},\"crowdId\":\"efba63f2ff82e7bf638e261fa4908c12\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"efba63f2ff82e7bf638e261fa4908c12\",\"zoom\":18.0,\"location\":{\"x\":54.27805055,\"y\":31.943325499999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2713,
+     31.9453
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات گردفرامرز",
+    "address": "استان یزد، شاهدیه، بلوار دانشوران، بلوار امام خمینی، شهدا",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dee027a65b4ea0566107054c4f7c7e8b",
+    "poi_id": "poi_7737918",
+    "neshan_url": "https://neshan.org/maps/places/dee027a65b4ea0566107054c4f7c7e8b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737918",
+     "title": "ایستگاه اتوبوس مخابرات گردفرامرز",
+     "subtitle": "استان یزد، شاهدیه، بلوار دانشوران، بلوار امام خمینی، شهدا",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.2713,
+      "y": 31.9453
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "dee027a65b4ea0566107054c4f7c7e8b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات گردفرامرز\",\"crowdId\":\"dee027a65b4ea0566107054c4f7c7e8b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.2713,\"y\":31.9453,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات گردفرامرز\",\"location\":{\"x\":54.2713,\"y\":31.9453,\"valid\":true},\"crowdId\":\"dee027a65b4ea0566107054c4f7c7e8b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات گردفرامرز\",\"crowdId\":\"dee027a65b4ea0566107054c4f7c7e8b\",\"zoom\":18.0,\"location\":{\"x\":54.2713,\"y\":31.9453,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.271,
+     31.9451
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات گرد فرامرز",
+    "address": "استان یزد، شاهدیه، امام خمینی",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "28ba0899e34d305c0466e82f4d69ecab",
+    "poi_id": "poi_7737941",
+    "neshan_url": "https://neshan.org/maps/places/28ba0899e34d305c0466e82f4d69ecab",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737941",
+     "title": "ایستگاه اتوبوس مخابرات گرد فرامرز",
+     "subtitle": "استان یزد، شاهدیه، امام خمینی",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.271,
+      "y": 31.945099999999986
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "28ba0899e34d305c0466e82f4d69ecab",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات گرد فرامرز\",\"crowdId\":\"28ba0899e34d305c0466e82f4d69ecab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.271,\"y\":31.945099999999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات گرد فرامرز\",\"location\":{\"x\":54.271,\"y\":31.945099999999986,\"valid\":true},\"crowdId\":\"28ba0899e34d305c0466e82f4d69ecab\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات گرد فرامرز\",\"crowdId\":\"28ba0899e34d305c0466e82f4d69ecab\",\"zoom\":18.0,\"location\":{\"x\":54.271,\"y\":31.945099999999986,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3517,
+     31.8726
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات",
+    "address": "استان یزد، یزد، کوثر، بلوار شهید بهشتی (محله ابشاهی)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "510d232a51c90fb88af656423491d919",
+    "poi_id": "poi_7737128",
+    "neshan_url": "https://neshan.org/maps/places/510d232a51c90fb88af656423491d919",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737128",
+     "title": "ایستگاه اتوبوس مخابرات",
+     "subtitle": "استان یزد، یزد، کوثر، بلوار شهید بهشتی (محله ابشاهی)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.3517,
+      "y": 31.87259999999999
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "510d232a51c90fb88af656423491d919",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"510d232a51c90fb88af656423491d919\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3517,\"y\":31.87259999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"location\":{\"x\":54.3517,\"y\":31.87259999999999,\"valid\":true},\"crowdId\":\"510d232a51c90fb88af656423491d919\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات\",\"crowdId\":\"510d232a51c90fb88af656423491d919\",\"zoom\":18.0,\"location\":{\"x\":54.3517,\"y\":31.87259999999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3815469,
+     31.9092044
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات رسالت",
+    "address": "استان یزد، یزد، امام خمینی، موسی بن جعفر (محله حسینی)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "98fc935991013e4a3a0d5dce5ef4d171",
+    "poi_id": "poi_5768158",
+    "neshan_url": "https://neshan.org/maps/places/98fc935991013e4a3a0d5dce5ef4d171",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5768158",
+     "title": "مرکز مخابرات رسالت",
+     "subtitle": "استان یزد، یزد، امام خمینی، موسی بن جعفر (محله حسینی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.38154689076983,
+      "y": 31.909204381576572
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "98fc935991013e4a3a0d5dce5ef4d171",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات رسالت\",\"crowdId\":\"98fc935991013e4a3a0d5dce5ef4d171\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.38154689076983,\"y\":31.909204381576572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات رسالت\",\"location\":{\"x\":54.38154689076983,\"y\":31.909204381576572,\"valid\":true},\"crowdId\":\"98fc935991013e4a3a0d5dce5ef4d171\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات رسالت\",\"crowdId\":\"98fc935991013e4a3a0d5dce5ef4d171\",\"zoom\":18.0,\"location\":{\"x\":54.38154689076983,\"y\":31.909204381576572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2435447,
+     31.9848957
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زارچ",
+    "address": "استان یزد، زارچ، بلوار شهید صدوقی",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2f20059aa0dff855f8702bf4165c0c61",
+    "poi_id": "poi_8462821",
+    "neshan_url": "https://neshan.org/maps/places/2f20059aa0dff855f8702bf4165c0c61",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8462821",
+     "title": "مخابرات زارچ",
+     "subtitle": "استان یزد، زارچ، بلوار شهید صدوقی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.24354473476686,
+      "y": 31.984895669801777
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2f20059aa0dff855f8702bf4165c0c61",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زارچ\",\"crowdId\":\"2f20059aa0dff855f8702bf4165c0c61\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.24354473476686,\"y\":31.984895669801777,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زارچ\",\"location\":{\"x\":54.24354473476686,\"y\":31.984895669801777,\"valid\":true},\"crowdId\":\"2f20059aa0dff855f8702bf4165c0c61\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زارچ\",\"crowdId\":\"2f20059aa0dff855f8702bf4165c0c61\",\"zoom\":18.0,\"location\":{\"x\":54.24354473476686,\"y\":31.984895669801777,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.5785,
+     31.7621
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات فهرج",
+    "address": "استان یزد، شهرستان یزد، بزرگراه یزد - بافق، جاده فهرج",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "859acb40e16d5ef3e0f51229a09d0dc3",
+    "poi_id": "poi_7737599",
+    "neshan_url": "https://neshan.org/maps/places/859acb40e16d5ef3e0f51229a09d0dc3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737599",
+     "title": "ایستگاه اتوبوس مخابرات فهرج",
+     "subtitle": "استان یزد، شهرستان یزد، بزرگراه یزد - بافق، جاده فهرج",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.5785,
+      "y": 31.762099999999993
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "859acb40e16d5ef3e0f51229a09d0dc3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات فهرج\",\"crowdId\":\"859acb40e16d5ef3e0f51229a09d0dc3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.5785,\"y\":31.762099999999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات فهرج\",\"location\":{\"x\":54.5785,\"y\":31.762099999999993,\"valid\":true},\"crowdId\":\"859acb40e16d5ef3e0f51229a09d0dc3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات فهرج\",\"crowdId\":\"859acb40e16d5ef3e0f51229a09d0dc3\",\"zoom\":18.0,\"location\":{\"x\":54.5785,\"y\":31.762099999999993,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3455217,
+     31.9031653
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات یزد",
+    "address": "استان یزد، یزد، بلوار تهران، شرقی بلوار تهران (محله علی بن ابی طالب)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "54cd076a648aea88cac50596d4725d9a",
+    "poi_id": "poi_5965916",
+    "neshan_url": "https://neshan.org/maps/places/54cd076a648aea88cac50596d4725d9a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5965916",
+     "title": "ایستگاه اتوبوس مخابرات یزد",
+     "subtitle": "استان یزد، یزد، بلوار تهران، شرقی بلوار تهران (محله علی بن ابی طالب)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.34552171418384,
+      "y": 31.903165331092534
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "54cd076a648aea88cac50596d4725d9a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"crowdId\":\"54cd076a648aea88cac50596d4725d9a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.34552171418384,\"y\":31.903165331092534,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"location\":{\"x\":54.34552171418384,\"y\":31.903165331092534,\"valid\":true},\"crowdId\":\"54cd076a648aea88cac50596d4725d9a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"crowdId\":\"54cd076a648aea88cac50596d4725d9a\",\"zoom\":18.0,\"location\":{\"x\":54.34552171418384,\"y\":31.903165331092534,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3451524,
+     31.9031693
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات یزد",
+    "address": "استان یزد، یزد، بیست و دو بهمن، غربی بلوار تهران (محله غدیر)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4785d21419d545d675e73c1ea58dcbb6",
+    "poi_id": "poi_5966480",
+    "neshan_url": "https://neshan.org/maps/places/4785d21419d545d675e73c1ea58dcbb6",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5966480",
+     "title": "ایستگاه اتوبوس مخابرات یزد",
+     "subtitle": "استان یزد، یزد، بیست و دو بهمن، غربی بلوار تهران (محله غدیر)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.345152410613736,
+      "y": 31.903169325685212
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "4785d21419d545d675e73c1ea58dcbb6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"crowdId\":\"4785d21419d545d675e73c1ea58dcbb6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.345152410613736,\"y\":31.903169325685212,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"location\":{\"x\":54.345152410613736,\"y\":31.903169325685212,\"valid\":true},\"crowdId\":\"4785d21419d545d675e73c1ea58dcbb6\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات یزد\",\"crowdId\":\"4785d21419d545d675e73c1ea58dcbb6\",\"zoom\":18.0,\"location\":{\"x\":54.345152410613736,\"y\":31.903169325685212,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3908,
+     31.8197
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات کوثر",
+    "address": "استان یزد، یزد، بلوار پاسداران، پاسداران 54 (محله پاسداران)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "78e8e4241389474de3799cdf989ca2de",
+    "poi_id": "poi_7737711",
+    "neshan_url": "https://neshan.org/maps/places/78e8e4241389474de3799cdf989ca2de",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737711",
+     "title": "ایستگاه اتوبوس مخابرات کوثر",
+     "subtitle": "استان یزد، یزد، بلوار پاسداران، پاسداران 54 (محله پاسداران)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.390800000000006,
+      "y": 31.8197
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "78e8e4241389474de3799cdf989ca2de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"crowdId\":\"78e8e4241389474de3799cdf989ca2de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.390800000000006,\"y\":31.8197,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"location\":{\"x\":54.390800000000006,\"y\":31.8197,\"valid\":true},\"crowdId\":\"78e8e4241389474de3799cdf989ca2de\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"crowdId\":\"78e8e4241389474de3799cdf989ca2de\",\"zoom\":18.0,\"location\":{\"x\":54.390800000000006,\"y\":31.8197,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.2809246,
+     31.8711471
+    ]
+   },
+   "properties": {
+    "name": "شرکت خطوط لوله و مخابرات نفت (یزد)",
+    "address": "استان یزد، شهرستان یزد، شهید دهقان",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/755/789863_2757968_Thumbnail.jpeg"
+    ],
+    "hash_id": "7551222ef32b14c7219469406aa47a04",
+    "poi_id": "poi_6531904",
+    "neshan_url": "https://neshan.org/maps/places/7551222ef32b14c7219469406aa47a04",
+    "matched_terms": [
+     "مخابارات",
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6531904",
+     "title": "شرکت خطوط لوله و مخابرات نفت (یزد)",
+     "subtitle": "استان یزد، شهرستان یزد، شهید دهقان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.28092456857023,
+      "y": 31.87114710042677
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7551222ef32b14c7219469406aa47a04",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/755/789863_2757968_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت خطوط لوله و مخابرات نفت (یزد)\",\"crowdId\":\"7551222ef32b14c7219469406aa47a04\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.28092456857023,\"y\":31.87114710042677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت (یزد)\",\"location\":{\"x\":54.28092456857023,\"y\":31.87114710042677,\"valid\":true},\"crowdId\":\"7551222ef32b14c7219469406aa47a04\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت خطوط لوله و مخابرات نفت (یزد)\",\"crowdId\":\"7551222ef32b14c7219469406aa47a04\",\"zoom\":18.0,\"location\":{\"x\":54.28092456857023,\"y\":31.87114710042677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3905,
+     31.8196
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه اتوبوس مخابرات کوثر",
+    "address": "استان یزد، یزد، بلوار پاسداران (محله پاسداران)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "ایستگاه اتوبوس",
+    "category_id": "bus_station",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b56fbaf6b546d5693319b39bf706063d",
+    "poi_id": "poi_7737725",
+    "neshan_url": "https://neshan.org/maps/places/b56fbaf6b546d5693319b39bf706063d",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7737725",
+     "title": "ایستگاه اتوبوس مخابرات کوثر",
+     "subtitle": "استان یزد، یزد، بلوار پاسداران (محله پاسداران)",
+     "category": "place",
+     "type": "bus_station",
+     "location": {
+      "x": 54.3905,
+      "y": 31.819599999999987
+     },
+     "zoom": 18,
+     "iconUri": "64/bus_station.png",
+     "typeTitle": "ایستگاه اتوبوس",
+     "crowdId": "b56fbaf6b546d5693319b39bf706063d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/pt",
+     "balloonInfo": {
+      "iconUri": "square/bus_station.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/pt\",\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"crowdId\":\"b56fbaf6b546d5693319b39bf706063d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3905,\"y\":31.819599999999987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"location\":{\"x\":54.3905,\"y\":31.819599999999987,\"valid\":true},\"crowdId\":\"b56fbaf6b546d5693319b39bf706063d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه اتوبوس مخابرات کوثر\",\"crowdId\":\"b56fbaf6b546d5693319b39bf706063d\",\"zoom\":18.0,\"location\":{\"x\":54.3905,\"y\":31.819599999999987,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3990098,
+     31.8821548
+    ]
+   },
+   "properties": {
+    "name": "مجموعه ورزشی پیام مخابرات (آینده سازان)",
+    "address": "استان یزد، یزد، بلوار امام حسن مجتبی، شهید احمدی روشن، ارتباطات (محله اکرم اباد)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": "09133543353",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "69583e56417fc1f192ff41596b640958",
+    "poi_id": "poi_8059001",
+    "neshan_url": "https://neshan.org/maps/places/69583e56417fc1f192ff41596b640958",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8059001",
+     "title": "مجموعه ورزشی پیام مخابرات (آینده سازان)",
+     "subtitle": "استان یزد، یزد، بلوار امام حسن مجتبی، شهید احمدی روشن، ارتباطات (محله اکرم اباد)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 54.399009796406744,
+      "y": 31.88215482130048
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "69583e56417fc1f192ff41596b640958",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مجموعه ورزشی پیام مخابرات (آینده سازان)\",\"crowdId\":\"69583e56417fc1f192ff41596b640958\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.399009796406744,\"y\":31.88215482130048,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09133543353\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجموعه ورزشی پیام مخابرات (آینده سازان)\",\"location\":{\"x\":54.399009796406744,\"y\":31.88215482130048,\"valid\":true},\"crowdId\":\"69583e56417fc1f192ff41596b640958\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجموعه ورزشی پیام مخابرات (آینده سازان)\",\"crowdId\":\"69583e56417fc1f192ff41596b640958\",\"zoom\":17.5,\"location\":{\"x\":54.399009796406744,\"y\":31.88215482130048,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4288254,
+     31.7732539
+    ]
+   },
+   "properties": {
+    "name": "نانوایی تافت نون (تنوری)",
+    "address": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "54876cc9927c165ad94d16a2bc0adc7e",
+    "poi_id": "poi_7928669",
+    "neshan_url": "https://neshan.org/maps/places/54876cc9927c165ad94d16a2bc0adc7e",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.659Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7928669",
+     "title": "نانوایی تافت نون (تنوری)",
+     "subtitle": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 54.42882542842734,
+      "y": 31.77325391055864
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "54876cc9927c165ad94d16a2bc0adc7e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی تافت نون (تنوری)\",\"crowdId\":\"54876cc9927c165ad94d16a2bc0adc7e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.42882542842734,\"y\":31.77325391055864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی تافت نون (تنوری)\",\"location\":{\"x\":54.42882542842734,\"y\":31.77325391055864,\"valid\":true},\"crowdId\":\"54876cc9927c165ad94d16a2bc0adc7e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی تافت نون (تنوری)\",\"crowdId\":\"54876cc9927c165ad94d16a2bc0adc7e\",\"zoom\":17.5,\"location\":{\"x\":54.42882542842734,\"y\":31.77325391055864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4009959,
+     31.8843911
+    ]
+   },
+   "properties": {
+    "name": "باشگاه فرهنگی ورزشی پیام مخابرات یزد",
+    "address": "استان یزد، یزد، اکرم اباد، بلوار امام حسن مجتبی، شرکت ارتباطات زیرساخت",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": "09133543353",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/7ad/3843330_14010101_Thumbnail.jpeg"
+    ],
+    "hash_id": "7ad63adab3b6dcb8f8ad1fdaec192f2b",
+    "poi_id": "poi_6311299",
+    "neshan_url": "https://neshan.org/maps/places/7ad63adab3b6dcb8f8ad1fdaec192f2b",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6311299",
+     "title": "باشگاه فرهنگی ورزشی پیام مخابرات یزد",
+     "subtitle": "استان یزد، یزد، اکرم اباد، بلوار امام حسن مجتبی، شرکت ارتباطات زیرساخت",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 54.40099586541197,
+      "y": 31.884391124399368
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "7ad63adab3b6dcb8f8ad1fdaec192f2b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7ad/3843330_14010101_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"باشگاه فرهنگی ورزشی پیام مخابرات یزد\",\"crowdId\":\"7ad63adab3b6dcb8f8ad1fdaec192f2b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.40099586541197,\"y\":31.884391124399368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09133543353\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باشگاه فرهنگی ورزشی پیام مخابرات یزد\",\"location\":{\"x\":54.40099586541197,\"y\":31.884391124399368,\"valid\":true},\"crowdId\":\"7ad63adab3b6dcb8f8ad1fdaec192f2b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باشگاه فرهنگی ورزشی پیام مخابرات یزد\",\"crowdId\":\"7ad63adab3b6dcb8f8ad1fdaec192f2b\",\"zoom\":17.5,\"location\":{\"x\":54.40099586541197,\"y\":31.884391124399368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.4252211,
+     31.7738829
+    ]
+   },
+   "properties": {
+    "name": "برج کبوترخان",
+    "address": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "مکان دیدنی",
+    "category_id": "interests",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/cdf/3952308_14594554_Thumbnail.jpeg"
+    ],
+    "hash_id": "cdfdda4b30bd4217c7e8357d4c2abd9f",
+    "poi_id": "poi_213115",
+    "neshan_url": "https://neshan.org/maps/places/cdfdda4b30bd4217c7e8357d4c2abd9f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_213115",
+     "title": "برج کبوترخان",
+     "subtitle": "استان یزد، شهرستان یزد، شهید مطهری، مخابرات",
+     "category": "place",
+     "type": "interests",
+     "location": {
+      "x": 54.42522109999999,
+      "y": 31.773882899999997
+     },
+     "zoom": 17,
+     "iconUri": "64/interests.png",
+     "typeTitle": "مکان دیدنی",
+     "crowdId": "cdfdda4b30bd4217c7e8357d4c2abd9f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/interests.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/cdf/3952308_14594554_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"برج کبوترخان\",\"crowdId\":\"cdfdda4b30bd4217c7e8357d4c2abd9f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.42522109999999,\"y\":31.773882899999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"برج کبوترخان\",\"location\":{\"x\":54.42522109999999,\"y\":31.773882899999997,\"valid\":true},\"crowdId\":\"cdfdda4b30bd4217c7e8357d4c2abd9f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"برج کبوترخان\",\"crowdId\":\"cdfdda4b30bd4217c7e8357d4c2abd9f\",\"zoom\":17.0,\"location\":{\"x\":54.42522109999999,\"y\":31.773882899999997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3842206,
+     31.812796
+    ]
+   },
+   "properties": {
+    "name": "کارخانه سیم و کابل شهید قندی",
+    "address": "استان یزد، یزد، بلوار شهید قندی، دکتر اسلامی ندوشن (محله ابن سینا)",
+    "address_city": null,
+    "county": "Yazd",
+    "province": "یزد",
+    "category": "کارخانه",
+    "category_id": "factory",
+    "category_group": "place",
+    "phone": "03531849",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "53aef5688924e5d3efab69b468298405",
+    "poi_id": "poi_1515620",
+    "neshan_url": "https://neshan.org/maps/places/53aef5688924e5d3efab69b468298405",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1515620",
+     "title": "کارخانه سیم و کابل شهید قندی",
+     "subtitle": "استان یزد، یزد، بلوار شهید قندی، دکتر اسلامی ندوشن (محله ابن سینا)",
+     "category": "place",
+     "type": "factory",
+     "location": {
+      "x": 54.38422060044833,
+      "y": 31.812795994161778
+     },
+     "zoom": 19,
+     "iconUri": "64/factory.png",
+     "typeTitle": "کارخانه",
+     "crowdId": "53aef5688924e5d3efab69b468298405",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/factory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"کارخانه سیم و کابل شهید قندی\",\"crowdId\":\"53aef5688924e5d3efab69b468298405\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.38422060044833,\"y\":31.812795994161778,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03531849\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.sgccir.com/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کارخانه سیم و کابل شهید قندی\",\"location\":{\"x\":54.38422060044833,\"y\":31.812795994161778,\"valid\":true},\"crowdId\":\"53aef5688924e5d3efab69b468298405\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کارخانه سیم و کابل شهید قندی\",\"crowdId\":\"53aef5688924e5d3efab69b468298405\",\"zoom\":19.0,\"location\":{\"x\":54.38422060044833,\"y\":31.812795994161778,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

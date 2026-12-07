@@ -1,0 +1,487 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kahlkhal",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.829Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5243675,
+     37.6211833
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات - جانبازان",
+    "address": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+    "address_city": null,
+    "county": "Kahlkhal",
+    "province": "اردبیل",
+    "category": "میدان",
+    "category_id": "roundabout",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56632320",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.685Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56632320",
+     "title": "میدان مخابرات - جانبازان",
+     "subtitle": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+     "category": "municipal",
+     "type": "roundabout",
+     "location": {
+      "x": 48.524367460378386,
+      "y": 37.62118326120803
+     },
+     "zoom": 16.5,
+     "iconUri": "64/municipal_roundabout.png",
+     "typeTitle": "میدان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_roundabout.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.5,\"title\":\"میدان مخابرات - جانبازان\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":48.524367460378386,\"y\":37.62118326120803}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان مخابرات - جانبازان\",\"location\":{\"x\":48.524367460378386,\"y\":37.62118326120803}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات - جانبازان\",\"zoom\":16.5,\"location\":{\"x\":48.524367460378386,\"y\":37.62118326120803}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5239993,
+     37.6214926
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان خلخال",
+    "address": "استان اردبیل، خلخال، بلوار 17 شهریور",
+    "address_city": null,
+    "county": "Kahlkhal",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "949591cff1a028730859326858fa3617",
+    "poi_id": "poi_818140",
+    "neshan_url": "https://neshan.org/maps/places/949591cff1a028730859326858fa3617",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_818140",
+     "title": "اداره مخابرات شهرستان خلخال",
+     "subtitle": "استان اردبیل، خلخال، بلوار 17 شهریور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.52399926607618,
+      "y": 37.62149264844499
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "949591cff1a028730859326858fa3617",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان خلخال\",\"crowdId\":\"949591cff1a028730859326858fa3617\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.52399926607618,\"y\":37.62149264844499,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان خلخال\",\"location\":{\"x\":48.52399926607618,\"y\":37.62149264844499,\"valid\":true},\"crowdId\":\"949591cff1a028730859326858fa3617\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان خلخال\",\"crowdId\":\"949591cff1a028730859326858fa3617\",\"zoom\":18.0,\"location\":{\"x\":48.52399926607618,\"y\":37.62149264844499,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5245958,
+     37.6212104
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+    "address_city": null,
+    "county": "Kahlkhal",
+    "province": "اردبیل",
+    "category": "میدان",
+    "category_id": "town_square",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2f2362196c542670abbaca027bdab97d",
+    "poi_id": "poi_5973585",
+    "neshan_url": "https://neshan.org/maps/places/2f2362196c542670abbaca027bdab97d",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5973585",
+     "title": "میدان مخابرات",
+     "subtitle": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+     "category": "place",
+     "type": "town_square",
+     "location": {
+      "x": 48.52459583036403,
+      "y": 37.62121035716035
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "میدان",
+     "crowdId": "2f2362196c542670abbaca027bdab97d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"میدان مخابرات\",\"crowdId\":\"2f2362196c542670abbaca027bdab97d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.52459583036403,\"y\":37.62121035716035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"location\":{\"x\":48.52459583036403,\"y\":37.62121035716035,\"valid\":true},\"crowdId\":\"2f2362196c542670abbaca027bdab97d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"crowdId\":\"2f2362196c542670abbaca027bdab97d\",\"zoom\":18.0,\"location\":{\"x\":48.52459583036403,\"y\":37.62121035716035,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.5245006,
+     37.6210004
+    ]
+   },
+   "properties": {
+    "name": "پروتئین سوسیس کالباس شهرام",
+    "address": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+    "address_city": null,
+    "county": "Kahlkhal",
+    "province": "اردبیل",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": "09924442797",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/a69/1222121_4755413_Thumbnail.jpeg"
+    ],
+    "hash_id": "a6928531710336a07b10d6f0f737204c",
+    "poi_id": "poi_6799897",
+    "neshan_url": "https://neshan.org/maps/places/a6928531710336a07b10d6f0f737204c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6799897",
+     "title": "پروتئین سوسیس کالباس شهرام",
+     "subtitle": "استان اردبیل، خلخال، میدان مخابرات - جانبازان",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 48.5245006134962,
+      "y": 37.621000372497164
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "a6928531710336a07b10d6f0f737204c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a69/1222121_4755413_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پروتئین سوسیس کالباس شهرام\",\"crowdId\":\"a6928531710336a07b10d6f0f737204c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.5245006134962,\"y\":37.621000372497164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09924442797\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پروتئین سوسیس کالباس شهرام\",\"location\":{\"x\":48.5245006134962,\"y\":37.621000372497164,\"valid\":true},\"crowdId\":\"a6928531710336a07b10d6f0f737204c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پروتئین سوسیس کالباس شهرام\",\"crowdId\":\"a6928531710336a07b10d6f0f737204c\",\"zoom\":18.0,\"location\":{\"x\":48.5245006134962,\"y\":37.621000372497164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

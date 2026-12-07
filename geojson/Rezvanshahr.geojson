@@ -1,0 +1,825 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rezvanshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.793Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0478803,
+     37.629128
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، شهرستان رضوانشهر، بخش پره سر، خیابان مخابرات",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56581575",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56581575",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، شهرستان رضوانشهر، بخش پره سر، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.047880250000006,
+      "y": 37.62912805
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.047880250000006,\"y\":37.62912805}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.047880250000006,\"y\":37.62912805}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":49.047880250000006,\"y\":37.62912805}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0657202,
+     37.6018109
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، پره سر، پره سر",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57157608",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57157608",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، پره سر، پره سر",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.065720150000004,
+      "y": 37.601810900000004
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.065720150000004,\"y\":37.601810900000004}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.065720150000004,\"y\":37.601810900000004}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":49.065720150000004,\"y\":37.601810900000004}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1424696,
+     37.5527676
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان رضوانشهر",
+    "address": "گیلان، رضوانشهر، امام خمینی",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b33460470bae8c480e8b92486265bd0d",
+    "poi_id": "poi_1221405",
+    "neshan_url": "https://neshan.org/maps/places/b33460470bae8c480e8b92486265bd0d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1221405",
+     "title": "اداره مخابرات شهرستان رضوانشهر",
+     "subtitle": "گیلان، رضوانشهر، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.14246961551233,
+      "y": 37.55276757982974
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b33460470bae8c480e8b92486265bd0d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان رضوانشهر\",\"crowdId\":\"b33460470bae8c480e8b92486265bd0d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.14246961551233,\"y\":37.55276757982974}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان رضوانشهر\",\"location\":{\"x\":49.14246961551233,\"y\":37.55276757982974},\"crowdId\":\"b33460470bae8c480e8b92486265bd0d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان رضوانشهر\",\"crowdId\":\"b33460470bae8c480e8b92486265bd0d\",\"zoom\":18.0,\"location\":{\"x\":49.14246961551233,\"y\":37.55276757982974}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1387217,
+     37.5489167
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات رضوانشهر",
+    "address": "گیلان، رضوانشهر، امام خمینی، قندی",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01344622121",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "640ae71841a08e9693eb1f9dac24d027",
+    "poi_id": "poi_1516280",
+    "neshan_url": "https://neshan.org/maps/places/640ae71841a08e9693eb1f9dac24d027",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1516280",
+     "title": "مرکز مخابرات رضوانشهر",
+     "subtitle": "گیلان، رضوانشهر، امام خمینی، قندی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.138721702249796,
+      "y": 37.548916688928735
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "640ae71841a08e9693eb1f9dac24d027",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات رضوانشهر\",\"crowdId\":\"640ae71841a08e9693eb1f9dac24d027\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.138721702249796,\"y\":37.548916688928735}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01344622121\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات رضوانشهر\",\"location\":{\"x\":49.138721702249796,\"y\":37.548916688928735},\"crowdId\":\"640ae71841a08e9693eb1f9dac24d027\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات رضوانشهر\",\"crowdId\":\"640ae71841a08e9693eb1f9dac24d027\",\"zoom\":18.0,\"location\":{\"x\":49.138721702249796,\"y\":37.548916688928735}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.1378591,
+     37.5484228
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، رضوانشهر، رضوان‌شهر",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56919376",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.719Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56919376",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، رضوانشهر، رضوان‌شهر",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.1378590960973,
+      "y": 37.548422786563876
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.1378590960973,\"y\":37.548422786563876}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.1378590960973,\"y\":37.548422786563876}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":49.1378590960973,\"y\":37.548422786563876}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.065697,
+     37.601723
+    ]
+   },
+   "properties": {
+    "name": "بازارچه شهرداری",
+    "address": "گیلان، پره سر، بلوار طالقانی، گلستان 10 - جاده آبشار ویسادار، میرزایی، مخابرات",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "بازار و مرکز خرید",
+    "category_id": "shopping_mall",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/409/1994526_8543227_Thumbnail.jpeg"
+    ],
+    "hash_id": "4091371f6369dd8ba297536125319a59",
+    "poi_id": "poi_5835572",
+    "neshan_url": "https://neshan.org/maps/places/4091371f6369dd8ba297536125319a59",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5835572",
+     "title": "بازارچه شهرداری",
+     "subtitle": "گیلان، پره سر، بلوار طالقانی، گلستان 10 - جاده آبشار ویسادار، میرزایی، مخابرات",
+     "category": "place",
+     "type": "shopping_mall",
+     "location": {
+      "x": 49.06569699999999,
+      "y": 37.601723
+     },
+     "zoom": 16,
+     "iconUri": "64/shopping_mall.png",
+     "typeTitle": "بازار و مرکز خرید",
+     "crowdId": "4091371f6369dd8ba297536125319a59",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/shopping_mall.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/409/1994526_8543227_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"بازارچه شهرداری\",\"crowdId\":\"4091371f6369dd8ba297536125319a59\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.06569699999999,\"y\":37.601723}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بازارچه شهرداری\",\"location\":{\"x\":49.06569699999999,\"y\":37.601723},\"crowdId\":\"4091371f6369dd8ba297536125319a59\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بازارچه شهرداری\",\"crowdId\":\"4091371f6369dd8ba297536125319a59\",\"zoom\":16.0,\"location\":{\"x\":49.06569699999999,\"y\":37.601723}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.0658327,
+     37.6019044
+    ]
+   },
+   "properties": {
+    "name": "کلید سازی حامد ",
+    "address": "گیلان، پره سر، بلوار طالقانی، گلستان 10 - جاده آبشار ویسادار، میرزایی، مخابرات",
+    "address_city": null,
+    "county": "Rezvanshahr",
+    "province": "گیلان",
+    "category": "قفل و کلید سازی",
+    "category_id": "locksmith",
+    "category_group": "place",
+    "phone": "09331292297",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e1a/1734471_7218801_Thumbnail.jpeg"
+    ],
+    "hash_id": "e1af7f0c92b2f0cfe0077f26f3e0ecc3",
+    "poi_id": "poi_7247634",
+    "neshan_url": "https://neshan.org/maps/places/e1af7f0c92b2f0cfe0077f26f3e0ecc3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7247634",
+     "title": "کلید سازی حامد ",
+     "subtitle": "گیلان، پره سر، بلوار طالقانی، گلستان 10 - جاده آبشار ویسادار، میرزایی، مخابرات",
+     "category": "place",
+     "type": "locksmith",
+     "location": {
+      "x": 49.06583267273913,
+      "y": 37.601904425889515
+     },
+     "zoom": 18,
+     "iconUri": "64/lock.png",
+     "typeTitle": "قفل و کلید سازی",
+     "crowdId": "e1af7f0c92b2f0cfe0077f26f3e0ecc3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lock.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e1a/1734471_7218801_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کلید سازی حامد \",\"crowdId\":\"e1af7f0c92b2f0cfe0077f26f3e0ecc3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.06583267273913,\"y\":37.601904425889515}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09331292297\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کلید سازی حامد \",\"location\":{\"x\":49.06583267273913,\"y\":37.601904425889515},\"crowdId\":\"e1af7f0c92b2f0cfe0077f26f3e0ecc3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کلید سازی حامد \",\"crowdId\":\"e1af7f0c92b2f0cfe0077f26f3e0ecc3\",\"zoom\":18.0,\"location\":{\"x\":49.06583267273913,\"y\":37.601904425889515}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

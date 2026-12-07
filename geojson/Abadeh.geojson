@@ -1,0 +1,560 @@
+{
+ "type": "FeatureCollection",
+ "name": "Abadeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.816Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6485986,
+     31.1585263
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، آباده، طالقانی جنوبی، شریعتی",
+    "address_city": null,
+    "county": "Abadeh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2114da5989ffa5868961bb3fc3e106b7",
+    "poi_id": "poi_1379500",
+    "neshan_url": "https://neshan.org/maps/places/2114da5989ffa5868961bb3fc3e106b7",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1379500",
+     "title": "مخابرات",
+     "subtitle": "فارس، آباده، طالقانی جنوبی، شریعتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.6485986279023,
+      "y": 31.158526271136772
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2114da5989ffa5868961bb3fc3e106b7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"2114da5989ffa5868961bb3fc3e106b7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.6485986279023,\"y\":31.158526271136772}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"2114da5989ffa5868961bb3fc3e106b7\",\"zoom\":18.0,\"location\":{\"x\":52.6485986279023,\"y\":31.158526271136772}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6932948,
+     31.1287541
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستا دهدق",
+    "address": "فارس، شهرستان آباده، بلوار جمهوری اسلامی",
+    "address_city": null,
+    "county": "Abadeh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "85e4010b04e2fc4a80f7cbed74094620",
+    "poi_id": "poi_7345281",
+    "neshan_url": "https://neshan.org/maps/places/85e4010b04e2fc4a80f7cbed74094620",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7345281",
+     "title": "مخابرات روستا دهدق",
+     "subtitle": "فارس، شهرستان آباده، بلوار جمهوری اسلامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.69329478691531,
+      "y": 31.128754075762103
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "85e4010b04e2fc4a80f7cbed74094620",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستا دهدق\",\"crowdId\":\"85e4010b04e2fc4a80f7cbed74094620\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.69329478691531,\"y\":31.128754075762103}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستا دهدق\",\"crowdId\":\"85e4010b04e2fc4a80f7cbed74094620\",\"zoom\":18.0,\"location\":{\"x\":52.69329478691531,\"y\":31.128754075762103}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.4850861,
+     31.1947558
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بهمن",
+    "address": "فارس، بهمن، بلوار امامزادگان، شهید بهشتی",
+    "address_city": null,
+    "county": "Abadeh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/4be/657624_2124770_Thumbnail.jpeg"
+    ],
+    "hash_id": "4befd44cefb9851b5199f9de1dcc4306",
+    "poi_id": "poi_6436760",
+    "neshan_url": "https://neshan.org/maps/places/4befd44cefb9851b5199f9de1dcc4306",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6436760",
+     "title": "مرکز مخابرات بهمن",
+     "subtitle": "فارس، بهمن، بلوار امامزادگان، شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.485086050688864,
+      "y": 31.194755848407546
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4befd44cefb9851b5199f9de1dcc4306",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/4be/657624_2124770_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بهمن\",\"crowdId\":\"4befd44cefb9851b5199f9de1dcc4306\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.485086050688864,\"y\":31.194755848407546,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات بهمن\",\"location\":{\"x\":52.485086050688864,\"y\":31.194755848407546,\"valid\":true},\"crowdId\":\"4befd44cefb9851b5199f9de1dcc4306\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بهمن\",\"crowdId\":\"4befd44cefb9851b5199f9de1dcc4306\",\"zoom\":18.0,\"location\":{\"x\":52.485086050688864,\"y\":31.194755848407546,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.5198423,
+     31.1888524
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، صغاد، بلوار شهید بهشتی، حافظ",
+    "address_city": null,
+    "county": "Abadeh",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ee873e8095a0baba49b61490556284ba",
+    "poi_id": "poi_8117765",
+    "neshan_url": "https://neshan.org/maps/places/ee873e8095a0baba49b61490556284ba",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8117765",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، صغاد، بلوار شهید بهشتی، حافظ",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.519842266611874,
+      "y": 31.188852388087348
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ee873e8095a0baba49b61490556284ba",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"ee873e8095a0baba49b61490556284ba\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.519842266611874,\"y\":31.188852388087348,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":52.519842266611874,\"y\":31.188852388087348,\"valid\":true},\"crowdId\":\"ee873e8095a0baba49b61490556284ba\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"ee873e8095a0baba49b61490556284ba\",\"zoom\":18.0,\"location\":{\"x\":52.519842266611874,\"y\":31.188852388087348,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.6572221,
+     31.1580295
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات آباده",
+    "address": "فارس، اباده، طالقانی شمالی، رسالت",
+    "address_city": null,
+    "county": "Abadeh",
+    "province": "فارس",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/4ff/659504_2134258_Thumbnail.jpeg"
+    ],
+    "hash_id": "4ffbdaf860aaddcf83214c353ca6cebf",
+    "poi_id": "poi_6438045",
+    "neshan_url": "https://neshan.org/maps/places/4ffbdaf860aaddcf83214c353ca6cebf",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.729Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6438045",
+     "title": "مهمانسرای مخابرات آباده",
+     "subtitle": "فارس، اباده، طالقانی شمالی، رسالت",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 52.65722212606838,
+      "y": 31.15802952213758
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "4ffbdaf860aaddcf83214c353ca6cebf",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/4ff/659504_2134258_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات آباده\",\"crowdId\":\"4ffbdaf860aaddcf83214c353ca6cebf\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.65722212606838,\"y\":31.15802952213758,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات آباده\",\"location\":{\"x\":52.65722212606838,\"y\":31.15802952213758,\"valid\":true},\"crowdId\":\"4ffbdaf860aaddcf83214c353ca6cebf\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات آباده\",\"crowdId\":\"4ffbdaf860aaddcf83214c353ca6cebf\",\"zoom\":19.0,\"location\":{\"x\":52.65722212606838,\"y\":31.15802952213758,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

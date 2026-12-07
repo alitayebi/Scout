@@ -1,0 +1,629 @@
+{
+ "type": "FeatureCollection",
+ "name": "Langerud",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.817Z",
+  "feature_count": 5
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1020229,
+     37.1567766
+    ]
+   },
+   "properties": {
+    "name": "ایستگاه مخابراتی عطاکوه",
+    "address": "گیلان، شهرستان لنگرود، لاهیجان - لنگرود",
+    "address_city": null,
+    "county": "Langerud",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "287d2dfae6f63ea704d731fa9b0f4975",
+    "poi_id": "poi_359951",
+    "neshan_url": "https://neshan.org/maps/places/287d2dfae6f63ea704d731fa9b0f4975",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.676Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_359951",
+     "title": "ایستگاه مخابراتی عطاکوه",
+     "subtitle": "گیلان، شهرستان لنگرود، لاهیجان - لنگرود",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.102022899999994,
+      "y": 37.1567766
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "287d2dfae6f63ea704d731fa9b0f4975",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ایستگاه مخابراتی عطاکوه\",\"crowdId\":\"287d2dfae6f63ea704d731fa9b0f4975\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.102022899999994,\"y\":37.1567766,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی عطاکوه\",\"location\":{\"x\":50.102022899999994,\"y\":37.1567766,\"valid\":true},\"crowdId\":\"287d2dfae6f63ea704d731fa9b0f4975\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ایستگاه مخابراتی عطاکوه\",\"crowdId\":\"287d2dfae6f63ea704d731fa9b0f4975\",\"zoom\":18.0,\"location\":{\"x\":50.102022899999994,\"y\":37.1567766,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1758807,
+     37.1493492
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر کومله",
+    "address": "گیلان، کومله، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Langerud",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c0b/1570991_6426912_Thumbnail.jpeg"
+    ],
+    "hash_id": "c0b368a8fb83501d2c09601e0b2ab62b",
+    "poi_id": "poi_6206464",
+    "neshan_url": "https://neshan.org/maps/places/c0b368a8fb83501d2c09601e0b2ab62b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6206464",
+     "title": "مخابرات شهر کومله",
+     "subtitle": "گیلان، کومله، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.17588071063296,
+      "y": 37.149349245753875
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c0b368a8fb83501d2c09601e0b2ab62b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c0b/1570991_6426912_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر کومله\",\"crowdId\":\"c0b368a8fb83501d2c09601e0b2ab62b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.17588071063296,\"y\":37.149349245753875,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر کومله\",\"location\":{\"x\":50.17588071063296,\"y\":37.149349245753875,\"valid\":true},\"crowdId\":\"c0b368a8fb83501d2c09601e0b2ab62b\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر کومله\",\"crowdId\":\"c0b368a8fb83501d2c09601e0b2ab62b\",\"zoom\":18.0,\"location\":{\"x\":50.17588071063296,\"y\":37.149349245753875,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1549924,
+     37.1953451
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان لنگرود",
+    "address": "گیلان، لنگرود، مدرس",
+    "address_city": null,
+    "county": "Langerud",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/5b9/2372913_10540880_Thumbnail.jpeg"
+    ],
+    "hash_id": "f71274efd534f4575e4a6ed461127e46",
+    "poi_id": "poi_1233497",
+    "neshan_url": "https://neshan.org/maps/places/f71274efd534f4575e4a6ed461127e46",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1233497",
+     "title": "اداره مخابرات شهرستان لنگرود",
+     "subtitle": "گیلان، لنگرود، مدرس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.1549924486498,
+      "y": 37.19534508291308
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f71274efd534f4575e4a6ed461127e46",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5b9/2372913_10540880_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان لنگرود\",\"crowdId\":\"f71274efd534f4575e4a6ed461127e46\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.1549924486498,\"y\":37.19534508291308,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان لنگرود\",\"location\":{\"x\":50.1549924486498,\"y\":37.19534508291308,\"valid\":true},\"crowdId\":\"f71274efd534f4575e4a6ed461127e46\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان لنگرود\",\"crowdId\":\"f71274efd534f4575e4a6ed461127e46\",\"zoom\":18.0,\"location\":{\"x\":50.1549924486498,\"y\":37.19534508291308,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.217381,
+     37.2721134
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات چاف",
+    "address": "گیلان، چمخاله، چاف - رودبنه",
+    "address_city": null,
+    "county": "Langerud",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dd4eac3679e3da7ec5f2f3d622536a1a",
+    "poi_id": "poi_1175580",
+    "neshan_url": "https://neshan.org/maps/places/dd4eac3679e3da7ec5f2f3d622536a1a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1175580",
+     "title": "اداره مخابرات چاف",
+     "subtitle": "گیلان، چمخاله، چاف - رودبنه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.217381039883904,
+      "y": 37.272113405874656
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dd4eac3679e3da7ec5f2f3d622536a1a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات چاف\",\"crowdId\":\"dd4eac3679e3da7ec5f2f3d622536a1a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.217381039883904,\"y\":37.272113405874656,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات چاف\",\"location\":{\"x\":50.217381039883904,\"y\":37.272113405874656,\"valid\":true},\"crowdId\":\"dd4eac3679e3da7ec5f2f3d622536a1a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات چاف\",\"crowdId\":\"dd4eac3679e3da7ec5f2f3d622536a1a\",\"zoom\":18.0,\"location\":{\"x\":50.217381039883904,\"y\":37.272113405874656,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.1907974,
+     37.175661
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات دریاسر",
+    "address": "گیلان، لنگرود، جاده رودسر - لنگرود، شهید رمضان پور",
+    "address_city": null,
+    "county": "Langerud",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5281ab24344882b2a96c4f44cf42d5c2",
+    "poi_id": "poi_6694149",
+    "neshan_url": "https://neshan.org/maps/places/5281ab24344882b2a96c4f44cf42d5c2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6694149",
+     "title": "مرکز مخابرات دریاسر",
+     "subtitle": "گیلان، لنگرود، جاده رودسر - لنگرود، شهید رمضان پور",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.19079739476123,
+      "y": 37.17566095026858
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5281ab24344882b2a96c4f44cf42d5c2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات دریاسر\",\"crowdId\":\"5281ab24344882b2a96c4f44cf42d5c2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.19079739476123,\"y\":37.17566095026858,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات دریاسر\",\"location\":{\"x\":50.19079739476123,\"y\":37.17566095026858,\"valid\":true},\"crowdId\":\"5281ab24344882b2a96c4f44cf42d5c2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات دریاسر\",\"crowdId\":\"5281ab24344882b2a96c4f44cf42d5c2\",\"zoom\":18.0,\"location\":{\"x\":50.19079739476123,\"y\":37.17566095026858,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

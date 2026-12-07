@@ -1,0 +1,251 @@
+{
+ "type": "FeatureCollection",
+ "name": "Galikash",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.857Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.4300983,
+     37.2678067
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان گالیکش",
+    "address": "گلستان، گالیکش، بلوار گلزار شهدا",
+    "address_city": null,
+    "county": "Galikash",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/0cd/2488559_11142701_Thumbnail.jpeg"
+    ],
+    "hash_id": "0cdb70c8555e22cbb101ccba9cf552ef",
+    "poi_id": "poi_7815588",
+    "neshan_url": "https://neshan.org/maps/places/0cdb70c8555e22cbb101ccba9cf552ef",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7815588",
+     "title": "اداره مخابرات شهرستان گالیکش",
+     "subtitle": "گلستان، گالیکش، بلوار گلزار شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.43009833333335,
+      "y": 37.26780666666665
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0cdb70c8555e22cbb101ccba9cf552ef",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0cd/2488559_11142701_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان گالیکش\",\"crowdId\":\"0cdb70c8555e22cbb101ccba9cf552ef\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.43009833333335,\"y\":37.26780666666665,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان گالیکش\",\"location\":{\"x\":55.43009833333335,\"y\":37.26780666666665,\"valid\":true},\"crowdId\":\"0cdb70c8555e22cbb101ccba9cf552ef\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان گالیکش\",\"crowdId\":\"0cdb70c8555e22cbb101ccba9cf552ef\",\"zoom\":18.0,\"location\":{\"x\":55.43009833333335,\"y\":37.26780666666665,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.3707005,
+     37.2949251
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "گلستان، شهرستان گالیکش، کلاله - گنبد کاووس، اسماعیل اباد - ینقاق",
+    "address_city": null,
+    "county": "Galikash",
+    "province": "گلستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d73555484b834a774e6d5c5d2720bdad",
+    "poi_id": "poi_7883459",
+    "neshan_url": "https://neshan.org/maps/places/d73555484b834a774e6d5c5d2720bdad",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.674Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7883459",
+     "title": "اداره مخابرات",
+     "subtitle": "گلستان، شهرستان گالیکش، کلاله - گنبد کاووس، اسماعیل اباد - ینقاق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 55.37070052172263,
+      "y": 37.29492506951977
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d73555484b834a774e6d5c5d2720bdad",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"d73555484b834a774e6d5c5d2720bdad\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.37070052172263,\"y\":37.29492506951977,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":55.37070052172263,\"y\":37.29492506951977,\"valid\":true},\"crowdId\":\"d73555484b834a774e6d5c5d2720bdad\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"d73555484b834a774e6d5c5d2720bdad\",\"zoom\":18.0,\"location\":{\"x\":55.37070052172263,\"y\":37.29492506951977,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

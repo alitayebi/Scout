@@ -1,0 +1,859 @@
+{
+ "type": "FeatureCollection",
+ "name": "Omidieh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.787Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7067998,
+     30.7686009
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، امیدیه، مخابرات",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56701817",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56701817",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، امیدیه، مخابرات",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 49.70679981827632,
+      "y": 30.768600917539246
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":14.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.70679981827632,\"y\":30.768600917539246}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":14.0,\"location\":{\"x\":49.70679981827632,\"y\":30.768600917539246}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7315482,
+     30.7837286
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات میانکوه",
+    "address": "میانکوه، سه راهی ورودی دوم، سرنبش",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7cc3363b625ff085646f741a163fade7",
+    "poi_id": "poi_6035444",
+    "neshan_url": "https://neshan.org/maps/places/7cc3363b625ff085646f741a163fade7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6035444",
+     "title": "اداره مخابرات میانکوه",
+     "subtitle": "میانکوه، سه راهی ورودی دوم، سرنبش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.7315482069976,
+      "y": 30.78372863502099
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7cc3363b625ff085646f741a163fade7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات میانکوه\",\"crowdId\":\"7cc3363b625ff085646f741a163fade7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.7315482069976,\"y\":30.78372863502099}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات میانکوه\",\"crowdId\":\"7cc3363b625ff085646f741a163fade7\",\"zoom\":18.0,\"location\":{\"x\":49.7315482069976,\"y\":30.78372863502099}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7357692,
+     30.781615
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات منطقه یک عملیات انتقال گاز ",
+    "address": "خوزستان، میانکوه، جاده میانکوه- جایزان",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d4732ce822bfdf3fc51c29a6aeeed315",
+    "poi_id": "poi_7114283",
+    "neshan_url": "https://neshan.org/maps/places/d4732ce822bfdf3fc51c29a6aeeed315",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7114283",
+     "title": "اداره مخابرات منطقه یک عملیات انتقال گاز ",
+     "subtitle": "خوزستان، میانکوه، جاده میانکوه- جایزان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.73576920342417,
+      "y": 30.781614979484257
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d4732ce822bfdf3fc51c29a6aeeed315",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات منطقه یک عملیات انتقال گاز \",\"crowdId\":\"d4732ce822bfdf3fc51c29a6aeeed315\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.73576920342417,\"y\":30.781614979484257}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات منطقه یک عملیات انتقال گاز \",\"location\":{\"x\":49.73576920342417,\"y\":30.781614979484257},\"crowdId\":\"d4732ce822bfdf3fc51c29a6aeeed315\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات منطقه یک عملیات انتقال گاز \",\"crowdId\":\"d4732ce822bfdf3fc51c29a6aeeed315\",\"zoom\":18.0,\"location\":{\"x\":49.73576920342417,\"y\":30.781614979484257}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7073224,
+     30.7670836
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": null,
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "secondary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56701817_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56701817_0",
+     "title": "مخابرات",
+     "category": "municipal",
+     "type": "secondary",
+     "location": {
+      "x": 49.70732242282559,
+      "y": 30.767083649476383
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.70732242282559,\"y\":30.767083649476383,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.70732242282559,\"y\":30.767083649476383,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":49.70732242282559,\"y\":30.767083649476383,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7329,
+     30.7229
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات استان خوزستان",
+    "address": "خوزستان، شهرستان امیدیه، اغاجاری - امیدیه",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "53e866ed0c13fe47e7b4e8a6756cf695",
+    "poi_id": "poi_8383797",
+    "neshan_url": "https://neshan.org/maps/places/53e866ed0c13fe47e7b4e8a6756cf695",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8383797",
+     "title": "اداره کل مخابرات استان خوزستان",
+     "subtitle": "خوزستان، شهرستان امیدیه، اغاجاری - امیدیه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.732899993077126,
+      "y": 30.722899996133567
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53e866ed0c13fe47e7b4e8a6756cf695",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات استان خوزستان\",\"crowdId\":\"53e866ed0c13fe47e7b4e8a6756cf695\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.732899993077126,\"y\":30.722899996133567,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان خوزستان\",\"location\":{\"x\":49.732899993077126,\"y\":30.722899996133567,\"valid\":true},\"crowdId\":\"53e866ed0c13fe47e7b4e8a6756cf695\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان خوزستان\",\"crowdId\":\"53e866ed0c13fe47e7b4e8a6756cf695\",\"zoom\":18.0,\"location\":{\"x\":49.732899993077126,\"y\":30.722899996133567,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7066631,
+     30.7675913
+    ]
+   },
+   "properties": {
+    "name": "بازار روز میوه و تره بار مخابرات",
+    "address": "خوزستان، امیدیه، مخابرات",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "بازار روز و میوه تره‌بار",
+    "category_id": "vegetable_market",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "037467647932d3bc8094ccd06720b980",
+    "poi_id": "poi_8347032",
+    "neshan_url": "https://neshan.org/maps/places/037467647932d3bc8094ccd06720b980",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.730Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8347032",
+     "title": "بازار روز میوه و تره بار مخابرات",
+     "subtitle": "خوزستان، امیدیه، مخابرات",
+     "category": "place",
+     "type": "vegetable_market",
+     "location": {
+      "x": 49.706663101385196,
+      "y": 30.76759125710422
+     },
+     "zoom": 17.5,
+     "iconUri": "64/department_store.png",
+     "typeTitle": "بازار روز و میوه تره‌بار",
+     "crowdId": "037467647932d3bc8094ccd06720b980",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/department_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"بازار روز میوه و تره بار مخابرات\",\"crowdId\":\"037467647932d3bc8094ccd06720b980\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.706663101385196,\"y\":30.76759125710422,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بازار روز میوه و تره بار مخابرات\",\"location\":{\"x\":49.706663101385196,\"y\":30.76759125710422,\"valid\":true},\"crowdId\":\"037467647932d3bc8094ccd06720b980\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بازار روز میوه و تره بار مخابرات\",\"crowdId\":\"037467647932d3bc8094ccd06720b980\",\"zoom\":17.5,\"location\":{\"x\":49.706663101385196,\"y\":30.76759125710422,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.707106,
+     30.7658947
+    ]
+   },
+   "properties": {
+    "name": "باشگاه اکسیژن",
+    "address": "خوزستان، امیدیه، مخابرات، اصلی کارمندی",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ccb10197b8329876d2236b384b7152fe",
+    "poi_id": "poi_7412614",
+    "neshan_url": "https://neshan.org/maps/places/ccb10197b8329876d2236b384b7152fe",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7412614",
+     "title": "باشگاه اکسیژن",
+     "subtitle": "خوزستان، امیدیه، مخابرات، اصلی کارمندی",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 49.707106017475155,
+      "y": 30.76589469161765
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "ccb10197b8329876d2236b384b7152fe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"باشگاه اکسیژن\",\"crowdId\":\"ccb10197b8329876d2236b384b7152fe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.707106017475155,\"y\":30.76589469161765,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باشگاه اکسیژن\",\"location\":{\"x\":49.707106017475155,\"y\":30.76589469161765,\"valid\":true},\"crowdId\":\"ccb10197b8329876d2236b384b7152fe\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باشگاه اکسیژن\",\"crowdId\":\"ccb10197b8329876d2236b384b7152fe\",\"zoom\":17.5,\"location\":{\"x\":49.707106017475155,\"y\":30.76589469161765,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7072384,
+     30.7662775
+    ]
+   },
+   "properties": {
+    "name": "آژانس سعدی",
+    "address": "خوزستان، امیدیه، مخابرات، اصلی کارمندی",
+    "address_city": null,
+    "county": "Omidieh",
+    "province": "خوزستان",
+    "category": "تاکسی تلفنی",
+    "category_id": "taxi_service",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "67edf0407529104545e3dfca6434b540",
+    "poi_id": "poi_1756040",
+    "neshan_url": "https://neshan.org/maps/places/67edf0407529104545e3dfca6434b540",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1756040",
+     "title": "آژانس سعدی",
+     "subtitle": "خوزستان، امیدیه، مخابرات، اصلی کارمندی",
+     "category": "place",
+     "type": "taxi_service",
+     "location": {
+      "x": 49.70723839036732,
+      "y": 30.766277480472713
+     },
+     "zoom": 20,
+     "iconUri": "64/taxi_service.png",
+     "typeTitle": "تاکسی تلفنی",
+     "crowdId": "67edf0407529104545e3dfca6434b540",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/taxi_service.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"آژانس سعدی\",\"crowdId\":\"67edf0407529104545e3dfca6434b540\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.70723839036732,\"y\":30.766277480472713,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آژانس سعدی\",\"location\":{\"x\":49.70723839036732,\"y\":30.766277480472713,\"valid\":true},\"crowdId\":\"67edf0407529104545e3dfca6434b540\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آژانس سعدی\",\"crowdId\":\"67edf0407529104545e3dfca6434b540\",\"zoom\":20.0,\"location\":{\"x\":49.70723839036732,\"y\":30.766277480472713,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

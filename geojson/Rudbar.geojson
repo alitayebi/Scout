@@ -1,0 +1,861 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rudbar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.792Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3337073,
+     36.7564941
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات علی آباد",
+    "address": "گیلان، شهرستان رودبار، جاده منجیل - گیلوان",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b5b779c409740d21a9862b3ad6aa40de",
+    "poi_id": "poi_7054728",
+    "neshan_url": "https://neshan.org/maps/places/b5b779c409740d21a9862b3ad6aa40de",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7054728",
+     "title": "مرکز مخابرات علی آباد",
+     "subtitle": "گیلان، شهرستان رودبار، جاده منجیل - گیلوان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.333707338003784,
+      "y": 36.756494113597554
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b5b779c409740d21a9862b3ad6aa40de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات علی آباد\",\"crowdId\":\"b5b779c409740d21a9862b3ad6aa40de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.333707338003784,\"y\":36.756494113597554}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات علی آباد\",\"location\":{\"x\":49.333707338003784,\"y\":36.756494113597554},\"crowdId\":\"b5b779c409740d21a9862b3ad6aa40de\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات علی آباد\",\"crowdId\":\"b5b779c409740d21a9862b3ad6aa40de\",\"zoom\":18.0,\"location\":{\"x\":49.333707338003784,\"y\":36.756494113597554}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4031471,
+     36.7420733
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات منجیل",
+    "address": "گیلان، منجیل، منتظرالمهدی، شریعتی",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "404c2f025ea317487c929298ca385eb7",
+    "poi_id": "poi_1243297",
+    "neshan_url": "https://neshan.org/maps/places/404c2f025ea317487c929298ca385eb7",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1243297",
+     "title": "مرکز مخابرات منجیل",
+     "subtitle": "گیلان، منجیل، منتظرالمهدی، شریعتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.40314706301828,
+      "y": 36.74207333373404
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "404c2f025ea317487c929298ca385eb7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات منجیل\",\"crowdId\":\"404c2f025ea317487c929298ca385eb7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.40314706301828,\"y\":36.74207333373404}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات منجیل\",\"location\":{\"x\":49.40314706301828,\"y\":36.74207333373404},\"crowdId\":\"404c2f025ea317487c929298ca385eb7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات منجیل\",\"crowdId\":\"404c2f025ea317487c929298ca385eb7\",\"zoom\":18.0,\"location\":{\"x\":49.40314706301828,\"y\":36.74207333373404}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4281781,
+     36.8183819
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان رودبار",
+    "address": "گیلان، رودبار، رشت - قزوین",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981331622004",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "b41a2d189a9437bb599252a8f6ef75a5",
+    "poi_id": "poi_1580505",
+    "neshan_url": "https://neshan.org/maps/places/b41a2d189a9437bb599252a8f6ef75a5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1580505",
+     "title": "اداره مخابرات شهرستان رودبار",
+     "subtitle": "گیلان، رودبار، رشت - قزوین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.42817812042776,
+      "y": 36.818381865014906
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b41a2d189a9437bb599252a8f6ef75a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان رودبار\",\"crowdId\":\"b41a2d189a9437bb599252a8f6ef75a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.42817812042776,\"y\":36.818381865014906}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981331622004\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان رودبار\",\"location\":{\"x\":49.42817812042776,\"y\":36.818381865014906},\"crowdId\":\"b41a2d189a9437bb599252a8f6ef75a5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان رودبار\",\"crowdId\":\"b41a2d189a9437bb599252a8f6ef75a5\",\"zoom\":18.0,\"location\":{\"x\":49.42817812042776,\"y\":36.818381865014906}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.4290631,
+     36.8191468
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات شهرستان رودبار",
+    "address": "گیلان، رودبار، قزوین - رشت، رشت - قزوین",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/59d/1095568_4127964_Thumbnail.jpeg"
+    ],
+    "hash_id": "59d2073dec9af6318ecfafbfeae95a45",
+    "poi_id": "poi_525588",
+    "neshan_url": "https://neshan.org/maps/places/59d2073dec9af6318ecfafbfeae95a45",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.667Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_525588",
+     "title": "شرکت مخابرات شهرستان رودبار",
+     "subtitle": "گیلان، رودبار، قزوین - رشت، رشت - قزوین",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.42906307072065,
+      "y": 36.819146765184065
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "59d2073dec9af6318ecfafbfeae95a45",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/59d/1095568_4127964_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات شهرستان رودبار\",\"crowdId\":\"59d2073dec9af6318ecfafbfeae95a45\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.42906307072065,\"y\":36.819146765184065}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات شهرستان رودبار\",\"location\":{\"x\":49.42906307072065,\"y\":36.819146765184065},\"crowdId\":\"59d2073dec9af6318ecfafbfeae95a45\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات شهرستان رودبار\",\"crowdId\":\"59d2073dec9af6318ecfafbfeae95a45\",\"zoom\":18.0,\"location\":{\"x\":49.42906307072065,\"y\":36.819146765184065}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5136056,
+     36.6265476
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات لوشان",
+    "address": "گیلان، لوشان، لوشان - جیرنده، کارگر",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/bc7/1966979_8399997_Thumbnail.jpeg"
+    ],
+    "hash_id": "bc7bc92f00d2a6ed787798174540fafb",
+    "poi_id": "poi_6709568",
+    "neshan_url": "https://neshan.org/maps/places/bc7bc92f00d2a6ed787798174540fafb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6709568",
+     "title": "اداره مخابرات لوشان",
+     "subtitle": "گیلان، لوشان، لوشان - جیرنده، کارگر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.51360556466562,
+      "y": 36.6265475907467
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "bc7bc92f00d2a6ed787798174540fafb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bc7/1966979_8399997_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات لوشان\",\"crowdId\":\"bc7bc92f00d2a6ed787798174540fafb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.51360556466562,\"y\":36.6265475907467,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات لوشان\",\"location\":{\"x\":49.51360556466562,\"y\":36.6265475907467,\"valid\":true},\"crowdId\":\"bc7bc92f00d2a6ed787798174540fafb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات لوشان\",\"crowdId\":\"bc7bc92f00d2a6ed787798174540fafb\",\"zoom\":18.0,\"location\":{\"x\":49.51360556466562,\"y\":36.6265475907467,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.5139175,
+     36.6262822
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "گیلان، لوشان، لوشان - جیرنده، مخابرات",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57209415_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.717Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57209415_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "گیلان، لوشان، لوشان - جیرنده، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.51391752057634,
+      "y": 36.62628221496747
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.51391752057634,\"y\":36.62628221496747,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.51391752057634,\"y\":36.62628221496747,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.51391752057634,\"y\":36.62628221496747,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7948686,
+     36.702813
+    ]
+   },
+   "properties": {
+    "name": "مخابرات جیرنده",
+    "address": "گیلان، جیرانده، امام خمینی، شهید مطهری",
+    "address_city": null,
+    "county": "Rudbar",
+    "province": "گیلان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+981342484504",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "69ef932c1936db813ef1c3ac6f310180",
+    "poi_id": "poi_1238001",
+    "neshan_url": "https://neshan.org/maps/places/69ef932c1936db813ef1c3ac6f310180",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.718Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1238001",
+     "title": "مخابرات جیرنده",
+     "subtitle": "گیلان، جیرانده، امام خمینی، شهید مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.7948686231021,
+      "y": 36.702813047870144
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "69ef932c1936db813ef1c3ac6f310180",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات جیرنده\",\"crowdId\":\"69ef932c1936db813ef1c3ac6f310180\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.7948686231021,\"y\":36.702813047870144,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+981342484504\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات جیرنده\",\"location\":{\"x\":49.7948686231021,\"y\":36.702813047870144,\"valid\":true},\"crowdId\":\"69ef932c1936db813ef1c3ac6f310180\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات جیرنده\",\"crowdId\":\"69ef932c1936db813ef1c3ac6f310180\",\"zoom\":18.0,\"location\":{\"x\":49.7948686231021,\"y\":36.702813047870144,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

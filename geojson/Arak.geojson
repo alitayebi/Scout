@@ -1,0 +1,2148 @@
+{
+ "type": "FeatureCollection",
+ "name": "Arak",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.766Z",
+  "feature_count": 19
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6224223,
+     34.0543341
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، شهرستان اراک، روستای سنجان، مخابرات (شهرک نبئی)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56843526",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56843526",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، شهرستان اراک، روستای سنجان، مخابرات (شهرک نبئی)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 49.622422276963555,
+      "y": 34.05433408277409
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.622422276963555,\"y\":34.05433408277409}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":49.622422276963555,\"y\":34.05433408277409}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3757217,
+     34.424343
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c6842b97899cfdbadada8135dea02d24",
+    "poi_id": "poi_6700443",
+    "neshan_url": "https://neshan.org/maps/places/c6842b97899cfdbadada8135dea02d24",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6700443",
+     "title": "مرکز مخابرات ",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.37572169326454,
+      "y": 34.42434295840643
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c6842b97899cfdbadada8135dea02d24",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات \",\"crowdId\":\"c6842b97899cfdbadada8135dea02d24\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.37572169326454,\"y\":34.42434295840643}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات \",\"crowdId\":\"c6842b97899cfdbadada8135dea02d24\",\"zoom\":18.0,\"location\":{\"x\":49.37572169326454,\"y\":34.42434295840643}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9310883,
+     34.1026896
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کارچان ",
+    "address": "مرکزی، شهرستان اراک، بخش معصومیه، بزرگراه اراک - قم، شهدا",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/08e/1234742_4821556_Thumbnail.jpeg"
+    ],
+    "hash_id": "08e32fd457dbd823061c4a36c6f948cd",
+    "poi_id": "poi_6854678",
+    "neshan_url": "https://neshan.org/maps/places/08e32fd457dbd823061c4a36c6f948cd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6854678",
+     "title": "مخابرات کارچان ",
+     "subtitle": "مرکزی، شهرستان اراک، بخش معصومیه، بزرگراه اراک - قم، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.93108834914711,
+      "y": 34.10268959656698
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "08e32fd457dbd823061c4a36c6f948cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/08e/1234742_4821556_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کارچان \",\"crowdId\":\"08e32fd457dbd823061c4a36c6f948cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.93108834914711,\"y\":34.10268959656698}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کارچان \",\"crowdId\":\"08e32fd457dbd823061c4a36c6f948cd\",\"zoom\":18.0,\"location\":{\"x\":49.93108834914711,\"y\":34.10268959656698}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3742782,
+     34.4235817
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57178365_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57178365_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 49.37427821775555,
+      "y": 34.42358171798813
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":49.37427821775555,\"y\":34.42358171798813,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":49.37427821775555,\"y\":34.42358171798813,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":49.37427821775555,\"y\":34.42358171798813,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3747774,
+     34.4209681
+    ]
+   },
+   "properties": {
+    "name": "بوجاری چراغعلی جیریایی",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، مخابرات، رسالت",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "خدمات و کارگاه صنعتی",
+    "category_id": "workshop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8ba96958e39d2509b72376eff9c88441",
+    "poi_id": "poi_6723815",
+    "neshan_url": "https://neshan.org/maps/places/8ba96958e39d2509b72376eff9c88441",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6723815",
+     "title": "بوجاری چراغعلی جیریایی",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، مخابرات، رسالت",
+     "category": "place",
+     "type": "workshop",
+     "location": {
+      "x": 49.37477744788758,
+      "y": 34.420968083955984
+     },
+     "zoom": 20,
+     "iconUri": "64/workshop.png",
+     "typeTitle": "خدمات و کارگاه صنعتی",
+     "crowdId": "8ba96958e39d2509b72376eff9c88441",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/workshop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"بوجاری چراغعلی جیریایی\",\"crowdId\":\"8ba96958e39d2509b72376eff9c88441\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.37477744788758,\"y\":34.420968083955984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بوجاری چراغعلی جیریایی\",\"location\":{\"x\":49.37477744788758,\"y\":34.420968083955984,\"valid\":true},\"crowdId\":\"8ba96958e39d2509b72376eff9c88441\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بوجاری چراغعلی جیریایی\",\"crowdId\":\"8ba96958e39d2509b72376eff9c88441\",\"zoom\":20.0,\"location\":{\"x\":49.37477744788758,\"y\":34.420968083955984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3748191,
+     34.4224832
+    ]
+   },
+   "properties": {
+    "name": "نانوایی سنگکی",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، مخابرات",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "نانوایی",
+    "category_id": "bakery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "71e3fa5d21340305a38f5a3d80d6ee77",
+    "poi_id": "poi_6716442",
+    "neshan_url": "https://neshan.org/maps/places/71e3fa5d21340305a38f5a3d80d6ee77",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6716442",
+     "title": "نانوایی سنگکی",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، مخابرات",
+     "category": "place",
+     "type": "bakery",
+     "location": {
+      "x": 49.374819070739775,
+      "y": 34.4224832244205
+     },
+     "zoom": 17.5,
+     "iconUri": "64/bakery.png",
+     "typeTitle": "نانوایی",
+     "crowdId": "71e3fa5d21340305a38f5a3d80d6ee77",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bakery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"نانوایی سنگکی\",\"crowdId\":\"71e3fa5d21340305a38f5a3d80d6ee77\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.374819070739775,\"y\":34.4224832244205,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"location\":{\"x\":49.374819070739775,\"y\":34.4224832244205,\"valid\":true},\"crowdId\":\"71e3fa5d21340305a38f5a3d80d6ee77\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"نانوایی سنگکی\",\"crowdId\":\"71e3fa5d21340305a38f5a3d80d6ee77\",\"zoom\":17.5,\"location\":{\"x\":49.374819070739775,\"y\":34.4224832244205,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3732781,
+     34.4221311
+    ]
+   },
+   "properties": {
+    "name": "عطاری",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "عطاری و دارو گیاهی",
+    "category_id": "traditional_medicine",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "beecb6b4cd9f0063b657f94f4efee1af",
+    "poi_id": "poi_7130490",
+    "neshan_url": "https://neshan.org/maps/places/beecb6b4cd9f0063b657f94f4efee1af",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7130490",
+     "title": "عطاری",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+     "category": "place",
+     "type": "traditional_medicine",
+     "location": {
+      "x": 49.37327806369996,
+      "y": 34.422131056754075
+     },
+     "zoom": 19,
+     "iconUri": "64/traditional_medicine.png",
+     "typeTitle": "عطاری و دارو گیاهی",
+     "crowdId": "beecb6b4cd9f0063b657f94f4efee1af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/traditional_medicine.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"عطاری\",\"crowdId\":\"beecb6b4cd9f0063b657f94f4efee1af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.37327806369996,\"y\":34.422131056754075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"عطاری\",\"location\":{\"x\":49.37327806369996,\"y\":34.422131056754075,\"valid\":true},\"crowdId\":\"beecb6b4cd9f0063b657f94f4efee1af\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"عطاری\",\"crowdId\":\"beecb6b4cd9f0063b657f94f4efee1af\",\"zoom\":19.0,\"location\":{\"x\":49.37327806369996,\"y\":34.422131056754075,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3738463,
+     34.4247539
+    ]
+   },
+   "properties": {
+    "name": "امام زاده شاهزاده اسماعيل(ع)",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "محل عبادت",
+    "category_id": "place_of_worship",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/a32/2085358_9032892_Thumbnail.jpeg"
+    ],
+    "hash_id": "a322b2b22d70e88f3de01d3ac049f7b8",
+    "poi_id": "poi_6670589",
+    "neshan_url": "https://neshan.org/maps/places/a322b2b22d70e88f3de01d3ac049f7b8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6670589",
+     "title": "امام زاده شاهزاده اسماعيل(ع)",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات",
+     "category": "place",
+     "type": "place_of_worship",
+     "location": {
+      "x": 49.3738462917088,
+      "y": 34.42475388757677
+     },
+     "zoom": 18,
+     "iconUri": "64/worship.png",
+     "typeTitle": "محل عبادت",
+     "crowdId": "a322b2b22d70e88f3de01d3ac049f7b8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/worship.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a32/2085358_9032892_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امام زاده شاهزاده اسماعيل(ع)\",\"crowdId\":\"a322b2b22d70e88f3de01d3ac049f7b8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.3738462917088,\"y\":34.42475388757677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امام زاده شاهزاده اسماعيل(ع)\",\"location\":{\"x\":49.3738462917088,\"y\":34.42475388757677,\"valid\":true},\"crowdId\":\"a322b2b22d70e88f3de01d3ac049f7b8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امام زاده شاهزاده اسماعيل(ع)\",\"crowdId\":\"a322b2b22d70e88f3de01d3ac049f7b8\",\"zoom\":18.0,\"location\":{\"x\":49.3738462917088,\"y\":34.42475388757677,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3730579,
+     34.4226629
+    ]
+   },
+   "properties": {
+    "name": "آرایشی بهداشتی جیریایی",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "فروشگاه لوازم آرایشی بهداشتی",
+    "category_id": "cosmetics_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "6cbefbd3d4186f86a14234bba5f38651",
+    "poi_id": "poi_7130487",
+    "neshan_url": "https://neshan.org/maps/places/6cbefbd3d4186f86a14234bba5f38651",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7130487",
+     "title": "آرایشی بهداشتی جیریایی",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+     "category": "place",
+     "type": "cosmetics_store",
+     "location": {
+      "x": 49.373057898889726,
+      "y": 34.422662924939324
+     },
+     "zoom": 18,
+     "iconUri": "64/cosmetics_store.png",
+     "typeTitle": "فروشگاه لوازم آرایشی بهداشتی",
+     "crowdId": "6cbefbd3d4186f86a14234bba5f38651",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cosmetics_store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"آرایشی بهداشتی جیریایی\",\"crowdId\":\"6cbefbd3d4186f86a14234bba5f38651\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.373057898889726,\"y\":34.422662924939324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آرایشی بهداشتی جیریایی\",\"location\":{\"x\":49.373057898889726,\"y\":34.422662924939324,\"valid\":true},\"crowdId\":\"6cbefbd3d4186f86a14234bba5f38651\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آرایشی بهداشتی جیریایی\",\"crowdId\":\"6cbefbd3d4186f86a14234bba5f38651\",\"zoom\":18.0,\"location\":{\"x\":49.373057898889726,\"y\":34.422662924939324,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3727,
+     34.4229
+    ]
+   },
+   "properties": {
+    "name": "قصابی جیریایی",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+    "category_id": "butcher_shop",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "cbbe20723f5bddb172e33016415abadc",
+    "poi_id": "poi_8299826",
+    "neshan_url": "https://neshan.org/maps/places/cbbe20723f5bddb172e33016415abadc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8299826",
+     "title": "قصابی جیریایی",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+     "category": "place",
+     "type": "butcher_shop",
+     "location": {
+      "x": 49.37269999312727,
+      "y": 34.4228999957856
+     },
+     "zoom": 18,
+     "iconUri": "64/butcher_shop.png",
+     "typeTitle": "فروشگاه فرآورده‌های گوشتی و پروتئینی",
+     "crowdId": "cbbe20723f5bddb172e33016415abadc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/butcher_shop.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"قصابی جیریایی\",\"crowdId\":\"cbbe20723f5bddb172e33016415abadc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.37269999312727,\"y\":34.4228999957856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قصابی جیریایی\",\"location\":{\"x\":49.37269999312727,\"y\":34.4228999957856,\"valid\":true},\"crowdId\":\"cbbe20723f5bddb172e33016415abadc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قصابی جیریایی\",\"crowdId\":\"cbbe20723f5bddb172e33016415abadc\",\"zoom\":18.0,\"location\":{\"x\":49.37269999312727,\"y\":34.4228999957856,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.3729184,
+     34.422748
+    ]
+   },
+   "properties": {
+    "name": "مسجد قمر بنی هاشم(ع)",
+    "address": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "مسجد",
+    "category_id": "mosque",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "97af954eee4e8df99b3b2f591245b7cd",
+    "poi_id": "poi_6655344",
+    "neshan_url": "https://neshan.org/maps/places/97af954eee4e8df99b3b2f591245b7cd",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.698Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6655344",
+     "title": "مسجد قمر بنی هاشم(ع)",
+     "subtitle": "مرکزی، شهرستان اراک، بخش ساروق، شهدا، سلامت، مخابرات، بهشتی",
+     "category": "place",
+     "type": "mosque",
+     "location": {
+      "x": 49.372918410329724,
+      "y": 34.42274804469572
+     },
+     "zoom": 17,
+     "iconUri": "64/mosque.png",
+     "typeTitle": "مسجد",
+     "crowdId": "97af954eee4e8df99b3b2f591245b7cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/mosque.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مسجد قمر بنی هاشم(ع)\",\"crowdId\":\"97af954eee4e8df99b3b2f591245b7cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.372918410329724,\"y\":34.42274804469572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مسجد قمر بنی هاشم(ع)\",\"location\":{\"x\":49.372918410329724,\"y\":34.42274804469572,\"valid\":true},\"crowdId\":\"97af954eee4e8df99b3b2f591245b7cd\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مسجد قمر بنی هاشم(ع)\",\"crowdId\":\"97af954eee4e8df99b3b2f591245b7cd\",\"zoom\":17.0,\"location\":{\"x\":49.372918410329724,\"y\":34.42274804469572,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6557808,
+     33.9258023
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "مرکزی، شهرستان اراک",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6dd281ed9225aafd04c0c36afa5ed846",
+    "poi_id": "poi_7094693",
+    "neshan_url": "https://neshan.org/maps/places/6dd281ed9225aafd04c0c36afa5ed846",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7094693",
+     "title": "اداره مخابرات",
+     "subtitle": "مرکزی، شهرستان اراک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.65578077913059,
+      "y": 33.92580227399615
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6dd281ed9225aafd04c0c36afa5ed846",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"6dd281ed9225aafd04c0c36afa5ed846\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.65578077913059,\"y\":33.92580227399615}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":49.65578077913059,\"y\":33.92580227399615},\"crowdId\":\"6dd281ed9225aafd04c0c36afa5ed846\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"6dd281ed9225aafd04c0c36afa5ed846\",\"zoom\":18.0,\"location\":{\"x\":49.65578077913059,\"y\":33.92580227399615}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7200207,
+     34.0778131
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید رضایی",
+    "address": "مرکزی، اراک، اطلسی پایین، اطلسی 2 (محله شهر صنعتی)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d70873935a1a0b729ee186a4aa9cb7e0",
+    "poi_id": "poi_1612195",
+    "neshan_url": "https://neshan.org/maps/places/d70873935a1a0b729ee186a4aa9cb7e0",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1612195",
+     "title": "مخابرات شهید رضایی",
+     "subtitle": "مرکزی، اراک، اطلسی پایین، اطلسی 2 (محله شهر صنعتی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.720020743557434,
+      "y": 34.07781309869147
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d70873935a1a0b729ee186a4aa9cb7e0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید رضایی\",\"crowdId\":\"d70873935a1a0b729ee186a4aa9cb7e0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.720020743557434,\"y\":34.07781309869147}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید رضایی\",\"location\":{\"x\":49.720020743557434,\"y\":34.07781309869147},\"crowdId\":\"d70873935a1a0b729ee186a4aa9cb7e0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید رضایی\",\"crowdId\":\"d70873935a1a0b729ee186a4aa9cb7e0\",\"zoom\":18.0,\"location\":{\"x\":49.720020743557434,\"y\":34.07781309869147}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6871988,
+     34.0869721
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان مرکزی",
+    "address": "مرکزی، اراک، شهید بهشتی، جانبازان (محله شهدا)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "943f3a99af4b92a88d2623b3cb4d6646",
+    "poi_id": "poi_644590",
+    "neshan_url": "https://neshan.org/maps/places/943f3a99af4b92a88d2623b3cb4d6646",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_644590",
+     "title": "شرکت مخابرات استان مرکزی",
+     "subtitle": "مرکزی، اراک، شهید بهشتی، جانبازان (محله شهدا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.68719880405798,
+      "y": 34.08697206482001
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "943f3a99af4b92a88d2623b3cb4d6646",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان مرکزی\",\"crowdId\":\"943f3a99af4b92a88d2623b3cb4d6646\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.68719880405798,\"y\":34.08697206482001}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات استان مرکزی\",\"location\":{\"x\":49.68719880405798,\"y\":34.08697206482001},\"crowdId\":\"943f3a99af4b92a88d2623b3cb4d6646\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان مرکزی\",\"crowdId\":\"943f3a99af4b92a88d2623b3cb4d6646\",\"zoom\":18.0,\"location\":{\"x\":49.68719880405798,\"y\":34.08697206482001}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.686784,
+     34.0874703
+    ]
+   },
+   "properties": {
+    "name": "سرویس ADSL مخابرات اراک",
+    "address": "مرکزی، اراک، بلوار امام خمینی، وحید دستگردی (محله شهدا)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "09121531490",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c78/131266_289707_Thumbnail.jpeg"
+    ],
+    "hash_id": "c78259280b642b4adf9d6663d0840459",
+    "poi_id": "poi_68459",
+    "neshan_url": "https://neshan.org/maps/places/c78259280b642b4adf9d6663d0840459",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_68459",
+     "title": "سرویس ADSL مخابرات اراک",
+     "subtitle": "مرکزی، اراک، بلوار امام خمینی، وحید دستگردی (محله شهدا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.68678400000001,
+      "y": 34.08747029999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c78259280b642b4adf9d6663d0840459",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c78/131266_289707_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"سرویس ADSL مخابرات اراک\",\"crowdId\":\"c78259280b642b4adf9d6663d0840459\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.68678400000001,\"y\":34.08747029999999}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09121531490\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سرویس ADSL مخابرات اراک\",\"location\":{\"x\":49.68678400000001,\"y\":34.08747029999999},\"crowdId\":\"c78259280b642b4adf9d6663d0840459\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سرویس ADSL مخابرات اراک\",\"crowdId\":\"c78259280b642b4adf9d6663d0840459\",\"zoom\":18.0,\"location\":{\"x\":49.68678400000001,\"y\":34.08747029999999}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.6867111,
+     34.0880004
+    ]
+   },
+   "properties": {
+    "name": "مخابرات اراک",
+    "address": "مرکزی، اراک، بلوار امام خمینی، وحید دستگردی (محله شهدا)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "8970fea4e9c696ce861bb42d90ae3b2d",
+    "poi_id": "poi_540285",
+    "neshan_url": "https://neshan.org/maps/places/8970fea4e9c696ce861bb42d90ae3b2d",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_540285",
+     "title": "مخابرات اراک",
+     "subtitle": "مرکزی، اراک، بلوار امام خمینی، وحید دستگردی (محله شهدا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.68671110413789,
+      "y": 34.08800039660683
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8970fea4e9c696ce861bb42d90ae3b2d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات اراک\",\"crowdId\":\"8970fea4e9c696ce861bb42d90ae3b2d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.68671110413789,\"y\":34.08800039660683}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات اراک\",\"location\":{\"x\":49.68671110413789,\"y\":34.08800039660683},\"crowdId\":\"8970fea4e9c696ce861bb42d90ae3b2d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات اراک\",\"crowdId\":\"8970fea4e9c696ce861bb42d90ae3b2d\",\"zoom\":18.0,\"location\":{\"x\":49.68671110413789,\"y\":34.08800039660683}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.9117506,
+     34.0038505
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "مرکزی، شهرستان اراک، جاده امان آباد - انجدان",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "deeaffc61a03d055f78560b36407b16a",
+    "poi_id": "poi_6031869",
+    "neshan_url": "https://neshan.org/maps/places/deeaffc61a03d055f78560b36407b16a",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6031869",
+     "title": "مخابرات",
+     "subtitle": "مرکزی، شهرستان اراک، جاده امان آباد - انجدان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.9117506228212,
+      "y": 34.003850509100694
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "deeaffc61a03d055f78560b36407b16a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"deeaffc61a03d055f78560b36407b16a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.9117506228212,\"y\":34.003850509100694}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":49.9117506228212,\"y\":34.003850509100694},\"crowdId\":\"deeaffc61a03d055f78560b36407b16a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"deeaffc61a03d055f78560b36407b16a\",\"zoom\":18.0,\"location\":{\"x\":49.9117506228212,\"y\":34.003850509100694}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7177211,
+     34.0840292
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرا مخابرات ",
+    "address": "مرکزی، اراک، شهیدان رجایی، مبارزان، رسالت 9 (کوی بهشتی)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "هتل",
+    "category_id": "hotel",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.8,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/416/2269432_10004226_Thumbnail.jpeg"
+    ],
+    "hash_id": "416811ab084be89cbd7193463c537cb1",
+    "poi_id": "poi_7495735",
+    "neshan_url": "https://neshan.org/maps/places/416811ab084be89cbd7193463c537cb1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7495735",
+     "title": "مهمانسرا مخابرات ",
+     "subtitle": "مرکزی، اراک، شهیدان رجایی، مبارزان، رسالت 9 (کوی بهشتی)",
+     "category": "place",
+     "type": "hotel",
+     "location": {
+      "x": 49.71772112847018,
+      "y": 34.08402922885308
+     },
+     "zoom": 17,
+     "iconUri": "64/hotel.png",
+     "typeTitle": "هتل",
+     "crowdId": "416811ab084be89cbd7193463c537cb1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/hotel.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.8,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/416/2269432_10004226_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"مهمانسرا مخابرات \",\"crowdId\":\"416811ab084be89cbd7193463c537cb1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.71772112847018,\"y\":34.08402922885308}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرا مخابرات \",\"location\":{\"x\":49.71772112847018,\"y\":34.08402922885308},\"crowdId\":\"416811ab084be89cbd7193463c537cb1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرا مخابرات \",\"crowdId\":\"416811ab084be89cbd7193463c537cb1\",\"zoom\":17.0,\"location\":{\"x\":49.71772112847018,\"y\":34.08402922885308}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.7239386,
+     34.0996262
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید پاگلی",
+    "address": "مرکزی، اراک، بلوار حافظیه (محله مصطفی خمینی)",
+    "address_city": null,
+    "county": "Arak",
+    "province": "مرکزی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+988633132177",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/2d0/100232_221164_Thumbnail.jpeg"
+    ],
+    "hash_id": "2d01da7ed5825d741c2cb2b00f08a2cd",
+    "poi_id": "poi_424052",
+    "neshan_url": "https://neshan.org/maps/places/2d01da7ed5825d741c2cb2b00f08a2cd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_424052",
+     "title": "مخابرات شهید پاگلی",
+     "subtitle": "مرکزی، اراک، بلوار حافظیه (محله مصطفی خمینی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.72393857847455,
+      "y": 34.0996262161578
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2d01da7ed5825d741c2cb2b00f08a2cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/2d0/100232_221164_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید پاگلی\",\"crowdId\":\"2d01da7ed5825d741c2cb2b00f08a2cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.72393857847455,\"y\":34.0996262161578}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://mk.tci.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+988633132177\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید پاگلی\",\"location\":{\"x\":49.72393857847455,\"y\":34.0996262161578},\"crowdId\":\"2d01da7ed5825d741c2cb2b00f08a2cd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید پاگلی\",\"crowdId\":\"2d01da7ed5825d741c2cb2b00f08a2cd\",\"zoom\":18.0,\"location\":{\"x\":49.72393857847455,\"y\":34.0996262161578}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

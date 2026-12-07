@@ -1,0 +1,596 @@
+{
+ "type": "FeatureCollection",
+ "name": "Lamerd",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.803Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.9988621,
+     27.6227182
+    ]
+   },
+   "properties": {
+    "name": "مرکز دیجیتال مخابرات علامرودشت",
+    "address": "فارس، علامرودشت، بلوار صراف",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "454614cde6b52827a2ad93bfac9ac445",
+    "poi_id": "poi_6345440",
+    "neshan_url": "https://neshan.org/maps/places/454614cde6b52827a2ad93bfac9ac445",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6345440",
+     "title": "مرکز دیجیتال مخابرات علامرودشت",
+     "subtitle": "فارس، علامرودشت، بلوار صراف",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.99886206741997,
+      "y": 27.622718152370485
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "454614cde6b52827a2ad93bfac9ac445",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز دیجیتال مخابرات علامرودشت\",\"crowdId\":\"454614cde6b52827a2ad93bfac9ac445\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.99886206741997,\"y\":27.622718152370485}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز دیجیتال مخابرات علامرودشت\",\"crowdId\":\"454614cde6b52827a2ad93bfac9ac445\",\"zoom\":18.0,\"location\":{\"x\":52.99886206741997,\"y\":27.622718152370485}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1251429,
+     27.5616778
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای کمالی ",
+    "address": "فارس، شهرستان لامرد، بخش علامرودشت، شهید منصور حیدری، آموزگار، جاده لامرد-علامرودشت",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "53b7049f7410f9f276d1aaec50d82725",
+    "poi_id": "poi_6055485",
+    "neshan_url": "https://neshan.org/maps/places/53b7049f7410f9f276d1aaec50d82725",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6055485",
+     "title": "مخابرات روستای کمالی ",
+     "subtitle": "فارس، شهرستان لامرد، بخش علامرودشت، شهید منصور حیدری، آموزگار، جاده لامرد-علامرودشت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.12514292330646,
+      "y": 27.561677787068223
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "53b7049f7410f9f276d1aaec50d82725",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای کمالی \",\"crowdId\":\"53b7049f7410f9f276d1aaec50d82725\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.12514292330646,\"y\":27.561677787068223}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای کمالی \",\"crowdId\":\"53b7049f7410f9f276d1aaec50d82725\",\"zoom\":18.0,\"location\":{\"x\":53.12514292330646,\"y\":27.561677787068223}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.604428,
+     27.2275787
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "فارس، اشکنان، بلوار امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "073808a15a2194122e93996a5b654676",
+    "poi_id": "poi_6842189",
+    "neshan_url": "https://neshan.org/maps/places/073808a15a2194122e93996a5b654676",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6842189",
+     "title": "اداره مخابرات",
+     "subtitle": "فارس، اشکنان، بلوار امام خمینی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.604428040087946,
+      "y": 27.227578667682778
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "073808a15a2194122e93996a5b654676",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"073808a15a2194122e93996a5b654676\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.604428040087946,\"y\":27.227578667682778}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"073808a15a2194122e93996a5b654676\",\"zoom\":18.0,\"location\":{\"x\":53.604428040087946,\"y\":27.227578667682778}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1778621,
+     27.3346671
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، لامرد، بسیج، کوثر",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8b895c08abad05ef2bd72d69c16c068b",
+    "poi_id": "poi_6033760",
+    "neshan_url": "https://neshan.org/maps/places/8b895c08abad05ef2bd72d69c16c068b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6033760",
+     "title": "مخابرات",
+     "subtitle": "فارس، لامرد، بسیج، کوثر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.17786212096165,
+      "y": 27.33466706347031
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8b895c08abad05ef2bd72d69c16c068b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"8b895c08abad05ef2bd72d69c16c068b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.17786212096165,\"y\":27.33466706347031}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"8b895c08abad05ef2bd72d69c16c068b\",\"zoom\":18.0,\"location\":{\"x\":53.17786212096165,\"y\":27.33466706347031}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.6641216,
+     27.2113174
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهر اهل",
+    "address": "فارس، اهل، بلوار جمهوری اسلامی، 22 بهمن",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8e1/255612_603809_Thumbnail.jpeg"
+    ],
+    "hash_id": "8e181d04377c08bb95f8d678e582b4c1",
+    "poi_id": "poi_1792460",
+    "neshan_url": "https://neshan.org/maps/places/8e181d04377c08bb95f8d678e582b4c1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1792460",
+     "title": "اداره مخابرات شهر اهل",
+     "subtitle": "فارس، اهل، بلوار جمهوری اسلامی، 22 بهمن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.664121599867926,
+      "y": 27.211317359469817
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8e181d04377c08bb95f8d678e582b4c1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8e1/255612_603809_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهر اهل\",\"crowdId\":\"8e181d04377c08bb95f8d678e582b4c1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.664121599867926,\"y\":27.211317359469817}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهر اهل\",\"crowdId\":\"8e181d04377c08bb95f8d678e582b4c1\",\"zoom\":18.0,\"location\":{\"x\":53.664121599867926,\"y\":27.211317359469817}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.6031467,
+     27.226759
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "فارس، اشکنان، خیابان مخابرات",
+    "address_city": null,
+    "county": "Lamerd",
+    "province": "فارس",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56961752",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.691Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56961752",
+     "title": "خیابان مخابرات",
+     "subtitle": "فارس، اشکنان، خیابان مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 53.60314666707093,
+      "y": 27.226758989180095
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":53.60314666707093,\"y\":27.226758989180095}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"zoom\":17.0,\"location\":{\"x\":53.60314666707093,\"y\":27.226758989180095}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

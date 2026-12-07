@@ -1,0 +1,736 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dargaz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.801Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     58.9069383,
+     37.4854314
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای شهید آباد",
+    "address": "خراسان رضوی، بخش نوخندان",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "598ba6dc0b381ade7fe9e6809827dbda",
+    "poi_id": "poi_7810815",
+    "neshan_url": "https://neshan.org/maps/places/598ba6dc0b381ade7fe9e6809827dbda",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7810815",
+     "title": "مخابرات روستای شهید آباد",
+     "subtitle": "خراسان رضوی، بخش نوخندان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 58.90693826562932,
+      "y": 37.485431429705585
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "598ba6dc0b381ade7fe9e6809827dbda",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای شهید آباد\",\"crowdId\":\"598ba6dc0b381ade7fe9e6809827dbda\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":58.90693826562932,\"y\":37.485431429705585}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای شهید آباد\",\"location\":{\"x\":58.90693826562932,\"y\":37.485431429705585},\"crowdId\":\"598ba6dc0b381ade7fe9e6809827dbda\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای شهید آباد\",\"crowdId\":\"598ba6dc0b381ade7fe9e6809827dbda\",\"zoom\":18.0,\"location\":{\"x\":58.90693826562932,\"y\":37.485431429705585}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1105588,
+     37.4449918
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "خراسان رضوی، درگز، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "323e2c8277cc9baaab96a8a9a4d2bcc9",
+    "poi_id": "poi_1985345",
+    "neshan_url": "https://neshan.org/maps/places/323e2c8277cc9baaab96a8a9a4d2bcc9",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1985345",
+     "title": "چهارراه مخابرات",
+     "subtitle": "خراسان رضوی، درگز، بلوار امام خمینی",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 59.11055877551274,
+      "y": 37.44499184604269
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "323e2c8277cc9baaab96a8a9a4d2bcc9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"323e2c8277cc9baaab96a8a9a4d2bcc9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.11055877551274,\"y\":37.44499184604269,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":59.11055877551274,\"y\":37.44499184604269,\"valid\":true},\"crowdId\":\"323e2c8277cc9baaab96a8a9a4d2bcc9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"323e2c8277cc9baaab96a8a9a4d2bcc9\",\"zoom\":18.0,\"location\":{\"x\":59.11055877551274,\"y\":37.44499184604269,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.11093,
+     37.44491
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خراسان رضوی، درگز، بلوار امام خمینی، کلات",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "3aba663f338e273d6b3708c9081770de",
+    "poi_id": "poi_942870",
+    "neshan_url": "https://neshan.org/maps/places/3aba663f338e273d6b3708c9081770de",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.680Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_942870",
+     "title": "مخابرات",
+     "subtitle": "خراسان رضوی، درگز، بلوار امام خمینی، کلات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.110929965972915,
+      "y": 37.44491001640837
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3aba663f338e273d6b3708c9081770de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"3aba663f338e273d6b3708c9081770de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.110929965972915,\"y\":37.44491001640837,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":59.110929965972915,\"y\":37.44491001640837,\"valid\":true},\"crowdId\":\"3aba663f338e273d6b3708c9081770de\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"3aba663f338e273d6b3708c9081770de\",\"zoom\":18.0,\"location\":{\"x\":59.110929965972915,\"y\":37.44491001640837,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.1108933,
+     37.4455879
+    ]
+   },
+   "properties": {
+    "name": "بانک سپه شعبه چهارراه مخابرات - کد 1503930",
+    "address": "خراسان رضوی، درگز، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "05146232346",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1d9c814ce3803aac7d0afadbe07c5536",
+    "poi_id": "poi_1949535",
+    "neshan_url": "https://neshan.org/maps/places/1d9c814ce3803aac7d0afadbe07c5536",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1949535",
+     "title": "بانک سپه شعبه چهارراه مخابرات - کد 1503930",
+     "subtitle": "خراسان رضوی، درگز، بلوار امام خمینی",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 59.110893284087076,
+      "y": 37.44558792757833
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "1d9c814ce3803aac7d0afadbe07c5536",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503930\",\"crowdId\":\"1d9c814ce3803aac7d0afadbe07c5536\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.110893284087076,\"y\":37.44558792757833,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05146232346\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.banksepah.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503930\",\"location\":{\"x\":59.110893284087076,\"y\":37.44558792757833,\"valid\":true},\"crowdId\":\"1d9c814ce3803aac7d0afadbe07c5536\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بانک سپه شعبه چهارراه مخابرات - کد 1503930\",\"crowdId\":\"1d9c814ce3803aac7d0afadbe07c5536\",\"zoom\":18.0,\"location\":{\"x\":59.110893284087076,\"y\":37.44558792757833,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.3990798,
+     37.18821
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستای یکه باغ",
+    "address": "خراسان رضوی، شهرستان درگز، بخش لطف آباد، جاده کلات - درگز",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05146695201",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "0d002b532ab9973a28bc0421594f00b2",
+    "poi_id": "poi_523865",
+    "neshan_url": "https://neshan.org/maps/places/0d002b532ab9973a28bc0421594f00b2",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_523865",
+     "title": "مرکز مخابرات روستای یکه باغ",
+     "subtitle": "خراسان رضوی، شهرستان درگز، بخش لطف آباد، جاده کلات - درگز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.39907984679201,
+      "y": 37.188209954799355
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0d002b532ab9973a28bc0421594f00b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستای یکه باغ\",\"crowdId\":\"0d002b532ab9973a28bc0421594f00b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.39907984679201,\"y\":37.188209954799355}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"05146695201\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای یکه باغ\",\"crowdId\":\"0d002b532ab9973a28bc0421594f00b2\",\"zoom\":18.0,\"location\":{\"x\":59.39907984679201,\"y\":37.188209954799355}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.350893,
+     37.524293
+    ]
+   },
+   "properties": {
+    "name": "خدمات ترخیص کالا غلامی",
+    "address": "خراسان رضوی، شهرستان درگز، بخش لطف آباد",
+    "address_city": null,
+    "county": "Dargaz",
+    "province": "خراسان رضوی",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09379410957",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "11bec6d8c48baaf68380976df33d14cb",
+    "poi_id": "poi_8531020",
+    "neshan_url": "https://neshan.org/maps/places/11bec6d8c48baaf68380976df33d14cb",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.731Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8531020",
+     "title": "خدمات ترخیص کالا غلامی",
+     "subtitle": "خراسان رضوی، شهرستان درگز، بخش لطف آباد",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 59.350893000000006,
+      "y": 37.52429299999999
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "11bec6d8c48baaf68380976df33d14cb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"خدمات ترخیص کالا غلامی\",\"crowdId\":\"11bec6d8c48baaf68380976df33d14cb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.350893000000006,\"y\":37.52429299999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09379410957\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات ترخیص کالا غلامی\",\"location\":{\"x\":59.350893000000006,\"y\":37.52429299999999,\"valid\":true},\"crowdId\":\"11bec6d8c48baaf68380976df33d14cb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات ترخیص کالا غلامی\",\"crowdId\":\"11bec6d8c48baaf68380976df33d14cb\",\"zoom\":20.0,\"location\":{\"x\":59.350893000000006,\"y\":37.52429299999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,1207 @@
+{
+ "type": "FeatureCollection",
+ "name": "Zahedan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.780Z",
+  "feature_count": 10
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8729258,
+     29.4583557
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زیباشهر",
+    "address": "سیستان و بلوچستان، زاهدان، شورا، سهروردی (محله زیبا شهر)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "67c8e5b8b24ccc2e5e76439a44b13ad4",
+    "poi_id": "poi_592354",
+    "neshan_url": "https://neshan.org/maps/places/67c8e5b8b24ccc2e5e76439a44b13ad4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_592354",
+     "title": "مخابرات زیباشهر",
+     "subtitle": "سیستان و بلوچستان، زاهدان، شورا، سهروردی (محله زیبا شهر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.87292576606845,
+      "y": 29.45835570796722
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "67c8e5b8b24ccc2e5e76439a44b13ad4",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زیباشهر\",\"crowdId\":\"67c8e5b8b24ccc2e5e76439a44b13ad4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.87292576606845,\"y\":29.45835570796722,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زیباشهر\",\"location\":{\"x\":60.87292576606845,\"y\":29.45835570796722,\"valid\":true},\"crowdId\":\"67c8e5b8b24ccc2e5e76439a44b13ad4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زیباشهر\",\"crowdId\":\"67c8e5b8b24ccc2e5e76439a44b13ad4\",\"zoom\":18.0,\"location\":{\"x\":60.87292576606845,\"y\":29.45835570796722,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.868818,
+     29.4939432
+    ]
+   },
+   "properties": {
+    "name": "اداره کل مخابرات استان",
+    "address": "سیستان و بلوچستان، زاهدان، مصطفی خمینی، طالقانی (محله بازار)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05433252020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "e16bf70775037b8eab72f1c24a3a50a4",
+    "poi_id": "poi_6438159",
+    "neshan_url": "https://neshan.org/maps/places/e16bf70775037b8eab72f1c24a3a50a4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6438159",
+     "title": "اداره کل مخابرات استان",
+     "subtitle": "سیستان و بلوچستان، زاهدان، مصطفی خمینی، طالقانی (محله بازار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.86881796427677,
+      "y": 29.49394324104997
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e16bf70775037b8eab72f1c24a3a50a4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره کل مخابرات استان\",\"crowdId\":\"e16bf70775037b8eab72f1c24a3a50a4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.86881796427677,\"y\":29.49394324104997,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05433252020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان\",\"location\":{\"x\":60.86881796427677,\"y\":29.49394324104997,\"valid\":true},\"crowdId\":\"e16bf70775037b8eab72f1c24a3a50a4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره کل مخابرات استان\",\"crowdId\":\"e16bf70775037b8eab72f1c24a3a50a4\",\"zoom\":18.0,\"location\":{\"x\":60.86881796427677,\"y\":29.49394324104997,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8459124,
+     29.515721
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بعثت",
+    "address": "سیستان و بلوچستان، زاهدان، بعثت (محله عمار)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "178d5c01d8127be7256dced7ddd06f3a",
+    "poi_id": "poi_1475185",
+    "neshan_url": "https://neshan.org/maps/places/178d5c01d8127be7256dced7ddd06f3a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1475185",
+     "title": "مرکز مخابرات بعثت",
+     "subtitle": "سیستان و بلوچستان، زاهدان، بعثت (محله عمار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.845912418538646,
+      "y": 29.515721015950238
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "178d5c01d8127be7256dced7ddd06f3a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بعثت\",\"crowdId\":\"178d5c01d8127be7256dced7ddd06f3a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.845912418538646,\"y\":29.515721015950238,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات بعثت\",\"location\":{\"x\":60.845912418538646,\"y\":29.515721015950238,\"valid\":true},\"crowdId\":\"178d5c01d8127be7256dced7ddd06f3a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بعثت\",\"crowdId\":\"178d5c01d8127be7256dced7ddd06f3a\",\"zoom\":18.0,\"location\":{\"x\":60.845912418538646,\"y\":29.515721015950238,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8621692,
+     29.4832501
+    ]
+   },
+   "properties": {
+    "name": "امور مشتریان مخابرات",
+    "address": "سیستان و بلوچستان، زاهدان، دانشگاه، دانشگاه 6 (محله راه اهن)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "99480c341d206223715ffd1ce7b21f73",
+    "poi_id": "poi_6069521",
+    "neshan_url": "https://neshan.org/maps/places/99480c341d206223715ffd1ce7b21f73",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6069521",
+     "title": "امور مشتریان مخابرات",
+     "subtitle": "سیستان و بلوچستان، زاهدان، دانشگاه، دانشگاه 6 (محله راه اهن)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.86216924095023,
+      "y": 29.483250113279308
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "99480c341d206223715ffd1ce7b21f73",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امور مشتریان مخابرات\",\"crowdId\":\"99480c341d206223715ffd1ce7b21f73\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.86216924095023,\"y\":29.483250113279308,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امور مشتریان مخابرات\",\"location\":{\"x\":60.86216924095023,\"y\":29.483250113279308,\"valid\":true},\"crowdId\":\"99480c341d206223715ffd1ce7b21f73\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امور مشتریان مخابرات\",\"crowdId\":\"99480c341d206223715ffd1ce7b21f73\",\"zoom\":18.0,\"location\":{\"x\":60.86216924095023,\"y\":29.483250113279308,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8620175,
+     29.4835243
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان سیستان و بلوچستان",
+    "address": "سیستان و بلوچستان، زاهدان، دانشگاه (محله راه اهن)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05431118000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "9 رای",
+    "images": [],
+    "hash_id": "512258ebc37fc9c7fb2dfbd8ff20c140",
+    "poi_id": "poi_432697",
+    "neshan_url": "https://neshan.org/maps/places/512258ebc37fc9c7fb2dfbd8ff20c140",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_432697",
+     "title": "شرکت مخابرات استان سیستان و بلوچستان",
+     "subtitle": "سیستان و بلوچستان، زاهدان، دانشگاه (محله راه اهن)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.86201750000001,
+      "y": 29.483524300000006
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "512258ebc37fc9c7fb2dfbd8ff20c140",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "9 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان سیستان و بلوچستان\",\"crowdId\":\"512258ebc37fc9c7fb2dfbd8ff20c140\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.86201750000001,\"y\":29.483524300000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05431118000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tcsb.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات استان سیستان و بلوچستان\",\"location\":{\"x\":60.86201750000001,\"y\":29.483524300000006,\"valid\":true},\"crowdId\":\"512258ebc37fc9c7fb2dfbd8ff20c140\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان سیستان و بلوچستان\",\"crowdId\":\"512258ebc37fc9c7fb2dfbd8ff20c140\",\"zoom\":18.0,\"location\":{\"x\":60.86201750000001,\"y\":29.483524300000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8523639,
+     29.4856013
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات رسالت",
+    "address": "سیستان و بلوچستان، زاهدان، بلوار بهداشت (محله خیام)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "1fc136c87f1521f1148b59dd117dadfb",
+    "poi_id": "poi_1475270",
+    "neshan_url": "https://neshan.org/maps/places/1fc136c87f1521f1148b59dd117dadfb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1475270",
+     "title": "مرکز مخابرات رسالت",
+     "subtitle": "سیستان و بلوچستان، زاهدان، بلوار بهداشت (محله خیام)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.85236390141968,
+      "y": 29.4856012587491
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1fc136c87f1521f1148b59dd117dadfb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات رسالت\",\"crowdId\":\"1fc136c87f1521f1148b59dd117dadfb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.85236390141968,\"y\":29.4856012587491,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات رسالت\",\"location\":{\"x\":60.85236390141968,\"y\":29.4856012587491,\"valid\":true},\"crowdId\":\"1fc136c87f1521f1148b59dd117dadfb\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات رسالت\",\"crowdId\":\"1fc136c87f1521f1148b59dd117dadfb\",\"zoom\":18.0,\"location\":{\"x\":60.85236390141968,\"y\":29.4856012587491,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8688846,
+     29.4942189
+    ]
+   },
+   "properties": {
+    "name": "مرکز تلفن آزادی",
+    "address": "سیستان و بلوچستان، زاهدان، مصطفی خمینی، طالقانی (محله بازار)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "دفتر پیشخوان و خدمات الکترونیک",
+    "category_id": "e_government",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "323241b07dd9a376fac5674095757138",
+    "poi_id": "poi_6136613",
+    "neshan_url": "https://neshan.org/maps/places/323241b07dd9a376fac5674095757138",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.649Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6136613",
+     "title": "مرکز تلفن آزادی",
+     "subtitle": "سیستان و بلوچستان، زاهدان، مصطفی خمینی، طالقانی (محله بازار)",
+     "category": "place",
+     "type": "e_government",
+     "location": {
+      "x": 60.868884619783834,
+      "y": 29.494218914071933
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "دفتر پیشخوان و خدمات الکترونیک",
+     "crowdId": "323241b07dd9a376fac5674095757138",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تلفن آزادی\",\"crowdId\":\"323241b07dd9a376fac5674095757138\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.868884619783834,\"y\":29.494218914071933,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تلفن آزادی\",\"location\":{\"x\":60.868884619783834,\"y\":29.494218914071933,\"valid\":true},\"crowdId\":\"323241b07dd9a376fac5674095757138\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تلفن آزادی\",\"crowdId\":\"323241b07dd9a376fac5674095757138\",\"zoom\":18.0,\"location\":{\"x\":60.868884619783834,\"y\":29.494218914071933,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.8453363,
+     29.5004517
+    ]
+   },
+   "properties": {
+    "name": "مهمانسرای مخابرات",
+    "address": "سیستان و بلوچستان، زاهدان، بلوار خرمشهر، بلوار ابوذر (محله مسجد ابوالفضل)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "+985433441006",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "eae05b1259e6fb179a15b91c9dde7884",
+    "poi_id": "poi_6445555",
+    "neshan_url": "https://neshan.org/maps/places/eae05b1259e6fb179a15b91c9dde7884",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6445555",
+     "title": "مهمانسرای مخابرات",
+     "subtitle": "سیستان و بلوچستان، زاهدان، بلوار خرمشهر، بلوار ابوذر (محله مسجد ابوالفضل)",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 60.84533630668164,
+      "y": 29.50045169526979
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "eae05b1259e6fb179a15b91c9dde7884",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"eae05b1259e6fb179a15b91c9dde7884\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.84533630668164,\"y\":29.50045169526979,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+985433441006\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"location\":{\"x\":60.84533630668164,\"y\":29.50045169526979,\"valid\":true},\"crowdId\":\"eae05b1259e6fb179a15b91c9dde7884\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مهمانسرای مخابرات\",\"crowdId\":\"eae05b1259e6fb179a15b91c9dde7884\",\"zoom\":19.0,\"location\":{\"x\":60.84533630668164,\"y\":29.50045169526979,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.860057,
+     29.475921
+    ]
+   },
+   "properties": {
+    "name": "سالن ورزشی مخابرات",
+    "address": "سیستان و بلوچستان، زاهدان، قلنبر، بلوار شهدای مرزبانی (محله راه اهن)",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.2,
+    "votes": "6 رای",
+    "images": [],
+    "hash_id": "877179a35baab0d09d9892a1cc015458",
+    "poi_id": "poi_545842",
+    "neshan_url": "https://neshan.org/maps/places/877179a35baab0d09d9892a1cc015458",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_545842",
+     "title": "سالن ورزشی مخابرات",
+     "subtitle": "سیستان و بلوچستان، زاهدان، قلنبر، بلوار شهدای مرزبانی (محله راه اهن)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 60.860057010273614,
+      "y": 29.47592099127261
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "877179a35baab0d09d9892a1cc015458",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.2,
+      "vote": "6 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"877179a35baab0d09d9892a1cc015458\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.860057010273614,\"y\":29.47592099127261,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"location\":{\"x\":60.860057010273614,\"y\":29.47592099127261,\"valid\":true},\"crowdId\":\"877179a35baab0d09d9892a1cc015458\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"877179a35baab0d09d9892a1cc015458\",\"zoom\":17.5,\"location\":{\"x\":60.860057010273614,\"y\":29.47592099127261,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.3817348,
+     28.8823335
+    ]
+   },
+   "properties": {
+    "name": "مخابرات قدیم",
+    "address": "سیستان و بلوچستان، شهرستان زاهدان، بخش کورین، جاده شورو - سرجنگل، جاده سرجنگل",
+    "address_city": null,
+    "county": "Zahedan",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "86eb8ca96aeac40e672cdf3dba5f59e4",
+    "poi_id": "poi_7921537",
+    "neshan_url": "https://neshan.org/maps/places/86eb8ca96aeac40e672cdf3dba5f59e4",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7921537",
+     "title": "مخابرات قدیم",
+     "subtitle": "سیستان و بلوچستان، شهرستان زاهدان، بخش کورین، جاده شورو - سرجنگل، جاده سرجنگل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.38173483219421,
+      "y": 28.88233345039514
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "86eb8ca96aeac40e672cdf3dba5f59e4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات قدیم\",\"crowdId\":\"86eb8ca96aeac40e672cdf3dba5f59e4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.38173483219421,\"y\":28.88233345039514}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات قدیم\",\"location\":{\"x\":60.38173483219421,\"y\":28.88233345039514},\"crowdId\":\"86eb8ca96aeac40e672cdf3dba5f59e4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات قدیم\",\"crowdId\":\"86eb8ca96aeac40e672cdf3dba5f59e4\",\"zoom\":18.0,\"location\":{\"x\":60.38173483219421,\"y\":28.88233345039514}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

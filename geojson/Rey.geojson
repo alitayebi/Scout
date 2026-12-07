@@ -1,0 +1,3716 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rey",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.755Z",
+  "feature_count": 31
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4592679,
+     35.5008112
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، شهرستان ری، بخش کهریزک، کمربندی دوم تهران، شهید نجمی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56926021_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56926021_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، شهرستان ری، بخش کهریزک، کمربندی دوم تهران، شهید نجمی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.45926785,
+      "y": 35.5008112
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.45926785,\"y\":35.5008112,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.45926785,\"y\":35.5008112,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.45926785,\"y\":35.5008112,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5640362,
+     35.4860319
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57019125_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57019125_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.564036208889355,
+      "y": 35.48603193770017
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.564036208889355,\"y\":35.48603193770017,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.564036208889355,\"y\":35.48603193770017,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.564036208889355,\"y\":35.48603193770017,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.519115,
+     35.5575089
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57140202_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57140202_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.519114970651366,
+      "y": 35.557508872472205
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.519114970651366,\"y\":35.557508872472205,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.519114970651366,\"y\":35.557508872472205,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.519114970651366,\"y\":35.557508872472205,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5570601,
+     35.5571954
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56686426_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56686426_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.55706007009982,
+      "y": 35.55719541718436
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.55706007009982,\"y\":35.55719541718436,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.55706007009982,\"y\":35.55719541718436,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.55706007009982,\"y\":35.55719541718436,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5808217,
+     35.5280974
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56686480_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56686480_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.58082172524701,
+      "y": 35.52809739641228
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.58082172524701,\"y\":35.52809739641228,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.58082172524701,\"y\":35.52809739641228,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.58082172524701,\"y\":35.52809739641228,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3996991,
+     35.5349271
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهید بختیاری",
+    "address": "استان تهران، باقرشهر، بیست چهار متری طالقانی",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02155229835",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.7,
+    "votes": "12 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/87a/56360_121700_Thumbnail.jpeg"
+    ],
+    "hash_id": "87a9583c6426ae191522a105b6fd2254",
+    "poi_id": "poi_27339",
+    "neshan_url": "https://neshan.org/maps/places/87a9583c6426ae191522a105b6fd2254",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_27339",
+     "title": "مخابرات شهید بختیاری",
+     "subtitle": "استان تهران، باقرشهر، بیست چهار متری طالقانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.399699099999985,
+      "y": 35.53492709999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "87a9583c6426ae191522a105b6fd2254",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.7,
+      "vote": "12 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/87a/56360_121700_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهید بختیاری\",\"crowdId\":\"87a9583c6426ae191522a105b6fd2254\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.399699099999985,\"y\":35.53492709999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02155229835\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهید بختیاری\",\"location\":{\"x\":51.399699099999985,\"y\":35.53492709999996,\"valid\":true},\"crowdId\":\"87a9583c6426ae191522a105b6fd2254\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهید بختیاری\",\"crowdId\":\"87a9583c6426ae191522a105b6fd2254\",\"zoom\":18.0,\"location\":{\"x\":51.399699099999985,\"y\":35.53492709999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.3738763,
+     35.5042469
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهدای مخابرات",
+    "address": "استان تهران، شهرستان ری، بخش کهریزک، جاده قدیم تهران - قم، انبار مخابرات، شهدای مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57048208_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.693Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57048208_0",
+     "title": "خیابان شهدای مخابرات",
+     "subtitle": "استان تهران، شهرستان ری، بخش کهریزک، جاده قدیم تهران - قم، انبار مخابرات، شهدای مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.37387626007517,
+      "y": 35.50424685899185
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهدای مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.37387626007517,\"y\":35.50424685899185,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهدای مخابرات\",\"location\":{\"x\":51.37387626007517,\"y\":35.50424685899185,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهدای مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.37387626007517,\"y\":35.50424685899185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.428442,
+     35.5446523
+    ]
+   },
+   "properties": {
+    "name": "خط و لوله مخابرات نفت ایران",
+    "address": "استان تهران، شهرستان ری، بخش کهریزک، بلوار شهید رجایی، بلوار پژوهشگاه صنعت نفت، انبار نفت",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02161630389",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "4 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/160/1182129_4549894_Thumbnail.jpeg"
+    ],
+    "hash_id": "826e19fa03dd3fab65cc65da3c83bbb1",
+    "poi_id": "poi_11674",
+    "neshan_url": "https://neshan.org/maps/places/826e19fa03dd3fab65cc65da3c83bbb1",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_11674",
+     "title": "خط و لوله مخابرات نفت ایران",
+     "subtitle": "استان تهران، شهرستان ری، بخش کهریزک، بلوار شهید رجایی، بلوار پژوهشگاه صنعت نفت، انبار نفت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.42844203012927,
+      "y": 35.54465234744735
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "826e19fa03dd3fab65cc65da3c83bbb1",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "4 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/160/1182129_4549894_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"خط و لوله مخابرات نفت ایران\",\"crowdId\":\"826e19fa03dd3fab65cc65da3c83bbb1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.42844203012927,\"y\":35.54465234744735,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02161630389\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://www.ioptc.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خط و لوله مخابرات نفت ایران\",\"location\":{\"x\":51.42844203012927,\"y\":35.54465234744735,\"valid\":true},\"crowdId\":\"826e19fa03dd3fab65cc65da3c83bbb1\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خط و لوله مخابرات نفت ایران\",\"crowdId\":\"826e19fa03dd3fab65cc65da3c83bbb1\",\"zoom\":18.0,\"location\":{\"x\":51.42844203012927,\"y\":35.54465234744735,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5570884,
+     35.5569863
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خاور شهر",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "135d3b2bb552d0b917246729dc742680",
+    "poi_id": "poi_8267394",
+    "neshan_url": "https://neshan.org/maps/places/135d3b2bb552d0b917246729dc742680",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8267394",
+     "title": "مخابرات خاور شهر",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.5570884454492,
+      "y": 35.55698628226338
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "135d3b2bb552d0b917246729dc742680",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خاور شهر\",\"crowdId\":\"135d3b2bb552d0b917246729dc742680\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.5570884454492,\"y\":35.55698628226338,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خاور شهر\",\"location\":{\"x\":51.5570884454492,\"y\":35.55698628226338,\"valid\":true},\"crowdId\":\"135d3b2bb552d0b917246729dc742680\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خاور شهر\",\"crowdId\":\"135d3b2bb552d0b917246729dc742680\",\"zoom\":18.0,\"location\":{\"x\":51.5570884454492,\"y\":35.55698628226338,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5572265,
+     35.5568064
+    ]
+   },
+   "properties": {
+    "name": "ساختمان مخابرات خاورشهر",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": "+982133857223",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a4004a67c2dd8c904758efdeb93575f9",
+    "poi_id": "poi_672270",
+    "neshan_url": "https://neshan.org/maps/places/a4004a67c2dd8c904758efdeb93575f9",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_672270",
+     "title": "ساختمان مخابرات خاورشهر",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 51.557226464478944,
+      "y": 35.556806359275804
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "a4004a67c2dd8c904758efdeb93575f9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان مخابرات خاورشهر\",\"crowdId\":\"a4004a67c2dd8c904758efdeb93575f9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.557226464478944,\"y\":35.556806359275804,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982133857223\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان مخابرات خاورشهر\",\"location\":{\"x\":51.557226464478944,\"y\":35.556806359275804,\"valid\":true},\"crowdId\":\"a4004a67c2dd8c904758efdeb93575f9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان مخابرات خاورشهر\",\"crowdId\":\"a4004a67c2dd8c904758efdeb93575f9\",\"zoom\":18.0,\"location\":{\"x\":51.557226464478944,\"y\":35.556806359275804,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5569644,
+     35.5573039
+    ]
+   },
+   "properties": {
+    "name": "مرکز بهداشت خاورشهر",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مرکز بهداشت",
+    "category_id": "health_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7e87b815d4bd44c713db67c07cd3bec0",
+    "poi_id": "poi_2122670",
+    "neshan_url": "https://neshan.org/maps/places/7e87b815d4bd44c713db67c07cd3bec0",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2122670",
+     "title": "مرکز بهداشت خاورشهر",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "health_center",
+     "location": {
+      "x": 51.55696443849628,
+      "y": 35.557303867168336
+     },
+     "zoom": 17.5,
+     "iconUri": "64/health_center.png",
+     "typeTitle": "مرکز بهداشت",
+     "crowdId": "7e87b815d4bd44c713db67c07cd3bec0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health_center.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مرکز بهداشت خاورشهر\",\"crowdId\":\"7e87b815d4bd44c713db67c07cd3bec0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55696443849628,\"y\":35.557303867168336,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز بهداشت خاورشهر\",\"location\":{\"x\":51.55696443849628,\"y\":35.557303867168336,\"valid\":true},\"crowdId\":\"7e87b815d4bd44c713db67c07cd3bec0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز بهداشت خاورشهر\",\"crowdId\":\"7e87b815d4bd44c713db67c07cd3bec0\",\"zoom\":17.5,\"location\":{\"x\":51.55696443849628,\"y\":35.557303867168336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5187324,
+     35.5579874
+    ]
+   },
+   "properties": {
+    "name": "خانه بهداشت اسلام آباد",
+    "address": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مرکز بهداشت",
+    "category_id": "health_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "324285cbf2fbf82aa889d84ed9b2d189",
+    "poi_id": "poi_1893390",
+    "neshan_url": "https://neshan.org/maps/places/324285cbf2fbf82aa889d84ed9b2d189",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1893390",
+     "title": "خانه بهداشت اسلام آباد",
+     "subtitle": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+     "category": "place",
+     "type": "health_center",
+     "location": {
+      "x": 51.51873238644367,
+      "y": 35.5579873501391
+     },
+     "zoom": 17.5,
+     "iconUri": "64/health_center.png",
+     "typeTitle": "مرکز بهداشت",
+     "crowdId": "324285cbf2fbf82aa889d84ed9b2d189",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health_center.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خانه بهداشت اسلام آباد\",\"crowdId\":\"324285cbf2fbf82aa889d84ed9b2d189\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.51873238644367,\"y\":35.5579873501391,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خانه بهداشت اسلام آباد\",\"location\":{\"x\":51.51873238644367,\"y\":35.5579873501391,\"valid\":true},\"crowdId\":\"324285cbf2fbf82aa889d84ed9b2d189\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خانه بهداشت اسلام آباد\",\"crowdId\":\"324285cbf2fbf82aa889d84ed9b2d189\",\"zoom\":17.5,\"location\":{\"x\":51.51873238644367,\"y\":35.5579873501391,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "شبانه‌روزی",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5570167,
+     35.5571636
+    ]
+   },
+   "properties": {
+    "name": "خدمات کامپیوتری علی",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": "02133852010",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "e859ae7f8e5009b1d5931866ecbabe4a",
+    "poi_id": "poi_61815",
+    "neshan_url": "https://neshan.org/maps/places/e859ae7f8e5009b1d5931866ecbabe4a",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_61815",
+     "title": "خدمات کامپیوتری علی",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 51.5570167,
+      "y": 35.557163599999996
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "e859ae7f8e5009b1d5931866ecbabe4a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خدمات کامپیوتری علی\",\"crowdId\":\"e859ae7f8e5009b1d5931866ecbabe4a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.5570167,\"y\":35.557163599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133852010\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات کامپیوتری علی\",\"location\":{\"x\":51.5570167,\"y\":35.557163599999996,\"valid\":true},\"crowdId\":\"e859ae7f8e5009b1d5931866ecbabe4a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات کامپیوتری علی\",\"crowdId\":\"e859ae7f8e5009b1d5931866ecbabe4a\",\"zoom\":19.0,\"location\":{\"x\":51.5570167,\"y\":35.557163599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "بسته است",
+      "color": "#ff5c5c"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5574427,
+     35.5577993
+    ]
+   },
+   "properties": {
+    "name": "کالای برق و تلفن مجید",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "فروشگاه کالای برق",
+    "category_id": "electrician",
+    "category_group": "place",
+    "phone": "09125081109",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8fa/212770_506625_Thumbnail.jpeg"
+    ],
+    "hash_id": "8fad0c52180683e9eb9ef5ae9847197a",
+    "poi_id": "poi_5888285",
+    "neshan_url": "https://neshan.org/maps/places/8fad0c52180683e9eb9ef5ae9847197a",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5888285",
+     "title": "کالای برق و تلفن مجید",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "electrician",
+     "location": {
+      "x": 51.55744274312575,
+      "y": 35.55779933349798
+     },
+     "zoom": 20,
+     "iconUri": "64/repair.png",
+     "typeTitle": "فروشگاه کالای برق",
+     "crowdId": "8fad0c52180683e9eb9ef5ae9847197a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/repair.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8fa/212770_506625_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"کالای برق و تلفن مجید\",\"crowdId\":\"8fad0c52180683e9eb9ef5ae9847197a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55744274312575,\"y\":35.55779933349798,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09125081109\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کالای برق و تلفن مجید\",\"location\":{\"x\":51.55744274312575,\"y\":35.55779933349798,\"valid\":true},\"crowdId\":\"8fad0c52180683e9eb9ef5ae9847197a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کالای برق و تلفن مجید\",\"crowdId\":\"8fad0c52180683e9eb9ef5ae9847197a\",\"zoom\":20.0,\"location\":{\"x\":51.55744274312575,\"y\":35.55779933349798,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6077496,
+     35.5423301
+    ]
+   },
+   "properties": {
+    "name": "شهرک صنعتی خاوران",
+    "address": "استان تهران، شهرستان ری، بخش خاوران، بنفشه (شهرک صنعتی خاوران)",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "منطقه و شهرک صنعتی",
+    "category_id": "industrial_zone",
+    "category_group": "place",
+    "phone": "02133282691",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "10 رای",
+    "images": [],
+    "hash_id": "e1488922127c7321310b47bd520e48a5",
+    "poi_id": "poi_143747",
+    "neshan_url": "https://neshan.org/maps/places/e1488922127c7321310b47bd520e48a5",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_143747",
+     "title": "شهرک صنعتی خاوران",
+     "subtitle": "استان تهران، شهرستان ری، بخش خاوران، بنفشه (شهرک صنعتی خاوران)",
+     "category": "place",
+     "type": "industrial_zone",
+     "location": {
+      "x": 51.60774958650818,
+      "y": 35.542330149544995
+     },
+     "zoom": 16,
+     "iconUri": "64/industrial_zone.png",
+     "typeTitle": "منطقه و شهرک صنعتی",
+     "crowdId": "e1488922127c7321310b47bd520e48a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/industrial_zone.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "10 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":16.0,\"uri\":\"/i\",\"title\":\"شهرک صنعتی خاوران\",\"crowdId\":\"e1488922127c7321310b47bd520e48a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.60774958650818,\"y\":35.542330149544995,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133282691\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک صنعتی خاوران\",\"location\":{\"x\":51.60774958650818,\"y\":35.542330149544995,\"valid\":true},\"crowdId\":\"e1488922127c7321310b47bd520e48a5\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک صنعتی خاوران\",\"crowdId\":\"e1488922127c7321310b47bd520e48a5\",\"zoom\":16.0,\"location\":{\"x\":51.60774958650818,\"y\":35.542330149544995,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.57986,
+     35.5284384
+    ]
+   },
+   "properties": {
+    "name": "قهوه بیدار",
+    "address": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "قهوه‌خانه و چایخانه",
+    "category_id": "tea_room",
+    "category_group": "place",
+    "phone": "09191010580",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "64e1eaad471bdec518f255610af0fed7",
+    "poi_id": "poi_8596569",
+    "neshan_url": "https://neshan.org/maps/places/64e1eaad471bdec518f255610af0fed7",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8596569",
+     "title": "قهوه بیدار",
+     "subtitle": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+     "category": "place",
+     "type": "tea_room",
+     "location": {
+      "x": 51.579860034128096,
+      "y": 35.52843840173674
+     },
+     "zoom": 18,
+     "iconUri": "64/tea_room.png",
+     "typeTitle": "قهوه‌خانه و چایخانه",
+     "crowdId": "64e1eaad471bdec518f255610af0fed7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/tea_room.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"قهوه بیدار\",\"crowdId\":\"64e1eaad471bdec518f255610af0fed7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.579860034128096,\"y\":35.52843840173674,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09191010580\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"قهوه بیدار\",\"location\":{\"x\":51.579860034128096,\"y\":35.52843840173674,\"valid\":true},\"crowdId\":\"64e1eaad471bdec518f255610af0fed7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"قهوه بیدار\",\"crowdId\":\"64e1eaad471bdec518f255610af0fed7\",\"zoom\":18.0,\"location\":{\"x\":51.579860034128096,\"y\":35.52843840173674,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5810302,
+     35.5279631
+    ]
+   },
+   "properties": {
+    "name": "تولیدی اسباب بازی طاهری",
+    "address": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "کارخانه",
+    "category_id": "factory",
+    "category_group": "place",
+    "phone": "09193136720",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "0d1ae78cedddbbae057d6be1ea1a6445",
+    "poi_id": "poi_7502436",
+    "neshan_url": "https://neshan.org/maps/places/0d1ae78cedddbbae057d6be1ea1a6445",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7502436",
+     "title": "تولیدی اسباب بازی طاهری",
+     "subtitle": "استان تهران، شهرستان ری، بخش خاوران، ایوبی، مخابرات",
+     "category": "place",
+     "type": "factory",
+     "location": {
+      "x": 51.581030228173695,
+      "y": 35.52796309478522
+     },
+     "zoom": 19,
+     "iconUri": "64/factory.png",
+     "typeTitle": "کارخانه",
+     "crowdId": "0d1ae78cedddbbae057d6be1ea1a6445",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/factory.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تولیدی اسباب بازی طاهری\",\"crowdId\":\"0d1ae78cedddbbae057d6be1ea1a6445\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.581030228173695,\"y\":35.52796309478522,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09193136720\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://taheritoy.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تولیدی اسباب بازی طاهری\",\"location\":{\"x\":51.581030228173695,\"y\":35.52796309478522,\"valid\":true},\"crowdId\":\"0d1ae78cedddbbae057d6be1ea1a6445\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تولیدی اسباب بازی طاهری\",\"crowdId\":\"0d1ae78cedddbbae057d6be1ea1a6445\",\"zoom\":19.0,\"location\":{\"x\":51.581030228173695,\"y\":35.52796309478522,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5569189,
+     35.5572354
+    ]
+   },
+   "properties": {
+    "name": "پایگاه مهدیه خواهران",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مرکز نظامی و واحدهای وابسته",
+    "category_id": "military",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7650c0d7312992adadbe965b34b1a5e6",
+    "poi_id": "poi_1527185",
+    "neshan_url": "https://neshan.org/maps/places/7650c0d7312992adadbe965b34b1a5e6",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1527185",
+     "title": "پایگاه مهدیه خواهران",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "military",
+     "location": {
+      "x": 51.556918925386334,
+      "y": 35.55723544332775
+     },
+     "zoom": 17,
+     "iconUri": "64/general.png",
+     "typeTitle": "مرکز نظامی و واحدهای وابسته",
+     "crowdId": "7650c0d7312992adadbe965b34b1a5e6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"پایگاه مهدیه خواهران\",\"crowdId\":\"7650c0d7312992adadbe965b34b1a5e6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.556918925386334,\"y\":35.55723544332775,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پایگاه مهدیه خواهران\",\"location\":{\"x\":51.556918925386334,\"y\":35.55723544332775,\"valid\":true},\"crowdId\":\"7650c0d7312992adadbe965b34b1a5e6\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پایگاه مهدیه خواهران\",\"crowdId\":\"7650c0d7312992adadbe965b34b1a5e6\",\"zoom\":17.0,\"location\":{\"x\":51.556918925386334,\"y\":35.55723544332775,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5185335,
+     35.5573356
+    ]
+   },
+   "properties": {
+    "name": "مدرسه شهید مفتح",
+    "address": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "a1404ddd86ed10a2003b1cccf475a15f",
+    "poi_id": "poi_1497595",
+    "neshan_url": "https://neshan.org/maps/places/a1404ddd86ed10a2003b1cccf475a15f",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1497595",
+     "title": "مدرسه شهید مفتح",
+     "subtitle": "استان تهران، شهرستان ری، کاظم رستگار، مخابرات",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 51.51853351548384,
+      "y": 35.5573355954796
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "a1404ddd86ed10a2003b1cccf475a15f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه شهید مفتح\",\"crowdId\":\"a1404ddd86ed10a2003b1cccf475a15f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.51853351548384,\"y\":35.5573355954796,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه شهید مفتح\",\"location\":{\"x\":51.51853351548384,\"y\":35.5573355954796,\"valid\":true},\"crowdId\":\"a1404ddd86ed10a2003b1cccf475a15f\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه شهید مفتح\",\"crowdId\":\"a1404ddd86ed10a2003b1cccf475a15f\",\"zoom\":19.0,\"location\":{\"x\":51.51853351548384,\"y\":35.5573355954796,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5570209,
+     35.5576368
+    ]
+   },
+   "properties": {
+    "name": "شورایاری خاورشهر",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "سازمان مردم‌نهاد",
+    "category_id": "ngo",
+    "category_group": "place",
+    "phone": "02133852020",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "d7f299cfe82b26a57b72502bdb6660f9",
+    "poi_id": "poi_550795",
+    "neshan_url": "https://neshan.org/maps/places/d7f299cfe82b26a57b72502bdb6660f9",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_550795",
+     "title": "شورایاری خاورشهر",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "ngo",
+     "location": {
+      "x": 51.557020861372706,
+      "y": 35.557636794463605
+     },
+     "zoom": 17,
+     "iconUri": "64/ngo.png",
+     "typeTitle": "سازمان مردم‌نهاد",
+     "crowdId": "d7f299cfe82b26a57b72502bdb6660f9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/ngo.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"شورایاری خاورشهر\",\"crowdId\":\"d7f299cfe82b26a57b72502bdb6660f9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.557020861372706,\"y\":35.557636794463605,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133852020\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شورایاری خاورشهر\",\"location\":{\"x\":51.557020861372706,\"y\":35.557636794463605,\"valid\":true},\"crowdId\":\"d7f299cfe82b26a57b72502bdb6660f9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شورایاری خاورشهر\",\"crowdId\":\"d7f299cfe82b26a57b72502bdb6660f9\",\"zoom\":17.0,\"location\":{\"x\":51.557020861372706,\"y\":35.557636794463605,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5653774,
+     35.4872862
+    ]
+   },
+   "properties": {
+    "name": "املاک امین",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات، مطهری",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": "+989124036146",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "a78bc3c8a77513cd471ebce2f4c8a403",
+    "poi_id": "poi_7266840",
+    "neshan_url": "https://neshan.org/maps/places/a78bc3c8a77513cd471ebce2f4c8a403",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7266840",
+     "title": "املاک امین",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات، مطهری",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 51.56537738729549,
+      "y": 35.487286244263785
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "a78bc3c8a77513cd471ebce2f4c8a403",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"املاک امین\",\"crowdId\":\"a78bc3c8a77513cd471ebce2f4c8a403\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.56537738729549,\"y\":35.487286244263785,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+989124036146\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"املاک امین\",\"location\":{\"x\":51.56537738729549,\"y\":35.487286244263785,\"valid\":true},\"crowdId\":\"a78bc3c8a77513cd471ebce2f4c8a403\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"املاک امین\",\"crowdId\":\"a78bc3c8a77513cd471ebce2f4c8a403\",\"zoom\":19.0,\"location\":{\"x\":51.56537738729549,\"y\":35.487286244263785,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5570909,
+     35.5571346
+    ]
+   },
+   "properties": {
+    "name": "آرایشگاه فاطیما",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "سالن آرایش و زیبایی",
+    "category_id": "beauty_salon",
+    "category_group": "place",
+    "phone": "02133850582",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "b33279256c785b3d0e22ad1c93320560",
+    "poi_id": "poi_6278260",
+    "neshan_url": "https://neshan.org/maps/places/b33279256c785b3d0e22ad1c93320560",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6278260",
+     "title": "آرایشگاه فاطیما",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "beauty_salon",
+     "location": {
+      "x": 51.55709088760907,
+      "y": 35.55713458220263
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "سالن آرایش و زیبایی",
+     "crowdId": "b33279256c785b3d0e22ad1c93320560",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"آرایشگاه فاطیما\",\"crowdId\":\"b33279256c785b3d0e22ad1c93320560\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55709088760907,\"y\":35.55713458220263,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02133850582\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"آرایشگاه فاطیما\",\"location\":{\"x\":51.55709088760907,\"y\":35.55713458220263,\"valid\":true},\"crowdId\":\"b33279256c785b3d0e22ad1c93320560\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"آرایشگاه فاطیما\",\"crowdId\":\"b33279256c785b3d0e22ad1c93320560\",\"zoom\":19.0,\"location\":{\"x\":51.55709088760907,\"y\":35.55713458220263,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5654404,
+     35.4871429
+    ]
+   },
+   "properties": {
+    "name": "مدرسه دخترانه ایثار و دبیرستان دخترانه آسیه",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات، مطهری",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/7e9/717571_2423489_Thumbnail.jpeg"
+    ],
+    "hash_id": "7e95a66d5542dec690ffa9db77a95859",
+    "poi_id": "poi_6480008",
+    "neshan_url": "https://neshan.org/maps/places/7e95a66d5542dec690ffa9db77a95859",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6480008",
+     "title": "مدرسه دخترانه ایثار و دبیرستان دخترانه آسیه",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات، مطهری",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 51.565440364187914,
+      "y": 35.487142949306765
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "7e95a66d5542dec690ffa9db77a95859",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/7e9/717571_2423489_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه دخترانه ایثار و دبیرستان دخترانه آسیه\",\"crowdId\":\"7e95a66d5542dec690ffa9db77a95859\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.565440364187914,\"y\":35.487142949306765,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه دخترانه ایثار و دبیرستان دخترانه آسیه\",\"location\":{\"x\":51.565440364187914,\"y\":35.487142949306765,\"valid\":true},\"crowdId\":\"7e95a66d5542dec690ffa9db77a95859\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه دخترانه ایثار و دبیرستان دخترانه آسیه\",\"crowdId\":\"7e95a66d5542dec690ffa9db77a95859\",\"zoom\":19.0,\"location\":{\"x\":51.565440364187914,\"y\":35.487142949306765,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5291532,
+     35.5486782
+    ]
+   },
+   "properties": {
+    "name": "باغ بهشت",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، کاظم رستگار، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "گلخانه",
+    "category_id": "greenhouse",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6e3caf9c0ff9ef2cc0785a4eecd53732",
+    "poi_id": "poi_8704832",
+    "neshan_url": "https://neshan.org/maps/places/6e3caf9c0ff9ef2cc0785a4eecd53732",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8704832",
+     "title": "باغ بهشت",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، کاظم رستگار، مخابرات",
+     "category": "place",
+     "type": "greenhouse",
+     "location": {
+      "x": 51.529153232259304,
+      "y": 35.5486782376607
+     },
+     "zoom": 18,
+     "iconUri": "64/florist.png",
+     "typeTitle": "گلخانه",
+     "crowdId": "6e3caf9c0ff9ef2cc0785a4eecd53732",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/florist.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"باغ بهشت\",\"crowdId\":\"6e3caf9c0ff9ef2cc0785a4eecd53732\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.529153232259304,\"y\":35.5486782376607,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باغ بهشت\",\"location\":{\"x\":51.529153232259304,\"y\":35.5486782376607,\"valid\":true},\"crowdId\":\"6e3caf9c0ff9ef2cc0785a4eecd53732\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باغ بهشت\",\"crowdId\":\"6e3caf9c0ff9ef2cc0785a4eecd53732\",\"zoom\":18.0,\"location\":{\"x\":51.529153232259304,\"y\":35.5486782376607,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5638165,
+     35.486187
+    ]
+   },
+   "properties": {
+    "name": "پايگاه بسیج مستضعفین",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "مرکز نظامی و واحدهای وابسته",
+    "category_id": "military",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/faf/2098849_9108185_Thumbnail.jpeg"
+    ],
+    "hash_id": "fafc1bed145cd5af6f328b9813e6d826",
+    "poi_id": "poi_7266845",
+    "neshan_url": "https://neshan.org/maps/places/fafc1bed145cd5af6f328b9813e6d826",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7266845",
+     "title": "پايگاه بسیج مستضعفین",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، بزرگراه ورامین - تهران، جاده گل تپه کبیر، مخابرات",
+     "category": "place",
+     "type": "military",
+     "location": {
+      "x": 51.56381652347469,
+      "y": 35.486187035820336
+     },
+     "zoom": 17,
+     "iconUri": "64/general.png",
+     "typeTitle": "مرکز نظامی و واحدهای وابسته",
+     "crowdId": "fafc1bed145cd5af6f328b9813e6d826",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/faf/2098849_9108185_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"پايگاه بسیج مستضعفین\",\"crowdId\":\"fafc1bed145cd5af6f328b9813e6d826\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.56381652347469,\"y\":35.486187035820336,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پايگاه بسیج مستضعفین\",\"location\":{\"x\":51.56381652347469,\"y\":35.486187035820336,\"valid\":true},\"crowdId\":\"fafc1bed145cd5af6f328b9813e6d826\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پايگاه بسیج مستضعفین\",\"crowdId\":\"fafc1bed145cd5af6f328b9813e6d826\",\"zoom\":17.0,\"location\":{\"x\":51.56381652347469,\"y\":35.486187035820336,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5571747,
+     35.5572181
+    ]
+   },
+   "properties": {
+    "name": "فست فود دراگون",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "فست فود",
+    "category_id": "fast_food",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "21c9285b6551eaadaf3fd4418489fb62",
+    "poi_id": "poi_8553425",
+    "neshan_url": "https://neshan.org/maps/places/21c9285b6551eaadaf3fd4418489fb62",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8553425",
+     "title": "فست فود دراگون",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "fast_food",
+     "location": {
+      "x": 51.55717472531093,
+      "y": 35.55721808025492
+     },
+     "zoom": 17.5,
+     "iconUri": "64/fast_food.png",
+     "typeTitle": "فست فود",
+     "crowdId": "21c9285b6551eaadaf3fd4418489fb62",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/fast_food.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"فست فود دراگون\",\"crowdId\":\"21c9285b6551eaadaf3fd4418489fb62\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55717472531093,\"y\":35.55721808025492,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فست فود دراگون\",\"location\":{\"x\":51.55717472531093,\"y\":35.55721808025492,\"valid\":true},\"crowdId\":\"21c9285b6551eaadaf3fd4418489fb62\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فست فود دراگون\",\"crowdId\":\"21c9285b6551eaadaf3fd4418489fb62\",\"zoom\":17.5,\"location\":{\"x\":51.55717472531093,\"y\":35.55721808025492,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5571581,
+     35.5572828
+    ]
+   },
+   "properties": {
+    "name": "لوازم تولد",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "لوازم قنادی و جشن تولد",
+    "category_id": "confectionery_accessories",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3de/4722218_18996641_Thumbnail.jpeg"
+    ],
+    "hash_id": "3de4c9a102630f368c886f1aa4c47abe",
+    "poi_id": "poi_8637102",
+    "neshan_url": "https://neshan.org/maps/places/3de4c9a102630f368c886f1aa4c47abe",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8637102",
+     "title": "لوازم تولد",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "confectionery_accessories",
+     "location": {
+      "x": 51.55715810924545,
+      "y": 35.55728275121054
+     },
+     "zoom": 17,
+     "iconUri": "64/confectionery_accessories.png",
+     "typeTitle": "لوازم قنادی و جشن تولد",
+     "crowdId": "3de4c9a102630f368c886f1aa4c47abe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/confectionery_accessories.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3de/4722218_18996641_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"لوازم تولد\",\"crowdId\":\"3de4c9a102630f368c886f1aa4c47abe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55715810924545,\"y\":35.55728275121054,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"لوازم تولد\",\"location\":{\"x\":51.55715810924545,\"y\":35.55728275121054,\"valid\":true},\"crowdId\":\"3de4c9a102630f368c886f1aa4c47abe\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"لوازم تولد\",\"crowdId\":\"3de4c9a102630f368c886f1aa4c47abe\",\"zoom\":17.0,\"location\":{\"x\":51.55715810924545,\"y\":35.55728275121054,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.557159,
+     35.5576787
+    ]
+   },
+   "properties": {
+    "name": "گروه جهادی شهید سلیمانی",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "سازمان مردم‌نهاد",
+    "category_id": "ngo",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "776b9b3698b06e70017386e05672c892",
+    "poi_id": "poi_8626589",
+    "neshan_url": "https://neshan.org/maps/places/776b9b3698b06e70017386e05672c892",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8626589",
+     "title": "گروه جهادی شهید سلیمانی",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "ngo",
+     "location": {
+      "x": 51.55715899204931,
+      "y": 35.55767870010552
+     },
+     "zoom": 17,
+     "iconUri": "64/ngo.png",
+     "typeTitle": "سازمان مردم‌نهاد",
+     "crowdId": "776b9b3698b06e70017386e05672c892",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/ngo.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":\"/i\",\"title\":\"گروه جهادی شهید سلیمانی\",\"crowdId\":\"776b9b3698b06e70017386e05672c892\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55715899204931,\"y\":35.55767870010552,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گروه جهادی شهید سلیمانی\",\"location\":{\"x\":51.55715899204931,\"y\":35.55767870010552,\"valid\":true},\"crowdId\":\"776b9b3698b06e70017386e05672c892\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گروه جهادی شهید سلیمانی\",\"crowdId\":\"776b9b3698b06e70017386e05672c892\",\"zoom\":17.0,\"location\":{\"x\":51.55715899204931,\"y\":35.55767870010552,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5571864,
+     35.5573448
+    ]
+   },
+   "properties": {
+    "name": "سبزی",
+    "address": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "میوه و سبزی فروشی",
+    "category_id": "greengrocer",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/0a8/4722219_18996649_Thumbnail.jpeg"
+    ],
+    "hash_id": "0a8cb087b1790c7a5193e0e079f43b55",
+    "poi_id": "poi_8637103",
+    "neshan_url": "https://neshan.org/maps/places/0a8cb087b1790c7a5193e0e079f43b55",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8637103",
+     "title": "سبزی",
+     "subtitle": "استان تهران، خاورشهر، به روز ربانی، مخابرات",
+     "category": "place",
+     "type": "greengrocer",
+     "location": {
+      "x": 51.55718638560955,
+      "y": 35.55734478517249
+     },
+     "zoom": 19,
+     "iconUri": "64/greengrocer.png",
+     "typeTitle": "میوه و سبزی فروشی",
+     "crowdId": "0a8cb087b1790c7a5193e0e079f43b55",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/greengrocer.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/0a8/4722219_18996649_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"سبزی\",\"crowdId\":\"0a8cb087b1790c7a5193e0e079f43b55\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.55718638560955,\"y\":35.55734478517249,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سبزی\",\"location\":{\"x\":51.55718638560955,\"y\":35.55734478517249,\"valid\":true},\"crowdId\":\"0a8cb087b1790c7a5193e0e079f43b55\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سبزی\",\"crowdId\":\"0a8cb087b1790c7a5193e0e079f43b55\",\"zoom\":19.0,\"location\":{\"x\":51.55718638560955,\"y\":35.55734478517249,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.518069,
+     35.5071996
+    ]
+   },
+   "properties": {
+    "name": "تولیدی نایلکس صالح پلاست",
+    "address": "استان تهران، شهرستان ری، بخش قلعه نو، شهید سلیمانی",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09129324072",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "3e2e31b4a67f5f1d4352f057fac63ebc",
+    "poi_id": "poi_8377257",
+    "neshan_url": "https://neshan.org/maps/places/3e2e31b4a67f5f1d4352f057fac63ebc",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8377257",
+     "title": "تولیدی نایلکس صالح پلاست",
+     "subtitle": "استان تهران، شهرستان ری، بخش قلعه نو، شهید سلیمانی",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 51.518068982151036,
+      "y": 35.50719958817894
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "3e2e31b4a67f5f1d4352f057fac63ebc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"تولیدی نایلکس صالح پلاست\",\"crowdId\":\"3e2e31b4a67f5f1d4352f057fac63ebc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.518068982151036,\"y\":35.50719958817894,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09129324072\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://instagram.com/Saleh_plastco\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تولیدی نایلکس صالح پلاست\",\"location\":{\"x\":51.518068982151036,\"y\":35.50719958817894,\"valid\":true},\"crowdId\":\"3e2e31b4a67f5f1d4352f057fac63ebc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تولیدی نایلکس صالح پلاست\",\"crowdId\":\"3e2e31b4a67f5f1d4352f057fac63ebc\",\"zoom\":20.0,\"location\":{\"x\":51.518068982151036,\"y\":35.50719958817894,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.594013,
+     35.5406033
+    ]
+   },
+   "properties": {
+    "name": "تولید نردبان های مفصلی مخابراتی خانگی",
+    "address": "اتوبان امام‌رضا، شهرک صنعتی ثامن الحجج، کوچه پنجم غربی، پلاک ۵۳۶",
+    "address_city": null,
+    "county": "Rey",
+    "province": "تهران",
+    "category": "خدمات و کارگاه صنعتی",
+    "category_id": "workshop",
+    "category_group": "place",
+    "phone": "09124938514",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/fb1/2312659_10225937_Thumbnail.jpeg"
+    ],
+    "hash_id": "fb1cea661d17d4390779ad5e3e475dd9",
+    "poi_id": "poi_7083308",
+    "neshan_url": "https://neshan.org/maps/places/fb1cea661d17d4390779ad5e3e475dd9",
+    "matched_terms": [
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.695Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7083308",
+     "title": "تولید نردبان های مفصلی مخابراتی خانگی",
+     "subtitle": "اتوبان امام‌رضا، شهرک صنعتی ثامن الحجج، کوچه پنجم غربی، پلاک ۵۳۶",
+     "category": "place",
+     "type": "workshop",
+     "location": {
+      "x": 51.59401295055165,
+      "y": 35.540603261859395
+     },
+     "zoom": 20,
+     "iconUri": "64/workshop.png",
+     "typeTitle": "خدمات و کارگاه صنعتی",
+     "crowdId": "fb1cea661d17d4390779ad5e3e475dd9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/workshop.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/fb1/2312659_10225937_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"تولید نردبان های مفصلی مخابراتی خانگی\",\"crowdId\":\"fb1cea661d17d4390779ad5e3e475dd9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.59401295055165,\"y\":35.540603261859395,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09124938514\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تولید نردبان های مفصلی مخابراتی خانگی\",\"location\":{\"x\":51.59401295055165,\"y\":35.540603261859395,\"valid\":true},\"crowdId\":\"fb1cea661d17d4390779ad5e3e475dd9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تولید نردبان های مفصلی مخابراتی خانگی\",\"crowdId\":\"fb1cea661d17d4390779ad5e3e475dd9\",\"zoom\":20.0,\"location\":{\"x\":51.59401295055165,\"y\":35.540603261859395,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

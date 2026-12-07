@@ -1,0 +1,259 @@
+{
+ "type": "FeatureCollection",
+ "name": "Konarak",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.850Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.126468,
+     25.6203972
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات",
+    "address": "سیستان و بلوچستان، شهرستان کنارک",
+    "address_city": null,
+    "county": "Konarak",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "60b70b8ab9380f445578aaf22712b4c4",
+    "poi_id": "poi_8545787",
+    "neshan_url": "https://neshan.org/maps/places/60b70b8ab9380f445578aaf22712b4c4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.653Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8545787",
+     "title": "دکل مخابرات",
+     "subtitle": "سیستان و بلوچستان، شهرستان کنارک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.12646796622456,
+      "y": 25.620397219012705
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "60b70b8ab9380f445578aaf22712b4c4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات\",\"crowdId\":\"60b70b8ab9380f445578aaf22712b4c4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.12646796622456,\"y\":25.620397219012705}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"location\":{\"x\":60.12646796622456,\"y\":25.620397219012705},\"crowdId\":\"60b70b8ab9380f445578aaf22712b4c4\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات\",\"crowdId\":\"60b70b8ab9380f445578aaf22712b4c4\",\"zoom\":18.0,\"location\":{\"x\":60.12646796622456,\"y\":25.620397219012705}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.4026764,
+     25.5965134
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهرستان زرآباد",
+    "address": "سیستان و بلوچستان، زراباد، بندر جاسک - چابهار- بندرعباس، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Konarak",
+    "province": "سیستان و بلوچستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "05435392000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "304a9dc55c383299ae1abb41d60c8bf8",
+    "poi_id": "poi_1171102",
+    "neshan_url": "https://neshan.org/maps/places/304a9dc55c383299ae1abb41d60c8bf8",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1171102",
+     "title": "مرکز مخابرات شهرستان زرآباد",
+     "subtitle": "سیستان و بلوچستان، زراباد، بندر جاسک - چابهار- بندرعباس، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.40267635179013,
+      "y": 25.596513409069853
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "304a9dc55c383299ae1abb41d60c8bf8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهرستان زرآباد\",\"crowdId\":\"304a9dc55c383299ae1abb41d60c8bf8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.40267635179013,\"y\":25.596513409069853,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"05435392000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان زرآباد\",\"location\":{\"x\":59.40267635179013,\"y\":25.596513409069853,\"valid\":true},\"crowdId\":\"304a9dc55c383299ae1abb41d60c8bf8\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان زرآباد\",\"crowdId\":\"304a9dc55c383299ae1abb41d60c8bf8\",\"zoom\":18.0,\"location\":{\"x\":59.40267635179013,\"y\":25.596513409069853,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

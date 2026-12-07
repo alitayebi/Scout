@@ -1,0 +1,325 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bilehsavar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.842Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.2312548,
+     39.4767398
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان اردبیل، شهرستان بیله سوار",
+    "address_city": null,
+    "county": "Bilehsavar",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "47b24f1f496dbeaf1ffff804497c00b6",
+    "poi_id": "poi_6636804",
+    "neshan_url": "https://neshan.org/maps/places/47b24f1f496dbeaf1ffff804497c00b6",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.688Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6636804",
+     "title": "مخابرات",
+     "subtitle": "استان اردبیل، شهرستان بیله سوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.231254847943475,
+      "y": 39.47673983346213
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "47b24f1f496dbeaf1ffff804497c00b6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"47b24f1f496dbeaf1ffff804497c00b6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.231254847943475,\"y\":39.47673983346213}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"47b24f1f496dbeaf1ffff804497c00b6\",\"zoom\":18.0,\"location\":{\"x\":48.231254847943475,\"y\":39.47673983346213}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1360081,
+     39.339155
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ",
+    "address": "استان اردبیل، شهرستان بیله سوار",
+    "address_city": null,
+    "county": "Bilehsavar",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "20599b4461fbadaf3cd16ac1a529c863",
+    "poi_id": "poi_6931552",
+    "neshan_url": "https://neshan.org/maps/places/20599b4461fbadaf3cd16ac1a529c863",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.688Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6931552",
+     "title": "مخابرات ",
+     "subtitle": "استان اردبیل، شهرستان بیله سوار",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.13600812781319,
+      "y": 39.33915495236758
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "20599b4461fbadaf3cd16ac1a529c863",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات \",\"crowdId\":\"20599b4461fbadaf3cd16ac1a529c863\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.13600812781319,\"y\":39.33915495236758}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات \",\"crowdId\":\"20599b4461fbadaf3cd16ac1a529c863\",\"zoom\":18.0,\"location\":{\"x\":48.13600812781319,\"y\":39.33915495236758}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1789207,
+     39.4003744
+    ]
+   },
+   "properties": {
+    "name": "مرکزمخابرات خانباباکندی",
+    "address": "استان اردبیل، شهرستان بیله سوار، بخش قشلاق دشت، جاده پارس اباد - جعفراباد، خان بابا کندی",
+    "address_city": null,
+    "county": "Bilehsavar",
+    "province": "اردبیل",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3003fd79fbd747480f2576372b86beb5",
+    "poi_id": "poi_7196445",
+    "neshan_url": "https://neshan.org/maps/places/3003fd79fbd747480f2576372b86beb5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.690Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7196445",
+     "title": "مرکزمخابرات خانباباکندی",
+     "subtitle": "استان اردبیل، شهرستان بیله سوار، بخش قشلاق دشت، جاده پارس اباد - جعفراباد، خان بابا کندی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.17892074559075,
+      "y": 39.400374442472895
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3003fd79fbd747480f2576372b86beb5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکزمخابرات خانباباکندی\",\"crowdId\":\"3003fd79fbd747480f2576372b86beb5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.17892074559075,\"y\":39.400374442472895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکزمخابرات خانباباکندی\",\"location\":{\"x\":48.17892074559075,\"y\":39.400374442472895,\"valid\":true},\"crowdId\":\"3003fd79fbd747480f2576372b86beb5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکزمخابرات خانباباکندی\",\"crowdId\":\"3003fd79fbd747480f2576372b86beb5\",\"zoom\":18.0,\"location\":{\"x\":48.17892074559075,\"y\":39.400374442472895,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,893 @@
+{
+ "type": "FeatureCollection",
+ "name": "Behbahan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.790Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2309377,
+     30.5779315
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات امام رضا",
+    "address": "خوزستان، بهبهان، بلوار امام رضا",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "7ac44f5f74638c209ab94f6b4edefc3d",
+    "poi_id": "poi_5980019",
+    "neshan_url": "https://neshan.org/maps/places/7ac44f5f74638c209ab94f6b4edefc3d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5980019",
+     "title": "مرکز مخابرات امام رضا",
+     "subtitle": "خوزستان، بهبهان، بلوار امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.23093767700821,
+      "y": 30.577931548543937
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7ac44f5f74638c209ab94f6b4edefc3d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات امام رضا\",\"crowdId\":\"7ac44f5f74638c209ab94f6b4edefc3d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.23093767700821,\"y\":30.577931548543937,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات امام رضا\",\"location\":{\"x\":50.23093767700821,\"y\":30.577931548543937,\"valid\":true},\"crowdId\":\"7ac44f5f74638c209ab94f6b4edefc3d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات امام رضا\",\"crowdId\":\"7ac44f5f74638c209ab94f6b4edefc3d\",\"zoom\":18.0,\"location\":{\"x\":50.23093767700821,\"y\":30.577931548543937,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2342621,
+     30.6044156
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، بهبهان، عدالت، باقرزاده، طیبی",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f0ce248879f7b9eb6a8816bca17f5e03",
+    "poi_id": "poi_174294",
+    "neshan_url": "https://neshan.org/maps/places/f0ce248879f7b9eb6a8816bca17f5e03",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_174294",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، بهبهان، عدالت، باقرزاده، طیبی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.234262099999995,
+      "y": 30.604415599999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f0ce248879f7b9eb6a8816bca17f5e03",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"f0ce248879f7b9eb6a8816bca17f5e03\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.234262099999995,\"y\":30.604415599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.234262099999995,\"y\":30.604415599999996,\"valid\":true},\"crowdId\":\"f0ce248879f7b9eb6a8816bca17f5e03\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"f0ce248879f7b9eb6a8816bca17f5e03\",\"zoom\":18.0,\"location\":{\"x\":50.234262099999995,\"y\":30.604415599999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2089842,
+     30.6112135
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "خوزستان، شهرستان بهبهان، کمربندی راه و ترابری، مخابرات",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57195989_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57195989_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "خوزستان، شهرستان بهبهان، کمربندی راه و ترابری، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.2089842,
+      "y": 30.61121345
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.2089842,\"y\":30.61121345,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.2089842,\"y\":30.61121345,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.2089842,\"y\":30.61121345,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2470921,
+     30.5917649
+    ]
+   },
+   "properties": {
+    "name": "تعاونی مصرف مخابرات",
+    "address": "خوزستان، بهبهان، شهید نهایی",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "c90f4f5604fbbb09478e1786fda302e3",
+    "poi_id": "poi_523411",
+    "neshan_url": "https://neshan.org/maps/places/c90f4f5604fbbb09478e1786fda302e3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_523411",
+     "title": "تعاونی مصرف مخابرات",
+     "subtitle": "خوزستان، بهبهان، شهید نهایی",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 50.24709206267814,
+      "y": 30.591764916954038
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "c90f4f5604fbbb09478e1786fda302e3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"تعاونی مصرف مخابرات\",\"crowdId\":\"c90f4f5604fbbb09478e1786fda302e3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.24709206267814,\"y\":30.591764916954038,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تعاونی مصرف مخابرات\",\"location\":{\"x\":50.24709206267814,\"y\":30.591764916954038,\"valid\":true},\"crowdId\":\"c90f4f5604fbbb09478e1786fda302e3\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تعاونی مصرف مخابرات\",\"crowdId\":\"c90f4f5604fbbb09478e1786fda302e3\",\"zoom\":19.0,\"location\":{\"x\":50.24709206267814,\"y\":30.591764916954038,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2203136,
+     30.602504
+    ]
+   },
+   "properties": {
+    "name": "کوی مخابرات",
+    "address": "خوزستان، بهبهان، استان خوزستان، بهبهان",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6b5e11782a0a1d1cdedaba7191c76a16",
+    "poi_id": "poi_5761774",
+    "neshan_url": "https://neshan.org/maps/places/6b5e11782a0a1d1cdedaba7191c76a16",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5761774",
+     "title": "کوی مخابرات",
+     "subtitle": "خوزستان، بهبهان، استان خوزستان، بهبهان",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 50.22031359300927,
+      "y": 30.602503996145533
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "6b5e11782a0a1d1cdedaba7191c76a16",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"کوی مخابرات\",\"crowdId\":\"6b5e11782a0a1d1cdedaba7191c76a16\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.22031359300927,\"y\":30.602503996145533,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کوی مخابرات\",\"location\":{\"x\":50.22031359300927,\"y\":30.602503996145533,\"valid\":true},\"crowdId\":\"6b5e11782a0a1d1cdedaba7191c76a16\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کوی مخابرات\",\"crowdId\":\"6b5e11782a0a1d1cdedaba7191c76a16\",\"zoom\":15.0,\"location\":{\"x\":50.22031359300927,\"y\":30.602503996145533,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2333076,
+     30.605523
+    ]
+   },
+   "properties": {
+    "name": "خیابان سوم مخابرات",
+    "address": "خوزستان، بهبهان، عدالت، باقرزاده، سوم مخابرات",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56775557_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56775557_0",
+     "title": "خیابان سوم مخابرات",
+     "subtitle": "خوزستان، بهبهان، عدالت، باقرزاده، سوم مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.2333076,
+      "y": 30.60552295
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان سوم مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.2333076,\"y\":30.60552295,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان سوم مخابرات\",\"location\":{\"x\":50.2333076,\"y\":30.60552295,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان سوم مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.2333076,\"y\":30.60552295,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2379975,
+     30.6150224
+    ]
+   },
+   "properties": {
+    "name": "مدرسه بزرگسالان شهیدان پست مخابرات",
+    "address": "خوزستان، بهبهان، کمربندی بهبهان - شیراز، پردیس اصلی، پردیس 3",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "مدرسه",
+    "category_id": "formal_school",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1711551236fc3757acb501c953418e23",
+    "poi_id": "poi_7827722",
+    "neshan_url": "https://neshan.org/maps/places/1711551236fc3757acb501c953418e23",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7827722",
+     "title": "مدرسه بزرگسالان شهیدان پست مخابرات",
+     "subtitle": "خوزستان، بهبهان، کمربندی بهبهان - شیراز، پردیس اصلی، پردیس 3",
+     "category": "place",
+     "type": "formal_school",
+     "location": {
+      "x": 50.23799745087531,
+      "y": 30.615022354023395
+     },
+     "zoom": 19,
+     "iconUri": "64/school.png",
+     "typeTitle": "مدرسه",
+     "crowdId": "1711551236fc3757acb501c953418e23",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/school.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مدرسه بزرگسالان شهیدان پست مخابرات\",\"crowdId\":\"1711551236fc3757acb501c953418e23\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.23799745087531,\"y\":30.615022354023395,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدرسه بزرگسالان شهیدان پست مخابرات\",\"location\":{\"x\":50.23799745087531,\"y\":30.615022354023395,\"valid\":true},\"crowdId\":\"1711551236fc3757acb501c953418e23\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدرسه بزرگسالان شهیدان پست مخابرات\",\"crowdId\":\"1711551236fc3757acb501c953418e23\",\"zoom\":19.0,\"location\":{\"x\":50.23799745087531,\"y\":30.615022354023395,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.2090894,
+     30.6113028
+    ]
+   },
+   "properties": {
+    "name": "تالار آریا",
+    "address": "خوزستان، شهرستان بهبهان، کمربندی راه و ترابری، مخابرات",
+    "address_city": null,
+    "county": "Behbahan",
+    "province": "خوزستان",
+    "category": "تالار پذیرایی",
+    "category_id": "wedding_venue",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "999cf850be92297ed0a4ce8ae8022034",
+    "poi_id": "poi_8541979",
+    "neshan_url": "https://neshan.org/maps/places/999cf850be92297ed0a4ce8ae8022034",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.728Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8541979",
+     "title": "تالار آریا",
+     "subtitle": "خوزستان، شهرستان بهبهان، کمربندی راه و ترابری، مخابرات",
+     "category": "place",
+     "type": "wedding_venue",
+     "location": {
+      "x": 50.20908936016257,
+      "y": 30.611302828381167
+     },
+     "zoom": 17.5,
+     "iconUri": "64/general.png",
+     "typeTitle": "تالار پذیرایی",
+     "crowdId": "999cf850be92297ed0a4ce8ae8022034",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"تالار آریا\",\"crowdId\":\"999cf850be92297ed0a4ce8ae8022034\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.20908936016257,\"y\":30.611302828381167,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تالار آریا\",\"location\":{\"x\":50.20908936016257,\"y\":30.611302828381167,\"valid\":true},\"crowdId\":\"999cf850be92297ed0a4ce8ae8022034\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تالار آریا\",\"crowdId\":\"999cf850be92297ed0a4ce8ae8022034\",\"zoom\":17.5,\"location\":{\"x\":50.20908936016257,\"y\":30.611302828381167,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

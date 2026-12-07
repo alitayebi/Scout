@@ -1,0 +1,347 @@
+{
+ "type": "FeatureCollection",
+ "name": "Kalat",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.841Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.4996497,
+     37.1331289
+    ]
+   },
+   "properties": {
+    "name": "مخابرات لایین نو",
+    "address": "خراسان رضوی، لایین نو، جاده کلات - درگز، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Kalat",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "276e26d0b44c796203ebe41cfe95130c",
+    "poi_id": "poi_7688342",
+    "neshan_url": "https://neshan.org/maps/places/276e26d0b44c796203ebe41cfe95130c",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7688342",
+     "title": "مخابرات لایین نو",
+     "subtitle": "خراسان رضوی، لایین نو، جاده کلات - درگز، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.49964965798062,
+      "y": 37.13312892470615
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "276e26d0b44c796203ebe41cfe95130c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات لایین نو\",\"crowdId\":\"276e26d0b44c796203ebe41cfe95130c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.49964965798062,\"y\":37.13312892470615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات لایین نو\",\"location\":{\"x\":59.49964965798062,\"y\":37.13312892470615,\"valid\":true},\"crowdId\":\"276e26d0b44c796203ebe41cfe95130c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات لایین نو\",\"crowdId\":\"276e26d0b44c796203ebe41cfe95130c\",\"zoom\":18.0,\"location\":{\"x\":59.49964965798062,\"y\":37.13312892470615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.7595277,
+     36.9955143
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، کلات نادری، بلوار امام رضا",
+    "address_city": null,
+    "county": "Kalat",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "aca18a82dfe9f9e8edc90d9cbfb42369",
+    "poi_id": "poi_15114",
+    "neshan_url": "https://neshan.org/maps/places/aca18a82dfe9f9e8edc90d9cbfb42369",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_15114",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، کلات نادری، بلوار امام رضا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.75952765488603,
+      "y": 36.99551429477911
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "aca18a82dfe9f9e8edc90d9cbfb42369",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"aca18a82dfe9f9e8edc90d9cbfb42369\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.75952765488603,\"y\":36.99551429477911,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":59.75952765488603,\"y\":36.99551429477911,\"valid\":true},\"crowdId\":\"aca18a82dfe9f9e8edc90d9cbfb42369\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"aca18a82dfe9f9e8edc90d9cbfb42369\",\"zoom\":18.0,\"location\":{\"x\":59.75952765488603,\"y\":36.99551429477911,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.9069864,
+     36.9343878
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، شهرستان کلات",
+    "address_city": null,
+    "county": "Kalat",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fcd0de871f8f64d234841e64b7d60af9",
+    "poi_id": "poi_7228105",
+    "neshan_url": "https://neshan.org/maps/places/fcd0de871f8f64d234841e64b7d60af9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.686Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7228105",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان کلات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.906986424053095,
+      "y": 36.93438778373559
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fcd0de871f8f64d234841e64b7d60af9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"fcd0de871f8f64d234841e64b7d60af9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.906986424053095,\"y\":36.93438778373559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":59.906986424053095,\"y\":36.93438778373559,\"valid\":true},\"crowdId\":\"fcd0de871f8f64d234841e64b7d60af9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"fcd0de871f8f64d234841e64b7d60af9\",\"zoom\":18.0,\"location\":{\"x\":59.906986424053095,\"y\":36.93438778373559,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "type": "FeatureCollection",
+ "name": "Mobarakeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.808Z",
+  "feature_count": 6
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5643798,
+     32.2678251
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات",
+    "address": "استان اصفهان، طالخونچه، سلمان فارسی",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8314cc84674f065b4387cde36b53c648",
+    "poi_id": "poi_767105",
+    "neshan_url": "https://neshan.org/maps/places/8314cc84674f065b4387cde36b53c648",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_767105",
+     "title": "مرکز مخابرات",
+     "subtitle": "استان اصفهان، طالخونچه، سلمان فارسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.56437982916349,
+      "y": 32.26782510761892
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8314cc84674f065b4387cde36b53c648",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات\",\"crowdId\":\"8314cc84674f065b4387cde36b53c648\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.56437982916349,\"y\":32.26782510761892}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات\",\"crowdId\":\"8314cc84674f065b4387cde36b53c648\",\"zoom\":18.0,\"location\":{\"x\":51.56437982916349,\"y\":32.26782510761892}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6611277,
+     32.4067205
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "استان اصفهان، ده سرخ، بلوار ایت الله ده سرخی، مخابرات",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56760252_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56760252_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "استان اصفهان، ده سرخ، بلوار ایت الله ده سرخی، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 51.661127697455264,
+      "y": 32.40672052680506
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":51.661127697455264,\"y\":32.40672052680506,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":51.661127697455264,\"y\":32.40672052680506,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":51.661127697455264,\"y\":32.40672052680506,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.6617068,
+     32.4064061
+    ]
+   },
+   "properties": {
+    "name": "مخابرات دهسرخ",
+    "address": "استان اصفهان، ده سرخ، بلوار ایت الله ده سرخی، مخابرات",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "3cdb50d946872da3d493dacc8c4afed5",
+    "poi_id": "poi_7332414",
+    "neshan_url": "https://neshan.org/maps/places/3cdb50d946872da3d493dacc8c4afed5",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.705Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7332414",
+     "title": "مخابرات دهسرخ",
+     "subtitle": "استان اصفهان، ده سرخ، بلوار ایت الله ده سرخی، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.661706833936485,
+      "y": 32.40640606351343
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3cdb50d946872da3d493dacc8c4afed5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات دهسرخ\",\"crowdId\":\"3cdb50d946872da3d493dacc8c4afed5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.661706833936485,\"y\":32.40640606351343,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات دهسرخ\",\"location\":{\"x\":51.661706833936485,\"y\":32.40640606351343,\"valid\":true},\"crowdId\":\"3cdb50d946872da3d493dacc8c4afed5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات دهسرخ\",\"crowdId\":\"3cdb50d946872da3d493dacc8c4afed5\",\"zoom\":18.0,\"location\":{\"x\":51.661706833936485,\"y\":32.40640606351343,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4683418,
+     32.3623849
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات صفائیه",
+    "address": "استان اصفهان، مبارکه، رسالت، خواجه عبدالله انصاری",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "322c748565e4ea3c0a7c852f3c998cb9",
+    "poi_id": "poi_1242960",
+    "neshan_url": "https://neshan.org/maps/places/322c748565e4ea3c0a7c852f3c998cb9",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1242960",
+     "title": "مرکز مخابرات صفائیه",
+     "subtitle": "استان اصفهان، مبارکه، رسالت، خواجه عبدالله انصاری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.468341814890785,
+      "y": 32.362384902260615
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "322c748565e4ea3c0a7c852f3c998cb9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات صفائیه\",\"crowdId\":\"322c748565e4ea3c0a7c852f3c998cb9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.468341814890785,\"y\":32.362384902260615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات صفائیه\",\"location\":{\"x\":51.468341814890785,\"y\":32.362384902260615,\"valid\":true},\"crowdId\":\"322c748565e4ea3c0a7c852f3c998cb9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات صفائیه\",\"crowdId\":\"322c748565e4ea3c0a7c852f3c998cb9\",\"zoom\":18.0,\"location\":{\"x\":51.468341814890785,\"y\":32.362384902260615,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.500132,
+     32.3473228
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات منطقه مبارکه",
+    "address": "استان اصفهان، مبارکه، سلمان شمالی",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "15870175606b62403fb0451faa556a66",
+    "poi_id": "poi_541888",
+    "neshan_url": "https://neshan.org/maps/places/15870175606b62403fb0451faa556a66",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_541888",
+     "title": "اداره مخابرات منطقه مبارکه",
+     "subtitle": "استان اصفهان، مبارکه، سلمان شمالی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.50013200048746,
+      "y": 32.34732275056883
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "15870175606b62403fb0451faa556a66",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات منطقه مبارکه\",\"crowdId\":\"15870175606b62403fb0451faa556a66\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.50013200048746,\"y\":32.34732275056883}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات منطقه مبارکه\",\"location\":{\"x\":51.50013200048746,\"y\":32.34732275056883},\"crowdId\":\"15870175606b62403fb0451faa556a66\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات منطقه مبارکه\",\"crowdId\":\"15870175606b62403fb0451faa556a66\",\"zoom\":18.0,\"location\":{\"x\":51.50013200048746,\"y\":32.34732275056883}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.4996806,
+     32.1985492
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر مجلسی",
+    "address": "استان اصفهان، شهرستان مبارکه، ارم مرکزی، ولایت",
+    "address_city": null,
+    "county": "Mobarakeh",
+    "province": "اصفهان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "dba7537784b6b6aa2682a0d3481c7ffe",
+    "poi_id": "poi_6796088",
+    "neshan_url": "https://neshan.org/maps/places/dba7537784b6b6aa2682a0d3481c7ffe",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6796088",
+     "title": "مخابرات شهر مجلسی",
+     "subtitle": "استان اصفهان، شهرستان مبارکه، ارم مرکزی، ولایت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.49968063485871,
+      "y": 32.19854923969486
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "dba7537784b6b6aa2682a0d3481c7ffe",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر مجلسی\",\"crowdId\":\"dba7537784b6b6aa2682a0d3481c7ffe\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.49968063485871,\"y\":32.19854923969486}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر مجلسی\",\"crowdId\":\"dba7537784b6b6aa2682a0d3481c7ffe\",\"zoom\":18.0,\"location\":{\"x\":51.49968063485871,\"y\":32.19854923969486}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

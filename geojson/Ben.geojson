@@ -1,0 +1,454 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ben",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.831Z",
+  "feature_count": 4
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7395496,
+     32.5410672
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهار محال و بختیاری، بن، بسیج، ولی عصر",
+    "address_city": null,
+    "county": "Ben",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0fba1d7a3ae397e0768c6269ee55024a",
+    "poi_id": "poi_1574840",
+    "neshan_url": "https://neshan.org/maps/places/0fba1d7a3ae397e0768c6269ee55024a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1574840",
+     "title": "مخابرات",
+     "subtitle": "چهار محال و بختیاری، بن، بسیج، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.73954955980069,
+      "y": 32.54106721755118
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0fba1d7a3ae397e0768c6269ee55024a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0fba1d7a3ae397e0768c6269ee55024a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.73954955980069,\"y\":32.54106721755118,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.73954955980069,\"y\":32.54106721755118,\"valid\":true},\"crowdId\":\"0fba1d7a3ae397e0768c6269ee55024a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0fba1d7a3ae397e0768c6269ee55024a\",\"zoom\":18.0,\"location\":{\"x\":50.73954955980069,\"y\":32.54106721755118,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7487017,
+     32.5407
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "چهار محال و بختیاری، بن، مالیات، نورالشهدا، نور الشهداء",
+    "address_city": null,
+    "county": "Ben",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "7ce6525dc80ca508526fa7b1d4293ff4",
+    "poi_id": "poi_8546440",
+    "neshan_url": "https://neshan.org/maps/places/7ce6525dc80ca508526fa7b1d4293ff4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8546440",
+     "title": "مخابرات",
+     "subtitle": "چهار محال و بختیاری، بن، مالیات، نورالشهدا، نور الشهداء",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.74870166514732,
+      "y": 32.54069999710392
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "7ce6525dc80ca508526fa7b1d4293ff4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"7ce6525dc80ca508526fa7b1d4293ff4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.74870166514732,\"y\":32.54069999710392,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":50.74870166514732,\"y\":32.54069999710392,\"valid\":true},\"crowdId\":\"7ce6525dc80ca508526fa7b1d4293ff4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"7ce6525dc80ca508526fa7b1d4293ff4\",\"zoom\":18.0,\"location\":{\"x\":50.74870166514732,\"y\":32.54069999710392,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7643153,
+     32.4758208
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات و پست وردنجان",
+    "address": "چهار محال و بختیاری، وردنجان، بلوار شهدا وردنجان",
+    "address_city": null,
+    "county": "Ben",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره پست",
+    "category_id": "post_office",
+    "category_group": "place",
+    "phone": "+983833742000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1436dd7565c1e715dbfafdc9ea5daf5a",
+    "poi_id": "poi_211890",
+    "neshan_url": "https://neshan.org/maps/places/1436dd7565c1e715dbfafdc9ea5daf5a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.703Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_211890",
+     "title": "مرکز مخابرات و پست وردنجان",
+     "subtitle": "چهار محال و بختیاری، وردنجان، بلوار شهدا وردنجان",
+     "category": "place",
+     "type": "post_office",
+     "location": {
+      "x": 50.7643153,
+      "y": 32.47582080000001
+     },
+     "zoom": 18,
+     "iconUri": "64/post.png",
+     "typeTitle": "اداره پست",
+     "crowdId": "1436dd7565c1e715dbfafdc9ea5daf5a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/post.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات و پست وردنجان\",\"crowdId\":\"1436dd7565c1e715dbfafdc9ea5daf5a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.7643153,\"y\":32.47582080000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+983833742000\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست وردنجان\",\"location\":{\"x\":50.7643153,\"y\":32.47582080000001,\"valid\":true},\"crowdId\":\"1436dd7565c1e715dbfafdc9ea5daf5a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات و پست وردنجان\",\"crowdId\":\"1436dd7565c1e715dbfafdc9ea5daf5a\",\"zoom\":18.0,\"location\":{\"x\":50.7643153,\"y\":32.47582080000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7261428,
+     32.6685335
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات یان چشمه",
+    "address": "چهارمحال و بختیاری، یان چشمه، جاده یان چشمه - بن، شهید دریاقلی سورانی",
+    "address_city": null,
+    "county": "Ben",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "cfb9e44579087bd663497682a86081a5",
+    "poi_id": "poi_7250563",
+    "neshan_url": "https://neshan.org/maps/places/cfb9e44579087bd663497682a86081a5",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7250563",
+     "title": "اداره مخابرات یان چشمه",
+     "subtitle": "چهارمحال و بختیاری، یان چشمه، جاده یان چشمه - بن، شهید دریاقلی سورانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.72614277325051,
+      "y": 32.66853349213958
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cfb9e44579087bd663497682a86081a5",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات یان چشمه\",\"crowdId\":\"cfb9e44579087bd663497682a86081a5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.72614277325051,\"y\":32.66853349213958}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات یان چشمه\",\"crowdId\":\"cfb9e44579087bd663497682a86081a5\",\"zoom\":18.0,\"location\":{\"x\":50.72614277325051,\"y\":32.66853349213958}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,778 @@
+{
+ "type": "FeatureCollection",
+ "name": "Bonab",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.797Z",
+  "feature_count": 7
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.054492,
+     37.3412632
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "اذربایجان شرقی، بناب، امام خمینی",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "6ad077425da95ecdc6f2644801727976",
+    "poi_id": "poi_1410625",
+    "neshan_url": "https://neshan.org/maps/places/6ad077425da95ecdc6f2644801727976",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1410625",
+     "title": "اداره مخابرات",
+     "subtitle": "اذربایجان شرقی، بناب، امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.054491997842696,
+      "y": 37.3412631592301
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6ad077425da95ecdc6f2644801727976",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"6ad077425da95ecdc6f2644801727976\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.054491997842696,\"y\":37.3412631592301,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":46.054491997842696,\"y\":37.3412631592301,\"valid\":true},\"crowdId\":\"6ad077425da95ecdc6f2644801727976\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"6ad077425da95ecdc6f2644801727976\",\"zoom\":18.0,\"location\":{\"x\":46.054491997842696,\"y\":37.3412631592301,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1040826,
+     37.3228817
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، شهرستان بناب، بلوار اذربایجان، مخابرات",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56754791_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56754791_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان بناب، بلوار اذربایجان، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.104082612674546,
+      "y": 37.322881651894185
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.104082612674546,\"y\":37.322881651894185,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.104082612674546,\"y\":37.322881651894185,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.104082612674546,\"y\":37.322881651894185,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.1441883,
+     37.3097445
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان شرقی، خوشه مهر، خوشه مهر، مخابرات",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56739913_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56739913_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان شرقی، خوشه مهر، خوشه مهر، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 46.144188320851875,
+      "y": 37.30974445304235
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.144188320851875,\"y\":37.30974445304235,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":46.144188320851875,\"y\":37.30974445304235,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.144188320851875,\"y\":37.30974445304235,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0713786,
+     37.3654896
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، شهرستان بناب، بلوار ولی عصر",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d83b8155541b5345b28084ce319b3ac2",
+    "poi_id": "poi_5910068",
+    "neshan_url": "https://neshan.org/maps/places/d83b8155541b5345b28084ce319b3ac2",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5910068",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، شهرستان بناب، بلوار ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 46.071378606512305,
+      "y": 37.36548962244738
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d83b8155541b5345b28084ce319b3ac2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"d83b8155541b5345b28084ce319b3ac2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.071378606512305,\"y\":37.36548962244738,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.071378606512305,\"y\":37.36548962244738,\"valid\":true},\"crowdId\":\"d83b8155541b5345b28084ce319b3ac2\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"d83b8155541b5345b28084ce319b3ac2\",\"zoom\":18.0,\"location\":{\"x\":46.071378606512305,\"y\":37.36548962244738,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0543359,
+     37.341458
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "اذربایجان شرقی، بناب، امام خمینی، مخابرات",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "خیابان",
+    "category_id": "service",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56644046_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56644046_0",
+     "title": "مخابرات",
+     "subtitle": "اذربایجان شرقی، بناب، امام خمینی، مخابرات",
+     "category": "municipal",
+     "type": "service",
+     "location": {
+      "x": 46.05433585,
+      "y": 37.34145805
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":46.05433585,\"y\":37.34145805,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات\",\"location\":{\"x\":46.05433585,\"y\":37.34145805,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":46.05433585,\"y\":37.34145805,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.0638273,
+     37.3455235
+    ]
+   },
+   "properties": {
+    "name": "میدان مخابرات",
+    "address": "اذربایجان شرقی، بناب، میدان مخابرات",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "میدان",
+    "category_id": "town_square",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "40dba8c5178dbee34da17d19a39429fc",
+    "poi_id": "poi_1247686",
+    "neshan_url": "https://neshan.org/maps/places/40dba8c5178dbee34da17d19a39429fc",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1247686",
+     "title": "میدان مخابرات",
+     "subtitle": "اذربایجان شرقی، بناب، میدان مخابرات",
+     "category": "place",
+     "type": "town_square",
+     "location": {
+      "x": 46.06382734191938,
+      "y": 37.345523454513554
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "میدان",
+     "crowdId": "40dba8c5178dbee34da17d19a39429fc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"میدان مخابرات\",\"crowdId\":\"40dba8c5178dbee34da17d19a39429fc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.06382734191938,\"y\":37.345523454513554,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"location\":{\"x\":46.06382734191938,\"y\":37.345523454513554,\"valid\":true},\"crowdId\":\"40dba8c5178dbee34da17d19a39429fc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"میدان مخابرات\",\"crowdId\":\"40dba8c5178dbee34da17d19a39429fc\",\"zoom\":18.0,\"location\":{\"x\":46.06382734191938,\"y\":37.345523454513554,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     46.11502,
+     37.3714724
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روشت بزرگ",
+    "address": "اذربایجان شرقی، شهرستان بناب، جاده بناب - روشت بزرگ، صنوبر 1",
+    "address_city": null,
+    "county": "Bonab",
+    "province": "آذربایجان شرقی",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ead44ff7cf57fbcc4587d1e7d6f6926d",
+    "poi_id": "poi_5916831",
+    "neshan_url": "https://neshan.org/maps/places/ead44ff7cf57fbcc4587d1e7d6f6926d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.708Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5916831",
+     "title": "مرکز مخابرات روشت بزرگ",
+     "subtitle": "اذربایجان شرقی، شهرستان بناب، جاده بناب - روشت بزرگ، صنوبر 1",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 46.115020019664435,
+      "y": 37.37147235656054
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "ead44ff7cf57fbcc4587d1e7d6f6926d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روشت بزرگ\",\"crowdId\":\"ead44ff7cf57fbcc4587d1e7d6f6926d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":46.115020019664435,\"y\":37.37147235656054,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات روشت بزرگ\",\"location\":{\"x\":46.115020019664435,\"y\":37.37147235656054,\"valid\":true},\"crowdId\":\"ead44ff7cf57fbcc4587d1e7d6f6926d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روشت بزرگ\",\"crowdId\":\"ead44ff7cf57fbcc4587d1e7d6f6926d\",\"zoom\":18.0,\"location\":{\"x\":46.115020019664435,\"y\":37.37147235656054,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

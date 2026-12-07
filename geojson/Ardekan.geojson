@@ -1,0 +1,398 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ardekan",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.837Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.6311858,
+     32.4399757
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات عقدا",
+    "address": "استان یزد، عقدا، جاده ندوشن - عقدا، خواجه نصیر الدین طوسی",
+    "address_city": null,
+    "county": "Ardekan",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "03532282222",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4dd4367b211d144680ca9c6211d1d127",
+    "poi_id": "poi_6422951",
+    "neshan_url": "https://neshan.org/maps/places/4dd4367b211d144680ca9c6211d1d127",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.673Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6422951",
+     "title": "اداره مخابرات عقدا",
+     "subtitle": "استان یزد، عقدا، جاده ندوشن - عقدا، خواجه نصیر الدین طوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.63118576156822,
+      "y": 32.439975668485225
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4dd4367b211d144680ca9c6211d1d127",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات عقدا\",\"crowdId\":\"4dd4367b211d144680ca9c6211d1d127\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.63118576156822,\"y\":32.439975668485225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03532282222\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات عقدا\",\"location\":{\"x\":53.63118576156822,\"y\":32.439975668485225,\"valid\":true},\"crowdId\":\"4dd4367b211d144680ca9c6211d1d127\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات عقدا\",\"crowdId\":\"4dd4367b211d144680ca9c6211d1d127\",\"zoom\":18.0,\"location\":{\"x\":53.63118576156822,\"y\":32.439975668485225,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.0285886,
+     32.3143108
+    ]
+   },
+   "properties": {
+    "name": "دفتر فروش و پشتیبان فنی اینترنت شرکت مخابرات اردکان",
+    "address": "استان یزد، اردکان، امام خمینی، قومی",
+    "address_city": null,
+    "county": "Ardekan",
+    "province": "یزد",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "03532239490",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/10a/705916_2366269_Thumbnail.jpeg"
+    ],
+    "hash_id": "10ac1d0f1517462966aaa0223600042d",
+    "poi_id": "poi_6359347",
+    "neshan_url": "https://neshan.org/maps/places/10ac1d0f1517462966aaa0223600042d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6359347",
+     "title": "دفتر فروش و پشتیبان فنی اینترنت شرکت مخابرات اردکان",
+     "subtitle": "استان یزد، اردکان، امام خمینی، قومی",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 54.02858855920051,
+      "y": 32.3143107620655
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "10ac1d0f1517462966aaa0223600042d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/10a/705916_2366269_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دفتر فروش و پشتیبان فنی اینترنت شرکت مخابرات اردکان\",\"crowdId\":\"10ac1d0f1517462966aaa0223600042d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.02858855920051,\"y\":32.3143107620655,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03532239490\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر فروش و پشتیبان فنی اینترنت شرکت مخابرات اردکان\",\"location\":{\"x\":54.02858855920051,\"y\":32.3143107620655,\"valid\":true},\"crowdId\":\"10ac1d0f1517462966aaa0223600042d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر فروش و پشتیبان فنی اینترنت شرکت مخابرات اردکان\",\"crowdId\":\"10ac1d0f1517462966aaa0223600042d\",\"zoom\":20.0,\"location\":{\"x\":54.02858855920051,\"y\":32.3143107620655,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.8634066,
+     33.0805174
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات حاجی آباد زرین",
+    "address": "استان یزد، شهرستان اردکان، بخش خرانق، جاده زرین - بیاضه، بیاضه",
+    "address_city": null,
+    "county": "Ardekan",
+    "province": "یزد",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0aacaa90e5f27ace4591d6a64de537b9",
+    "poi_id": "poi_7985234",
+    "neshan_url": "https://neshan.org/maps/places/0aacaa90e5f27ace4591d6a64de537b9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7985234",
+     "title": "مرکز مخابرات حاجی آباد زرین",
+     "subtitle": "استان یزد، شهرستان اردکان، بخش خرانق، جاده زرین - بیاضه، بیاضه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.863406636756096,
+      "y": 33.08051741993674
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0aacaa90e5f27ace4591d6a64de537b9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات حاجی آباد زرین\",\"crowdId\":\"0aacaa90e5f27ace4591d6a64de537b9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.863406636756096,\"y\":33.08051741993674,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات حاجی آباد زرین\",\"location\":{\"x\":54.863406636756096,\"y\":33.08051741993674,\"valid\":true},\"crowdId\":\"0aacaa90e5f27ace4591d6a64de537b9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات حاجی آباد زرین\",\"crowdId\":\"0aacaa90e5f27ace4591d6a64de537b9\",\"zoom\":18.0,\"location\":{\"x\":54.863406636756096,\"y\":33.08051741993674,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

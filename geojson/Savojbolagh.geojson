@@ -1,0 +1,2912 @@
+{
+ "type": "FeatureCollection",
+ "name": "Savojbolagh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.760Z",
+  "feature_count": 25
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.938915,
+     35.9534728
+    ]
+   },
+   "properties": {
+    "name": "مخابرات برغان",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، روستای برغان، برغان - کردان، راسته بازار، گلزار، میدان کیا",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "9f2b75a1fca9c4394b164f229f53b949",
+    "poi_id": "poi_2156520",
+    "neshan_url": "https://neshan.org/maps/places/9f2b75a1fca9c4394b164f229f53b949",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.645Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_2156520",
+     "title": "مخابرات برغان",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، روستای برغان، برغان - کردان، راسته بازار، گلزار، میدان کیا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.938914999999994,
+      "y": 35.95347279999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9f2b75a1fca9c4394b164f229f53b949",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات برغان\",\"crowdId\":\"9f2b75a1fca9c4394b164f229f53b949\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.938914999999994,\"y\":35.95347279999999,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات برغان\",\"location\":{\"x\":50.938914999999994,\"y\":35.95347279999999,\"valid\":true},\"crowdId\":\"9f2b75a1fca9c4394b164f229f53b949\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات برغان\",\"crowdId\":\"9f2b75a1fca9c4394b164f229f53b949\",\"zoom\":18.0,\"location\":{\"x\":50.938914999999994,\"y\":35.95347279999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8280969,
+     35.986718
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57085485_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57085485_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.82809691223644,
+      "y": 35.986718042308134
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.82809691223644,\"y\":35.986718042308134,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.82809691223644,\"y\":35.986718042308134,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.82809691223644,\"y\":35.986718042308134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7739188,
+     35.9083788
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات سیف آباد",
+    "address": "البرز، گلسار، قزوین، بلوار شهدای مدافع حرم",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "1c04c9f65c0879f518b4bcd700321754",
+    "poi_id": "poi_1169497",
+    "neshan_url": "https://neshan.org/maps/places/1c04c9f65c0879f518b4bcd700321754",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1169497",
+     "title": "اداره مخابرات سیف آباد",
+     "subtitle": "البرز، گلسار، قزوین، بلوار شهدای مدافع حرم",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.7739188169524,
+      "y": 35.9083788080931
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1c04c9f65c0879f518b4bcd700321754",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات سیف آباد\",\"crowdId\":\"1c04c9f65c0879f518b4bcd700321754\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.7739188169524,\"y\":35.9083788080931,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات سیف آباد\",\"location\":{\"x\":50.7739188169524,\"y\":35.9083788080931,\"valid\":true},\"crowdId\":\"1c04c9f65c0879f518b4bcd700321754\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات سیف آباد\",\"crowdId\":\"1c04c9f65c0879f518b4bcd700321754\",\"zoom\":18.0,\"location\":{\"x\":50.7739188169524,\"y\":35.9083788080931,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8420407,
+     36.0224992
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات ولیان",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، ولی عصر",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/5cc/51397_110500_Thumbnail.jpeg"
+    ],
+    "hash_id": "5cc4a9595de47c64df6d1c5f2b285590",
+    "poi_id": "poi_1182723",
+    "neshan_url": "https://neshan.org/maps/places/5cc4a9595de47c64df6d1c5f2b285590",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.647Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1182723",
+     "title": "مرکز مخابرات ولیان",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، ولی عصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.842040700000005,
+      "y": 36.0224992
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5cc4a9595de47c64df6d1c5f2b285590",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5cc/51397_110500_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات ولیان\",\"crowdId\":\"5cc4a9595de47c64df6d1c5f2b285590\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.842040700000005,\"y\":36.0224992,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیان\",\"location\":{\"x\":50.842040700000005,\"y\":36.0224992,\"valid\":true},\"crowdId\":\"5cc4a9595de47c64df6d1c5f2b285590\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات ولیان\",\"crowdId\":\"5cc4a9595de47c64df6d1c5f2b285590\",\"zoom\":18.0,\"location\":{\"x\":50.842040700000005,\"y\":36.0224992,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.873493,
+     35.8170212
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "البرز، کرج، بلوار پیام، امیریان، مخابرات (شهرک سهرابیه)",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57003672_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57003672_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "البرز، کرج، بلوار پیام، امیریان، مخابرات (شهرک سهرابیه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.87349298512094,
+      "y": 35.81702119149697
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.87349298512094,\"y\":35.81702119149697,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":50.87349298512094,\"y\":35.81702119149697,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":50.87349298512094,\"y\":35.81702119149697,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7901298,
+     35.9534344
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چندار",
+    "address": "البرز، کوهسار، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "961acd84676fd4bfd1294864512ebcd8",
+    "poi_id": "poi_7166221",
+    "neshan_url": "https://neshan.org/maps/places/961acd84676fd4bfd1294864512ebcd8",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7166221",
+     "title": "مخابرات چندار",
+     "subtitle": "البرز، کوهسار، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.790129836465475,
+      "y": 35.953434391285846
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "961acd84676fd4bfd1294864512ebcd8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چندار\",\"crowdId\":\"961acd84676fd4bfd1294864512ebcd8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.790129836465475,\"y\":35.953434391285846,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات چندار\",\"location\":{\"x\":50.790129836465475,\"y\":35.953434391285846,\"valid\":true},\"crowdId\":\"961acd84676fd4bfd1294864512ebcd8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چندار\",\"crowdId\":\"961acd84676fd4bfd1294864512ebcd8\",\"zoom\":18.0,\"location\":{\"x\":50.790129836465475,\"y\":35.953434391285846,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7828844,
+     36.019615
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات آردهه",
+    "address": "البرز، شهرستان ساوجبلاغ، جاده طالقان - هشتگرد، جاده اردهه",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/c89/51373_110455_Thumbnail.jpeg"
+    ],
+    "hash_id": "c89d7d739c120c07ade9dbcd89fa557a",
+    "poi_id": "poi_1182696",
+    "neshan_url": "https://neshan.org/maps/places/c89d7d739c120c07ade9dbcd89fa557a",
+    "matched_terms": [
+     "مخابرات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.648Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1182696",
+     "title": "مرکز مخابرات آردهه",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، جاده طالقان - هشتگرد، جاده اردهه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.78288437413674,
+      "y": 36.01961504634423
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c89d7d739c120c07ade9dbcd89fa557a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c89/51373_110455_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات آردهه\",\"crowdId\":\"c89d7d739c120c07ade9dbcd89fa557a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.78288437413674,\"y\":36.01961504634423,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات آردهه\",\"location\":{\"x\":50.78288437413674,\"y\":36.01961504634423,\"valid\":true},\"crowdId\":\"c89d7d739c120c07ade9dbcd89fa557a\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات آردهه\",\"crowdId\":\"c89d7d739c120c07ade9dbcd89fa557a\",\"zoom\":18.0,\"location\":{\"x\":50.78288437413674,\"y\":36.01961504634423,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8288602,
+     35.985981
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات خوروین",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/775/51386_110483_Thumbnail.jpeg"
+    ],
+    "hash_id": "775d36791eba688c4fc17e918d13bb19",
+    "poi_id": "poi_1182713",
+    "neshan_url": "https://neshan.org/maps/places/775d36791eba688c4fc17e918d13bb19",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1182713",
+     "title": "مرکز مخابرات خوروین",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.82886023616338,
+      "y": 35.985981026126936
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "775d36791eba688c4fc17e918d13bb19",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/775/51386_110483_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات خوروین\",\"crowdId\":\"775d36791eba688c4fc17e918d13bb19\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.82886023616338,\"y\":35.985981026126936,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات خوروین\",\"location\":{\"x\":50.82886023616338,\"y\":35.985981026126936,\"valid\":true},\"crowdId\":\"775d36791eba688c4fc17e918d13bb19\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات خوروین\",\"crowdId\":\"775d36791eba688c4fc17e918d13bb19\",\"zoom\":18.0,\"location\":{\"x\":50.82886023616338,\"y\":35.985981026126936,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8345339,
+     35.9937672
+    ]
+   },
+   "properties": {
+    "name": "شهرک ویلایی طاعتی",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "شهرک مسکونی",
+    "category_id": "residential_zone",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d2d20d35e0fe0dc7b212b3ba1848442",
+    "poi_id": "poi_1760980",
+    "neshan_url": "https://neshan.org/maps/places/0d2d20d35e0fe0dc7b212b3ba1848442",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1760980",
+     "title": "شهرک ویلایی طاعتی",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "residential_zone",
+     "location": {
+      "x": 50.83453393058743,
+      "y": 35.993767199318434
+     },
+     "zoom": 19,
+     "iconUri": "64/general.png",
+     "typeTitle": "شهرک مسکونی",
+     "crowdId": "0d2d20d35e0fe0dc7b212b3ba1848442",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"شهرک ویلایی طاعتی\",\"crowdId\":\"0d2d20d35e0fe0dc7b212b3ba1848442\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83453393058743,\"y\":35.993767199318434,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهرک ویلایی طاعتی\",\"location\":{\"x\":50.83453393058743,\"y\":35.993767199318434,\"valid\":true},\"crowdId\":\"0d2d20d35e0fe0dc7b212b3ba1848442\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهرک ویلایی طاعتی\",\"crowdId\":\"0d2d20d35e0fe0dc7b212b3ba1848442\",\"zoom\":19.0,\"location\":{\"x\":50.83453393058743,\"y\":35.993767199318434,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8339913,
+     36.0048191
+    ]
+   },
+   "properties": {
+    "name": "پیرایش سید",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات، المارستان",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "آرایشگاه",
+    "category_id": "hair_care",
+    "category_group": "place",
+    "phone": "09193670659",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/f04/2049160_8839435_Thumbnail.jpeg"
+    ],
+    "hash_id": "f04a60e52655534f624420f8c1fa5ed8",
+    "poi_id": "poi_7496389",
+    "neshan_url": "https://neshan.org/maps/places/f04a60e52655534f624420f8c1fa5ed8",
+    "matched_terms": [
+     "مخابارات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7496389",
+     "title": "پیرایش سید",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات، المارستان",
+     "category": "place",
+     "type": "hair_care",
+     "location": {
+      "x": 50.83399125568608,
+      "y": 36.004819129521564
+     },
+     "zoom": 19,
+     "iconUri": "64/barber.png",
+     "typeTitle": "آرایشگاه",
+     "crowdId": "f04a60e52655534f624420f8c1fa5ed8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/barber.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/f04/2049160_8839435_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"پیرایش سید\",\"crowdId\":\"f04a60e52655534f624420f8c1fa5ed8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83399125568608,\"y\":36.004819129521564,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09193670659\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پیرایش سید\",\"location\":{\"x\":50.83399125568608,\"y\":36.004819129521564,\"valid\":true},\"crowdId\":\"f04a60e52655534f624420f8c1fa5ed8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پیرایش سید\",\"crowdId\":\"f04a60e52655534f624420f8c1fa5ed8\",\"zoom\":19.0,\"location\":{\"x\":50.83399125568608,\"y\":36.004819129521564,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8321876,
+     36.0026634
+    ]
+   },
+   "properties": {
+    "name": "سفره خانه سنتی",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e7c16313d49d7f0601b73d1ee29b54cd",
+    "poi_id": "poi_364784",
+    "neshan_url": "https://neshan.org/maps/places/e7c16313d49d7f0601b73d1ee29b54cd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_364784",
+     "title": "سفره خانه سنتی",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 50.8321876,
+      "y": 36.0026634
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "e7c16313d49d7f0601b73d1ee29b54cd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سفره خانه سنتی\",\"crowdId\":\"e7c16313d49d7f0601b73d1ee29b54cd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.8321876,\"y\":36.0026634,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سفره خانه سنتی\",\"location\":{\"x\":50.8321876,\"y\":36.0026634,\"valid\":true},\"crowdId\":\"e7c16313d49d7f0601b73d1ee29b54cd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سفره خانه سنتی\",\"crowdId\":\"e7c16313d49d7f0601b73d1ee29b54cd\",\"zoom\":17.5,\"location\":{\"x\":50.8321876,\"y\":36.0026634,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8360047,
+     36.0046488
+    ]
+   },
+   "properties": {
+    "name": "گلزار شهدا",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "آرامستان",
+    "category_id": "cemetery",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.6,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/3a0/1150175_4378995_Thumbnail.jpeg"
+    ],
+    "hash_id": "3a0a741111d7e68c0048102cbaef91a0",
+    "poi_id": "poi_6066153",
+    "neshan_url": "https://neshan.org/maps/places/3a0a741111d7e68c0048102cbaef91a0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6066153",
+     "title": "گلزار شهدا",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "cemetery",
+     "location": {
+      "x": 50.83600472935257,
+      "y": 36.00464875498518
+     },
+     "zoom": 15,
+     "iconUri": "64/cemetery.png",
+     "typeTitle": "آرامستان",
+     "crowdId": "3a0a741111d7e68c0048102cbaef91a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/cemetery.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.6,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3a0/1150175_4378995_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"گلزار شهدا\",\"crowdId\":\"3a0a741111d7e68c0048102cbaef91a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83600472935257,\"y\":36.00464875498518,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"گلزار شهدا\",\"location\":{\"x\":50.83600472935257,\"y\":36.00464875498518,\"valid\":true},\"crowdId\":\"3a0a741111d7e68c0048102cbaef91a0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"گلزار شهدا\",\"crowdId\":\"3a0a741111d7e68c0048102cbaef91a0\",\"zoom\":15.0,\"location\":{\"x\":50.83600472935257,\"y\":36.00464875498518,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8273733,
+     35.9912257
+    ]
+   },
+   "properties": {
+    "name": "پارک جنگلی آجین دوجین",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "پارک آبی",
+    "category_id": "water_park",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.7,
+    "votes": "7 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/894/4728640_19034758_Thumbnail.jpeg"
+    ],
+    "hash_id": "89472ac56ac4f5a56cd8f1e6464967a0",
+    "poi_id": "poi_5770971",
+    "neshan_url": "https://neshan.org/maps/places/89472ac56ac4f5a56cd8f1e6464967a0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5770971",
+     "title": "پارک جنگلی آجین دوجین",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "water_park",
+     "location": {
+      "x": 50.827373313396464,
+      "y": 35.99122572589387
+     },
+     "zoom": 15,
+     "iconUri": "64/water_park.png",
+     "typeTitle": "پارک آبی",
+     "crowdId": "89472ac56ac4f5a56cd8f1e6464967a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/water_park.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.7,
+      "vote": "7 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/894/4728640_19034758_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"پارک جنگلی آجین دوجین\",\"crowdId\":\"89472ac56ac4f5a56cd8f1e6464967a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.827373313396464,\"y\":35.99122572589387,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارک جنگلی آجین دوجین\",\"location\":{\"x\":50.827373313396464,\"y\":35.99122572589387,\"valid\":true},\"crowdId\":\"89472ac56ac4f5a56cd8f1e6464967a0\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارک جنگلی آجین دوجین\",\"crowdId\":\"89472ac56ac4f5a56cd8f1e6464967a0\",\"zoom\":15.0,\"location\":{\"x\":50.827373313396464,\"y\":35.99122572589387,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8338884,
+     36.0009841
+    ]
+   },
+   "properties": {
+    "name": "پست بانک (باجه کوشک زر- 53972)",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "بانک",
+    "category_id": "bank",
+    "category_group": "place",
+    "phone": "02644666414",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8e876cb217ed8d5f393f8bc70c549a35",
+    "poi_id": "poi_8363145",
+    "neshan_url": "https://neshan.org/maps/places/8e876cb217ed8d5f393f8bc70c549a35",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8363145",
+     "title": "پست بانک (باجه کوشک زر- 53972)",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "bank",
+     "location": {
+      "x": 50.83388836,
+      "y": 36.000984130000006
+     },
+     "zoom": 18,
+     "iconUri": "64/bank.png",
+     "typeTitle": "بانک",
+     "crowdId": "8e876cb217ed8d5f393f8bc70c549a35",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/bank.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پست بانک (باجه کوشک زر- 53972)\",\"crowdId\":\"8e876cb217ed8d5f393f8bc70c549a35\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83388836,\"y\":36.000984130000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02644666414\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پست بانک (باجه کوشک زر- 53972)\",\"location\":{\"x\":50.83388836,\"y\":36.000984130000006,\"valid\":true},\"crowdId\":\"8e876cb217ed8d5f393f8bc70c549a35\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پست بانک (باجه کوشک زر- 53972)\",\"crowdId\":\"8e876cb217ed8d5f393f8bc70c549a35\",\"zoom\":18.0,\"location\":{\"x\":50.83388836,\"y\":36.000984130000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED",
+     "claimInfo": {
+      "verifyIconUrl": "https://static.neshanmap.ir/infobox/icons/verify-icon.png"
+     }
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8315725,
+     35.995866
+    ]
+   },
+   "properties": {
+    "name": "دامپروری طاعتی زاده",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "مرتبط با کشاورزی و دامداری",
+    "category_id": "agriculture",
+    "category_group": "place",
+    "phone": "02644543334",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e1c/2415806_10767050_Thumbnail.jpeg"
+    ],
+    "hash_id": "e1c297c51646b4baee0f6bc01c6ff4d7",
+    "poi_id": "poi_6899219",
+    "neshan_url": "https://neshan.org/maps/places/e1c297c51646b4baee0f6bc01c6ff4d7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6899219",
+     "title": "دامپروری طاعتی زاده",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "agriculture",
+     "location": {
+      "x": 50.83157251158153,
+      "y": 35.99586602845532
+     },
+     "zoom": 20,
+     "iconUri": "64/agriculture.png",
+     "typeTitle": "مرتبط با کشاورزی و دامداری",
+     "crowdId": "e1c297c51646b4baee0f6bc01c6ff4d7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/agriculture.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e1c/2415806_10767050_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"دامپروری طاعتی زاده\",\"crowdId\":\"e1c297c51646b4baee0f6bc01c6ff4d7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83157251158153,\"y\":35.99586602845532,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02644543334\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دامپروری طاعتی زاده\",\"location\":{\"x\":50.83157251158153,\"y\":35.99586602845532,\"valid\":true},\"crowdId\":\"e1c297c51646b4baee0f6bc01c6ff4d7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دامپروری طاعتی زاده\",\"crowdId\":\"e1c297c51646b4baee0f6bc01c6ff4d7\",\"zoom\":20.0,\"location\":{\"x\":50.83157251158153,\"y\":35.99586602845532,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8339231,
+     36.0013711
+    ]
+   },
+   "properties": {
+    "name": "رستوران دنج",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "bbb55b30bb4bf66138b533891e6ea9a8",
+    "poi_id": "poi_1172758",
+    "neshan_url": "https://neshan.org/maps/places/bbb55b30bb4bf66138b533891e6ea9a8",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1172758",
+     "title": "رستوران دنج",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 50.83392309284666,
+      "y": 36.00137113289271
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "bbb55b30bb4bf66138b533891e6ea9a8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"رستوران دنج\",\"crowdId\":\"bbb55b30bb4bf66138b533891e6ea9a8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83392309284666,\"y\":36.00137113289271,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رستوران دنج\",\"location\":{\"x\":50.83392309284666,\"y\":36.00137113289271,\"valid\":true},\"crowdId\":\"bbb55b30bb4bf66138b533891e6ea9a8\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رستوران دنج\",\"crowdId\":\"bbb55b30bb4bf66138b533891e6ea9a8\",\"zoom\":17.5,\"location\":{\"x\":50.83392309284666,\"y\":36.00137113289271,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8327564,
+     36.0034192
+    ]
+   },
+   "properties": {
+    "name": "سفره خانه سنتی دنج",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": "02644544040",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "11e78ffd605c3bbc6237d04136a1f062",
+    "poi_id": "poi_7295011",
+    "neshan_url": "https://neshan.org/maps/places/11e78ffd605c3bbc6237d04136a1f062",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7295011",
+     "title": "سفره خانه سنتی دنج",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 50.83275635806289,
+      "y": 36.00341923651901
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "11e78ffd605c3bbc6237d04136a1f062",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سفره خانه سنتی دنج\",\"crowdId\":\"11e78ffd605c3bbc6237d04136a1f062\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.83275635806289,\"y\":36.00341923651901,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02644544040\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سفره خانه سنتی دنج\",\"location\":{\"x\":50.83275635806289,\"y\":36.00341923651901,\"valid\":true},\"crowdId\":\"11e78ffd605c3bbc6237d04136a1f062\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سفره خانه سنتی دنج\",\"crowdId\":\"11e78ffd605c3bbc6237d04136a1f062\",\"zoom\":17.5,\"location\":{\"x\":50.83275635806289,\"y\":36.00341923651901,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "باز است",
+      "color": "#30a170"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8279741,
+     35.985728
+    ]
+   },
+   "properties": {
+    "name": "دفتر املاک دانیالی",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "معاملات املاک",
+    "category_id": "real_estate_agency",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2989353d88025ac42ab1aa195c22d5bd",
+    "poi_id": "poi_8438818",
+    "neshan_url": "https://neshan.org/maps/places/2989353d88025ac42ab1aa195c22d5bd",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8438818",
+     "title": "دفتر املاک دانیالی",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "real_estate_agency",
+     "location": {
+      "x": 50.82797406056613,
+      "y": 35.985727994828316
+     },
+     "zoom": 19,
+     "iconUri": "64/real_estate_agency.png",
+     "typeTitle": "معاملات املاک",
+     "crowdId": "2989353d88025ac42ab1aa195c22d5bd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/real_estate_agency.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"دفتر املاک دانیالی\",\"crowdId\":\"2989353d88025ac42ab1aa195c22d5bd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.82797406056613,\"y\":35.985727994828316,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دفتر املاک دانیالی\",\"location\":{\"x\":50.82797406056613,\"y\":35.985727994828316,\"valid\":true},\"crowdId\":\"2989353d88025ac42ab1aa195c22d5bd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر املاک دانیالی\",\"crowdId\":\"2989353d88025ac42ab1aa195c22d5bd\",\"zoom\":19.0,\"location\":{\"x\":50.82797406056613,\"y\":35.985727994828316,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8251513,
+     35.9873982
+    ]
+   },
+   "properties": {
+    "name": "باغات خوروین",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "باغ",
+    "category_id": "garden",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6aa4d6259ec58dd9106995621c258a74",
+    "poi_id": "poi_283323",
+    "neshan_url": "https://neshan.org/maps/places/6aa4d6259ec58dd9106995621c258a74",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_283323",
+     "title": "باغات خوروین",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "garden",
+     "location": {
+      "x": 50.825151299999995,
+      "y": 35.9873982
+     },
+     "zoom": 20,
+     "iconUri": "64/park.png",
+     "typeTitle": "باغ",
+     "crowdId": "6aa4d6259ec58dd9106995621c258a74",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/park.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"باغات خوروین\",\"crowdId\":\"6aa4d6259ec58dd9106995621c258a74\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.825151299999995,\"y\":35.9873982,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"باغات خوروین\",\"location\":{\"x\":50.825151299999995,\"y\":35.9873982,\"valid\":true},\"crowdId\":\"6aa4d6259ec58dd9106995621c258a74\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"باغات خوروین\",\"crowdId\":\"6aa4d6259ec58dd9106995621c258a74\",\"zoom\":20.0,\"location\":{\"x\":50.825151299999995,\"y\":35.9873982,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8357284,
+     36.004804
+    ]
+   },
+   "properties": {
+    "name": "امامزاده هفت تن",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "محل عبادت",
+    "category_id": "place_of_worship",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/971/526892_1497232_Thumbnail.jpeg"
+    ],
+    "hash_id": "97112e4fda60e6f8053e935ae8e10f4e",
+    "poi_id": "poi_1760995",
+    "neshan_url": "https://neshan.org/maps/places/97112e4fda60e6f8053e935ae8e10f4e",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.650Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1760995",
+     "title": "امامزاده هفت تن",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چندار، ولیان، مخابرات",
+     "category": "place",
+     "type": "place_of_worship",
+     "location": {
+      "x": 50.8357283991358,
+      "y": 36.004803978820455
+     },
+     "zoom": 18,
+     "iconUri": "64/worship.png",
+     "typeTitle": "محل عبادت",
+     "crowdId": "97112e4fda60e6f8053e935ae8e10f4e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/worship.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/971/526892_1497232_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امامزاده هفت تن\",\"crowdId\":\"97112e4fda60e6f8053e935ae8e10f4e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.8357283991358,\"y\":36.004803978820455,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امامزاده هفت تن\",\"location\":{\"x\":50.8357283991358,\"y\":36.004803978820455,\"valid\":true},\"crowdId\":\"97112e4fda60e6f8053e935ae8e10f4e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امامزاده هفت تن\",\"crowdId\":\"97112e4fda60e6f8053e935ae8e10f4e\",\"zoom\":18.0,\"location\":{\"x\":50.8357283991358,\"y\":36.004803978820455,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.873211,
+     35.8170064
+    ]
+   },
+   "properties": {
+    "name": "خیابان 5 متری مخابرات",
+    "address": "البرز، کرج، خیابان 5 متری مخابرات (شهرک سهرابیه)",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57008784",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57008784",
+     "title": "خیابان 5 متری مخابرات",
+     "subtitle": "البرز، کرج، خیابان 5 متری مخابرات (شهرک سهرابیه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 50.87321095,
+      "y": 35.81700635000001
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان 5 متری مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.87321095,\"y\":35.81700635000001}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 5 متری مخابرات\",\"zoom\":17.0,\"location\":{\"x\":50.87321095,\"y\":35.81700635000001}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.739603,
+     35.8518906
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "البرز، شهرستان ساوجبلاغ، بخش چهارباغ، مخابرات",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57122216",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57122216",
+     "title": "مخابرات",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، بخش چهارباغ، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 50.73960301173422,
+      "y": 35.851890608975296
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.73960301173422,\"y\":35.851890608975296}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":50.73960301173422,\"y\":35.851890608975296}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.643173,
+     36.0232486
+    ]
+   },
+   "properties": {
+    "name": "مخابرات هیو",
+    "address": "البرز، شهرستان ساوجبلاغ، ولیعصر",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+982644223232",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/d40/51354_110429_Thumbnail.jpeg"
+    ],
+    "hash_id": "926ff538e1e17a058a284d823d3c38ea",
+    "poi_id": "poi_1394120",
+    "neshan_url": "https://neshan.org/maps/places/926ff538e1e17a058a284d823d3c38ea",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.696Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1394120",
+     "title": "مخابرات هیو",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، ولیعصر",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.643172990331585,
+      "y": 36.023248616947285
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "926ff538e1e17a058a284d823d3c38ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/d40/51354_110429_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات هیو\",\"crowdId\":\"926ff538e1e17a058a284d823d3c38ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.643172990331585,\"y\":36.023248616947285}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+982644223232\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات هیو\",\"location\":{\"x\":50.643172990331585,\"y\":36.023248616947285},\"crowdId\":\"926ff538e1e17a058a284d823d3c38ea\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات هیو\",\"crowdId\":\"926ff538e1e17a058a284d823d3c38ea\",\"zoom\":18.0,\"location\":{\"x\":50.643172990331585,\"y\":36.023248616947285}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.7091717,
+     36.0158083
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ایثارگران خور ",
+    "address": "البرز، شهرستان ساوجبلاغ، جاده خور، مطهری",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "5ea584d76d2520aeb18011d3c33f0d44",
+    "poi_id": "poi_8039597",
+    "neshan_url": "https://neshan.org/maps/places/5ea584d76d2520aeb18011d3c33f0d44",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.696Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8039597",
+     "title": "مخابرات ایثارگران خور ",
+     "subtitle": "البرز، شهرستان ساوجبلاغ، جاده خور، مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.70917166666666,
+      "y": 36.01580833333332
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5ea584d76d2520aeb18011d3c33f0d44",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ایثارگران خور \",\"crowdId\":\"5ea584d76d2520aeb18011d3c33f0d44\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.70917166666666,\"y\":36.01580833333332}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات ایثارگران خور \",\"location\":{\"x\":50.70917166666666,\"y\":36.01580833333332},\"crowdId\":\"5ea584d76d2520aeb18011d3c33f0d44\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ایثارگران خور \",\"crowdId\":\"5ea584d76d2520aeb18011d3c33f0d44\",\"zoom\":18.0,\"location\":{\"x\":50.70917166666666,\"y\":36.01580833333332}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.744994,
+     35.9894594
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهر جدید هشتگرد",
+    "address": "البرز، مهستان، بلوار استقلال، مسجد، 22 بهمن",
+    "address_city": null,
+    "county": "Savojbolagh",
+    "province": "البرز",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02644263200",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.6,
+    "votes": "9 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/145/1362290_5437304_Thumbnail.jpeg"
+    ],
+    "hash_id": "145c4062e1bfa5d2ff3cbd95e2379338",
+    "poi_id": "poi_72005",
+    "neshan_url": "https://neshan.org/maps/places/145c4062e1bfa5d2ff3cbd95e2379338",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.696Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_72005",
+     "title": "مخابرات شهر جدید هشتگرد",
+     "subtitle": "البرز، مهستان، بلوار استقلال، مسجد، 22 بهمن",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.744994,
+      "y": 35.9894594
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "145c4062e1bfa5d2ff3cbd95e2379338",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.6,
+      "vote": "9 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/145/1362290_5437304_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهر جدید هشتگرد\",\"crowdId\":\"145c4062e1bfa5d2ff3cbd95e2379338\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.744994,\"y\":35.9894594}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"02644263200\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات شهر جدید هشتگرد\",\"location\":{\"x\":50.744994,\"y\":35.9894594},\"crowdId\":\"145c4062e1bfa5d2ff3cbd95e2379338\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهر جدید هشتگرد\",\"crowdId\":\"145c4062e1bfa5d2ff3cbd95e2379338\",\"zoom\":18.0,\"location\":{\"x\":50.744994,\"y\":35.9894594}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

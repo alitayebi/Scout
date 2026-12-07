@@ -1,0 +1,983 @@
+{
+ "type": "FeatureCollection",
+ "name": "Behshahr",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.788Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5463249,
+     36.6921237
+    ]
+   },
+   "properties": {
+    "name": "خیابان سپیدبر 1 - مخابرات",
+    "address": "مازندران، بهشهر، سپیدبر ۱ - مخابرات، بهشهر (محله نقاش)",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57040919",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57040919",
+     "title": "خیابان سپیدبر 1 - مخابرات",
+     "subtitle": "مازندران، بهشهر، سپیدبر ۱ - مخابرات، بهشهر (محله نقاش)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 53.54632495,
+      "y": 36.692123699999996
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان سپیدبر 1 - مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":53.54632495,\"y\":36.692123699999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان سپیدبر 1 - مخابرات\",\"zoom\":17.0,\"location\":{\"x\":53.54632495,\"y\":36.692123699999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.6400921,
+     36.6997648
+    ]
+   },
+   "properties": {
+    "name": "مخابرات خلیل شهر",
+    "address": "مازندران، خلیل شهر، بهشهر - کردکوی، شهدا",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "b1392ec0b7c369ccd1ce5ff5f1f52473",
+    "poi_id": "poi_1162560",
+    "neshan_url": "https://neshan.org/maps/places/b1392ec0b7c369ccd1ce5ff5f1f52473",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1162560",
+     "title": "مخابرات خلیل شهر",
+     "subtitle": "مازندران، خلیل شهر، بهشهر - کردکوی، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.640092055814144,
+      "y": 36.69976475554582
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b1392ec0b7c369ccd1ce5ff5f1f52473",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات خلیل شهر\",\"crowdId\":\"b1392ec0b7c369ccd1ce5ff5f1f52473\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.640092055814144,\"y\":36.69976475554582,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات خلیل شهر\",\"location\":{\"x\":53.640092055814144,\"y\":36.69976475554582,\"valid\":true},\"crowdId\":\"b1392ec0b7c369ccd1ce5ff5f1f52473\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات خلیل شهر\",\"crowdId\":\"b1392ec0b7c369ccd1ce5ff5f1f52473\",\"zoom\":18.0,\"location\":{\"x\":53.640092055814144,\"y\":36.69976475554582,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.3015913,
+     36.8056075
+    ]
+   },
+   "properties": {
+    "name": "مخابرات زاغمرز",
+    "address": "مازندران، شهرستان بهشهر، امام خمینی، مصطفوی",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01134612001",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "18099a7c8d5a95f84a7b24b1c85d3710",
+    "poi_id": "poi_7914421",
+    "neshan_url": "https://neshan.org/maps/places/18099a7c8d5a95f84a7b24b1c85d3710",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7914421",
+     "title": "مخابرات زاغمرز",
+     "subtitle": "مازندران، شهرستان بهشهر، امام خمینی، مصطفوی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.301591310129545,
+      "y": 36.80560746070674
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "18099a7c8d5a95f84a7b24b1c85d3710",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات زاغمرز\",\"crowdId\":\"18099a7c8d5a95f84a7b24b1c85d3710\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.301591310129545,\"y\":36.80560746070674,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01134612001\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات زاغمرز\",\"location\":{\"x\":53.301591310129545,\"y\":36.80560746070674,\"valid\":true},\"crowdId\":\"18099a7c8d5a95f84a7b24b1c85d3710\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات زاغمرز\",\"crowdId\":\"18099a7c8d5a95f84a7b24b1c85d3710\",\"zoom\":18.0,\"location\":{\"x\":53.301591310129545,\"y\":36.80560746070674,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5014494,
+     36.6914466
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهدا (شهید آباد)",
+    "address": "مازندران، بهشهر، بلوار شهید هاشمی نژاد، عبور شهید اباد",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/eb8/1163737_4446171_Thumbnail.jpeg"
+    ],
+    "hash_id": "eb817ed7fd4a9a03d0adfe535de8df0e",
+    "poi_id": "poi_993965",
+    "neshan_url": "https://neshan.org/maps/places/eb817ed7fd4a9a03d0adfe535de8df0e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_993965",
+     "title": "مرکز مخابرات شهدا (شهید آباد)",
+     "subtitle": "مازندران، بهشهر، بلوار شهید هاشمی نژاد، عبور شهید اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.50144941273576,
+      "y": 36.691446605435196
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eb817ed7fd4a9a03d0adfe535de8df0e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/eb8/1163737_4446171_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهدا (شهید آباد)\",\"crowdId\":\"eb817ed7fd4a9a03d0adfe535de8df0e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.50144941273576,\"y\":36.691446605435196,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهدا (شهید آباد)\",\"location\":{\"x\":53.50144941273576,\"y\":36.691446605435196,\"valid\":true},\"crowdId\":\"eb817ed7fd4a9a03d0adfe535de8df0e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهدا (شهید آباد)\",\"crowdId\":\"eb817ed7fd4a9a03d0adfe535de8df0e\",\"zoom\":18.0,\"location\":{\"x\":53.50144941273576,\"y\":36.691446605435196,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.430299,
+     36.6762099
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات رستمکلا",
+    "address": "مازندران، رستمکلا، نکا - بهشهر، امام خمینی، ایت الله ایازی",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "ea48f466f7975356023862147ed62f6b",
+    "poi_id": "poi_1164032",
+    "neshan_url": "https://neshan.org/maps/places/ea48f466f7975356023862147ed62f6b",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1164032",
+     "title": "اداره مخابرات رستمکلا",
+     "subtitle": "مازندران، رستمکلا، نکا - بهشهر، امام خمینی، ایت الله ایازی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.430299003162546,
+      "y": 36.676209914888766
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "ea48f466f7975356023862147ed62f6b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات رستمکلا\",\"crowdId\":\"ea48f466f7975356023862147ed62f6b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.430299003162546,\"y\":36.676209914888766,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات رستمکلا\",\"location\":{\"x\":53.430299003162546,\"y\":36.676209914888766,\"valid\":true},\"crowdId\":\"ea48f466f7975356023862147ed62f6b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات رستمکلا\",\"crowdId\":\"ea48f466f7975356023862147ed62f6b\",\"zoom\":18.0,\"location\":{\"x\":53.430299003162546,\"y\":36.676209914888766,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5400253,
+     36.6903312
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات بهشهر (مرکز مخابرات آیت الله کوهستانی)",
+    "address": "مازندران، بهشهر، شهید فهمیده، شهید بهشتی",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "6 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9a6/145138_322917_Thumbnail.jpeg"
+    ],
+    "hash_id": "9a6fac150a1ec3a7e766c05d22a7d7de",
+    "poi_id": "poi_86349",
+    "neshan_url": "https://neshan.org/maps/places/9a6fac150a1ec3a7e766c05d22a7d7de",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_86349",
+     "title": "اداره مخابرات بهشهر (مرکز مخابرات آیت الله کوهستانی)",
+     "subtitle": "مازندران، بهشهر، شهید فهمیده، شهید بهشتی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.540025335387796,
+      "y": 36.69033119703168
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9a6fac150a1ec3a7e766c05d22a7d7de",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "6 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9a6/145138_322917_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات بهشهر (مرکز مخابرات آیت الله کوهستانی)\",\"crowdId\":\"9a6fac150a1ec3a7e766c05d22a7d7de\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.540025335387796,\"y\":36.69033119703168,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات بهشهر (مرکز مخابرات آیت الله کوهستانی)\",\"location\":{\"x\":53.540025335387796,\"y\":36.69033119703168,\"valid\":true},\"crowdId\":\"9a6fac150a1ec3a7e766c05d22a7d7de\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات بهشهر (مرکز مخابرات آیت الله کوهستانی)\",\"crowdId\":\"9a6fac150a1ec3a7e766c05d22a7d7de\",\"zoom\":18.0,\"location\":{\"x\":53.540025335387796,\"y\":36.69033119703168,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5477073,
+     36.7028813
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید قندی بهشهر",
+    "address": "مازندران، بهشهر، بلوار جمهوری اسلامی، شهید جعفر کیمیا (کوی فرهنگیان)",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4e1adde308573d0076bbae0406d4186e",
+    "poi_id": "poi_5769890",
+    "neshan_url": "https://neshan.org/maps/places/4e1adde308573d0076bbae0406d4186e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.681Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5769890",
+     "title": "مرکز مخابرات شهید قندی بهشهر",
+     "subtitle": "مازندران، بهشهر، بلوار جمهوری اسلامی، شهید جعفر کیمیا (کوی فرهنگیان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.54770725037888,
+      "y": 36.70288129029428
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "4e1adde308573d0076bbae0406d4186e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید قندی بهشهر\",\"crowdId\":\"4e1adde308573d0076bbae0406d4186e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.54770725037888,\"y\":36.70288129029428,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی بهشهر\",\"location\":{\"x\":53.54770725037888,\"y\":36.70288129029428,\"valid\":true},\"crowdId\":\"4e1adde308573d0076bbae0406d4186e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید قندی بهشهر\",\"crowdId\":\"4e1adde308573d0076bbae0406d4186e\",\"zoom\":18.0,\"location\":{\"x\":53.54770725037888,\"y\":36.70288129029428,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.5607559,
+     36.6870175
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهید هاشمی نژاد بهشهر",
+    "address": "مازندران، بهشهر، بلوار شهید هاشمی نژاد (محله طالش)",
+    "address_city": null,
+    "county": "Behshahr",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.6,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "0ac3a83213fac712969a0d4b05b42fcc",
+    "poi_id": "poi_5769893",
+    "neshan_url": "https://neshan.org/maps/places/0ac3a83213fac712969a0d4b05b42fcc",
+    "matched_terms": [
+     "مخابراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.682Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5769893",
+     "title": "مرکز مخابرات شهید هاشمی نژاد بهشهر",
+     "subtitle": "مازندران، بهشهر، بلوار شهید هاشمی نژاد (محله طالش)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.560755872984984,
+      "y": 36.687017492157935
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0ac3a83213fac712969a0d4b05b42fcc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.6,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهید هاشمی نژاد بهشهر\",\"crowdId\":\"0ac3a83213fac712969a0d4b05b42fcc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.560755872984984,\"y\":36.687017492157935,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید هاشمی نژاد بهشهر\",\"location\":{\"x\":53.560755872984984,\"y\":36.687017492157935,\"valid\":true},\"crowdId\":\"0ac3a83213fac712969a0d4b05b42fcc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهید هاشمی نژاد بهشهر\",\"crowdId\":\"0ac3a83213fac712969a0d4b05b42fcc\",\"zoom\":18.0,\"location\":{\"x\":53.560755872984984,\"y\":36.687017492157935,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

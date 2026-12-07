@@ -1,0 +1,207 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ardal",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.852Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.6618774,
+     31.9986952
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات اردل",
+    "address": "چهارمحال و بختیاری، اردل، بلوار شهدا",
+    "address_city": null,
+    "county": "Ardal",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "1ef619ab1f2bdc4fb8e26844e307ff4e",
+    "poi_id": "poi_1156515",
+    "neshan_url": "https://neshan.org/maps/places/1ef619ab1f2bdc4fb8e26844e307ff4e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.658Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1156515",
+     "title": "اداره مخابرات اردل",
+     "subtitle": "چهارمحال و بختیاری، اردل، بلوار شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.66187740190313,
+      "y": 31.99869521789952
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1ef619ab1f2bdc4fb8e26844e307ff4e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات اردل\",\"crowdId\":\"1ef619ab1f2bdc4fb8e26844e307ff4e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.66187740190313,\"y\":31.99869521789952}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات اردل\",\"crowdId\":\"1ef619ab1f2bdc4fb8e26844e307ff4e\",\"zoom\":18.0,\"location\":{\"x\":50.66187740190313,\"y\":31.99869521789952}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5615545,
+     31.8122695
+    ]
+   },
+   "properties": {
+    "name": "مخابرات گندمکار",
+    "address": "چهارمحال و بختیاری، شهرستان اردل، بخش میانکوه، دهدز - ناغان",
+    "address_city": null,
+    "county": "Ardal",
+    "province": "چهارمحال و بختیاری",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3ac662716538a16e779791782faf275b",
+    "poi_id": "poi_7534020",
+    "neshan_url": "https://neshan.org/maps/places/3ac662716538a16e779791782faf275b",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7534020",
+     "title": "مخابرات گندمکار",
+     "subtitle": "چهارمحال و بختیاری، شهرستان اردل، بخش میانکوه، دهدز - ناغان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.561554539784744,
+      "y": 31.812269548285983
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ac662716538a16e779791782faf275b",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات گندمکار\",\"crowdId\":\"3ac662716538a16e779791782faf275b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.561554539784744,\"y\":31.812269548285983}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات گندمکار\",\"crowdId\":\"3ac662716538a16e779791782faf275b\",\"zoom\":18.0,\"location\":{\"x\":50.561554539784744,\"y\":31.812269548285983}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

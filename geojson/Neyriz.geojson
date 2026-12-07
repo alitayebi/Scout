@@ -1,0 +1,248 @@
+{
+ "type": "FeatureCollection",
+ "name": "Neyriz",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.856Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.7010809,
+     29.1499581
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "فارس، قطرویه، سیرجان - نیریز، نیریز - سیرجان",
+    "address_city": null,
+    "county": "Neyriz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c207618cf020171bc9d9f2bbe9fee1f0",
+    "poi_id": "poi_5844924",
+    "neshan_url": "https://neshan.org/maps/places/c207618cf020171bc9d9f2bbe9fee1f0",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.669Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5844924",
+     "title": "مخابرات",
+     "subtitle": "فارس، قطرویه، سیرجان - نیریز، نیریز - سیرجان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.70108088393142,
+      "y": 29.14995811684403
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c207618cf020171bc9d9f2bbe9fee1f0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"c207618cf020171bc9d9f2bbe9fee1f0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.70108088393142,\"y\":29.14995811684403}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"c207618cf020171bc9d9f2bbe9fee1f0\",\"zoom\":18.0,\"location\":{\"x\":54.70108088393142,\"y\":29.14995811684403}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     54.3331535,
+     29.1963579
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات نی ریز",
+    "address": "فارس، نی ریز، ایت الله طالقانی",
+    "address_city": null,
+    "county": "Neyriz",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/038/2016685_8655765_Thumbnail.jpeg"
+    ],
+    "hash_id": "038c2017b57c2e97cf7b7b2735e990c9",
+    "poi_id": "poi_7470693",
+    "neshan_url": "https://neshan.org/maps/places/038c2017b57c2e97cf7b7b2735e990c9",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.720Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7470693",
+     "title": "اداره مخابرات نی ریز",
+     "subtitle": "فارس، نی ریز، ایت الله طالقانی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 54.3331535,
+      "y": 29.196357900000006
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "038c2017b57c2e97cf7b7b2735e990c9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/038/2016685_8655765_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات نی ریز\",\"crowdId\":\"038c2017b57c2e97cf7b7b2735e990c9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":54.3331535,\"y\":29.196357900000006,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"https://tci.ir\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات نی ریز\",\"location\":{\"x\":54.3331535,\"y\":29.196357900000006,\"valid\":true},\"crowdId\":\"038c2017b57c2e97cf7b7b2735e990c9\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات نی ریز\",\"crowdId\":\"038c2017b57c2e97cf7b7b2735e990c9\",\"zoom\":18.0,\"location\":{\"x\":54.3331535,\"y\":29.196357900000006,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

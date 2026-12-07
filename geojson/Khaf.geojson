@@ -1,0 +1,921 @@
+{
+ "type": "FeatureCollection",
+ "name": "Khaf",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.786Z",
+  "feature_count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8626449,
+     34.3535877
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، قاسم اباد",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b313fb197c6095d02acef5a81d7794e8",
+    "poi_id": "poi_6475651",
+    "neshan_url": "https://neshan.org/maps/places/b313fb197c6095d02acef5a81d7794e8",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.655Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6475651",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، قاسم اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.862644942342094,
+      "y": 34.35358766708225
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b313fb197c6095d02acef5a81d7794e8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"b313fb197c6095d02acef5a81d7794e8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.862644942342094,\"y\":34.35358766708225}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"b313fb197c6095d02acef5a81d7794e8\",\"zoom\":18.0,\"location\":{\"x\":59.862644942342094,\"y\":34.35358766708225}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.0928364,
+     34.1133919
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات مژن آباد",
+    "address": "خراسان رضوی، شهرستان خواف، بخش سنگان",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "71e6a318fcf852bd52008f6dcaf7ebcd",
+    "poi_id": "poi_1347745",
+    "neshan_url": "https://neshan.org/maps/places/71e6a318fcf852bd52008f6dcaf7ebcd",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.663Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1347745",
+     "title": "مرکز مخابرات مژن آباد",
+     "subtitle": "خراسان رضوی، شهرستان خواف، بخش سنگان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.09283640556806,
+      "y": 34.113391882259286
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "71e6a318fcf852bd52008f6dcaf7ebcd",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات مژن آباد\",\"crowdId\":\"71e6a318fcf852bd52008f6dcaf7ebcd\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.09283640556806,\"y\":34.113391882259286}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات مژن آباد\",\"location\":{\"x\":60.09283640556806,\"y\":34.113391882259286},\"crowdId\":\"71e6a318fcf852bd52008f6dcaf7ebcd\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات مژن آباد\",\"crowdId\":\"71e6a318fcf852bd52008f6dcaf7ebcd\",\"zoom\":18.0,\"location\":{\"x\":60.09283640556806,\"y\":34.113391882259286}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.1774219,
+     34.433444
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات نشتیفان",
+    "address": "خراسان رضوی، نشتیفان، بلوار امام رضا، غزالی",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "384fcf5c125020fceee3269cf50ce287",
+    "poi_id": "poi_6058471",
+    "neshan_url": "https://neshan.org/maps/places/384fcf5c125020fceee3269cf50ce287",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6058471",
+     "title": "مرکز مخابرات نشتیفان",
+     "subtitle": "خراسان رضوی، نشتیفان، بلوار امام رضا، غزالی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.17742194064742,
+      "y": 34.433443972754056
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "384fcf5c125020fceee3269cf50ce287",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات نشتیفان\",\"crowdId\":\"384fcf5c125020fceee3269cf50ce287\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.17742194064742,\"y\":34.433443972754056}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات نشتیفان\",\"crowdId\":\"384fcf5c125020fceee3269cf50ce287\",\"zoom\":18.0,\"location\":{\"x\":60.17742194064742,\"y\":34.433443972754056}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.2589105,
+     34.3978287
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات سنگان خواف",
+    "address": "خراسان رضوی، سنگان، امام خمینی، مرزداران، جاده سنگان - نیاز اباد",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e8879b080f74ba39de86b3bf2b8282e5",
+    "poi_id": "poi_579717",
+    "neshan_url": "https://neshan.org/maps/places/e8879b080f74ba39de86b3bf2b8282e5",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_579717",
+     "title": "مرکز مخابرات سنگان خواف",
+     "subtitle": "خراسان رضوی، سنگان، امام خمینی، مرزداران، جاده سنگان - نیاز اباد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.25891051619116,
+      "y": 34.39782868902378
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e8879b080f74ba39de86b3bf2b8282e5",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات سنگان خواف\",\"crowdId\":\"e8879b080f74ba39de86b3bf2b8282e5\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.25891051619116,\"y\":34.39782868902378,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات سنگان خواف\",\"location\":{\"x\":60.25891051619116,\"y\":34.39782868902378,\"valid\":true},\"crowdId\":\"e8879b080f74ba39de86b3bf2b8282e5\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات سنگان خواف\",\"crowdId\":\"e8879b080f74ba39de86b3bf2b8282e5\",\"zoom\":18.0,\"location\":{\"x\":60.25891051619116,\"y\":34.39782868902378,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     60.1428742,
+     34.5677849
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهرستان خواف",
+    "address": "خراسان رضوی، خواف، هفتاد و دو تن شهید، شهید مدرس",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/8d5/1423924_5725557_Thumbnail.jpeg"
+    ],
+    "hash_id": "8d5e8c80db89308ee9d12e87bb284bb3",
+    "poi_id": "poi_6993512",
+    "neshan_url": "https://neshan.org/maps/places/8d5e8c80db89308ee9d12e87bb284bb3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.683Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6993512",
+     "title": "مرکز مخابرات شهرستان خواف",
+     "subtitle": "خراسان رضوی، خواف، هفتاد و دو تن شهید، شهید مدرس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 60.14287421063282,
+      "y": 34.56778487348425
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8d5e8c80db89308ee9d12e87bb284bb3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/8d5/1423924_5725557_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهرستان خواف\",\"crowdId\":\"8d5e8c80db89308ee9d12e87bb284bb3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":60.14287421063282,\"y\":34.56778487348425,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان خواف\",\"location\":{\"x\":60.14287421063282,\"y\":34.56778487348425,\"valid\":true},\"crowdId\":\"8d5e8c80db89308ee9d12e87bb284bb3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان خواف\",\"crowdId\":\"8d5e8c80db89308ee9d12e87bb284bb3\",\"zoom\":18.0,\"location\":{\"x\":60.14287421063282,\"y\":34.56778487348425,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8054506,
+     34.8293355
+    ]
+   },
+   "properties": {
+    "name": "مخابرات چمن آباد",
+    "address": "خراسان رضوی، شهرستان خواف، بخش سلامی، خواف - رشتخوار - تربت حیدریه، وحدت",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "4 رای",
+    "images": [],
+    "hash_id": "034a421af779c3b2f5a24e14b465772d",
+    "poi_id": "poi_6005048",
+    "neshan_url": "https://neshan.org/maps/places/034a421af779c3b2f5a24e14b465772d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6005048",
+     "title": "مخابرات چمن آباد",
+     "subtitle": "خراسان رضوی، شهرستان خواف، بخش سلامی، خواف - رشتخوار - تربت حیدریه، وحدت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.805450649877606,
+      "y": 34.82933545606647
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "034a421af779c3b2f5a24e14b465772d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "4 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات چمن آباد\",\"crowdId\":\"034a421af779c3b2f5a24e14b465772d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.805450649877606,\"y\":34.82933545606647,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات چمن آباد\",\"location\":{\"x\":59.805450649877606,\"y\":34.82933545606647,\"valid\":true},\"crowdId\":\"034a421af779c3b2f5a24e14b465772d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات چمن آباد\",\"crowdId\":\"034a421af779c3b2f5a24e14b465772d\",\"zoom\":18.0,\"location\":{\"x\":59.805450649877606,\"y\":34.82933545606647,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8515167,
+     34.7934289
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان رضوی، شهرستان خواف، بخش سلامی، خواف - رشتخوار - تربت حیدریه، فردوسی",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0a28615bd9b995c1e058504ab1e6d8cb",
+    "poi_id": "poi_6888177",
+    "neshan_url": "https://neshan.org/maps/places/0a28615bd9b995c1e058504ab1e6d8cb",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6888177",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان رضوی، شهرستان خواف، بخش سلامی، خواف - رشتخوار - تربت حیدریه، فردوسی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.851516749663844,
+      "y": 34.79342887057338
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0a28615bd9b995c1e058504ab1e6d8cb",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"0a28615bd9b995c1e058504ab1e6d8cb\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.851516749663844,\"y\":34.79342887057338,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":59.851516749663844,\"y\":34.79342887057338,\"valid\":true},\"crowdId\":\"0a28615bd9b995c1e058504ab1e6d8cb\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"0a28615bd9b995c1e058504ab1e6d8cb\",\"zoom\":18.0,\"location\":{\"x\":59.851516749663844,\"y\":34.79342887057338,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     59.8287758,
+     34.8588849
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای سیجاوند",
+    "address": "خراسان رضوی، شهرستان خواف، بخش سلامی",
+    "address_city": null,
+    "county": "Khaf",
+    "province": "خراسان رضوی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "268e0e50ec8fb7353cae763d2dfbc11d",
+    "poi_id": "poi_8339961",
+    "neshan_url": "https://neshan.org/maps/places/268e0e50ec8fb7353cae763d2dfbc11d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.699Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8339961",
+     "title": "مخابرات روستای سیجاوند",
+     "subtitle": "خراسان رضوی، شهرستان خواف، بخش سلامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 59.828775818003066,
+      "y": 34.858884896338914
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "268e0e50ec8fb7353cae763d2dfbc11d",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "بسته",
+      "color": "#FF5C5C",
+      "balloonDetails": [
+       {
+        "description": "بسته"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای سیجاوند\",\"crowdId\":\"268e0e50ec8fb7353cae763d2dfbc11d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":59.828775818003066,\"y\":34.858884896338914,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات روستای سیجاوند\",\"location\":{\"x\":59.828775818003066,\"y\":34.858884896338914,\"valid\":true},\"crowdId\":\"268e0e50ec8fb7353cae763d2dfbc11d\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای سیجاوند\",\"crowdId\":\"268e0e50ec8fb7353cae763d2dfbc11d\",\"zoom\":18.0,\"location\":{\"x\":59.828775818003066,\"y\":34.858884896338914,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

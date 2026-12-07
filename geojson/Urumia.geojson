@@ -1,0 +1,6303 @@
+{
+ "type": "FeatureCollection",
+ "name": "Urumia",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.739Z",
+  "feature_count": 56
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0578251,
+     37.517045
+    ]
+   },
+   "properties": {
+    "name": "خیابان 16 متری مخابرات",
+    "address": "آذربایجان غربی، ارومیه، ۱۶ متری مخابرات (محله آزادگان)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57039390",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.665Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57039390",
+     "title": "خیابان 16 متری مخابرات",
+     "subtitle": "آذربایجان غربی، ارومیه، ۱۶ متری مخابرات (محله آزادگان)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.05782515,
+      "y": 37.517045
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":17.0,\"title\":\"خیابان 16 متری مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.05782515,\"y\":37.517045}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان 16 متری مخابرات\",\"zoom\":17.0,\"location\":{\"x\":45.05782515,\"y\":37.517045}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0378,
+     37.9914
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات شهر قوشچی",
+    "address": "اذربایجان غربی، قوشچی، قوشچی، ملت، ازادی، امام",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "14ccc4e743f61235a0930baf8b5fcc51",
+    "poi_id": "poi_8419998",
+    "neshan_url": "https://neshan.org/maps/places/14ccc4e743f61235a0930baf8b5fcc51",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8419998",
+     "title": "مدیریت مخابرات شهر قوشچی",
+     "subtitle": "اذربایجان غربی، قوشچی، قوشچی، ملت، ازادی، امام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.03779999373069,
+      "y": 37.9913999954882
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "14ccc4e743f61235a0930baf8b5fcc51",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات شهر قوشچی\",\"crowdId\":\"14ccc4e743f61235a0930baf8b5fcc51\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.03779999373069,\"y\":37.9913999954882,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهر قوشچی\",\"location\":{\"x\":45.03779999373069,\"y\":37.9913999954882,\"valid\":true},\"crowdId\":\"14ccc4e743f61235a0930baf8b5fcc51\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات شهر قوشچی\",\"crowdId\":\"14ccc4e743f61235a0930baf8b5fcc51\",\"zoom\":18.0,\"location\":{\"x\":45.03779999373069,\"y\":37.9913999954882,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0075898,
+     37.7355642
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات",
+    "address": "اذربایجان غربی، شهرستان ارومیه، بخش نازلو",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "768d9456f48dfb290958be0612bab610",
+    "poi_id": "poi_8242759",
+    "neshan_url": "https://neshan.org/maps/places/768d9456f48dfb290958be0612bab610",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.668Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8242759",
+     "title": "شرکت مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، بخش نازلو",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.00758975784281,
+      "y": 37.73556424188706
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "768d9456f48dfb290958be0612bab610",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات\",\"crowdId\":\"768d9456f48dfb290958be0612bab610\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.00758975784281,\"y\":37.73556424188706,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"location\":{\"x\":45.00758975784281,\"y\":37.73556424188706,\"valid\":true},\"crowdId\":\"768d9456f48dfb290958be0612bab610\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات\",\"crowdId\":\"768d9456f48dfb290958be0612bab610\",\"zoom\":18.0,\"location\":{\"x\":45.00758975784281,\"y\":37.73556424188706,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0536333,
+     37.5390184
+    ]
+   },
+   "properties": {
+    "name": "تقاطع مخابرات",
+    "address": "آذربایجان غربی، ارومیه، بلوار آیت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "تقاطع",
+    "category_id": "intersection",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57211173",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57211173",
+     "title": "تقاطع مخابرات",
+     "subtitle": "آذربایجان غربی، ارومیه، بلوار آیت اله حسنی (محله مخابرات)",
+     "category": "municipal",
+     "type": "intersection",
+     "location": {
+      "x": 45.0536333,
+      "y": 37.5390184
+     },
+     "zoom": 16,
+     "iconUri": "64/municipal_intersection.png",
+     "typeTitle": "تقاطع",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_intersection.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":16.0,\"title\":\"تقاطع مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.0536333,\"y\":37.5390184}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تقاطع مخابرات\",\"zoom\":16.0,\"location\":{\"x\":45.0536333,\"y\":37.5390184}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0966435,
+     37.5348142
+    ]
+   },
+   "properties": {
+    "name": "بلوار مخابرات",
+    "address": "آذربایجان غربی، ارومیه، بلوار مخابرات (محله فلاحی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57013012",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57013012",
+     "title": "بلوار مخابرات",
+     "subtitle": "آذربایجان غربی، ارومیه، بلوار مخابرات (محله فلاحی)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 45.096643549999996,
+      "y": 37.53481425
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"بلوار مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.096643549999996,\"y\":37.53481425}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بلوار مخابرات\",\"zoom\":15.0,\"location\":{\"x\":45.096643549999996,\"y\":37.53481425}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0627177,
+     37.5929079
+    ]
+   },
+   "properties": {
+    "name": "انبار مرکزی مخابرات ارومیه",
+    "address": "آذربایجان غربی، ارومیه، ارومیه - سلماس - خوی (محله ناحیه)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04431913400",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "d9a5ccc4f3034e961a29304c0d54380c",
+    "poi_id": "poi_7694684",
+    "neshan_url": "https://neshan.org/maps/places/d9a5ccc4f3034e961a29304c0d54380c",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7694684",
+     "title": "انبار مرکزی مخابرات ارومیه",
+     "subtitle": "آذربایجان غربی، ارومیه، ارومیه - سلماس - خوی (محله ناحیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.062717695463085,
+      "y": 37.592907882687726
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d9a5ccc4f3034e961a29304c0d54380c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"انبار مرکزی مخابرات ارومیه\",\"crowdId\":\"d9a5ccc4f3034e961a29304c0d54380c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.062717695463085,\"y\":37.592907882687726}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"04431913400\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"انبار مرکزی مخابرات ارومیه\",\"crowdId\":\"d9a5ccc4f3034e961a29304c0d54380c\",\"zoom\":18.0,\"location\":{\"x\":45.062717695463085,\"y\":37.592907882687726}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0532868,
+     37.5107107
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان غربی، ارومیه، مخابرات (محله رودکی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57028018",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57028018",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان غربی، ارومیه، مخابرات (محله رودکی)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 45.05328677702421,
+      "y": 37.510710691511854
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.05328677702421,\"y\":37.510710691511854}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":45.05328677702421,\"y\":37.510710691511854}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.9998465,
+     37.5730139
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "آذربایجان غربی، ارومیه، استاد شهریار، بلوار حیدربابا (شهرک شهریار)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "e50c9ff9d6ff05ce7552b26f905ed7c3",
+    "poi_id": "poi_7983146",
+    "neshan_url": "https://neshan.org/maps/places/e50c9ff9d6ff05ce7552b26f905ed7c3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.670Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7983146",
+     "title": "مخابرات",
+     "subtitle": "آذربایجان غربی، ارومیه، استاد شهریار، بلوار حیدربابا (شهرک شهریار)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.99984652035109,
+      "y": 37.57301386715899
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e50c9ff9d6ff05ce7552b26f905ed7c3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"e50c9ff9d6ff05ce7552b26f905ed7c3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.99984652035109,\"y\":37.57301386715899}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"e50c9ff9d6ff05ce7552b26f905ed7c3\",\"zoom\":18.0,\"location\":{\"x\":44.99984652035109,\"y\":37.57301386715899}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0749664,
+     37.5669547
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ولیعصر",
+    "address": "آذربایجان غربی، ارومیه، شهید مهدی نوری (محله علامه مجلسی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0bff50504ef59ff6374793f96fb92dc3",
+    "poi_id": "poi_544428",
+    "neshan_url": "https://neshan.org/maps/places/0bff50504ef59ff6374793f96fb92dc3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_544428",
+     "title": "مخابرات ولیعصر",
+     "subtitle": "آذربایجان غربی، ارومیه، شهید مهدی نوری (محله علامه مجلسی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.07496643652998,
+      "y": 37.56695473844679
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0bff50504ef59ff6374793f96fb92dc3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ولیعصر\",\"crowdId\":\"0bff50504ef59ff6374793f96fb92dc3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.07496643652998,\"y\":37.56695473844679}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ولیعصر\",\"crowdId\":\"0bff50504ef59ff6374793f96fb92dc3\",\"zoom\":18.0,\"location\":{\"x\":45.07496643652998,\"y\":37.56695473844679}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0941382,
+     37.532038
+    ]
+   },
+   "properties": {
+    "name": "شهید سلطانی (مخابرات)",
+    "address": "اذربایجان غربی، ارومیه، میثم، شهید سلطانی (محله شهر چای)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56661455_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56661455_1",
+     "title": "شهید سلطانی (مخابرات)",
+     "subtitle": "اذربایجان غربی، ارومیه، میثم، شهید سلطانی (محله شهر چای)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 45.09413820753324,
+      "y": 37.53203799892243
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"شهید سلطانی (مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.09413820753324,\"y\":37.53203799892243,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شهید سلطانی (مخابرات)\",\"location\":{\"x\":45.09413820753324,\"y\":37.53203799892243,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شهید سلطانی (مخابرات)\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":45.09413820753324,\"y\":37.53203799892243,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0677714,
+     37.5461792
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات پیام",
+    "address": "اذربایجان غربی، ارومیه، امام خمینی (محله امام)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "fe8fc375eb9cf82b5f5cabb59cf59424",
+    "poi_id": "poi_720540",
+    "neshan_url": "https://neshan.org/maps/places/fe8fc375eb9cf82b5f5cabb59cf59424",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_720540",
+     "title": "مرکز مخابرات پیام",
+     "subtitle": "اذربایجان غربی، ارومیه، امام خمینی (محله امام)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.067771440667656,
+      "y": 37.5461791536713
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fe8fc375eb9cf82b5f5cabb59cf59424",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات پیام\",\"crowdId\":\"fe8fc375eb9cf82b5f5cabb59cf59424\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.067771440667656,\"y\":37.5461791536713,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات پیام\",\"location\":{\"x\":45.067771440667656,\"y\":37.5461791536713,\"valid\":true},\"crowdId\":\"fe8fc375eb9cf82b5f5cabb59cf59424\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات پیام\",\"crowdId\":\"fe8fc375eb9cf82b5f5cabb59cf59424\",\"zoom\":18.0,\"location\":{\"x\":45.067771440667656,\"y\":37.5461791536713,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0530012,
+     37.5105626
+    ]
+   },
+   "properties": {
+    "name": "مخابرات رودکی",
+    "address": "اذربایجان غربی، ارومیه، بلوار رودکی، زال، مخابرات (محله رودکی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "eb3c741b3f102ca01af29e65d60583fc",
+    "poi_id": "poi_6685362",
+    "neshan_url": "https://neshan.org/maps/places/eb3c741b3f102ca01af29e65d60583fc",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6685362",
+     "title": "مخابرات رودکی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار رودکی، زال، مخابرات (محله رودکی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.053001192665825,
+      "y": 37.51056256019939
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eb3c741b3f102ca01af29e65d60583fc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات رودکی\",\"crowdId\":\"eb3c741b3f102ca01af29e65d60583fc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.053001192665825,\"y\":37.51056256019939,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات رودکی\",\"location\":{\"x\":45.053001192665825,\"y\":37.51056256019939,\"valid\":true},\"crowdId\":\"eb3c741b3f102ca01af29e65d60583fc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات رودکی\",\"crowdId\":\"eb3c741b3f102ca01af29e65d60583fc\",\"zoom\":18.0,\"location\":{\"x\":45.053001192665825,\"y\":37.51056256019939,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0679094,
+     37.5460357
+    ]
+   },
+   "properties": {
+    "name": "خیابان مخابرات",
+    "address": "اذربایجان غربی، ارومیه، امام خمینی، مخابرات (محله امام)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57183476_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57183476_0",
+     "title": "خیابان مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، امام خمینی، مخابرات (محله امام)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.06790935,
+      "y": 37.54603565
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.06790935,\"y\":37.54603565,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"location\":{\"x\":45.06790935,\"y\":37.54603565,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.06790935,\"y\":37.54603565,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0956598,
+     37.5332141
+    ]
+   },
+   "properties": {
+    "name": "بلوار مخابرات",
+    "address": "اذربایجان غربی، ارومیه، بلوار والفجر، بلوار مخابرات (محله شهر چای)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57013012_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57013012_0",
+     "title": "بلوار مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار والفجر، بلوار مخابرات (محله شهر چای)",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 45.09565982086307,
+      "y": 37.53321414814893
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":null,\"title\":\"بلوار مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.09565982086307,\"y\":37.53321414814893,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بلوار مخابرات\",\"location\":{\"x\":45.09565982086307,\"y\":37.53321414814893,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بلوار مخابرات\",\"crowdId\":null,\"zoom\":15.0,\"location\":{\"x\":45.09565982086307,\"y\":37.53321414814893,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.052004,
+     37.5390528
+    ]
+   },
+   "properties": {
+    "name": "محله مخابرات",
+    "address": "اذربایجان غربی، ارومیه، استان اذربایجان غربی، ارومیه",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "محله",
+    "category_id": "neighborhood_landmark",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "432a40210a16fd45378debc7dbf1e5b2",
+    "poi_id": "poi_5761300",
+    "neshan_url": "https://neshan.org/maps/places/432a40210a16fd45378debc7dbf1e5b2",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5761300",
+     "title": "محله مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، استان اذربایجان غربی، ارومیه",
+     "category": "place",
+     "type": "neighborhood_landmark",
+     "location": {
+      "x": 45.05200399372871,
+      "y": 37.53905279552368
+     },
+     "zoom": 15,
+     "iconUri": "64/neighborhood.png",
+     "typeTitle": "محله",
+     "crowdId": "432a40210a16fd45378debc7dbf1e5b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/neighborhood.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"محله مخابرات\",\"crowdId\":\"432a40210a16fd45378debc7dbf1e5b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.05200399372871,\"y\":37.53905279552368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"محله مخابرات\",\"location\":{\"x\":45.05200399372871,\"y\":37.53905279552368,\"valid\":true},\"crowdId\":\"432a40210a16fd45378debc7dbf1e5b2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"محله مخابرات\",\"crowdId\":\"432a40210a16fd45378debc7dbf1e5b2\",\"zoom\":15.0,\"location\":{\"x\":45.05200399372871,\"y\":37.53905279552368,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.8744338,
+     37.3821737
+    ]
+   },
+   "properties": {
+    "name": "مخابرات راژان",
+    "address": "اذربایجان غربی، شهرستان ارومیه، بخش سیلوانه، سیلوانه - زیوه",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8a3e19515af45ea850a3d7dfc8c4252a",
+    "poi_id": "poi_6275000",
+    "neshan_url": "https://neshan.org/maps/places/8a3e19515af45ea850a3d7dfc8c4252a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6275000",
+     "title": "مخابرات راژان",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، بخش سیلوانه، سیلوانه - زیوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.87443375,
+      "y": 37.382173699999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "8a3e19515af45ea850a3d7dfc8c4252a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات راژان\",\"crowdId\":\"8a3e19515af45ea850a3d7dfc8c4252a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.87443375,\"y\":37.382173699999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات راژان\",\"location\":{\"x\":44.87443375,\"y\":37.382173699999996,\"valid\":true},\"crowdId\":\"8a3e19515af45ea850a3d7dfc8c4252a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات راژان\",\"crowdId\":\"8a3e19515af45ea850a3d7dfc8c4252a\",\"zoom\":18.0,\"location\":{\"x\":44.87443375,\"y\":37.382173699999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0536333,
+     37.5390184
+    ]
+   },
+   "properties": {
+    "name": "تقاطع مخابرات",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "02cdced626ca6dde6d76038f00e6bf9b",
+    "poi_id": "poi_5856618",
+    "neshan_url": "https://neshan.org/maps/places/02cdced626ca6dde6d76038f00e6bf9b",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5856618",
+     "title": "تقاطع مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 45.05363329372849,
+      "y": 37.53901839552367
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "02cdced626ca6dde6d76038f00e6bf9b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"تقاطع مخابرات\",\"crowdId\":\"02cdced626ca6dde6d76038f00e6bf9b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.05363329372849,\"y\":37.53901839552367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"تقاطع مخابرات\",\"location\":{\"x\":45.05363329372849,\"y\":37.53901839552367,\"valid\":true},\"crowdId\":\"02cdced626ca6dde6d76038f00e6bf9b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"تقاطع مخابرات\",\"crowdId\":\"02cdced626ca6dde6d76038f00e6bf9b\",\"zoom\":18.0,\"location\":{\"x\":45.05363329372849,\"y\":37.53901839552367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0450776,
+     37.5451166
+    ]
+   },
+   "properties": {
+    "name": "بلوار سربازان گمنام (برق)",
+    "address": "محله ورزش",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "primary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56635781_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56635781_1",
+     "title": "بلوار سربازان گمنام (برق)",
+     "subtitle": "محله ورزش",
+     "category": "municipal",
+     "type": "primary",
+     "location": {
+      "x": 45.045077637494884,
+      "y": 37.54511660886057
+     },
+     "zoom": 14,
+     "iconUri": "64/municipal_primary.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_primary.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":14.0,\"uri\":null,\"title\":\"بلوار سربازان گمنام (برق)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.045077637494884,\"y\":37.54511660886057,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"بلوار سربازان گمنام (برق)\",\"location\":{\"x\":45.045077637494884,\"y\":37.54511660886057,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"بلوار سربازان گمنام (برق)\",\"crowdId\":null,\"zoom\":14.0,\"location\":{\"x\":45.045077637494884,\"y\":37.54511660886057,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0536315,
+     37.539027
+    ]
+   },
+   "properties": {
+    "name": "چهارراه مخابرات",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله زمین شناسی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "تقاطع",
+    "category_id": "town_junction",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "2509a5717ee9cd583088847484806a30",
+    "poi_id": "poi_635967",
+    "neshan_url": "https://neshan.org/maps/places/2509a5717ee9cd583088847484806a30",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_635967",
+     "title": "چهارراه مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله زمین شناسی)",
+     "category": "place",
+     "type": "town_junction",
+     "location": {
+      "x": 45.05363145028241,
+      "y": 37.53902702461984
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "تقاطع",
+     "crowdId": "2509a5717ee9cd583088847484806a30",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"چهارراه مخابرات\",\"crowdId\":\"2509a5717ee9cd583088847484806a30\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.05363145028241,\"y\":37.53902702461984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"location\":{\"x\":45.05363145028241,\"y\":37.53902702461984,\"valid\":true},\"crowdId\":\"2509a5717ee9cd583088847484806a30\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"چهارراه مخابرات\",\"crowdId\":\"2509a5717ee9cd583088847484806a30\",\"zoom\":18.0,\"location\":{\"x\":45.05363145028241,\"y\":37.53902702461984,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.063417,
+     37.5755283
+    ]
+   },
+   "properties": {
+    "name": "خیابان دکل مخابرات",
+    "address": "اذربایجان غربی، ارومیه، بلوار بسیج، اسماعیل پور 37 (محله مجسمه)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_57029320_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_57029320_0",
+     "title": "خیابان دکل مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار بسیج، اسماعیل پور 37 (محله مجسمه)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.06341705,
+      "y": 37.5755283
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان دکل مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.06341705,\"y\":37.5755283,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان دکل مخابرات\",\"location\":{\"x\":45.06341705,\"y\":37.5755283,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان دکل مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.06341705,\"y\":37.5755283,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0094282,
+     37.5404357
+    ]
+   },
+   "properties": {
+    "name": "دکل مخابرات شهرک ولیعصر",
+    "address": "اذربایجان غربی، ارومیه، باقرخان (شهرک ولی عصر)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d72b7c7371fbae5aafa985a7ae3e0bb3",
+    "poi_id": "poi_8212263",
+    "neshan_url": "https://neshan.org/maps/places/d72b7c7371fbae5aafa985a7ae3e0bb3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8212263",
+     "title": "دکل مخابرات شهرک ولیعصر",
+     "subtitle": "اذربایجان غربی، ارومیه، باقرخان (شهرک ولی عصر)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.00942817789521,
+      "y": 37.54043568075835
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d72b7c7371fbae5aafa985a7ae3e0bb3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکل مخابرات شهرک ولیعصر\",\"crowdId\":\"d72b7c7371fbae5aafa985a7ae3e0bb3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.00942817789521,\"y\":37.54043568075835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکل مخابرات شهرک ولیعصر\",\"location\":{\"x\":45.00942817789521,\"y\":37.54043568075835,\"valid\":true},\"crowdId\":\"d72b7c7371fbae5aafa985a7ae3e0bb3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکل مخابرات شهرک ولیعصر\",\"crowdId\":\"d72b7c7371fbae5aafa985a7ae3e0bb3\",\"zoom\":18.0,\"location\":{\"x\":45.00942817789521,\"y\":37.54043568075835,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0270957,
+     37.55945
+    ]
+   },
+   "properties": {
+    "name": "استخر پیام مخابرات ارومیه",
+    "address": "اذربایجان غربی، ارومیه، خاقانی (محله خاقانی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "استخر شنا",
+    "category_id": "pool",
+    "category_group": "place",
+    "phone": "09907594388",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.3,
+    "votes": "20 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/5a0/1347510_5364274_Thumbnail.jpeg"
+    ],
+    "hash_id": "494ffa551e1523048f424b6fe46ee8a4",
+    "poi_id": "poi_41392",
+    "neshan_url": "https://neshan.org/maps/places/494ffa551e1523048f424b6fe46ee8a4",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_41392",
+     "title": "استخر پیام مخابرات ارومیه",
+     "subtitle": "اذربایجان غربی، ارومیه، خاقانی (محله خاقانی)",
+     "category": "place",
+     "type": "pool",
+     "location": {
+      "x": 45.02709567546845,
+      "y": 37.559449955557085
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pool.png",
+     "typeTitle": "استخر شنا",
+     "crowdId": "494ffa551e1523048f424b6fe46ee8a4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pool.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.3,
+      "vote": "20 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5a0/1347510_5364274_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"استخر پیام مخابرات ارومیه\",\"crowdId\":\"494ffa551e1523048f424b6fe46ee8a4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.02709567546845,\"y\":37.559449955557085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09907594388\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر پیام مخابرات ارومیه\",\"location\":{\"x\":45.02709567546845,\"y\":37.559449955557085,\"valid\":true},\"crowdId\":\"494ffa551e1523048f424b6fe46ee8a4\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر پیام مخابرات ارومیه\",\"crowdId\":\"494ffa551e1523048f424b6fe46ee8a4\",\"zoom\":17.5,\"location\":{\"x\":45.02709567546845,\"y\":37.559449955557085,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0683993,
+     37.5445018
+    ]
+   },
+   "properties": {
+    "name": "فروشگاه جواهر خیام",
+    "address": "اذربایجان غربی، ارومیه، امام خمینی، مخابرات، اگاهی (محله دانش)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "جواهر فروشی",
+    "category_id": "jewelry_store",
+    "category_group": "place",
+    "phone": "04432244304",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "11bf398292d82ce7ea0ae03706c4bb05",
+    "poi_id": "poi_241294",
+    "neshan_url": "https://neshan.org/maps/places/11bf398292d82ce7ea0ae03706c4bb05",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_241294",
+     "title": "فروشگاه جواهر خیام",
+     "subtitle": "اذربایجان غربی، ارومیه، امام خمینی، مخابرات، اگاهی (محله دانش)",
+     "category": "place",
+     "type": "jewelry_store",
+     "location": {
+      "x": 45.06839929999999,
+      "y": 37.5445018
+     },
+     "zoom": 18,
+     "iconUri": "64/jewelry.png",
+     "typeTitle": "جواهر فروشی",
+     "crowdId": "11bf398292d82ce7ea0ae03706c4bb05",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/jewelry.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"فروشگاه جواهر خیام\",\"crowdId\":\"11bf398292d82ce7ea0ae03706c4bb05\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.06839929999999,\"y\":37.5445018,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04432244304\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فروشگاه جواهر خیام\",\"location\":{\"x\":45.06839929999999,\"y\":37.5445018,\"valid\":true},\"crowdId\":\"11bf398292d82ce7ea0ae03706c4bb05\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فروشگاه جواهر خیام\",\"crowdId\":\"11bf398292d82ce7ea0ae03706c4bb05\",\"zoom\":18.0,\"location\":{\"x\":45.06839929999999,\"y\":37.5445018,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0561896,
+     37.5403207
+    ]
+   },
+   "properties": {
+    "name": "رستوران غزال شعبه مخابرات",
+    "address": "اذربایجان غربی، ارومیه، بلوار ارتش (محله ارتش)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": "04433468220",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "7b8b127ce6cd02b6b4f905189c65a0b9",
+    "poi_id": "poi_171942",
+    "neshan_url": "https://neshan.org/maps/places/7b8b127ce6cd02b6b4f905189c65a0b9",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_171942",
+     "title": "رستوران غزال شعبه مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ارتش (محله ارتش)",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 45.056189599999996,
+      "y": 37.54032069999999
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "7b8b127ce6cd02b6b4f905189c65a0b9",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"رستوران غزال شعبه مخابرات\",\"crowdId\":\"7b8b127ce6cd02b6b4f905189c65a0b9\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.056189599999996,\"y\":37.54032069999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04433468220\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رستوران غزال شعبه مخابرات\",\"location\":{\"x\":45.056189599999996,\"y\":37.54032069999999,\"valid\":true},\"crowdId\":\"7b8b127ce6cd02b6b4f905189c65a0b9\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رستوران غزال شعبه مخابرات\",\"crowdId\":\"7b8b127ce6cd02b6b4f905189c65a0b9\",\"zoom\":17.5,\"location\":{\"x\":45.056189599999996,\"y\":37.54032069999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0541162,
+     37.5406386
+    ]
+   },
+   "properties": {
+    "name": "امور مشترکین مخابرات استان",
+    "address": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، شهید زارع (محله زمین شناسی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04432241001",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "cf2d9970c0dd3b0b1b49eefe8f6add53",
+    "poi_id": "poi_433947",
+    "neshan_url": "https://neshan.org/maps/places/cf2d9970c0dd3b0b1b49eefe8f6add53",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_433947",
+     "title": "امور مشترکین مخابرات استان",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، شهید زارع (محله زمین شناسی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.054116199999996,
+      "y": 37.540638599999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cf2d9970c0dd3b0b1b49eefe8f6add53",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"امور مشترکین مخابرات استان\",\"crowdId\":\"cf2d9970c0dd3b0b1b49eefe8f6add53\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.054116199999996,\"y\":37.540638599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04432241001\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات استان\",\"location\":{\"x\":45.054116199999996,\"y\":37.540638599999994,\"valid\":true},\"crowdId\":\"cf2d9970c0dd3b0b1b49eefe8f6add53\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"امور مشترکین مخابرات استان\",\"crowdId\":\"cf2d9970c0dd3b0b1b49eefe8f6add53\",\"zoom\":18.0,\"location\":{\"x\":45.054116199999996,\"y\":37.540638599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0541698,
+     37.5417068
+    ]
+   },
+   "properties": {
+    "name": "خیابان شهید زارع (12 متری پشت مخابرات)",
+    "address": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، شهید زارع (محله زمین شناسی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56635974_1",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56635974_1",
+     "title": "خیابان شهید زارع (12 متری پشت مخابرات)",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، شهید زارع (محله زمین شناسی)",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.054169849972254,
+      "y": 37.541706825508214
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان شهید زارع (12 متری پشت مخابرات)\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.054169849972254,\"y\":37.541706825508214,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان شهید زارع (12 متری پشت مخابرات)\",\"location\":{\"x\":45.054169849972254,\"y\":37.541706825508214,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان شهید زارع (12 متری پشت مخابرات)\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.054169849972254,\"y\":37.541706825508214,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0253624,
+     37.560041
+    ]
+   },
+   "properties": {
+    "name": "سالن ورزشی مخابرات",
+    "address": "اذربایجان غربی، ارومیه، خاقانی، شادی (محله خاقانی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "e5784f187b02d03d603093f1cad24921",
+    "poi_id": "poi_555230",
+    "neshan_url": "https://neshan.org/maps/places/e5784f187b02d03d603093f1cad24921",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_555230",
+     "title": "سالن ورزشی مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، خاقانی، شادی (محله خاقانی)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 45.025362405432745,
+      "y": 37.56004095324343
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "e5784f187b02d03d603093f1cad24921",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"e5784f187b02d03d603093f1cad24921\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.025362405432745,\"y\":37.56004095324343,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"location\":{\"x\":45.025362405432745,\"y\":37.56004095324343,\"valid\":true},\"crowdId\":\"e5784f187b02d03d603093f1cad24921\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن ورزشی مخابرات\",\"crowdId\":\"e5784f187b02d03d603093f1cad24921\",\"zoom\":17.5,\"location\":{\"x\":45.025362405432745,\"y\":37.56004095324343,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0537464,
+     37.5398988
+    ]
+   },
+   "properties": {
+    "name": "شرکت مخابرات استان آذربایجان غربی",
+    "address": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، بلوار ارتش (محله زمین شناسی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "04433454545",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.9,
+    "votes": "7 رای",
+    "images": [],
+    "hash_id": "0af062f73c2f42ce3d8b81e652e1a151",
+    "poi_id": "poi_224636",
+    "neshan_url": "https://neshan.org/maps/places/0af062f73c2f42ce3d8b81e652e1a151",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_224636",
+     "title": "شرکت مخابرات استان آذربایجان غربی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار سربازان گمنام، بلوار ارتش (محله زمین شناسی)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.0537464,
+      "y": 37.539898799999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0af062f73c2f42ce3d8b81e652e1a151",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.9,
+      "vote": "7 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"شرکت مخابرات استان آذربایجان غربی\",\"crowdId\":\"0af062f73c2f42ce3d8b81e652e1a151\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.0537464,\"y\":37.539898799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04433454545\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2200,
+       "title": "وب‌سایت",
+       "iconUri": "action/website.png",
+       "type": "BROWSER",
+       "isMini": false,
+       "metaData": "{\"uri\":\"http://www.tcwa.ir/\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "ROUTING",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت مخابرات استان آذربایجان غربی\",\"location\":{\"x\":45.0537464,\"y\":37.539898799999996,\"valid\":true},\"crowdId\":\"0af062f73c2f42ce3d8b81e652e1a151\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت مخابرات استان آذربایجان غربی\",\"crowdId\":\"0af062f73c2f42ce3d8b81e652e1a151\",\"zoom\":18.0,\"location\":{\"x\":45.0537464,\"y\":37.539898799999996,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0800355,
+     37.5333199
+    ]
+   },
+   "properties": {
+    "name": "مجتمع بیست واحدی مخابرات ارومیه",
+    "address": "اذربایجان غربی، ارومیه، بلوار والفجر (محله براعتی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجتمع مسکونی",
+    "category_id": "residential_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "16857425284a1ee9a3085dcf8c9a9108",
+    "poi_id": "poi_6043883",
+    "neshan_url": "https://neshan.org/maps/places/16857425284a1ee9a3085dcf8c9a9108",
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6043883",
+     "title": "مجتمع بیست واحدی مخابرات ارومیه",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار والفجر (محله براعتی)",
+     "category": "place",
+     "type": "residential_complex",
+     "location": {
+      "x": 45.08003550992909,
+      "y": 37.53331993598134
+     },
+     "zoom": 18,
+     "iconUri": "64/residential_complex.png",
+     "typeTitle": "مجتمع مسکونی",
+     "crowdId": "16857425284a1ee9a3085dcf8c9a9108",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/residential_complex.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع بیست واحدی مخابرات ارومیه\",\"crowdId\":\"16857425284a1ee9a3085dcf8c9a9108\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.08003550992909,\"y\":37.53331993598134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع بیست واحدی مخابرات ارومیه\",\"location\":{\"x\":45.08003550992909,\"y\":37.53331993598134,\"valid\":true},\"crowdId\":\"16857425284a1ee9a3085dcf8c9a9108\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع بیست واحدی مخابرات ارومیه\",\"crowdId\":\"16857425284a1ee9a3085dcf8c9a9108\",\"zoom\":18.0,\"location\":{\"x\":45.08003550992909,\"y\":37.53331993598134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.9045088,
+     37.2444281
+    ]
+   },
+   "properties": {
+    "name": "اراده مخابرات زیوه",
+    "address": "اذربایجان غربی، شهرستان ارومیه، بخش سیلوانه، جاده گلستانه، جاده زیوه",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d23903714f18a2fb7a9b69467768f7af",
+    "poi_id": "poi_8372155",
+    "neshan_url": "https://neshan.org/maps/places/d23903714f18a2fb7a9b69467768f7af",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8372155",
+     "title": "اراده مخابرات زیوه",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، بخش سیلوانه، جاده گلستانه، جاده زیوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.90450881765757,
+      "y": 37.24442808126385
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d23903714f18a2fb7a9b69467768f7af",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اراده مخابرات زیوه\",\"crowdId\":\"d23903714f18a2fb7a9b69467768f7af\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.90450881765757,\"y\":37.24442808126385,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اراده مخابرات زیوه\",\"location\":{\"x\":44.90450881765757,\"y\":37.24442808126385,\"valid\":true},\"crowdId\":\"d23903714f18a2fb7a9b69467768f7af\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اراده مخابرات زیوه\",\"crowdId\":\"d23903714f18a2fb7a9b69467768f7af\",\"zoom\":18.0,\"location\":{\"x\":44.90450881765757,\"y\":37.24442808126385,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0426474,
+     37.5359684
+    ]
+   },
+   "properties": {
+    "name": "شرکت برنا حساب",
+    "address": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "شرکت حسابداری",
+    "category_id": "accounting",
+    "category_group": "place",
+    "phone": "09143498556",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0d635896bd7265a599d18cee3c0ccf2b",
+    "poi_id": "poi_7859206",
+    "neshan_url": "https://neshan.org/maps/places/0d635896bd7265a599d18cee3c0ccf2b",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7859206",
+     "title": "شرکت برنا حساب",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "accounting",
+     "location": {
+      "x": 45.042647385124184,
+      "y": 37.53596842741377
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت حسابداری",
+     "crowdId": "0d635896bd7265a599d18cee3c0ccf2b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"شرکت برنا حساب\",\"crowdId\":\"0d635896bd7265a599d18cee3c0ccf2b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.042647385124184,\"y\":37.53596842741377,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09143498556\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"شرکت برنا حساب\",\"location\":{\"x\":45.042647385124184,\"y\":37.53596842741377,\"valid\":true},\"crowdId\":\"0d635896bd7265a599d18cee3c0ccf2b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"شرکت برنا حساب\",\"crowdId\":\"0d635896bd7265a599d18cee3c0ccf2b\",\"zoom\":20.0,\"location\":{\"x\":45.042647385124184,\"y\":37.53596842741377,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.043014,
+     37.5359238
+    ]
+   },
+   "properties": {
+    "name": "مجتمع پزشکی سوگند",
+    "address": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجتمع پزشکی",
+    "category_id": "health_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "2 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/13d/1527151_6217787_Thumbnail.jpeg"
+    ],
+    "hash_id": "13dbd86acee1f93362f21fb96e57d528",
+    "poi_id": "poi_5842508",
+    "neshan_url": "https://neshan.org/maps/places/13dbd86acee1f93362f21fb96e57d528",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5842508",
+     "title": "مجتمع پزشکی سوگند",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "health_complex",
+     "location": {
+      "x": 45.04301402875959,
+      "y": 37.53592375462725
+     },
+     "zoom": 18,
+     "iconUri": "64/health.png",
+     "typeTitle": "مجتمع پزشکی",
+     "crowdId": "13dbd86acee1f93362f21fb96e57d528",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "2 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/13d/1527151_6217787_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مجتمع پزشکی سوگند\",\"crowdId\":\"13dbd86acee1f93362f21fb96e57d528\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04301402875959,\"y\":37.53592375462725,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجتمع پزشکی سوگند\",\"location\":{\"x\":45.04301402875959,\"y\":37.53592375462725,\"valid\":true},\"crowdId\":\"13dbd86acee1f93362f21fb96e57d528\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجتمع پزشکی سوگند\",\"crowdId\":\"13dbd86acee1f93362f21fb96e57d528\",\"zoom\":18.0,\"location\":{\"x\":45.04301402875959,\"y\":37.53592375462725,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0442554,
+     37.5364658
+    ]
+   },
+   "properties": {
+    "name": "هیات والیبال آذربایجان غربی",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a77ec56674d6807c969a5b45bc5103ff",
+    "poi_id": "poi_758670",
+    "neshan_url": "https://neshan.org/maps/places/a77ec56674d6807c969a5b45bc5103ff",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_758670",
+     "title": "هیات والیبال آذربایجان غربی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.0442554,
+      "y": 37.5364658
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a77ec56674d6807c969a5b45bc5103ff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"هیات والیبال آذربایجان غربی\",\"crowdId\":\"a77ec56674d6807c969a5b45bc5103ff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.0442554,\"y\":37.5364658,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هیات والیبال آذربایجان غربی\",\"location\":{\"x\":45.0442554,\"y\":37.5364658,\"valid\":true},\"crowdId\":\"a77ec56674d6807c969a5b45bc5103ff\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هیات والیبال آذربایجان غربی\",\"crowdId\":\"a77ec56674d6807c969a5b45bc5103ff\",\"zoom\":18.0,\"location\":{\"x\":45.0442554,\"y\":37.5364658,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0315082,
+     37.5415813
+    ]
+   },
+   "properties": {
+    "name": "مخابرات فیروز نمایندگی ایرانسل و همراه اول",
+    "address": "اذربایجان غربی، ارومیه، بلوار فرهنگیان، بیست متری اول، کوی سوم (محله معلم)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "فروشگاه و خدمات موبایل",
+    "category_id": "mobile_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/9a0/4381326_17021542_Thumbnail.jpeg"
+    ],
+    "hash_id": "9a07c4d242270aba6cac04f9804aa25f",
+    "poi_id": "poi_8410705",
+    "neshan_url": "https://neshan.org/maps/places/9a07c4d242270aba6cac04f9804aa25f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8410705",
+     "title": "مخابرات فیروز نمایندگی ایرانسل و همراه اول",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار فرهنگیان، بیست متری اول، کوی سوم (محله معلم)",
+     "category": "place",
+     "type": "mobile_store",
+     "location": {
+      "x": 45.03150820901659,
+      "y": 37.54158130324018
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه و خدمات موبایل",
+     "crowdId": "9a07c4d242270aba6cac04f9804aa25f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/9a0/4381326_17021542_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مخابرات فیروز نمایندگی ایرانسل و همراه اول\",\"crowdId\":\"9a07c4d242270aba6cac04f9804aa25f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.03150820901659,\"y\":37.54158130324018,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات فیروز نمایندگی ایرانسل و همراه اول\",\"location\":{\"x\":45.03150820901659,\"y\":37.54158130324018,\"valid\":true},\"crowdId\":\"9a07c4d242270aba6cac04f9804aa25f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات فیروز نمایندگی ایرانسل و همراه اول\",\"crowdId\":\"9a07c4d242270aba6cac04f9804aa25f\",\"zoom\":19.0,\"location\":{\"x\":45.03150820901659,\"y\":37.54158130324018,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0449016,
+     37.5394946
+    ]
+   },
+   "properties": {
+    "name": "ساختمان پزشکان هورتاش",
+    "address": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجتمع پزشکی",
+    "category_id": "health_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "4042e02a8fe087010100f25de80dcf35",
+    "poi_id": "poi_7385526",
+    "neshan_url": "https://neshan.org/maps/places/4042e02a8fe087010100f25de80dcf35",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7385526",
+     "title": "ساختمان پزشکان هورتاش",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "health_complex",
+     "location": {
+      "x": 45.04490160647298,
+      "y": 37.53949459797465
+     },
+     "zoom": 18,
+     "iconUri": "64/health.png",
+     "typeTitle": "مجتمع پزشکی",
+     "crowdId": "4042e02a8fe087010100f25de80dcf35",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان پزشکان هورتاش\",\"crowdId\":\"4042e02a8fe087010100f25de80dcf35\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04490160647298,\"y\":37.53949459797465,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان پزشکان هورتاش\",\"location\":{\"x\":45.04490160647298,\"y\":37.53949459797465,\"valid\":true},\"crowdId\":\"4042e02a8fe087010100f25de80dcf35\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان پزشکان هورتاش\",\"crowdId\":\"4042e02a8fe087010100f25de80dcf35\",\"zoom\":18.0,\"location\":{\"x\":45.04490160647298,\"y\":37.53949459797465,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0427378,
+     37.5360028
+    ]
+   },
+   "properties": {
+    "name": "مرکز تخصصی زیبایی آفرودیت",
+    "address": "چهارراه آهن دوست، اول خیابان ورزش، ساختمان سوگند، طبقه 4، واحد 15",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "کلینیک زیبایی",
+    "category_id": "beauty_clinic",
+    "category_group": "place",
+    "phone": "09142113090",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "9a5111cf7667a5dc981a51c67ee7ac47",
+    "poi_id": "poi_7059498",
+    "neshan_url": "https://neshan.org/maps/places/9a5111cf7667a5dc981a51c67ee7ac47",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7059498",
+     "title": "مرکز تخصصی زیبایی آفرودیت",
+     "subtitle": "چهارراه آهن دوست، اول خیابان ورزش، ساختمان سوگند، طبقه 4، واحد 15",
+     "category": "place",
+     "type": "beauty_clinic",
+     "location": {
+      "x": 45.04273775274359,
+      "y": 37.53600278241164
+     },
+     "zoom": 18,
+     "iconUri": "64/health.png",
+     "typeTitle": "کلینیک زیبایی",
+     "crowdId": "9a5111cf7667a5dc981a51c67ee7ac47",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز تخصصی زیبایی آفرودیت\",\"crowdId\":\"9a5111cf7667a5dc981a51c67ee7ac47\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04273775274359,\"y\":37.53600278241164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09142113090\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز تخصصی زیبایی آفرودیت\",\"location\":{\"x\":45.04273775274359,\"y\":37.53600278241164,\"valid\":true},\"crowdId\":\"9a5111cf7667a5dc981a51c67ee7ac47\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز تخصصی زیبایی آفرودیت\",\"crowdId\":\"9a5111cf7667a5dc981a51c67ee7ac47\",\"zoom\":18.0,\"location\":{\"x\":45.04273775274359,\"y\":37.53600278241164,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0433261,
+     37.5366173
+    ]
+   },
+   "properties": {
+    "name": "سالن شقایق",
+    "address": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "16368d3884d3416a54fcbb1c1bb00715",
+    "poi_id": "poi_758665",
+    "neshan_url": "https://neshan.org/maps/places/16368d3884d3416a54fcbb1c1bb00715",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_758665",
+     "title": "سالن شقایق",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 45.04332606273238,
+      "y": 37.536617301316696
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "16368d3884d3416a54fcbb1c1bb00715",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن شقایق\",\"crowdId\":\"16368d3884d3416a54fcbb1c1bb00715\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04332606273238,\"y\":37.536617301316696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن شقایق\",\"location\":{\"x\":45.04332606273238,\"y\":37.536617301316696,\"valid\":true},\"crowdId\":\"16368d3884d3416a54fcbb1c1bb00715\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن شقایق\",\"crowdId\":\"16368d3884d3416a54fcbb1c1bb00715\",\"zoom\":17.5,\"location\":{\"x\":45.04332606273238,\"y\":37.536617301316696,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.026485,
+     37.558942
+    ]
+   },
+   "properties": {
+    "name": "مجموعه ورزشی چند منظوره مخابرات",
+    "address": "اذربایجان غربی، ارومیه، خاقانی، بلوار قاسمی (محله خاقانی)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/020/4648060_18570998_Thumbnail.jpeg"
+    ],
+    "hash_id": "0200590281c1c276b42949d41ba2753f",
+    "poi_id": "poi_8589372",
+    "neshan_url": "https://neshan.org/maps/places/0200590281c1c276b42949d41ba2753f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8589372",
+     "title": "مجموعه ورزشی چند منظوره مخابرات",
+     "subtitle": "اذربایجان غربی، ارومیه، خاقانی، بلوار قاسمی (محله خاقانی)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 45.02648499373227,
+      "y": 37.55894199552209
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "0200590281c1c276b42949d41ba2753f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/020/4648060_18570998_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"مجموعه ورزشی چند منظوره مخابرات\",\"crowdId\":\"0200590281c1c276b42949d41ba2753f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.02648499373227,\"y\":37.55894199552209,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مجموعه ورزشی چند منظوره مخابرات\",\"location\":{\"x\":45.02648499373227,\"y\":37.55894199552209,\"valid\":true},\"crowdId\":\"0200590281c1c276b42949d41ba2753f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مجموعه ورزشی چند منظوره مخابرات\",\"crowdId\":\"0200590281c1c276b42949d41ba2753f\",\"zoom\":17.5,\"location\":{\"x\":45.02648499373227,\"y\":37.55894199552209,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0443427,
+     37.5352962
+    ]
+   },
+   "properties": {
+    "name": "داروخانه ایراندوست",
+    "address": "ارومیه، بلوار آیت اله حسنی، بالاتر از بیمارستان کوثر، ساختمان پزشکان کانی",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "داروخانه",
+    "category_id": "pharmacy",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/000/4420112_17256802_Thumbnail.jpeg"
+    ],
+    "hash_id": "0007ff87a0c488581c8a09907a807c57",
+    "poi_id": "poi_8438063",
+    "neshan_url": "https://neshan.org/maps/places/0007ff87a0c488581c8a09907a807c57",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8438063",
+     "title": "داروخانه ایراندوست",
+     "subtitle": "ارومیه، بلوار آیت اله حسنی، بالاتر از بیمارستان کوثر، ساختمان پزشکان کانی",
+     "category": "place",
+     "type": "pharmacy",
+     "location": {
+      "x": 45.04434266741173,
+      "y": 37.53529624959862
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pharmacy.png",
+     "typeTitle": "داروخانه",
+     "crowdId": "0007ff87a0c488581c8a09907a807c57",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pharmacy.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/000/4420112_17256802_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"داروخانه ایراندوست\",\"crowdId\":\"0007ff87a0c488581c8a09907a807c57\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04434266741173,\"y\":37.53529624959862,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"داروخانه ایراندوست\",\"location\":{\"x\":45.04434266741173,\"y\":37.53529624959862,\"valid\":true},\"crowdId\":\"0007ff87a0c488581c8a09907a807c57\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"داروخانه ایراندوست\",\"crowdId\":\"0007ff87a0c488581c8a09907a807c57\",\"zoom\":17.5,\"location\":{\"x\":45.04434266741173,\"y\":37.53529624959862,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0426827,
+     37.5360243
+    ]
+   },
+   "properties": {
+    "name": "دکتر فرهاد ابراهیمی متخصص نوروتراپی",
+    "address": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مرکز خدمات روانشناسی و مشاوره",
+    "category_id": "psychology_counseling_center",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "b1766ccb7749acd7b5324751232a4458",
+    "poi_id": "poi_7996152",
+    "neshan_url": "https://neshan.org/maps/places/b1766ccb7749acd7b5324751232a4458",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.722Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7996152",
+     "title": "دکتر فرهاد ابراهیمی متخصص نوروتراپی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "psychology_counseling_center",
+     "location": {
+      "x": 45.042682671186476,
+      "y": 37.53602427673521
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "مرکز خدمات روانشناسی و مشاوره",
+     "crowdId": "b1766ccb7749acd7b5324751232a4458",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دکتر فرهاد ابراهیمی متخصص نوروتراپی\",\"crowdId\":\"b1766ccb7749acd7b5324751232a4458\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.042682671186476,\"y\":37.53602427673521,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"دکتر فرهاد ابراهیمی متخصص نوروتراپی\",\"location\":{\"x\":45.042682671186476,\"y\":37.53602427673521,\"valid\":true},\"crowdId\":\"b1766ccb7749acd7b5324751232a4458\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دکتر فرهاد ابراهیمی متخصص نوروتراپی\",\"crowdId\":\"b1766ccb7749acd7b5324751232a4458\",\"zoom\":18.0,\"location\":{\"x\":45.042682671186476,\"y\":37.53602427673521,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.042924,
+     37.5363217
+    ]
+   },
+   "properties": {
+    "name": "رستوران نیل",
+    "address": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "رستوران",
+    "category_id": "restaurant",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "12d09a71ce3ecf47e352f3ee457cfa6c",
+    "poi_id": "poi_7578415",
+    "neshan_url": "https://neshan.org/maps/places/12d09a71ce3ecf47e352f3ee457cfa6c",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7578415",
+     "title": "رستوران نیل",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "restaurant",
+     "location": {
+      "x": 45.04292395043787,
+      "y": 37.53632168525453
+     },
+     "zoom": 17.5,
+     "iconUri": "64/restaurant.png",
+     "typeTitle": "رستوران",
+     "crowdId": "12d09a71ce3ecf47e352f3ee457cfa6c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/restaurant.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"رستوران نیل\",\"crowdId\":\"12d09a71ce3ecf47e352f3ee457cfa6c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04292395043787,\"y\":37.53632168525453,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"رستوران نیل\",\"location\":{\"x\":45.04292395043787,\"y\":37.53632168525453,\"valid\":true},\"crowdId\":\"12d09a71ce3ecf47e352f3ee457cfa6c\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"رستوران نیل\",\"crowdId\":\"12d09a71ce3ecf47e352f3ee457cfa6c\",\"zoom\":17.5,\"location\":{\"x\":45.04292395043787,\"y\":37.53632168525453,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0450108,
+     37.5396575
+    ]
+   },
+   "properties": {
+    "name": "داروخانه دکتر امین‌ اقدم",
+    "address": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "داروخانه",
+    "category_id": "pharmacy",
+    "category_group": "place",
+    "phone": "04433474337",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1bc9728017b7c662b933d2c8af228b91",
+    "poi_id": "poi_7311776",
+    "neshan_url": "https://neshan.org/maps/places/1bc9728017b7c662b933d2c8af228b91",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7311776",
+     "title": "داروخانه دکتر امین‌ اقدم",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "pharmacy",
+     "location": {
+      "x": 45.0450108072243,
+      "y": 37.5396575194526
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pharmacy.png",
+     "typeTitle": "داروخانه",
+     "crowdId": "1bc9728017b7c662b933d2c8af228b91",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pharmacy.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"داروخانه دکتر امین‌ اقدم\",\"crowdId\":\"1bc9728017b7c662b933d2c8af228b91\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.0450108072243,\"y\":37.5396575194526,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04433474337\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"داروخانه دکتر امین‌ اقدم\",\"location\":{\"x\":45.0450108072243,\"y\":37.5396575194526,\"valid\":true},\"crowdId\":\"1bc9728017b7c662b933d2c8af228b91\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"داروخانه دکتر امین‌ اقدم\",\"crowdId\":\"1bc9728017b7c662b933d2c8af228b91\",\"zoom\":17.5,\"location\":{\"x\":45.0450108072243,\"y\":37.5396575194526,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "status": {
+      "description": "به‌زودی بسته می‌شود",
+      "color": "#fc9957"
+     },
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0437914,
+     37.5364862
+    ]
+   },
+   "properties": {
+    "name": "استخر قصر موج",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "استخر شنا",
+    "category_id": "pool",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "79435866c700b784afba8f34fcd86e0b",
+    "poi_id": "poi_246529",
+    "neshan_url": "https://neshan.org/maps/places/79435866c700b784afba8f34fcd86e0b",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_246529",
+     "title": "استخر قصر موج",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "pool",
+     "location": {
+      "x": 45.04379137360957,
+      "y": 37.5364861751847
+     },
+     "zoom": 17.5,
+     "iconUri": "64/pool.png",
+     "typeTitle": "استخر شنا",
+     "crowdId": "79435866c700b784afba8f34fcd86e0b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/pool.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"استخر قصر موج\",\"crowdId\":\"79435866c700b784afba8f34fcd86e0b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04379137360957,\"y\":37.5364861751847,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"استخر قصر موج\",\"location\":{\"x\":45.04379137360957,\"y\":37.5364861751847,\"valid\":true},\"crowdId\":\"79435866c700b784afba8f34fcd86e0b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"استخر قصر موج\",\"crowdId\":\"79435866c700b784afba8f34fcd86e0b\",\"zoom\":17.5,\"location\":{\"x\":45.04379137360957,\"y\":37.5364861751847,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0427796,
+     37.53614
+    ]
+   },
+   "properties": {
+    "name": "سالن عقد و تشریفات آناهل",
+    "address": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "تالار پذیرایی",
+    "category_id": "wedding_venue",
+    "category_group": "place",
+    "phone": "04433473404",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "8aa26d17b14b00a04e029121f04bca73",
+    "poi_id": "poi_6363246",
+    "neshan_url": "https://neshan.org/maps/places/8aa26d17b14b00a04e029121f04bca73",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6363246",
+     "title": "سالن عقد و تشریفات آناهل",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "wedding_venue",
+     "location": {
+      "x": 45.042779575076786,
+      "y": 37.53614002603732
+     },
+     "zoom": 17.5,
+     "iconUri": "64/general.png",
+     "typeTitle": "تالار پذیرایی",
+     "crowdId": "8aa26d17b14b00a04e029121f04bca73",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"سالن عقد و تشریفات آناهل\",\"crowdId\":\"8aa26d17b14b00a04e029121f04bca73\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.042779575076786,\"y\":37.53614002603732,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04433473404\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"سالن عقد و تشریفات آناهل\",\"location\":{\"x\":45.042779575076786,\"y\":37.53614002603732,\"valid\":true},\"crowdId\":\"8aa26d17b14b00a04e029121f04bca73\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"سالن عقد و تشریفات آناهل\",\"crowdId\":\"8aa26d17b14b00a04e029121f04bca73\",\"zoom\":17.5,\"location\":{\"x\":45.042779575076786,\"y\":37.53614002603732,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0427381,
+     37.5360438
+    ]
+   },
+   "properties": {
+    "name": "کلنیک لاغری گروهانی",
+    "address": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "کلینیک زیبایی",
+    "category_id": "beauty_clinic",
+    "category_group": "place",
+    "phone": "09148547281",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/6c4/2266295_9988366_Thumbnail.jpeg"
+    ],
+    "hash_id": "6c4690a4d7994e7f8f80055a1ce8c7a0",
+    "poi_id": "poi_7632643",
+    "neshan_url": "https://neshan.org/maps/places/6c4690a4d7994e7f8f80055a1ce8c7a0",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7632643",
+     "title": "کلنیک لاغری گروهانی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار شورا، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "beauty_clinic",
+     "location": {
+      "x": 45.04273809434256,
+      "y": 37.53604378673716
+     },
+     "zoom": 18,
+     "iconUri": "64/health.png",
+     "typeTitle": "کلینیک زیبایی",
+     "crowdId": "6c4690a4d7994e7f8f80055a1ce8c7a0",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/6c4/2266295_9988366_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"کلنیک لاغری گروهانی\",\"crowdId\":\"6c4690a4d7994e7f8f80055a1ce8c7a0\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04273809434256,\"y\":37.53604378673716,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09148547281\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"کلنیک لاغری گروهانی\",\"location\":{\"x\":45.04273809434256,\"y\":37.53604378673716,\"valid\":true},\"crowdId\":\"6c4690a4d7994e7f8f80055a1ce8c7a0\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"کلنیک لاغری گروهانی\",\"crowdId\":\"6c4690a4d7994e7f8f80055a1ce8c7a0\",\"zoom\":18.0,\"location\":{\"x\":45.04273809434256,\"y\":37.53604378673716,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0449387,
+     37.5395094
+    ]
+   },
+   "properties": {
+    "name": "مطب چشم پزشکی دکتر بهروز رحیملو",
+    "address": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مطب پزشک",
+    "category_id": "doctor",
+    "category_group": "place",
+    "phone": "04433436555",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "57f44db5f3df709c0c613f4bcf0086b2",
+    "poi_id": "poi_8043146",
+    "neshan_url": "https://neshan.org/maps/places/57f44db5f3df709c0c613f4bcf0086b2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8043146",
+     "title": "مطب چشم پزشکی دکتر بهروز رحیملو",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "doctor",
+     "location": {
+      "x": 45.04493872078101,
+      "y": 37.53950935213597
+     },
+     "zoom": 18,
+     "iconUri": "64/doctor.png",
+     "typeTitle": "مطب پزشک",
+     "crowdId": "57f44db5f3df709c0c613f4bcf0086b2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/doctor.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مطب چشم پزشکی دکتر بهروز رحیملو\",\"crowdId\":\"57f44db5f3df709c0c613f4bcf0086b2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04493872078101,\"y\":37.53950935213597,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"04433436555\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مطب چشم پزشکی دکتر بهروز رحیملو\",\"location\":{\"x\":45.04493872078101,\"y\":37.53950935213597,\"valid\":true},\"crowdId\":\"57f44db5f3df709c0c613f4bcf0086b2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مطب چشم پزشکی دکتر بهروز رحیملو\",\"crowdId\":\"57f44db5f3df709c0c613f4bcf0086b2\",\"zoom\":18.0,\"location\":{\"x\":45.04493872078101,\"y\":37.53950935213597,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.044197,
+     37.5352551
+    ]
+   },
+   "properties": {
+    "name": "ساختمان پزشکان کانی",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجتمع پزشکی",
+    "category_id": "health_complex",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/a0f/3832501_13954115_Thumbnail.jpeg"
+    ],
+    "hash_id": "a0f8050245cb60a53e01b67235814f94",
+    "poi_id": "poi_8045537",
+    "neshan_url": "https://neshan.org/maps/places/a0f8050245cb60a53e01b67235814f94",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8045537",
+     "title": "ساختمان پزشکان کانی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "health_complex",
+     "location": {
+      "x": 45.04419703593656,
+      "y": 37.53525505617896
+     },
+     "zoom": 18,
+     "iconUri": "64/health.png",
+     "typeTitle": "مجتمع پزشکی",
+     "crowdId": "a0f8050245cb60a53e01b67235814f94",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/health.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/a0f/3832501_13954115_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان پزشکان کانی\",\"crowdId\":\"a0f8050245cb60a53e01b67235814f94\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04419703593656,\"y\":37.53525505617896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان پزشکان کانی\",\"location\":{\"x\":45.04419703593656,\"y\":37.53525505617896,\"valid\":true},\"crowdId\":\"a0f8050245cb60a53e01b67235814f94\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان پزشکان کانی\",\"crowdId\":\"a0f8050245cb60a53e01b67235814f94\",\"zoom\":18.0,\"location\":{\"x\":45.04419703593656,\"y\":37.53525505617896,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0426733,
+     37.5361084
+    ]
+   },
+   "properties": {
+    "name": "فرش پازیریک ارومیه",
+    "address": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "فروشگاه فرش و موکت",
+    "category_id": "carpet_store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "0be781f437afa28a00f12eb014bc92a3",
+    "poi_id": "poi_6650553",
+    "neshan_url": "https://neshan.org/maps/places/0be781f437afa28a00f12eb014bc92a3",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6650553",
+     "title": "فرش پازیریک ارومیه",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "carpet_store",
+     "location": {
+      "x": 45.04267329434113,
+      "y": 37.5361083699091
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه فرش و موکت",
+     "crowdId": "0be781f437afa28a00f12eb014bc92a3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"فرش پازیریک ارومیه\",\"crowdId\":\"0be781f437afa28a00f12eb014bc92a3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04267329434113,\"y\":37.5361083699091,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"فرش پازیریک ارومیه\",\"location\":{\"x\":45.04267329434113,\"y\":37.5361083699091,\"valid\":true},\"crowdId\":\"0be781f437afa28a00f12eb014bc92a3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"فرش پازیریک ارومیه\",\"crowdId\":\"0be781f437afa28a00f12eb014bc92a3\",\"zoom\":19.0,\"location\":{\"x\":45.04267329434113,\"y\":37.5361083699091,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0439055,
+     37.5360043
+    ]
+   },
+   "properties": {
+    "name": "هیئت تیراندازی استان آذربایجان غربی",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "استادیوم ورزشی",
+    "category_id": "stadium",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "4a5b48ba5d2e213385502e6eb8b6b9a7",
+    "poi_id": "poi_6994630",
+    "neshan_url": "https://neshan.org/maps/places/4a5b48ba5d2e213385502e6eb8b6b9a7",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6994630",
+     "title": "هیئت تیراندازی استان آذربایجان غربی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "stadium",
+     "location": {
+      "x": 45.04390551338203,
+      "y": 37.53600434240285
+     },
+     "zoom": 15,
+     "iconUri": "64/stadium.png",
+     "typeTitle": "استادیوم ورزشی",
+     "crowdId": "4a5b48ba5d2e213385502e6eb8b6b9a7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/stadium.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":15.0,\"uri\":\"/i\",\"title\":\"هیئت تیراندازی استان آذربایجان غربی\",\"crowdId\":\"4a5b48ba5d2e213385502e6eb8b6b9a7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04390551338203,\"y\":37.53600434240285,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هیئت تیراندازی استان آذربایجان غربی\",\"location\":{\"x\":45.04390551338203,\"y\":37.53600434240285,\"valid\":true},\"crowdId\":\"4a5b48ba5d2e213385502e6eb8b6b9a7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هیئت تیراندازی استان آذربایجان غربی\",\"crowdId\":\"4a5b48ba5d2e213385502e6eb8b6b9a7\",\"zoom\":15.0,\"location\":{\"x\":45.04390551338203,\"y\":37.53600434240285,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.0447464,
+     37.5382271
+    ]
+   },
+   "properties": {
+    "name": "پارکینگ فضای پارک خودرو",
+    "address": "اذربایجان غربی، ارومیه، شهید فتح اللهی، فتح اللهی 3، معرفت، بلوار شورا، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "پارکینگ",
+    "category_id": "parking",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "15ccc1099cfaee5005b328569884c1a2",
+    "poi_id": "poi_7613655",
+    "neshan_url": "https://neshan.org/maps/places/15ccc1099cfaee5005b328569884c1a2",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7613655",
+     "title": "پارکینگ فضای پارک خودرو",
+     "subtitle": "اذربایجان غربی، ارومیه، شهید فتح اللهی، فتح اللهی 3، معرفت، بلوار شورا، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "parking",
+     "location": {
+      "x": 45.04474639892579,
+      "y": 37.53822708129883
+     },
+     "zoom": 18,
+     "iconUri": "64/parking.png",
+     "typeTitle": "پارکینگ",
+     "crowdId": "15ccc1099cfaee5005b328569884c1a2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/parking.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"پارکینگ فضای پارک خودرو\",\"crowdId\":\"15ccc1099cfaee5005b328569884c1a2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04474639892579,\"y\":37.53822708129883,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"پارکینگ فضای پارک خودرو\",\"location\":{\"x\":45.04474639892579,\"y\":37.53822708129883,\"valid\":true},\"crowdId\":\"15ccc1099cfaee5005b328569884c1a2\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"پارکینگ فضای پارک خودرو\",\"crowdId\":\"15ccc1099cfaee5005b328569884c1a2\",\"zoom\":18.0,\"location\":{\"x\":45.04474639892579,\"y\":37.53822708129883,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.043562,
+     37.535354
+    ]
+   },
+   "properties": {
+    "name": "وکیل محمد حسنی",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "دفتر وکالت و مشاوره حقوقی",
+    "category_id": "lawyer",
+    "category_group": "place",
+    "phone": "09143966836",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2253837d9d3778adaf5abca036c68c2b",
+    "poi_id": "poi_8628518",
+    "neshan_url": "https://neshan.org/maps/places/2253837d9d3778adaf5abca036c68c2b",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8628518",
+     "title": "وکیل محمد حسنی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی (محله مخابرات)",
+     "category": "place",
+     "type": "lawyer",
+     "location": {
+      "x": 45.04356200000001,
+      "y": 37.535354000000005
+     },
+     "zoom": 20,
+     "iconUri": "64/lawyer.png",
+     "typeTitle": "دفتر وکالت و مشاوره حقوقی",
+     "crowdId": "2253837d9d3778adaf5abca036c68c2b",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lawyer.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"وکیل محمد حسنی\",\"crowdId\":\"2253837d9d3778adaf5abca036c68c2b\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04356200000001,\"y\":37.535354000000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09143966836\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"وکیل محمد حسنی\",\"location\":{\"x\":45.04356200000001,\"y\":37.535354000000005,\"valid\":true},\"crowdId\":\"2253837d9d3778adaf5abca036c68c2b\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"وکیل محمد حسنی\",\"crowdId\":\"2253837d9d3778adaf5abca036c68c2b\",\"zoom\":20.0,\"location\":{\"x\":45.04356200000001,\"y\":37.535354000000005,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.044995,
+     37.5395343
+    ]
+   },
+   "properties": {
+    "name": "مطب زیبایی سهند قربانی",
+    "address": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مطب پزشک",
+    "category_id": "doctor",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "19aa61d2488d3c4316eba5dbae45cd95",
+    "poi_id": "poi_7916285",
+    "neshan_url": "https://neshan.org/maps/places/19aa61d2488d3c4316eba5dbae45cd95",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7916285",
+     "title": "مطب زیبایی سهند قربانی",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ارشاد، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "doctor",
+     "location": {
+      "x": 45.04499498827201,
+      "y": 37.539534329950776
+     },
+     "zoom": 18,
+     "iconUri": "64/doctor.png",
+     "typeTitle": "مطب پزشک",
+     "crowdId": "19aa61d2488d3c4316eba5dbae45cd95",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/doctor.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مطب زیبایی سهند قربانی\",\"crowdId\":\"19aa61d2488d3c4316eba5dbae45cd95\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.04499498827201,\"y\":37.539534329950776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مطب زیبایی سهند قربانی\",\"location\":{\"x\":45.04499498827201,\"y\":37.539534329950776,\"valid\":true},\"crowdId\":\"19aa61d2488d3c4316eba5dbae45cd95\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مطب زیبایی سهند قربانی\",\"crowdId\":\"19aa61d2488d3c4316eba5dbae45cd95\",\"zoom\":18.0,\"location\":{\"x\":45.04499498827201,\"y\":37.539534329950776,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.04458,
+     37.5364426
+    ]
+   },
+   "properties": {
+    "name": "خانه والیبال ارومیه",
+    "address": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مجموعه ورزشی",
+    "category_id": "gym",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "f828ead024ded8901c725922f0787a8f",
+    "poi_id": "poi_758645",
+    "neshan_url": "https://neshan.org/maps/places/f828ead024ded8901c725922f0787a8f",
+    "matched_terms": [
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_758645",
+     "title": "خانه والیبال ارومیه",
+     "subtitle": "اذربایجان غربی، ارومیه، بلوار ایت اله حسنی، بلوار ورزش (محله مخابرات)",
+     "category": "place",
+     "type": "gym",
+     "location": {
+      "x": 45.044579999999996,
+      "y": 37.536442599999994
+     },
+     "zoom": 17.5,
+     "iconUri": "64/gym.png",
+     "typeTitle": "مجموعه ورزشی",
+     "crowdId": "f828ead024ded8901c725922f0787a8f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/gym.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.5,\"uri\":\"/i\",\"title\":\"خانه والیبال ارومیه\",\"crowdId\":\"f828ead024ded8901c725922f0787a8f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.044579999999996,\"y\":37.536442599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خانه والیبال ارومیه\",\"location\":{\"x\":45.044579999999996,\"y\":37.536442599999994,\"valid\":true},\"crowdId\":\"f828ead024ded8901c725922f0787a8f\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خانه والیبال ارومیه\",\"crowdId\":\"f828ead024ded8901c725922f0787a8f\",\"zoom\":17.5,\"location\":{\"x\":45.044579999999996,\"y\":37.536442599999994,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.1624319,
+     37.3972954
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات بالانج",
+    "address": "اذربایجان غربی، شهرستان ارومیه، ارومیه - اشنویه",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/b4f/855566_3053725_Thumbnail.jpeg"
+    ],
+    "hash_id": "b4f29ad775d0cb9155f79fe32f18025a",
+    "poi_id": "poi_6540918",
+    "neshan_url": "https://neshan.org/maps/places/b4f29ad775d0cb9155f79fe32f18025a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.723Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6540918",
+     "title": "مرکز مخابرات بالانج",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، ارومیه - اشنویه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 45.16243192669426,
+      "y": 37.39729539315367
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "b4f29ad775d0cb9155f79fe32f18025a",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b4f/855566_3053725_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات بالانج\",\"crowdId\":\"b4f29ad775d0cb9155f79fe32f18025a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.16243192669426,\"y\":37.39729539315367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات بالانج\",\"location\":{\"x\":45.16243192669426,\"y\":37.39729539315367,\"valid\":true},\"crowdId\":\"b4f29ad775d0cb9155f79fe32f18025a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات بالانج\",\"crowdId\":\"b4f29ad775d0cb9155f79fe32f18025a\",\"zoom\":18.0,\"location\":{\"x\":45.16243192669426,\"y\":37.39729539315367,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.2286851,
+     37.4442073
+    ]
+   },
+   "properties": {
+    "name": "خیابان کوی مخابرات",
+    "address": "اذربایجان غربی، شهرستان ارومیه، ارومیه - مهاباد، جاده تازه کند، امام خمینی، کوی مخابرات",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "خیابان",
+    "category_id": "residential",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56546102_0",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخابرات"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.724Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56546102_0",
+     "title": "خیابان کوی مخابرات",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، ارومیه - مهاباد، جاده تازه کند، امام خمینی، کوی مخابرات",
+     "category": "municipal",
+     "type": "residential",
+     "location": {
+      "x": 45.22868508126434,
+      "y": 37.44420725536666
+     },
+     "zoom": 17,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":17.0,\"uri\":null,\"title\":\"خیابان کوی مخابرات\",\"crowdId\":null,\"infoBoxHandler\":\"general\",\"location\":{\"x\":45.22868508126434,\"y\":37.44420725536666,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خیابان کوی مخابرات\",\"location\":{\"x\":45.22868508126434,\"y\":37.44420725536666,\"valid\":true},\"crowdId\":null}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خیابان کوی مخابرات\",\"crowdId\":null,\"zoom\":17.0,\"location\":{\"x\":45.22868508126434,\"y\":37.44420725536666,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     45.228868,
+     37.444345
+    ]
+   },
+   "properties": {
+    "name": "مزرعه سیمرغ",
+    "address": "اذربایجان غربی، شهرستان ارومیه، کوی مخابرات",
+    "address_city": null,
+    "county": "Urumia",
+    "province": "آذربایجان غربی",
+    "category": "مرتبط با کشاورزی و دامداری",
+    "category_id": "agriculture",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "257bd75c23a4bbafb065be856a7e145e",
+    "poi_id": "poi_8577271",
+    "neshan_url": "https://neshan.org/maps/places/257bd75c23a4bbafb065be856a7e145e",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "subtitle"
+    ],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.724Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8577271",
+     "title": "مزرعه سیمرغ",
+     "subtitle": "اذربایجان غربی، شهرستان ارومیه، کوی مخابرات",
+     "category": "place",
+     "type": "agriculture",
+     "location": {
+      "x": 45.2288679937041,
+      "y": 37.44434499553117
+     },
+     "zoom": 20,
+     "iconUri": "64/agriculture.png",
+     "typeTitle": "مرتبط با کشاورزی و دامداری",
+     "crowdId": "257bd75c23a4bbafb065be856a7e145e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/agriculture.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"مزرعه سیمرغ\",\"crowdId\":\"257bd75c23a4bbafb065be856a7e145e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":45.2288679937041,\"y\":37.44434499553117,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مزرعه سیمرغ\",\"location\":{\"x\":45.2288679937041,\"y\":37.44434499553117,\"valid\":true},\"crowdId\":\"257bd75c23a4bbafb065be856a7e145e\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مزرعه سیمرغ\",\"crowdId\":\"257bd75c23a4bbafb065be856a7e145e\",\"zoom\":20.0,\"location\":{\"x\":45.2288679937041,\"y\":37.44434499553117,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

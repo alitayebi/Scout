@@ -1,0 +1,1658 @@
+{
+ "type": "FeatureCollection",
+ "name": "Dezful",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.770Z",
+  "feature_count": 15
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4353399,
+     32.1575346
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، میانرود، بلوار انقلاب اسلامی",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "33b115010414c70f2d124de0d03c4d67",
+    "poi_id": "poi_6432955",
+    "neshan_url": "https://neshan.org/maps/places/33b115010414c70f2d124de0d03c4d67",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6432955",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، میانرود، بلوار انقلاب اسلامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.435339858804596,
+      "y": 32.15753457238647
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "33b115010414c70f2d124de0d03c4d67",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"33b115010414c70f2d124de0d03c4d67\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.435339858804596,\"y\":32.15753457238647}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"33b115010414c70f2d124de0d03c4d67\",\"zoom\":18.0,\"location\":{\"x\":48.435339858804596,\"y\":32.15753457238647}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4176754,
+     32.1958691
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شهرک انقلاب",
+    "address": "خوزستان، شهرستان دزفول، جاده شهر امام - میانرود، شهدا",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/3e2/178826_416215_Thumbnail.jpeg"
+    ],
+    "hash_id": "3e2702ba2cd020b367cccff10c9557d1",
+    "poi_id": "poi_5837936",
+    "neshan_url": "https://neshan.org/maps/places/3e2702ba2cd020b367cccff10c9557d1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5837936",
+     "title": "مخابرات شهرک انقلاب",
+     "subtitle": "خوزستان، شهرستان دزفول، جاده شهر امام - میانرود، شهدا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.417675410296305,
+      "y": 32.19586910010681
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3e2702ba2cd020b367cccff10c9557d1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/3e2/178826_416215_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شهرک انقلاب\",\"crowdId\":\"3e2702ba2cd020b367cccff10c9557d1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.417675410296305,\"y\":32.19586910010681}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شهرک انقلاب\",\"crowdId\":\"3e2702ba2cd020b367cccff10c9557d1\",\"zoom\":18.0,\"location\":{\"x\":48.417675410296305,\"y\":32.19586910010681}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4236337,
+     32.2281645
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهر امام (ره)",
+    "address": "خوزستان، شهر امام، جاده صفی آباد - شهر امام، بلوار شهید رجایی، آفرینش",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "c564fe27c6e424ee11f7c0c82588fe2e",
+    "poi_id": "poi_6672668",
+    "neshan_url": "https://neshan.org/maps/places/c564fe27c6e424ee11f7c0c82588fe2e",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6672668",
+     "title": "مرکز مخابرات شهر امام (ره)",
+     "subtitle": "خوزستان، شهر امام، جاده صفی آباد - شهر امام، بلوار شهید رجایی، آفرینش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.42363368281815,
+      "y": 32.22816445890577
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c564fe27c6e424ee11f7c0c82588fe2e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهر امام (ره)\",\"crowdId\":\"c564fe27c6e424ee11f7c0c82588fe2e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.42363368281815,\"y\":32.22816445890577}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهر امام (ره)\",\"crowdId\":\"c564fe27c6e424ee11f7c0c82588fe2e\",\"zoom\":18.0,\"location\":{\"x\":48.42363368281815,\"y\":32.22816445890577}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4936899,
+     32.332601
+    ]
+   },
+   "properties": {
+    "name": "مخابرات سیاه منصور",
+    "address": "خوزستان، سیاه منصور، جاده دزفول - شوشتر، امام مهدی",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "925cfb0c719d252b8e556ba3c7f8c21e",
+    "poi_id": "poi_5690929",
+    "neshan_url": "https://neshan.org/maps/places/925cfb0c719d252b8e556ba3c7f8c21e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5690929",
+     "title": "مخابرات سیاه منصور",
+     "subtitle": "خوزستان، سیاه منصور، جاده دزفول - شوشتر، امام مهدی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.493689888269785,
+      "y": 32.33260097466058
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "925cfb0c719d252b8e556ba3c7f8c21e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات سیاه منصور\",\"crowdId\":\"925cfb0c719d252b8e556ba3c7f8c21e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.493689888269785,\"y\":32.33260097466058}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات سیاه منصور\",\"crowdId\":\"925cfb0c719d252b8e556ba3c7f8c21e\",\"zoom\":18.0,\"location\":{\"x\":48.493689888269785,\"y\":32.33260097466058}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4197382,
+     32.2628646
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "خوزستان، صفی آباد، بلوار مطهری",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "0bd974f73a49294160cd6b5cd33c9715",
+    "poi_id": "poi_1792700",
+    "neshan_url": "https://neshan.org/maps/places/0bd974f73a49294160cd6b5cd33c9715",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1792700",
+     "title": "مخابرات",
+     "subtitle": "خوزستان، صفی آباد، بلوار مطهری",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.41973815541565,
+      "y": 32.26286462962596
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "0bd974f73a49294160cd6b5cd33c9715",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"0bd974f73a49294160cd6b5cd33c9715\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.41973815541565,\"y\":32.26286462962596}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"0bd974f73a49294160cd6b5cd33c9715\",\"zoom\":18.0,\"location\":{\"x\":48.41973815541565,\"y\":32.26286462962596}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4331022,
+     32.2963167
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شمس آباد ",
+    "address": "خوزستان، شمس آباد، بزرگراه شوش - دزفول، شوش",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "238584a0c235c723112c92e5a9bedf5e",
+    "poi_id": "poi_6900113",
+    "neshan_url": "https://neshan.org/maps/places/238584a0c235c723112c92e5a9bedf5e",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6900113",
+     "title": "مخابرات شمس آباد ",
+     "subtitle": "خوزستان، شمس آباد، بزرگراه شوش - دزفول، شوش",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.43310220689691,
+      "y": 32.29631670841595
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "238584a0c235c723112c92e5a9bedf5e",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شمس آباد \",\"crowdId\":\"238584a0c235c723112c92e5a9bedf5e\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.43310220689691,\"y\":32.29631670841595}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شمس آباد \",\"crowdId\":\"238584a0c235c723112c92e5a9bedf5e\",\"zoom\":18.0,\"location\":{\"x\":48.43310220689691,\"y\":32.29631670841595}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.383368,
+     32.26922
+    ]
+   },
+   "properties": {
+    "name": "مخابرات منتظری",
+    "address": "خوزستان، منتظران، محمد ابن جعفر، رسالت، شهید غلامی، جهاد",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "a2f1f0faba10b8f693932dc4da50bed3",
+    "poi_id": "poi_317375",
+    "neshan_url": "https://neshan.org/maps/places/a2f1f0faba10b8f693932dc4da50bed3",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_317375",
+     "title": "مخابرات منتظری",
+     "subtitle": "خوزستان، منتظران، محمد ابن جعفر، رسالت، شهید غلامی، جهاد",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.383368,
+      "y": 32.26921999999998
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a2f1f0faba10b8f693932dc4da50bed3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات منتظری\",\"crowdId\":\"a2f1f0faba10b8f693932dc4da50bed3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.383368,\"y\":32.26921999999998}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات منتظری\",\"crowdId\":\"a2f1f0faba10b8f693932dc4da50bed3\",\"zoom\":18.0,\"location\":{\"x\":48.383368,\"y\":32.26921999999998}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4169304,
+     32.3895086
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات فردوسی",
+    "address": "خوزستان، دزفول، بلوار ملاصدرا",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "06142528580",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.6,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "e8d83f88ab3cbe9767becd8a688c20d8",
+    "poi_id": "poi_186854",
+    "neshan_url": "https://neshan.org/maps/places/e8d83f88ab3cbe9767becd8a688c20d8",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_186854",
+     "title": "مرکز مخابرات فردوسی",
+     "subtitle": "خوزستان، دزفول، بلوار ملاصدرا",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4169304,
+      "y": 32.3895086
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e8d83f88ab3cbe9767becd8a688c20d8",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.6,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات فردوسی\",\"crowdId\":\"e8d83f88ab3cbe9767becd8a688c20d8\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4169304,\"y\":32.3895086}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"06142528580\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات فردوسی\",\"crowdId\":\"e8d83f88ab3cbe9767becd8a688c20d8\",\"zoom\":18.0,\"location\":{\"x\":48.4169304,\"y\":32.3895086}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3870823,
+     32.3663717
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خوزستان، دزفول، بلوار امام خمینی جنوبی (کوی امام رضا)",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986142243755",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "5509c1a567de4ba32284d0c992908fc2",
+    "poi_id": "poi_6734861",
+    "neshan_url": "https://neshan.org/maps/places/5509c1a567de4ba32284d0c992908fc2",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6734861",
+     "title": "اداره مخابرات",
+     "subtitle": "خوزستان، دزفول، بلوار امام خمینی جنوبی (کوی امام رضا)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.38708228485189,
+      "y": 32.366371721793904
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "5509c1a567de4ba32284d0c992908fc2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"5509c1a567de4ba32284d0c992908fc2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.38708228485189,\"y\":32.366371721793904}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"+986142243755\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"5509c1a567de4ba32284d0c992908fc2\",\"zoom\":18.0,\"location\":{\"x\":48.38708228485189,\"y\":32.366371721793904}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3862526,
+     32.3904666
+    ]
+   },
+   "properties": {
+    "name": "مدیریت مخابرات دزفول",
+    "address": "خوزستان، دزفول، بلوار شهدای ارتش، بلوار 15 خرداد، مفتح (محله میدان بار قدیم)",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "6be7822fdfb44a0240631137e79308ea",
+    "poi_id": "poi_527086",
+    "neshan_url": "https://neshan.org/maps/places/6be7822fdfb44a0240631137e79308ea",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.661Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_527086",
+     "title": "مدیریت مخابرات دزفول",
+     "subtitle": "خوزستان، دزفول، بلوار شهدای ارتش، بلوار 15 خرداد، مفتح (محله میدان بار قدیم)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.38625262340412,
+      "y": 32.390466562776524
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "6be7822fdfb44a0240631137e79308ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مدیریت مخابرات دزفول\",\"crowdId\":\"6be7822fdfb44a0240631137e79308ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.38625262340412,\"y\":32.390466562776524}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مدیریت مخابرات دزفول\",\"crowdId\":\"6be7822fdfb44a0240631137e79308ea\",\"zoom\":18.0,\"location\":{\"x\":48.38625262340412,\"y\":32.390466562776524}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.4019871,
+     32.377899
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابراتی امام خمینی",
+    "address": "خوزستان، دزفول، افرینش، سید محمود (کوی کلانتریان)",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "+986142233329",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "2f098f6520a60ff8c10fead03b55d8e7",
+    "poi_id": "poi_815700",
+    "neshan_url": "https://neshan.org/maps/places/2f098f6520a60ff8c10fead03b55d8e7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_815700",
+     "title": "مرکز مخابراتی امام خمینی",
+     "subtitle": "خوزستان، دزفول، افرینش، سید محمود (کوی کلانتریان)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.4019870850331,
+      "y": 32.37789897524471
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2f098f6520a60ff8c10fead03b55d8e7",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابراتی امام خمینی\",\"crowdId\":\"2f098f6520a60ff8c10fead03b55d8e7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.4019870850331,\"y\":32.37789897524471,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"+986142233329\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابراتی امام خمینی\",\"location\":{\"x\":48.4019870850331,\"y\":32.37789897524471,\"valid\":true},\"crowdId\":\"2f098f6520a60ff8c10fead03b55d8e7\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابراتی امام خمینی\",\"crowdId\":\"2f098f6520a60ff8c10fead03b55d8e7\",\"zoom\":18.0,\"location\":{\"x\":48.4019870850331,\"y\":32.37789897524471,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.574,
+     32.6092
+    ]
+   },
+   "properties": {
+    "name": "ساختمان مخابرات شهر شهیون",
+    "address": "خوزستان، شهرستان دزفول، بخش شهیون، روستای بازارگه، جاده شهیون",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "cbe2cb414c89f2a63417b3d0a4a0d5ea",
+    "poi_id": "poi_8342530",
+    "neshan_url": "https://neshan.org/maps/places/cbe2cb414c89f2a63417b3d0a4a0d5ea",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8342530",
+     "title": "ساختمان مخابرات شهر شهیون",
+     "subtitle": "خوزستان، شهرستان دزفول، بخش شهیون، روستای بازارگه، جاده شهیون",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.57399999323845,
+      "y": 32.60919999595139
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "cbe2cb414c89f2a63417b3d0a4a0d5ea",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ساختمان مخابرات شهر شهیون\",\"crowdId\":\"cbe2cb414c89f2a63417b3d0a4a0d5ea\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.57399999323845,\"y\":32.60919999595139,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ساختمان مخابرات شهر شهیون\",\"location\":{\"x\":48.57399999323845,\"y\":32.60919999595139,\"valid\":true},\"crowdId\":\"cbe2cb414c89f2a63417b3d0a4a0d5ea\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ساختمان مخابرات شهر شهیون\",\"crowdId\":\"cbe2cb414c89f2a63417b3d0a4a0d5ea\",\"zoom\":18.0,\"location\":{\"x\":48.57399999323845,\"y\":32.60919999595139,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.398472,
+     32.3760551
+    ]
+   },
+   "properties": {
+    "name": "خدمات فنی مهندسی مخابراتی پرور",
+    "address": "خوزستان، دزفول، شهید محمد منتظری (کوی کلانتریان)",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09161410711",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/804/171621_397263_Thumbnail.jpeg"
+    ],
+    "hash_id": "8041cbdd068e8a1489d4048bb550f2b3",
+    "poi_id": "poi_5828947",
+    "neshan_url": "https://neshan.org/maps/places/8041cbdd068e8a1489d4048bb550f2b3",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.706Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5828947",
+     "title": "خدمات فنی مهندسی مخابراتی پرور",
+     "subtitle": "خوزستان، دزفول، شهید محمد منتظری (کوی کلانتریان)",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 48.398471989908906,
+      "y": 32.37605511130259
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "8041cbdd068e8a1489d4048bb550f2b3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/804/171621_397263_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"خدمات فنی مهندسی مخابراتی پرور\",\"crowdId\":\"8041cbdd068e8a1489d4048bb550f2b3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.398471989908906,\"y\":32.37605511130259,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09161410711\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات فنی مهندسی مخابراتی پرور\",\"location\":{\"x\":48.398471989908906,\"y\":32.37605511130259,\"valid\":true},\"crowdId\":\"8041cbdd068e8a1489d4048bb550f2b3\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات فنی مهندسی مخابراتی پرور\",\"crowdId\":\"8041cbdd068e8a1489d4048bb550f2b3\",\"zoom\":20.0,\"location\":{\"x\":48.398471989908906,\"y\":32.37605511130259,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.3993985,
+     32.3766149
+    ]
+   },
+   "properties": {
+    "name": "خدمات فنی و مخابراتی پرور",
+    "address": "خوزستان، دزفول، شهید محمد منتظری، شکوفه (کوی کلانتریان)",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "فروشگاه",
+    "category_id": "store",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "68009c96e36866364184954b23719132",
+    "poi_id": "poi_245810",
+    "neshan_url": "https://neshan.org/maps/places/68009c96e36866364184954b23719132",
+    "matched_terms": [
+     "مخابرات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_245810",
+     "title": "خدمات فنی و مخابراتی پرور",
+     "subtitle": "خوزستان، دزفول، شهید محمد منتظری، شکوفه (کوی کلانتریان)",
+     "category": "place",
+     "type": "store",
+     "location": {
+      "x": 48.3993985,
+      "y": 32.3766149
+     },
+     "zoom": 19,
+     "iconUri": "64/store.png",
+     "typeTitle": "فروشگاه",
+     "crowdId": "68009c96e36866364184954b23719132",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/store.png",
+      "description": "--",
+      "color": "#000000",
+      "balloonDetails": [
+       {
+        "description": "--"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"خدمات فنی و مخابراتی پرور\",\"crowdId\":\"68009c96e36866364184954b23719132\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.3993985,\"y\":32.3766149,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"خدمات فنی و مخابراتی پرور\",\"location\":{\"x\":48.3993985,\"y\":32.3766149,\"valid\":true},\"crowdId\":\"68009c96e36866364184954b23719132\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"خدمات فنی و مخابراتی پرور\",\"crowdId\":\"68009c96e36866364184954b23719132\",\"zoom\":19.0,\"location\":{\"x\":48.3993985,\"y\":32.3766149,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.516668,
+     32.32153
+    ]
+   },
+   "properties": {
+    "name": "هلدینگ برهان تجارت خلیج فارس",
+    "address": "خوزستان، شهرستان دزفول، بخش چغامیش، جاده شوشتر - دزفول",
+    "address_city": null,
+    "county": "Dezful",
+    "province": "خوزستان",
+    "category": "شرکت خصوصی",
+    "category_id": "company",
+    "category_group": "place",
+    "phone": "09963203225",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 0,
+    "votes": "بدون امتیاز",
+    "images": [],
+    "hash_id": "ad35e4e98944c63b16a610bcfbc20adc",
+    "poi_id": "poi_8661866",
+    "neshan_url": "https://neshan.org/maps/places/ad35e4e98944c63b16a610bcfbc20adc",
+    "matched_terms": [
+     "مخابراتی"
+    ],
+    "matched_fields": [],
+    "in_title": false,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.707Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8661866",
+     "title": "هلدینگ برهان تجارت خلیج فارس",
+     "subtitle": "خوزستان، شهرستان دزفول، بخش چغامیش، جاده شوشتر - دزفول",
+     "category": "place",
+     "type": "company",
+     "location": {
+      "x": 48.516667999999996,
+      "y": 32.32153000000001
+     },
+     "zoom": 20,
+     "iconUri": "64/general.png",
+     "typeTitle": "شرکت خصوصی",
+     "crowdId": "ad35e4e98944c63b16a610bcfbc20adc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": true,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png",
+      "description": "باز است",
+      "color": "#218C5E",
+      "balloonDetails": [
+       {
+        "description": "باز است"
+       }
+      ]
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 0,
+      "vote": "بدون امتیاز"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":20.0,\"uri\":\"/i\",\"title\":\"هلدینگ برهان تجارت خلیج فارس\",\"crowdId\":\"ad35e4e98944c63b16a610bcfbc20adc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.516667999999996,\"y\":32.32153000000001,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"09963203225\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"هلدینگ برهان تجارت خلیج فارس\",\"location\":{\"x\":48.516667999999996,\"y\":32.32153000000001,\"valid\":true},\"crowdId\":\"ad35e4e98944c63b16a610bcfbc20adc\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"هلدینگ برهان تجارت خلیج فارس\",\"crowdId\":\"ad35e4e98944c63b16a610bcfbc20adc\",\"zoom\":20.0,\"location\":{\"x\":48.516667999999996,\"y\":32.32153000000001,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

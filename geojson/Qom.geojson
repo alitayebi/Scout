@@ -1,0 +1,1233 @@
+{
+ "type": "FeatureCollection",
+ "name": "Qom",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.777Z",
+  "feature_count": 12
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5358338,
+     34.8163414
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان قم، شهرستان قم، بخش جعفرآباد، روستای الویرآباد، مخابرات",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "خیابان",
+    "category_id": "tertiary",
+    "category_group": "municipal",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": null,
+    "poi_id": "non-poi_56830256",
+    "neshan_url": null,
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "non-poi_56830256",
+     "title": "مخابرات",
+     "subtitle": "استان قم، شهرستان قم، بخش جعفرآباد، روستای الویرآباد، مخابرات",
+     "category": "municipal",
+     "type": "tertiary",
+     "location": {
+      "x": 50.53583376538698,
+      "y": 34.81634142777406
+     },
+     "zoom": 15,
+     "iconUri": "64/municipal_street.png",
+     "typeTitle": "خیابان",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "balloonInfo": {
+      "iconUri": "square/municipal_street.png"
+     },
+     "infoBoxHandler": "general",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":15.0,\"title\":\"مخابرات\",\"infoBoxHandler\":\"general\",\"location\":{\"x\":50.53583376538698,\"y\":34.81634142777406}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"zoom\":15.0,\"location\":{\"x\":50.53583376538698,\"y\":34.81634142777406}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5364136,
+     34.815224
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات الویرآباد",
+    "address": "استان قم، بخش جعفرآباد، مخابرات",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "f1c76168bdfa210dda2468c67a685b12",
+    "poi_id": "poi_7705405",
+    "neshan_url": "https://neshan.org/maps/places/f1c76168bdfa210dda2468c67a685b12",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title",
+     "subtitle"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7705405",
+     "title": "اداره مخابرات الویرآباد",
+     "subtitle": "استان قم، بخش جعفرآباد، مخابرات",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.53641360339611,
+      "y": 34.81522400327679
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f1c76168bdfa210dda2468c67a685b12",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات الویرآباد\",\"crowdId\":\"f1c76168bdfa210dda2468c67a685b12\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.53641360339611,\"y\":34.81522400327679}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات الویرآباد\",\"crowdId\":\"f1c76168bdfa210dda2468c67a685b12\",\"zoom\":18.0,\"location\":{\"x\":50.53641360339611,\"y\":34.81522400327679}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.5100148,
+     34.7760064
+    ]
+   },
+   "properties": {
+    "name": "مخابرات جعفریه",
+    "address": "استان قم، جعفریه، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "eced3d303656f3fa32f8992a5b953ffa",
+    "poi_id": "poi_6037440",
+    "neshan_url": "https://neshan.org/maps/places/eced3d303656f3fa32f8992a5b953ffa",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6037440",
+     "title": "مخابرات جعفریه",
+     "subtitle": "استان قم، جعفریه، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.510014849297995,
+      "y": 34.77600641483766
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "eced3d303656f3fa32f8992a5b953ffa",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات جعفریه\",\"crowdId\":\"eced3d303656f3fa32f8992a5b953ffa\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.510014849297995,\"y\":34.77600641483766}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات جعفریه\",\"crowdId\":\"eced3d303656f3fa32f8992a5b953ffa\",\"zoom\":18.0,\"location\":{\"x\":50.510014849297995,\"y\":34.77600641483766}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8210538,
+     34.7956289
+    ]
+   },
+   "properties": {
+    "name": "مخابرات شکوهیه",
+    "address": "استان قم، بلوار شهید مطهری، سرو (شهرک صنعتی شکوهیه)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "1fc1c2624eec640c5ea711ae5aa66cf4",
+    "poi_id": "poi_7725275",
+    "neshan_url": "https://neshan.org/maps/places/1fc1c2624eec640c5ea711ae5aa66cf4",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7725275",
+     "title": "مخابرات شکوهیه",
+     "subtitle": "استان قم، بلوار شهید مطهری، سرو (شهرک صنعتی شکوهیه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.82105382430338,
+      "y": 34.79562888992509
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "1fc1c2624eec640c5ea711ae5aa66cf4",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات شکوهیه\",\"crowdId\":\"1fc1c2624eec640c5ea711ae5aa66cf4\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.82105382430338,\"y\":34.79562888992509}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات شکوهیه\",\"crowdId\":\"1fc1c2624eec640c5ea711ae5aa66cf4\",\"zoom\":18.0,\"location\":{\"x\":50.82105382430338,\"y\":34.79562888992509}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8773077,
+     34.6789622
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات علامه طباطبائی",
+    "address": "استان قم، قم، امام حسن، امام حسن 10، مطهری شمالی 9/1 (شهرک امام حسن)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "d9a65a7c1b4fd84d4135bdf6859cc7d3",
+    "poi_id": "poi_5886332",
+    "neshan_url": "https://neshan.org/maps/places/d9a65a7c1b4fd84d4135bdf6859cc7d3",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5886332",
+     "title": "مرکز مخابرات علامه طباطبائی",
+     "subtitle": "استان قم، قم، امام حسن، امام حسن 10، مطهری شمالی 9/1 (شهرک امام حسن)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.877307707282064,
+      "y": 34.67896222427276
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "d9a65a7c1b4fd84d4135bdf6859cc7d3",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات علامه طباطبائی\",\"crowdId\":\"d9a65a7c1b4fd84d4135bdf6859cc7d3\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.877307707282064,\"y\":34.67896222427276}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات علامه طباطبائی\",\"crowdId\":\"d9a65a7c1b4fd84d4135bdf6859cc7d3\",\"zoom\":18.0,\"location\":{\"x\":50.877307707282064,\"y\":34.67896222427276}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8769953,
+     34.6635277
+    ]
+   },
+   "properties": {
+    "name": "دفتر مهندس علیزاده مرکز مخابرات شهید بهشتی",
+    "address": "استان قم، قم، بلوار شهید بهشتی، امام خمینی (محله ژاندارمها)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02536617777",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.7,
+    "votes": "3 رای",
+    "images": [],
+    "hash_id": "3ca0c9fda9bdf6213e76a29bf2851af2",
+    "poi_id": "poi_409009",
+    "neshan_url": "https://neshan.org/maps/places/3ca0c9fda9bdf6213e76a29bf2851af2",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_409009",
+     "title": "دفتر مهندس علیزاده مرکز مخابرات شهید بهشتی",
+     "subtitle": "استان قم، قم، بلوار شهید بهشتی، امام خمینی (محله ژاندارمها)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.876995300000004,
+      "y": 34.663527699999996
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ca0c9fda9bdf6213e76a29bf2851af2",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.7,
+      "vote": "3 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"دفتر مهندس علیزاده مرکز مخابرات شهید بهشتی\",\"crowdId\":\"3ca0c9fda9bdf6213e76a29bf2851af2\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.876995300000004,\"y\":34.663527699999996}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"02536617777\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"دفتر مهندس علیزاده مرکز مخابرات شهید بهشتی\",\"crowdId\":\"3ca0c9fda9bdf6213e76a29bf2851af2\",\"zoom\":18.0,\"location\":{\"x\":50.876995300000004,\"y\":34.663527699999996}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9138535,
+     34.6676159
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات فرهنگیان",
+    "address": "استان قم، قم، گلها، اطلس، شکوفه (محله باجک سه)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "f54d26eb977c521b926d8ecbcd7b1368",
+    "poi_id": "poi_7275083",
+    "neshan_url": "https://neshan.org/maps/places/f54d26eb977c521b926d8ecbcd7b1368",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7275083",
+     "title": "مرکز مخابرات فرهنگیان",
+     "subtitle": "استان قم، قم، گلها، اطلس، شکوفه (محله باجک سه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.913853529599756,
+      "y": 34.66761588538133
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "f54d26eb977c521b926d8ecbcd7b1368",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات فرهنگیان\",\"crowdId\":\"f54d26eb977c521b926d8ecbcd7b1368\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.913853529599756,\"y\":34.66761588538133}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات فرهنگیان\",\"crowdId\":\"f54d26eb977c521b926d8ecbcd7b1368\",\"zoom\":18.0,\"location\":{\"x\":50.913853529599756,\"y\":34.66761588538133}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.846246,
+     34.6573892
+    ]
+   },
+   "properties": {
+    "name": "مخابرات ابوذر",
+    "address": "استان قم، قم، بلوار کشاورز جنوبی، کشاورز جنوبی 18 (محله زند آباد)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02538847777",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 1.6,
+    "votes": "5 رای",
+    "images": [],
+    "hash_id": "49a44b27f9f26edd76d1f887631dc215",
+    "poi_id": "poi_6248530",
+    "neshan_url": "https://neshan.org/maps/places/49a44b27f9f26edd76d1f887631dc215",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6248530",
+     "title": "مخابرات ابوذر",
+     "subtitle": "استان قم، قم، بلوار کشاورز جنوبی، کشاورز جنوبی 18 (محله زند آباد)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.846246015754225,
+      "y": 34.65738920592813
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "49a44b27f9f26edd76d1f887631dc215",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 1.6,
+      "vote": "5 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات ابوذر\",\"crowdId\":\"49a44b27f9f26edd76d1f887631dc215\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.846246015754225,\"y\":34.65738920592813}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"02538847777\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات ابوذر\",\"crowdId\":\"49a44b27f9f26edd76d1f887631dc215\",\"zoom\":18.0,\"location\":{\"x\":50.846246015754225,\"y\":34.65738920592813}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.9126184,
+     34.6417796
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مالک اشتر",
+    "address": "قم، بلوار شهید روحانی، بلوار 15 خرداد، شهید نظری ثابت",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/689/1763544_7355741_Thumbnail.jpeg"
+    ],
+    "hash_id": "68927625c684c448255cc21a5d4f83d6",
+    "poi_id": "poi_1519245",
+    "neshan_url": "https://neshan.org/maps/places/68927625c684c448255cc21a5d4f83d6",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1519245",
+     "title": "مخابرات مالک اشتر",
+     "subtitle": "قم، بلوار شهید روحانی، بلوار 15 خرداد، شهید نظری ثابت",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.91261841426994,
+      "y": 34.64177961639219
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "68927625c684c448255cc21a5d4f83d6",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/689/1763544_7355741_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مالک اشتر\",\"crowdId\":\"68927625c684c448255cc21a5d4f83d6\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.91261841426994,\"y\":34.64177961639219}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مالک اشتر\",\"crowdId\":\"68927625c684c448255cc21a5d4f83d6\",\"zoom\":18.0,\"location\":{\"x\":50.91261841426994,\"y\":34.64177961639219}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8876389,
+     34.6476143
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز ۱۹ دی",
+    "address": "خیابان ۱۹ دی (باجک)، نبش کوچه 12",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "02537705080",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3.5,
+    "votes": "11 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/946/215750_513466_Thumbnail.jpeg"
+    ],
+    "hash_id": "9460b49d09073b00160729e9077a3982",
+    "poi_id": "poi_385221",
+    "neshan_url": "https://neshan.org/maps/places/9460b49d09073b00160729e9077a3982",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_385221",
+     "title": "مخابرات مرکز ۱۹ دی",
+     "subtitle": "خیابان ۱۹ دی (باجک)، نبش کوچه 12",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.887638900000006,
+      "y": 34.647614299999994
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "9460b49d09073b00160729e9077a3982",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3.5,
+      "vote": "11 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/946/215750_513466_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز ۱۹ دی\",\"crowdId\":\"9460b49d09073b00160729e9077a3982\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.887638900000006,\"y\":34.647614299999994}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": true,
+       "metaData": "{\"phone\":\"02537705080\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز ۱۹ دی\",\"crowdId\":\"9460b49d09073b00160729e9077a3982\",\"zoom\":18.0,\"location\":{\"x\":50.887638900000006,\"y\":34.647614299999994}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.867173,
+     34.6451595
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان قم، قم، شهید رئیس کرمی، رئیس کرمی 17 (محله نیروگاه)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "e89feda6f832e7a86c204f63c22a879c",
+    "poi_id": "poi_6232409",
+    "neshan_url": "https://neshan.org/maps/places/e89feda6f832e7a86c204f63c22a879c",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6232409",
+     "title": "اداره مخابرات",
+     "subtitle": "استان قم، قم، شهید رئیس کرمی، رئیس کرمی 17 (محله نیروگاه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.867173011818146,
+      "y": 34.645159547412696
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e89feda6f832e7a86c204f63c22a879c",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"e89feda6f832e7a86c204f63c22a879c\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.867173011818146,\"y\":34.645159547412696}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"e89feda6f832e7a86c204f63c22a879c\",\"zoom\":18.0,\"location\":{\"x\":50.867173011818146,\"y\":34.645159547412696}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     50.8823972,
+     34.6299127
+    ]
+   },
+   "properties": {
+    "name": "مخابرات مرکز عماریاسر",
+    "address": "استان قم، قم، بلوار سمیه (محله دروازه قلعه)",
+    "address_city": null,
+    "county": "Qom",
+    "province": "قم",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 4.6,
+    "votes": "5 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/e2e/1198663_4635820_Thumbnail.jpeg"
+    ],
+    "hash_id": "e2ed9466eacb27d33e986151f6b089ff",
+    "poi_id": "poi_1336610",
+    "neshan_url": "https://neshan.org/maps/places/e2ed9466eacb27d33e986151f6b089ff",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.694Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1336610",
+     "title": "مخابرات مرکز عماریاسر",
+     "subtitle": "استان قم، قم، بلوار سمیه (محله دروازه قلعه)",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 50.88239716774981,
+      "y": 34.62991269994768
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "e2ed9466eacb27d33e986151f6b089ff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 4.6,
+      "vote": "5 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/e2e/1198663_4635820_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات مرکز عماریاسر\",\"crowdId\":\"e2ed9466eacb27d33e986151f6b089ff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":50.88239716774981,\"y\":34.62991269994768}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات مرکز عماریاسر\",\"crowdId\":\"e2ed9466eacb27d33e986151f6b089ff\",\"zoom\":18.0,\"location\":{\"x\":50.88239716774981,\"y\":34.62991269994768}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

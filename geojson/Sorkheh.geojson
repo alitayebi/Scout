@@ -1,0 +1,233 @@
+{
+ "type": "FeatureCollection",
+ "name": "Sorkheh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.869Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.2700898,
+     35.4156338
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات روستای بیابانک",
+    "address": "استان سمنان، شهرستان سرخه، بخش سرخه، جاده بیابانک، بیابانک",
+    "address_city": null,
+    "county": "Sorkheh",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/758/296958_710533_Thumbnail.jpeg"
+    ],
+    "hash_id": "75823690feacaa4eeee8f2fa90de9f75",
+    "poi_id": "poi_6007277",
+    "neshan_url": "https://neshan.org/maps/places/75823690feacaa4eeee8f2fa90de9f75",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6007277",
+     "title": "مرکز مخابرات روستای بیابانک",
+     "subtitle": "استان سمنان، شهرستان سرخه، بخش سرخه، جاده بیابانک، بیابانک",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.27008975707341,
+      "y": 35.4156337627864
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "75823690feacaa4eeee8f2fa90de9f75",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/758/296958_710533_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات روستای بیابانک\",\"crowdId\":\"75823690feacaa4eeee8f2fa90de9f75\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.27008975707341,\"y\":35.4156337627864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای بیابانک\",\"location\":{\"x\":53.27008975707341,\"y\":35.4156337627864,\"valid\":true},\"crowdId\":\"75823690feacaa4eeee8f2fa90de9f75\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات روستای بیابانک\",\"crowdId\":\"75823690feacaa4eeee8f2fa90de9f75\",\"zoom\":18.0,\"location\":{\"x\":53.27008975707341,\"y\":35.4156337627864,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     53.1109538,
+     35.6029265
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان سمنان، بخش سرخه، جاده سمنان - فیروزکوه",
+    "address_city": null,
+    "county": "Sorkheh",
+    "province": "سمنان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "253b1f7ba92b0d1b6f795a699873de17",
+    "poi_id": "poi_7446417",
+    "neshan_url": "https://neshan.org/maps/places/253b1f7ba92b0d1b6f795a699873de17",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.714Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7446417",
+     "title": "اداره مخابرات",
+     "subtitle": "استان سمنان، بخش سرخه، جاده سمنان - فیروزکوه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 53.11095384107388,
+      "y": 35.602926539161984
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "253b1f7ba92b0d1b6f795a699873de17",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"253b1f7ba92b0d1b6f795a699873de17\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":53.11095384107388,\"y\":35.602926539161984}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"253b1f7ba92b0d1b6f795a699873de17\",\"zoom\":18.0,\"location\":{\"x\":53.11095384107388,\"y\":35.602926539161984}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

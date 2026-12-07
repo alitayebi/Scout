@@ -1,0 +1,140 @@
+{
+ "type": "FeatureCollection",
+ "name": "Boshruyeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.871Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     57.4268067,
+     33.8706929
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "خراسان جنوبی، بشرویه، بلوار امام خمینی، کشاورز",
+    "address_city": null,
+    "county": "Boshruyeh",
+    "province": "خراسان جنوبی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/bef/177290_412374_Thumbnail.jpeg"
+    ],
+    "hash_id": "775d415e67c0d6b3a315dd91c269024d",
+    "poi_id": "poi_591104",
+    "neshan_url": "https://neshan.org/maps/places/775d415e67c0d6b3a315dd91c269024d",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.657Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_591104",
+     "title": "اداره مخابرات",
+     "subtitle": "خراسان جنوبی، بشرویه، بلوار امام خمینی، کشاورز",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 57.42680666351613,
+      "y": 33.870692906741134
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "775d415e67c0d6b3a315dd91c269024d",
+     "showOnMap": true,
+     "focusOnMap": true,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/bef/177290_412374_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"775d415e67c0d6b3a315dd91c269024d\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":57.42680666351613,\"y\":33.870692906741134,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"location\":{\"x\":57.42680666351613,\"y\":33.870692906741134,\"valid\":true},\"crowdId\":\"775d415e67c0d6b3a315dd91c269024d\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"775d415e67c0d6b3a315dd91c269024d\",\"zoom\":18.0,\"location\":{\"x\":57.42680666351613,\"y\":33.870692906741134,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اسکات — بازبینی سریع مکان‌ها روی ماهواره و نقشه</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🛰️%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<header id="topbar">
+  <div class="brand">
+    <span class="logo">🛰️</span>
+    <span class="brand-text">اسکات مکان‌ها</span>
+  </div>
+
+  <div class="global-stats" id="globalStats">
+    <span class="stat"><b id="statReviewed">۰</b> / <span id="statTotal">۰</span> بازبینی‌شده</span>
+    <span class="chip chip-good" title="خوب"><i>✓</i><b id="statGood">۰</b></span>
+    <span class="chip chip-maybe" title="شاید"><i>؟</i><b id="statMaybe">۰</b></span>
+    <span class="chip chip-bad" title="بد"><i>✗</i><b id="statBad">۰</b></span>
+    <span class="saved-hint" id="savedHint">✔ ذخیره خودکار</span>
+  </div>
+
+  <div class="top-actions">
+    <button class="btn" id="btnSync" title="ذخیره‌ی سریع بازبینی‌ها در ابر (GitHub Gist)">☁️ همگام‌سازی</button>
+    <button class="btn" id="btnExportCsv" title="خروجی اکسل/CSV از همه بازبینی‌ها">خروجی CSV</button>
+    <button class="btn" id="btnExportJson" title="پشتیبان کامل (JSON)">خروجی JSON</button>
+    <button class="btn" id="btnImportJson" title="بازیابی از فایل پشتیبان">ورود</button>
+    <input type="file" id="importFile" accept=".json,application/json" hidden>
+    <button class="btn" id="btnSettings" title="تنظیمات">⚙</button>
+    <button class="btn btn-primary" id="btnHelp" title="راهنمای میان‌برها (?)">راهنما</button>
+  </div>
+</header>
+
+<div id="layout">
+
+  <main id="main">
+
+    <!-- نوار شهر و جابه‌جایی -->
+    <section id="citybar">
+      <div class="city-heading">
+        <h1 id="cityName">—</h1>
+        <div class="city-sub">
+          <span id="cityProv"></span>
+          <span class="sep">•</span>
+          <span id="cityPop"></span>
+          <span class="sep">•</span>
+          <span id="cityCount"></span>
+        </div>
+      </div>
+
+      <div class="city-nav">
+        <button class="btn" id="btnPrevCity" title="شهر قبلی (Shift+→)">شهر قبلی</button>
+        <button class="btn" id="btnFitCity" title="نمای کل شهر روی نقشه">نمای کل شهر</button>
+        <button class="btn" id="btnNextCity" title="شهر بعدی (Shift+←)">شهر بعدی</button>
+      </div>
+
+      <div class="point-nav">
+        <button class="btn btn-nav" id="btnPrev" title="مکان قبلی (→ / ↑)">قبلی ›</button>
+        <div class="point-counter">
+          <b id="pointIndex">۰</b>
+          <span class="of">از</span>
+          <b id="pointTotal">۰</b>
+          <span class="filter-tag" id="filterTag"></span>
+        </div>
+        <button class="btn btn-nav btn-next" id="btnNext" title="مکان بعدی (← / ↓)">‹ بعدی</button>
+      </div>
+
+      <div class="city-progress"><div id="cityProgressBar"></div></div>
+    </section>
+
+    <!-- نوار نواری مکان‌ها -->
+    <section id="stripwrap">
+      <div class="strip-head">
+        <span class="strip-title">مکان‌های این شهر <span id="stripInfo"></span></span>
+        <button class="btn btn-mini" id="btnToggleStrip" title="جمع کردن نوار">▲</button>
+      </div>
+      <div id="pointstrip"></div>
+    </section>
+
+    <!-- نقشه -->
+    <section id="maprow">
+      <div class="mapwrap" id="mapwrap">
+        <div class="map-bar">
+          <span class="map-label" id="mapLabel">🛰️ ماهواره</span>
+          <select id="mapLayer" class="layer-select" title="لایه نقشه">
+            <optgroup label="ماهواره‌ای">
+              <option value="google_sat">ماهواره گوگل</option>
+              <option value="google_hyb">ماهواره گوگل + برچسب</option>
+              <option value="bing">هوایی بینگ</option>
+              <option value="esri">Esri World Imagery</option>
+            </optgroup>
+            <optgroup label="نقشه">
+              <option value="osm_de">OpenStreetMap (آلمان)</option>
+              <option value="osm_hot">OSM Humanitarian</option>
+              <option value="topo">OpenTopoMap</option>
+              <option value="osm_org">OpenStreetMap (اصلی)</option>
+              <option value="esri_street">Esri Street</option>
+              <option value="esri_topo">Esri Topo</option>
+            </optgroup>
+          </select>
+          <button class="btn btn-mini" id="btnToggleLabels" title="برچسب‌ها روی ماهواره (L)">برچسب‌ها</button>
+          <div class="map-bar-spacer"></div>
+          <span class="map-bar-hint">Space = جابه‌جایی ماهواره / نقشه</span>
+          <button class="btn btn-mini" id="btnZoomIn" title="بزرگ‌نمایی">➕</button>
+          <button class="btn btn-mini" id="btnZoomOut" title="کوچک‌نمایی">➖</button>
+        </div>
+        <div id="mapMain"></div>
+      </div>
+    </section>
+
+    <!-- کارت اطلاعات و ثبت قضاوت -->
+    <section id="reviewbar">
+      <div class="point-info">
+        <div class="pi-title-row">
+          <h2 id="ptName">—</h2>
+          <span class="cat-badge" id="ptCat"></span>
+          <span class="rating" id="ptRating"></span>
+        </div>
+        <div class="pi-address" id="ptAddress"></div>
+        <div class="pi-meta">
+          <span id="ptCounty"></span>
+          <span id="ptPhone"></span>
+          <span id="ptWebsite"></span>
+        </div>
+        <div class="pi-links">
+          <span class="coords" id="ptCoords" dir="ltr"></span>
+          <button class="btn btn-mini" id="btnCopyCoords" title="کپی مختصات">کپی</button>
+          <a class="btn btn-mini ext" id="lnkGoogle" target="_blank" rel="noopener">Google Maps</a>
+          <a class="btn btn-mini ext" id="lnkGoogleSat" target="_blank" rel="noopener">Google Satellite</a>
+          <a class="btn btn-mini ext" id="lnkBing" target="_blank" rel="noopener">Bing Maps</a>
+          <a class="btn btn-mini ext" id="lnkNeshan" target="_blank" rel="noopener">نشان</a>
+          <a class="btn btn-mini ext" id="lnkOsm" target="_blank" rel="noopener">OSM</a>
+        </div>
+      </div>
+
+      <div class="verdict-panel">
+        <div class="verdict-buttons">
+          <button class="vbtn v-good" id="btnGood" title="خوب — کلید ۱">
+            <span class="vk">۱</span> ✓ خوب
+          </button>
+          <button class="vbtn v-maybe" id="btnMaybe" title="شاید — کلید ۲">
+            <span class="vk">۲</span> ؟ شاید
+          </button>
+          <button class="vbtn v-bad" id="btnBad" title="بد — کلید ۳">
+            <span class="vk">۳</span> ✗ بد
+          </button>
+        </div>
+        <div class="note-row">
+          <input type="text" id="noteInput" placeholder="یادداشت (اختیاری) — Enter ذخیره می‌کند" autocomplete="off">
+          <button class="btn btn-mini" id="btnUndo" title="بازگشت آخرین قضاوت (U)">↩ بازگشت</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ستون کناری: فهرست شهرها -->
+  <aside id="sidebar">
+    <div class="side-search">
+      <input type="search" id="citySearch" placeholder="جستجوی شهر یا استان… (S)">
+    </div>
+
+    <div class="side-filters">
+      <div class="filter-row" id="sortRow" title="ترتیب نمایش شهرها">
+        <button class="fbtn active" data-sort="pop">بزرگ‌ترین اول</button>
+        <button class="fbtn" data-sort="count">بیشترین مکان</button>
+        <button class="fbtn" data-sort="alpha">الفبا</button>
+      </div>
+      <div class="filter-row" id="statusRow" title="فیلتر مکان‌ها در همه شهرها">
+        <button class="fbtn active" data-status="all">همه</button>
+        <button class="fbtn" data-status="todo">انجام‌نشده</button>
+        <button class="fbtn" data-status="good">خوب</button>
+        <button class="fbtn" data-status="maybe">شاید</button>
+        <button class="fbtn" data-status="bad">بد</button>
+      </div>
+    </div>
+
+    <div class="side-head">
+      <span>شهرها (<span id="cityListCount">۰</span>)</span>
+      <span class="side-head-note" id="sideProgress"></span>
+    </div>
+
+    <div id="cityList"></div>
+  </aside>
+
+</div>
+
+<!-- مودال راهنما -->
+<div class="modal-backdrop hidden" id="helpModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>راهنمای سریع و میان‌برها</h3>
+      <button class="btn btn-mini modal-close" data-close="helpModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <p class="lead">هدف: بررسی سریع هر مکان روی <b>ماهواره</b> و <b>نقشه</b> و ثبت قضاوت. از شهرهای بزرگ شروع کنید و جلو بروید.</p>
+      <table class="keys">
+        <tr><td><kbd>۱</kbd></td><td>خوب ✓ و رفتن به مکان بعدی</td></tr>
+        <tr><td><kbd>۲</kbd></td><td>شاید ؟ و رفتن به مکان بعدی</td></tr>
+        <tr><td><kbd>۳</kbd></td><td>بد ✗ و رفتن به مکان بعدی</td></tr>
+        <tr><td><kbd>←</kbd> / <kbd>↓</kbd></td><td>مکان بعدی</td></tr>
+        <tr><td><kbd>→</kbd> / <kbd>↑</kbd></td><td>مکان قبلی</td></tr>
+        <tr><td><kbd>Shift</kbd>+<kbd>←</kbd> / <kbd>→</kbd></td><td>شهر بعدی / قبلی</td></tr>
+        <tr><td><kbd>U</kbd></td><td>بازگشت آخرین قضاوت</td></tr>
+        <tr><td><kbd>F</kbd></td><td>تغییر فیلتر (همه / انجام‌نشده / خوب / شاید / بد)</td></tr>
+        <tr><td><kbd>S</kbd></td><td>جستجوی شهر</td></tr>
+        <tr><td><kbd>N</kbd></td><td>رفتن به فیلد یادداشت</td></tr>
+        <tr><td><kbd>C</kbd></td><td>کپی مختصات</td></tr>
+        <tr><td><kbd>G</kbd></td><td>باز کردن Google Maps مکان فعلی</td></tr>
+        <tr><td><kbd>L</kbd></td><td>برچسب‌ها روی ماهواره (ماهواره ساده ↔ ماهواره + برچسب)</td></tr>
+        <tr><td><kbd>M</kbd></td><td>ابزار اندازه‌گیری (خاموش ← طول ← مساحت ← خاموش)</td></tr>
+        <tr><td><kbd>Enter</kbd></td><td>پایان اندازه‌گیری — نتیجه در «یادداشت» مکان ثبت می‌شود</td></tr>
+        <tr><td><kbd>Backspace</kbd></td><td>حذف آخرین نقطه‌ی اندازه‌گیری</td></tr>
+        <tr><td><kbd>Space</kbd></td><td>جابه‌جایی ماهواره ↔ نقشه</td></tr>
+        <tr><td><kbd>?</kbd></td><td>باز/بسته کردن همین راهنما</td></tr>
+      </table>
+      <p>نکته: با <b>Space</b> بین ماهواره و نقشه جابه‌جا شوید. نتیجه‌ی هر اندازه‌گیری به‌صورت خودکار در «یادداشت» مکان فعلی ثبت می‌شود.</p>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-primary modal-close" data-close="helpModal">شروع کنید</button>
+    </div>
+  </div>
+</div>
+
+<!-- مودال تنظیمات -->
+<div class="modal-backdrop hidden" id="settingsModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>تنظیمات</h3>
+      <button class="btn btn-mini modal-close" data-close="settingsModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <label class="setting">
+        <input type="checkbox" id="setAutoAdvance" checked>
+        بعد از ثبت قضاوت، خودکار به مکان بعدی بروم
+      </label>
+      <label class="setting">
+        <input type="checkbox" id="setAutoCity" checked>
+        پایان شهر → خودکار شهر بعدی
+      </label>
+      <label class="setting">
+        بزرگ‌نمایی پیش‌فرض:
+        <select id="setZoom">
+          <option value="16">۱۶ — دید شهری</option>
+          <option value="17" selected>۱۷ — پیشنهادی</option>
+          <option value="18">۱۸ — نزدیک</option>
+          <option value="19">۱۹ — ساختمان</option>
+        </select>
+      </label>
+      <div class="setting-block">
+        <h4>☁️ همگام‌سازی ابری (GitHub Gist)</h4>
+        <label class="setting">
+          توکن GitHub (فقط دسترسی gist):
+          <input type="password" id="setGhToken" placeholder="ghp_... یا github_pat_..." autocomplete="off">
+        </label>
+        <div class="setting">
+          <button class="btn" id="btnSyncUpload">⬆ ذخیره در ابر</button>
+          <button class="btn" id="btnSyncDownload">⬇ دریافت از ابر</button>
+          <span id="syncStatus" class="sync-status">هنوز همگام نشده</span>
+        </div>
+        <p class="hint-text">برای ساخت توکن: GitHub ← Settings ← Developer settings ← Personal access tokens ← توکن با دسترسی فقط «gist». توکن فقط در همین مرورگر ذخیره می‌شود. روی دستگاه دیگر کافی است همان توکن را وارد و «دریافت از ابر» را بزنید تا همه‌ی بازبینی‌ها همگام شود.</p>
+      </div>
+
+      <div class="setting danger-zone">
+        <button class="btn btn-danger" id="btnResetCity">پاک کردن بازبینی‌های این شهر</button>
+        <button class="btn btn-danger" id="btnResetAll">پاک کردن همه بازبینی‌ها</button>
+      </div>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-primary modal-close" data-close="settingsModal">بستن</button>
+    </div>
+  </div>
+</div>
+
+<div id="toastWrap"></div>
+
+<script src="assets/leaflet/leaflet.js"></script>
+<script src="data/locations.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

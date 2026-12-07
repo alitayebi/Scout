@@ -1,0 +1,141 @@
+{
+ "type": "FeatureCollection",
+ "name": "Anar",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.895Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     55.5400586,
+     30.6585183
+    ]
+   },
+   "properties": {
+    "name": "مخابرات امام رضا",
+    "address": "استان کرمان، شهرستان انار، بلوار امام رضا، امام خمینی",
+    "address_city": null,
+    "county": "Anar",
+    "province": "کرمان",
+    "category": "مهمانپذیر و پانسیون",
+    "category_id": "lodging",
+    "category_group": "place",
+    "phone": "03434182000",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "ea3b53a318e093a89f3a0dad63dd11c7",
+    "poi_id": "poi_79460",
+    "neshan_url": "https://neshan.org/maps/places/ea3b53a318e093a89f3a0dad63dd11c7",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.721Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_79460",
+     "title": "مخابرات امام رضا",
+     "subtitle": "استان کرمان، شهرستان انار، بلوار امام رضا، امام خمینی",
+     "category": "place",
+     "type": "lodging",
+     "location": {
+      "x": 55.540058599999995,
+      "y": 30.6585183
+     },
+     "zoom": 19,
+     "iconUri": "64/lodging.png",
+     "typeTitle": "مهمانپذیر و پانسیون",
+     "crowdId": "ea3b53a318e093a89f3a0dad63dd11c7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/lodging.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":19.0,\"uri\":\"/i\",\"title\":\"مخابرات امام رضا\",\"crowdId\":\"ea3b53a318e093a89f3a0dad63dd11c7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":55.540058599999995,\"y\":30.6585183,\"valid\":true}}",
+       "supportedUIs": [
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"03434182000\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات امام رضا\",\"location\":{\"x\":55.540058599999995,\"y\":30.6585183,\"valid\":true},\"crowdId\":\"ea3b53a318e093a89f3a0dad63dd11c7\"}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP",
+        "NAVIGATION"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات امام رضا\",\"crowdId\":\"ea3b53a318e093a89f3a0dad63dd11c7\",\"zoom\":19.0,\"location\":{\"x\":55.540058599999995,\"y\":30.6585183,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

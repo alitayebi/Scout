@@ -1,0 +1,213 @@
+{
+ "type": "FeatureCollection",
+ "name": "Izeh",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.867Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.8643156,
+     31.8306115
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شهرستان ایذه ",
+    "address": "خوزستان، ایذه، بلوار مدرس",
+    "address_city": null,
+    "county": "Izeh",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "a36022ec3007fc9589ba110b645b19ac",
+    "poi_id": "poi_5662944",
+    "neshan_url": "https://neshan.org/maps/places/a36022ec3007fc9589ba110b645b19ac",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_5662944",
+     "title": "اداره مخابرات شهرستان ایذه ",
+     "subtitle": "خوزستان، ایذه، بلوار مدرس",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.8643155578151,
+      "y": 31.83061150136898
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "a36022ec3007fc9589ba110b645b19ac",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شهرستان ایذه \",\"crowdId\":\"a36022ec3007fc9589ba110b645b19ac\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.8643155578151,\"y\":31.83061150136898}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شهرستان ایذه \",\"crowdId\":\"a36022ec3007fc9589ba110b645b19ac\",\"zoom\":18.0,\"location\":{\"x\":49.8643155578151,\"y\":31.83061150136898}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     49.8089417,
+     31.8714636
+    ]
+   },
+   "properties": {
+    "name": "مخابرات روستای راسفند ",
+    "address": "خوزستان، شهرستان ایذه، جاده ایذه- پیان، جاده راسوند",
+    "address_city": null,
+    "county": "Izeh",
+    "province": "خوزستان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "2a6f560d6b8e1a951835ed224864c14f",
+    "poi_id": "poi_8378118",
+    "neshan_url": "https://neshan.org/maps/places/2a6f560d6b8e1a951835ed224864c14f",
+    "matched_terms": [
+     "مخاباراتی",
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.704Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_8378118",
+     "title": "مخابرات روستای راسفند ",
+     "subtitle": "خوزستان، شهرستان ایذه، جاده ایذه- پیان، جاده راسوند",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 49.808941737725206,
+      "y": 31.871463635342806
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2a6f560d6b8e1a951835ed224864c14f",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات روستای راسفند \",\"crowdId\":\"2a6f560d6b8e1a951835ed224864c14f\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":49.808941737725206,\"y\":31.871463635342806}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات روستای راسفند \",\"crowdId\":\"2a6f560d6b8e1a951835ed224864c14f\",\"zoom\":18.0,\"location\":{\"x\":49.808941737725206,\"y\":31.871463635342806}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "type": "FeatureCollection",
+ "name": "Rostam",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.879Z",
+  "feature_count": 1
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     51.5238464,
+     30.2430117
+    ]
+   },
+   "properties": {
+    "name": "مرکز مخابرات شهرستان رستم",
+    "address": "فارس، مصیری، جمهوری اسلامی",
+    "address_city": null,
+    "county": "Rostam",
+    "province": "فارس",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3ae838c9b47a6aee00a0ac4b0844488a",
+    "poi_id": "poi_1589095",
+    "neshan_url": "https://neshan.org/maps/places/3ae838c9b47a6aee00a0ac4b0844488a",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.671Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1589095",
+     "title": "مرکز مخابرات شهرستان رستم",
+     "subtitle": "فارس، مصیری، جمهوری اسلامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 51.52384635448391,
+      "y": 30.243011650644544
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3ae838c9b47a6aee00a0ac4b0844488a",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مرکز مخابرات شهرستان رستم\",\"crowdId\":\"3ae838c9b47a6aee00a0ac4b0844488a\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":51.52384635448391,\"y\":30.243011650644544,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان رستم\",\"location\":{\"x\":51.52384635448391,\"y\":30.243011650644544,\"valid\":true},\"crowdId\":\"3ae838c9b47a6aee00a0ac4b0844488a\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مرکز مخابرات شهرستان رستم\",\"crowdId\":\"3ae838c9b47a6aee00a0ac4b0844488a\",\"zoom\":18.0,\"location\":{\"x\":51.52384635448391,\"y\":30.243011650644544,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,369 @@
+{
+ "type": "FeatureCollection",
+ "name": "Maku",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.843Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.4579194,
+     39.2897301
+    ]
+   },
+   "properties": {
+    "name": "مخابرات استاد شهریار",
+    "address": "اذربایجان غربی، ماکو، شهدای گمنام",
+    "address_city": null,
+    "county": "Maku",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 3,
+    "votes": "2 رای",
+    "images": [],
+    "hash_id": "2ab86fb550f6adf6222a9897344dd3ff",
+    "poi_id": "poi_200639",
+    "neshan_url": "https://neshan.org/maps/places/2ab86fb550f6adf6222a9897344dd3ff",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_200639",
+     "title": "مخابرات استاد شهریار",
+     "subtitle": "اذربایجان غربی، ماکو، شهدای گمنام",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.4579194,
+      "y": 39.28973009999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2ab86fb550f6adf6222a9897344dd3ff",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 3,
+      "vote": "2 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات استاد شهریار\",\"crowdId\":\"2ab86fb550f6adf6222a9897344dd3ff\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.4579194,\"y\":39.28973009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات استاد شهریار\",\"location\":{\"x\":44.4579194,\"y\":39.28973009999999,\"valid\":true},\"crowdId\":\"2ab86fb550f6adf6222a9897344dd3ff\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات استاد شهریار\",\"crowdId\":\"2ab86fb550f6adf6222a9897344dd3ff\",\"zoom\":18.0,\"location\":{\"x\":44.4579194,\"y\":39.28973009999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.4934115,
+     39.2931126
+    ]
+   },
+   "properties": {
+    "name": "ادراه مخابرات شهرستان ماکو",
+    "address": "اذربایجان غربی، ماکو، بلوار امام خمینی",
+    "address_city": null,
+    "county": "Maku",
+    "province": "آذربایجان غربی",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 2.3,
+    "votes": "3 رای",
+    "images": [
+     "https://static.neshanmap.ir/places/images/c0f/393570_946552_Thumbnail.jpeg"
+    ],
+    "hash_id": "c0fee32101803322602b02d7e45c4fce",
+    "poi_id": "poi_6179942",
+    "neshan_url": "https://neshan.org/maps/places/c0fee32101803322602b02d7e45c4fce",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6179942",
+     "title": "ادراه مخابرات شهرستان ماکو",
+     "subtitle": "اذربایجان غربی، ماکو، بلوار امام خمینی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 44.4934114771746,
+      "y": 39.29311264583618
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "c0fee32101803322602b02d7e45c4fce",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 2.3,
+      "vote": "3 رای"
+     },
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/c0f/393570_946552_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"ادراه مخابرات شهرستان ماکو\",\"crowdId\":\"c0fee32101803322602b02d7e45c4fce\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.4934114771746,\"y\":39.29311264583618,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"ادراه مخابرات شهرستان ماکو\",\"location\":{\"x\":44.4934114771746,\"y\":39.29311264583618,\"valid\":true},\"crowdId\":\"c0fee32101803322602b02d7e45c4fce\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"ادراه مخابرات شهرستان ماکو\",\"crowdId\":\"c0fee32101803322602b02d7e45c4fce\",\"zoom\":18.0,\"location\":{\"x\":44.4934114771746,\"y\":39.29311264583618,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     44.3890552,
+     39.3881499
+    ]
+   },
+   "properties": {
+    "name": "مخابرات بازرگان",
+    "address": "اذربایجان غربی، بازرگان، بلوار امام خمینی، باهنر",
+    "address_city": null,
+    "county": "Maku",
+    "province": "آذربایجان غربی",
+    "category": "ساختمان اداری",
+    "category_id": "office_building",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": 5,
+    "votes": "1 رای",
+    "images": [],
+    "hash_id": "fb7945bf6b2514703d12741b89351dcc",
+    "poi_id": "poi_1691375",
+    "neshan_url": "https://neshan.org/maps/places/fb7945bf6b2514703d12741b89351dcc",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.689Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1691375",
+     "title": "مخابرات بازرگان",
+     "subtitle": "اذربایجان غربی، بازرگان، بلوار امام خمینی، باهنر",
+     "category": "place",
+     "type": "office_building",
+     "location": {
+      "x": 44.38905523127423,
+      "y": 39.388149886771906
+     },
+     "zoom": 18,
+     "iconUri": "64/general.png",
+     "typeTitle": "ساختمان اداری",
+     "crowdId": "fb7945bf6b2514703d12741b89351dcc",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/general.png"
+     },
+     "infoBoxHandler": "poi",
+     "rateStars": {
+      "rate": 5,
+      "vote": "1 رای"
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات بازرگان\",\"crowdId\":\"fb7945bf6b2514703d12741b89351dcc\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":44.38905523127423,\"y\":39.388149886771906,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"مخابرات بازرگان\",\"location\":{\"x\":44.38905523127423,\"y\":39.388149886771906,\"valid\":true},\"crowdId\":\"fb7945bf6b2514703d12741b89351dcc\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات بازرگان\",\"crowdId\":\"fb7945bf6b2514703d12741b89351dcc\",\"zoom\":18.0,\"location\":{\"x\":44.38905523127423,\"y\":39.388149886771906,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

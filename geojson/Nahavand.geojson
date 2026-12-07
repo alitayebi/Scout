@@ -1,0 +1,296 @@
+{
+ "type": "FeatureCollection",
+ "name": "Nahavand",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.839Z",
+  "feature_count": 3
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1489783,
+     34.2166182
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان نهاوند، بخش زرین دشت، جاده گنبد کبود، گنبد، بسیج، حمام، رودخانه",
+    "address_city": null,
+    "county": "Nahavand",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "581c9fe0bfe92aeeb0bfbb47e13240ab",
+    "poi_id": "poi_6728647",
+    "neshan_url": "https://neshan.org/maps/places/581c9fe0bfe92aeeb0bfbb47e13240ab",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.677Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6728647",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان نهاوند، بخش زرین دشت، جاده گنبد کبود، گنبد، بسیج، حمام، رودخانه",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.14897828875069,
+      "y": 34.21661816178093
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "581c9fe0bfe92aeeb0bfbb47e13240ab",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"581c9fe0bfe92aeeb0bfbb47e13240ab\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.14897828875069,\"y\":34.21661816178093}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"581c9fe0bfe92aeeb0bfbb47e13240ab\",\"zoom\":18.0,\"location\":{\"x\":48.14897828875069,\"y\":34.21661816178093}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1859169,
+     34.2108078
+    ]
+   },
+   "properties": {
+    "name": "مخابرات",
+    "address": "استان همدان، شهرستان نهاوند، بخش زرین دشت، جاده فارسبان",
+    "address_city": null,
+    "county": "Nahavand",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "fb628069e952897bdb49d6dd2733e5c1",
+    "poi_id": "poi_7292687",
+    "neshan_url": "https://neshan.org/maps/places/fb628069e952897bdb49d6dd2733e5c1",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_7292687",
+     "title": "مخابرات",
+     "subtitle": "استان همدان، شهرستان نهاوند، بخش زرین دشت، جاده فارسبان",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.18591690152004,
+      "y": 34.21080775599319
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "fb628069e952897bdb49d6dd2733e5c1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات\",\"crowdId\":\"fb628069e952897bdb49d6dd2733e5c1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.18591690152004,\"y\":34.21080775599319}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات\",\"crowdId\":\"fb628069e952897bdb49d6dd2733e5c1\",\"zoom\":18.0,\"location\":{\"x\":48.18591690152004,\"y\":34.21080775599319}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     48.1543414,
+     34.2765315
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات",
+    "address": "استان همدان، شهرستان نهاوند، بخش خزل",
+    "address_city": null,
+    "county": "Nahavand",
+    "province": "همدان",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [],
+    "hash_id": "3323aea764a30f1b86dd72992a5b9ee7",
+    "poi_id": "poi_1323320",
+    "neshan_url": "https://neshan.org/maps/places/3323aea764a30f1b86dd72992a5b9ee7",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.678Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_1323320",
+     "title": "اداره مخابرات",
+     "subtitle": "استان همدان، شهرستان نهاوند، بخش خزل",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 48.154341380187645,
+      "y": 34.27653147361575
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "3323aea764a30f1b86dd72992a5b9ee7",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات\",\"crowdId\":\"3323aea764a30f1b86dd72992a5b9ee7\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":48.154341380187645,\"y\":34.27653147361575}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات\",\"crowdId\":\"3323aea764a30f1b86dd72992a5b9ee7\",\"zoom\":18.0,\"location\":{\"x\":48.154341380187645,\"y\":34.27653147361575}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}

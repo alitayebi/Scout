@@ -1,0 +1,254 @@
+{
+ "type": "FeatureCollection",
+ "name": "Savadkuh-e-Shomali",
+ "metadata": {
+  "source": "neshan.org (Neshan Maps) + geoBoundaries.org (IRN ADM1/ADM2)",
+  "query_terms": [
+   "مخابرات",
+   "مخابارات",
+   "مخابراتی",
+   "مخاباراتی"
+  ],
+  "generated_at": "2026-11-26T03:20:03.852Z",
+  "feature_count": 2
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8883043,
+     36.3029153
+    ]
+   },
+   "properties": {
+    "name": "اداره مخابرات شیرگاه",
+    "address": "مازندران، شیرگاه، جاده قایم شهر به شیرگاه، سوادکوه-تهران",
+    "address_city": null,
+    "county": "Savadkuh-e-Shomali",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": "01142485130",
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/b3c/607741_1862717_Thumbnail.jpeg"
+    ],
+    "hash_id": "2a9b0e2902ef9314e243f4b2f65267a1",
+    "poi_id": "poi_280979",
+    "neshan_url": "https://neshan.org/maps/places/2a9b0e2902ef9314e243f4b2f65267a1",
+    "matched_terms": [
+     "مخابرات",
+     "مخابارات",
+     "مخابراتی",
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.660Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_280979",
+     "title": "اداره مخابرات شیرگاه",
+     "subtitle": "مازندران، شیرگاه، جاده قایم شهر به شیرگاه، سوادکوه-تهران",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.8883043,
+      "y": 36.30291529999999
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "2a9b0e2902ef9314e243f4b2f65267a1",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/b3c/607741_1862717_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": false,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"اداره مخابرات شیرگاه\",\"crowdId\":\"2a9b0e2902ef9314e243f4b2f65267a1\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.8883043,\"y\":36.30291529999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2100,
+       "title": "تماس",
+       "iconUri": "action/phone.png",
+       "type": "CALL",
+       "isMini": false,
+       "metaData": "{\"phone\":\"01142485130\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2300,
+       "title": "ذخیره",
+       "iconUri": "action/save.png",
+       "type": "SAVE",
+       "isMini": true,
+       "metaData": "{\"title\":\"اداره مخابرات شیرگاه\",\"location\":{\"x\":52.8883043,\"y\":36.30291529999999,\"valid\":true},\"crowdId\":\"2a9b0e2902ef9314e243f4b2f65267a1\"}",
+       "supportedUIs": [
+        "NAVIGATION",
+        "ON_MAP",
+        "MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"اداره مخابرات شیرگاه\",\"crowdId\":\"2a9b0e2902ef9314e243f4b2f65267a1\",\"zoom\":18.0,\"location\":{\"x\":52.8883043,\"y\":36.30291529999999,\"valid\":true}}",
+       "supportedUIs": [
+        "MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     52.8423591,
+     36.3538148
+    ]
+   },
+   "properties": {
+    "name": "مخابرات کتی لته",
+    "address": "مازندران، شهرستان سوادکوه شمالی، بخش نارنجستان، جاده نظامی",
+    "address_city": null,
+    "county": "Savadkuh-e-Shomali",
+    "province": "مازندران",
+    "category": "اداره و سازمان دولتی",
+    "category_id": "local_government_office",
+    "category_group": "place",
+    "phone": null,
+    "website": null,
+    "work_hours_status": null,
+    "work_hours_today": null,
+    "work_hours": [],
+    "rating": null,
+    "votes": null,
+    "images": [
+     "https://static.neshanmap.ir/places/images/5bd/2503802_11220880_Thumbnail.jpeg"
+    ],
+    "hash_id": "458b097e68ee69bf4c2bb7b6c1816634",
+    "poi_id": "poi_6067444",
+    "neshan_url": "https://neshan.org/maps/places/458b097e68ee69bf4c2bb7b6c1816634",
+    "matched_terms": [
+     "مخاباراتی"
+    ],
+    "matched_fields": [
+     "title"
+    ],
+    "in_title": true,
+    "source": "neshan.org",
+    "crawled_at": "2026-11-26T03:20:03.664Z",
+    "has_detail": false,
+    "raw_search": {
+     "id": "poi_6067444",
+     "title": "مخابرات کتی لته",
+     "subtitle": "مازندران، شهرستان سوادکوه شمالی، بخش نارنجستان، جاده نظامی",
+     "category": "place",
+     "type": "local_government_office",
+     "location": {
+      "x": 52.84235909926179,
+      "y": 36.35381477376239
+     },
+     "zoom": 18,
+     "iconUri": "64/office.png",
+     "typeTitle": "اداره و سازمان دولتی",
+     "crowdId": "458b097e68ee69bf4c2bb7b6c1816634",
+     "showOnMap": true,
+     "focusOnMap": false,
+     "isAd": false,
+     "uri": "/i",
+     "balloonInfo": {
+      "iconUri": "square/office.png"
+     },
+     "infoBoxHandler": "poi",
+     "images": {
+      "urls": [
+       "https://static.neshanmap.ir/places/images/5bd/2503802_11220880_Thumbnail.jpeg"
+      ],
+      "supportedUIs": [
+       "ON_MAP"
+      ]
+     },
+     "actions": [
+      {
+       "id": 2000,
+       "title": "مسیرها",
+       "iconUri": "action/routing.png",
+       "type": "ROUTING",
+       "isMini": true,
+       "metaData": "{\"zoom\":18.0,\"uri\":\"/i\",\"title\":\"مخابرات کتی لته\",\"crowdId\":\"458b097e68ee69bf4c2bb7b6c1816634\",\"infoBoxHandler\":\"poi\",\"location\":{\"x\":52.84235909926179,\"y\":36.35381477376239}}",
+       "supportedUIs": [
+        "MAP",
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      },
+      {
+       "id": 2400,
+       "title": "ارسال",
+       "iconUri": "action/share.png",
+       "type": "SHARE",
+       "isMini": false,
+       "metaData": "{\"title\":\"مخابرات کتی لته\",\"crowdId\":\"458b097e68ee69bf4c2bb7b6c1816634\",\"zoom\":18.0,\"location\":{\"x\":52.84235909926179,\"y\":36.35381477376239}}",
+       "supportedUIs": [
+        "ON_MAP"
+       ],
+       "isSuggested": false
+      }
+     ],
+     "publishStatus": "PUBLISHED"
+    },
+    "raw_detail": null
+   }
+  }
+ ]
+}
