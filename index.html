@@ -274,13 +274,24 @@
             <option value="60">۶۰ ثانیه</option>
           </select>
         </label>
+        <label class="setting">
+          <input type="checkbox" id="setGistPublic" checked>
+          Gist عمومی — نمایش زنده‌ی فقط-خواندنی برای همه (بدون توکن)
+        </label>
+        <label class="setting">
+          کاربر Gist عمومی:
+          <input type="text" id="setGistUser" value="alitayebi" autocomplete="off">
+        </label>
         <div class="setting">
           <button class="btn" id="btnSyncUpload">⬆ ذخیره در ابر</button>
           <button class="btn" id="btnSyncDownload">⬇ دریافت از ابر</button>
+          <button class="btn" id="btnNewPublicGist" title="ساخت Gist عمومی جدید (اگر Gist فعلی مخفی است)">🌐 Gist عمومی جدید</button>
+        </div>
+        <div class="setting">
           <span id="syncStatus" class="sync-status">هنوز همگام نشده</span>
         </div>
         <p class="sync-info" id="syncInfo">Gist: ساخته نشده</p>
-        <p class="hint-text">برای ساخت توکن: GitHub ← Settings ← Developer settings ← Personal access tokens ← توکن با دسترسی فقط «gist». توکن فقط در همین مرورگر ذخیره می‌شود. برای کار تیمی، همه‌ی اعضا همان توکن را وارد می‌کنند و با «نام شما» مشخص می‌شوند؛ تغییرات به‌صورت خودکار بین همه دستگاه‌ها همگام می‌شود.</p>
+        <p class="hint-text">برای ساخت توکن: GitHub ← Settings ← Developer settings ← Personal access tokens (classic) ← فقط دسترسی «gist». توکن فقط در همین مرورگر ذخیره می‌شود. برای کار تیمی، همه‌ی اعضا همان توکن را وارد می‌کنند و با «نام شما» مشخص می‌شوند؛ تغییرات به‌صورت خودکار بین همه دستگاه‌ها همگام می‌شود. <b>بدون توکن:</b> سایت به‌صورت خودکار آخرین بازبینی‌ها را از Gist عمومی نمایش می‌دهد (فقط-خواندنی و زنده). اگر Gist فعلی شما مخفی (secret) است، با دکمه‌ی «🌐 Gist عمومی جدید» یک Gist عمومی بسازید تا نمایش زنده فعال شود.</p>
       </div>
 
       <div class="setting danger-zone">

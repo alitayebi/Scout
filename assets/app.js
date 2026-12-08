@@ -35,6 +35,7 @@
     autoSync: uiState.autoSync !== false,
     author: uiState.author || '',
     syncInterval: uiState.syncInterval || 30,
+    gistPublic: uiState.gistPublic !== false,
   };
 
   let saveTimer = null;
@@ -51,6 +52,7 @@
         uiState.autoSync = settings.autoSync;
         uiState.author = settings.author;
         uiState.syncInterval = settings.syncInterval;
+        uiState.gistPublic = settings.gistPublic;
         uiState.lastCity = D.cities[state.cityIdx] ? D.cities[state.cityIdx].b : null;
         uiState.lastKey = currentPoint() ? currentPoint().k : null;
         localStorage.setItem(LS_UI, JSON.stringify(uiState));
@@ -387,13 +389,15 @@
 
     // ثبت نتیجه در یادداشت مکان فعلی و پایان اندازه‌گیری
     const noteEl = $('noteInput');
-    if (currentPoint() && noteEl) {
+    if (isReadOnly()) {
+      showToast('📏 نتیجه: ' + text + ' (فقط-خواندنی — در یادداشت ذخیره نشد)');
+    } else if (currentPoint() && noteEl) {
       const cur = noteEl.value.trim();
       noteEl.value = cur ? cur + ' | ' + text : text;
       saveNote();
+      showToast('✅ نتیجه در یادداشت ثبت شد: ' + text);
     }
     setMeasureMode('off');
-    showToast('✅ نتیجه در یادداشت ثبت شد: ' + text);
   }
 
   function mReset() {
@@ -582,6 +586,10 @@
   function setVerdict(v) {
     const p = currentPoint();
     if (!p) return;
+    if (isReadOnly()) {
+      showToast('🔒 حالت فقط-خواندنی — برای ثبت قضاوت، توکن را در ⚙ وارد کنید', null, null, true);
+      return;
+    }
     const prevR = reviews[p.k] ? Object.assign({}, reviews[p.k]) : null;
     state.undoStack.push({ key: p.k, prev: prevR, cityIdx: state.cityIdx, pos: state.pos });
     if (state.undoStack.length > 60) state.undoStack.shift();
@@ -624,6 +632,10 @@
   function saveNote() {
     const p = currentPoint();
     if (!p) return;
+    if (isReadOnly()) {
+      showToast('🔒 حالت فقط-خواندنی — یادداشت ذخیره نمی‌شود', null, null, true);
+      return;
+    }
     const txt = $('noteInput').value.trim();
     const r = reviews[p.k] || (reviews[p.k] = { v: null, t: Date.now() });
     if (txt) r.n = txt; else delete r.n;
@@ -935,6 +947,11 @@
 
   function ghToken() { return String(uiState.ghToken || '').trim(); }
   function gistId() { return uiState.gistId || null; }
+  function gistUser() { return String(uiState.gistUser || 'alitayebi').trim(); }
+
+  // حالت فقط-خواندنی: بدون توکن ولی با منبع عمومیِ در دسترس
+  function liveViewOn() { return !!uiState.publicGistId; }
+  function isReadOnly() { return !ghToken() && liveViewOn(); }
 
   function authHeaders(extra) {
     return Object.assign({
@@ -1024,11 +1041,48 @@
     } else {
       const g = await gistApi('POST', 'https://api.github.com/gists', {
         description: GIST_DESC,
-        public: false,
+        public: settings.gistPublic !== false,
         files: { [GIST_FILE]: payload },
       });
       uiState.gistId = g.id;
+      if (settings.gistPublic !== false) uiState.publicGistId = g.id;
     }
+  }
+
+  /* ---- نمایش زنده‌ی فقط-خواندنی (بدون توکن، از Gist عمومی) ---- */
+  async function discoverPublicGist() {
+    if (uiState.publicGistId) return uiState.publicGistId;
+    const res = await fetch('https://api.github.com/users/' + gistUser() + '/gists?per_page=100');
+    if (!res.ok) return null;
+    const list = await res.json();
+    const hit = (list || []).find((g) => g.description === GIST_DESC && g.files && g.files[GIST_FILE] && g.public);
+    if (hit) {
+      uiState.publicGistId = hit.id;
+      saveAll(false);
+    }
+    return hit ? hit.id : null;
+  }
+
+  async function pullPublic() {
+    const id = await discoverPublicGist();
+    if (!id) return false;
+    const url = 'https://gist.githubusercontent.com/' + gistUser() + '/' + id + '/raw/' + GIST_FILE;
+    const res = await fetch(url, {
+      headers: autoSync.pubEtag ? { 'If-None-Match': autoSync.pubEtag } : undefined,
+    });
+    if (res.status === 304) return false;
+    if (!res.ok) throw new Error('خطای ' + res.status);
+    if (res.headers && res.headers.get) autoSync.pubEtag = res.headers.get('ETag') || autoSync.pubEtag;
+    const data = JSON.parse(await res.text());
+    const m = mergeReviews(data.reviews || {});
+    if (m.added || m.updated) {
+      saveAll(false);
+      afterCityChange(state.pos);
+      renderCityList();
+      updateStats();
+      notifyMerge(m);
+    }
+    return true;
   }
 
   // pull: دریافت شرطی با ETag و ادغام (useEtag برای پولینگ خودکار)
@@ -1076,23 +1130,26 @@
 
   /* ---- موتور همگام‌سازی خودکار ---- */
   const autoSync = {
-    dirty: false, syncing: false, etag: null,
+    dirty: false, syncing: false, etag: null, pubEtag: null,
     debounce: null, timer: null, retryTimer: null,
     failCount: 0, lastError: null,
   };
 
   function renderSyncStatus() {
     let text, cls = '';
-    if (!ghToken()) text = '☁️ خاموش (بدون توکن)';
-    else if (!settings.autoSync) text = '☁️ حالت دستی';
+    if (!ghToken()) {
+      if (liveViewOn()) {
+        text = uiState.lastSync ? '👁 نمایش زنده (فقط-خواندنی) • ' + hhmm(uiState.lastSync) : '👁 نمایش زنده (فقط-خواندنی)';
+        cls = 'ok';
+      } else {
+        text = '☁️ بدون توکن (محلی)';
+      }
+    } else if (!settings.autoSync) text = '☁️ حالت دستی';
     else if (autoSync.syncing) text = '☁️ در حال همگام‌سازی…';
     else if (autoSync.lastError) { text = '⚠ خطا — تلاش مجدد'; cls = 'err'; }
     else if (autoSync.dirty) text = '☁️ در انتظار ارسال…';
-    else if (uiState.lastSync) {
-      try { text = '☁️ همگام • ' + new Date(uiState.lastSync).toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }); }
-      catch (e) { text = '☁️ همگام'; }
-      cls = 'ok';
-    } else text = '☁️ آماده';
+    else if (uiState.lastSync) { text = '☁️ همگام • ' + hhmm(uiState.lastSync); cls = 'ok'; }
+    else text = '☁️ آماده';
 
     const chip = $('syncChip');
     if (chip) { chip.textContent = text; chip.className = 'sync-chip ' + cls; }
@@ -1102,6 +1159,23 @@
     if (info) {
       info.textContent = (uiState.gistId ? 'Gist: ' + uiState.gistId + ' • ' : 'Gist: ساخته نشده • ') +
         (uiState.lastSync ? 'آخرین همگام‌سازی: ' + new Date(uiState.lastSync).toLocaleString('fa-IR') : 'هرگز همگام نشده');
+    }
+    applyMode();
+  }
+
+  function hhmm(t) {
+    try { return new Date(t).toLocaleTimeString('fa-IR', { hour: '2-digit', minute: '2-digit' }); }
+    catch (e) { return ''; }
+  }
+
+  // قفل کردن ویرایش در حالت فقط-خواندنی
+  function applyMode() {
+    const ro = isReadOnly();
+    const note = $('noteInput');
+    if (note) note.readOnly = ro;
+    for (const id of ['btnGood', 'btnMaybe', 'btnBad', 'btnUndo', 'btnResetCity', 'btnResetAll']) {
+      const el = $(id);
+      if (el) el.classList.toggle('locked', ro);
     }
   }
 
@@ -1118,7 +1192,32 @@
   }
 
   async function syncTick() {
-    if (autoSync.syncing || !ghToken() || !settings.autoSync) { renderSyncStatus(); return; }
+    if (autoSync.syncing) { renderSyncStatus(); return; }
+
+    // بدون توکن: فقط نمایش زنده از Gist عمومی (فقط-خواندنی)
+    if (!ghToken()) {
+      if (!settings.autoSync) { renderSyncStatus(); return; }
+      autoSync.syncing = true;
+      renderSyncStatus();
+      try {
+        await pullPublic();
+        autoSync.failCount = 0;
+        autoSync.lastError = null;
+        uiState.lastSync = Date.now();
+        saveAll(false);
+      } catch (e) {
+        autoSync.failCount++;
+        autoSync.lastError = e.message;
+        clearTimeout(autoSync.retryTimer);
+        autoSync.retryTimer = setTimeout(() => { syncTick(); }, backoffMs());
+      } finally {
+        autoSync.syncing = false;
+        renderSyncStatus();
+      }
+      return;
+    }
+
+    if (!settings.autoSync) { renderSyncStatus(); return; }
     autoSync.syncing = true;
     renderSyncStatus();
     try {
@@ -1143,7 +1242,7 @@
   function startAutoSync() {
     clearInterval(autoSync.timer);
     autoSync.timer = null;
-    if (settings.autoSync && ghToken()) {
+    if (settings.autoSync) {
       autoSync.timer = setInterval(() => { syncTick(); }, (settings.syncInterval || 30) * 1000);
     }
     renderSyncStatus();
@@ -1217,6 +1316,8 @@
     state: autoSync,
     lastMerge: () => lastMerge,
     reviews,
+    ui: uiState,
+    isReadOnly,
     stop: () => { clearInterval(autoSync.timer); clearTimeout(autoSync.debounce); clearTimeout(autoSync.retryTimer); },
   };
 
@@ -1307,6 +1408,37 @@
     saveAll(false);
     startAutoSync();
   });
+  $('setGistPublic').addEventListener('change', (e) => {
+    settings.gistPublic = e.target.checked;
+    saveAll(false);
+  });
+  $('setGistUser').addEventListener('change', (e) => {
+    uiState.gistUser = e.target.value.trim() || 'alitayebi';
+    uiState.publicGistId = null; // جستجوی دوباره با کاربر جدید
+    autoSync.pubEtag = null;
+    saveAll(false);
+    showToast('کاربر Gist تنظیم شد');
+  });
+  $('btnNewPublicGist').addEventListener('click', async () => {
+    if (!requireToken()) return;
+    try {
+      await gistApi('POST', 'https://api.github.com/gists', {
+        description: GIST_DESC,
+        public: true,
+        files: { [GIST_FILE]: { content: JSON.stringify(exportReviewsObject()) } },
+      }).then((g) => {
+        uiState.gistId = g.id;
+        uiState.publicGistId = g.id;
+      });
+      autoSync.pubEtag = null;
+      uiState.lastSync = Date.now();
+      saveAll(false);
+      renderSyncStatus();
+      showToast('🌐 Gist عمومی جدید ساخته شد — نمایش زنده برای همه فعال شد');
+    } catch (e) {
+      showToast('خطا در ساخت Gist عمومی: ' + e.message, null, null, true);
+    }
+  });
 
   $('btnHelp').addEventListener('click', () => openModal('helpModal'));
   $('btnSettings').addEventListener('click', () => openModal('settingsModal'));
@@ -1327,6 +1459,7 @@
   $('setZoom').addEventListener('change', (e) => { settings.zoom = Number(e.target.value); saveAll(false); });
 
   $('btnResetCity').addEventListener('click', () => {
+    if (isReadOnly()) { showToast('🔒 حالت فقط-خواندنی', null, null, true); return; }
     if (!confirm('همه بازبینی‌های این شهر پاک شود؟')) return;
     for (const i of cityPointIdx[state.cityIdx]) delete reviews[D.points[i].k];
     saveAll(false);
@@ -1338,6 +1471,7 @@
   });
 
   $('btnResetAll').addEventListener('click', () => {
+    if (isReadOnly()) { showToast('🔒 حالت فقط-خواندنی', null, null, true); return; }
     if (!confirm('همه بازبینی‌های همه شهرها پاک شود؟ این کار برگشت‌پذیر نیست.')) return;
     for (const k in reviews) delete reviews[k];
     saveAll(false);
@@ -1503,9 +1637,11 @@
     if ($('setAuthor')) $('setAuthor').value = settings.author || '';
     if ($('setAutoSync')) $('setAutoSync').checked = settings.autoSync;
     if ($('setSyncInterval')) $('setSyncInterval').value = String(settings.syncInterval);
+    if ($('setGistPublic')) $('setGistPublic').checked = settings.gistPublic;
+    if ($('setGistUser')) $('setGistUser').value = gistUser();
     renderSyncStatus();
     startAutoSync();
-    if (settings.autoSync && ghToken()) {
+    if (settings.autoSync) {
       // همگام‌سازی اولیه: دریافت تغییرات همکاران هنگام باز شدن صفحه
       setTimeout(() => { syncTick(); }, 2500);
     }

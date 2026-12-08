@@ -769,6 +769,18 @@ kbd {
 }
 .sync-chip.ok { color: #6ee7a0; background: rgba(34, 197, 94, .12); }
 .sync-chip.err { color: #fca5a5; background: rgba(239, 68, 68, .15); }
+
+/* حالت فقط-خواندنی */
+.locked {
+  opacity: .55;
+  filter: grayscale(.35);
+  cursor: not-allowed !important;
+}
+#noteInput[readonly] {
+  background: #eef1f6;
+  color: var(--muted);
+  cursor: not-allowed;
+}
 .danger-zone {
   margin-top: 10px;
   padding-top: 12px;

@@ -33,9 +33,22 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 await send('Page.enable');
 await send('Runtime.enable');
+
+// stub سراسری fetch برای GitHub — تست‌ها بدون شبکه‌ی واقعی و قطعی
+const BOOTSTRAP = `
+  window.__gist = { calls: [], id: null, store: null, rev: 1, fail: false, pub: null };
+  window.fetch = function (url, opts) {
+    const u = String(url);
+    window.__gist.calls.push({ u, m: (opts && opts.method) || 'GET', hasAuth: !!(opts && opts.headers && opts.headers.Authorization), inm: (opts && opts.headers && opts.headers['If-None-Match']) || null });
+    const H = () => ({ get: () => null });
+    return Promise.resolve({ ok: true, status: 200, headers: H(), json: () => Promise.resolve([]), text: () => Promise.resolve('{}') });
+  };
+`;
+
 // شروع تمیز
 await send('Page.navigate', { url: APP });
-await sleep(3000);
+await sleep(1200);
+await evalJs(BOOTSTRAP);
 await evalJs('localStorage.clear()');
 await send('Page.navigate', { url: APP });
 
@@ -47,6 +60,7 @@ for (let i = 0; i < 30; i++) {
   if (loaded) break;
 }
 if (!loaded) { fail('صفحه بارگذاری نشد: ' + APP); process.exit(1); }
+await evalJs(BOOTSTRAP);
 await sleep(500);
 
 // ۱) بارگذاری پایه
@@ -313,6 +327,61 @@ await sleep(300);
 const tabSynced = await evalJs('!!window.__sync.reviews["tab-1"]');
 tabSynced === true ? ok('تغییر تب دیگر بلافاصله اعمال شد') : fail('tab sync failed');
 await evalJs('window.__sync.stop()');
+
+// ۲۰) نمایش زنده‌ی فقط-خواندنی — بدون توکن، رکوردها از Gist عمومی می‌آیند
+await evalJs(`
+  window.__gist.pub = { rev: 1, content: JSON.stringify({ reviews: { 'live-1': { v: 'good', n: 'رکورد زنده', t: Date.now() + 100000, by: 'رضا' } } }) };
+  window.fetch = function (url, opts) {
+    const u = String(url); const m = (opts && opts.method) || 'GET';
+    const headers = (opts && opts.headers) || {};
+    window.__gist.calls.push({ u, m, hasAuth: !!headers.Authorization, inm: headers['If-None-Match'] || null });
+    const H = (etag) => ({ get: (k) => (k === 'ETag' ? etag : null) });
+    if (u.indexOf('/users/') >= 0 && u.indexOf('/gists') >= 0) {
+      return Promise.resolve({ ok: true, status: 200, headers: H(null), json: () => Promise.resolve([{ id: 'pub-1', description: 'scout-reviews (اسکات مکان‌ها)', public: true, files: { 'scout-reviews.json': {} } }]), text: () => Promise.resolve('') });
+    }
+    if (u.indexOf('gist.githubusercontent.com') >= 0) {
+      const etag = 'W/"pub' + window.__gist.pub.rev + '"';
+      if (headers['If-None-Match'] === etag) return Promise.resolve({ ok: true, status: 304, headers: H(etag), text: () => Promise.resolve(''), json: () => Promise.resolve({}) });
+      return Promise.resolve({ ok: true, status: 200, headers: H(etag), text: () => Promise.resolve(window.__gist.pub.content), json: () => Promise.resolve({}) });
+    }
+    return Promise.resolve({ ok: false, status: 404, headers: H(null), json: () => Promise.resolve({ message: 'not found' }), text: () => Promise.resolve('') });
+  };
+`);
+await evalJs('var t=document.getElementById("setGhToken"); t.value=""; t.dispatchEvent(new Event("change"));');
+await sleep(200);
+await evalJs('window.__sync.tick()');
+await sleep(600);
+const live1 = await evalJs('window.__sync.reviews["live-1"] && window.__sync.reviews["live-1"].n');
+live1 === 'رکورد زنده' ? ok('نمایش زنده: رکوردها بدون توکن دریافت شد') : fail('live = ' + live1);
+const ro1 = await evalJs('window.__sync.isReadOnly()');
+ro1 === true ? ok('حالت فقط-خواندنی فعال شد') : fail('isReadOnly = ' + ro1);
+const chipLive = await evalJs('document.getElementById("syncChip").textContent');
+chipLive && chipLive.indexOf('فقط-خواندنی') >= 0 ? ok('وضعیت: ' + chipLive) : fail('chip = ' + chipLive);
+
+// ۲۱) فقط-خواندنی: قضاوت/یادداشت ذخیره نمی‌شود + درخواست شرطی نمایش زنده
+const cntBefore = await evalJs('Object.keys(window.__sync.reviews).length');
+await evalJs('document.getElementById("btnGood").click();');
+await sleep(300);
+const cntAfter = await evalJs('Object.keys(window.__sync.reviews).length');
+cntAfter === cntBefore ? ok('در حالت فقط-خواندنی قضاوت ثبت نمی‌شود') : fail(`count ${cntBefore} -> ${cntAfter}`);
+const noteRO = await evalJs('document.getElementById("noteInput").readOnly');
+noteRO === true ? ok('فیلد یادداشت قفل است') : fail('note readOnly = ' + noteRO);
+await evalJs('window.__gist.calls = []; window.__sync.tick();');
+await sleep(600);
+const raw304 = await evalJs('window.__gist.calls.some(c => c.u.indexOf("gist.githubusercontent.com") >= 0 && !!c.inm)');
+raw304 === true ? ok('درخواست شرطی (ETag) برای نمایش زنده ارسال شد') : fail('no If-None-Match on raw');
+
+// ۲۲) با وارد کردن توکن، ویرایش دوباره فعال می‌شود
+await evalJs('var t=document.getElementById("setGhToken"); t.value="test-token"; t.dispatchEvent(new Event("change"));');
+await sleep(200);
+const ro2 = await evalJs('window.__sync.isReadOnly()');
+ro2 === false ? ok('با توکن، حالت ویرایش فعال شد') : fail('isReadOnly = ' + ro2);
+const cntB2 = await evalJs('Object.keys(window.__sync.reviews).length');
+await evalJs('document.getElementById("btnGood").click();');
+await sleep(400);
+const cntA2 = await evalJs('Object.keys(window.__sync.reviews).length');
+cntA2 === cntB2 + 1 ? ok('قضاوت با توکن ثبت شد') : fail(`count ${cntB2} -> ${cntA2}`);
+await evalJs('window.__sync.stop();');
 
 console.log('\nپایان تست');
 ws.close();
