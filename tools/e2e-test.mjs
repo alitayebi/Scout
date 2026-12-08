@@ -330,6 +330,7 @@ await evalJs('window.__sync.stop()');
 
 // ۲۰) نمایش زنده‌ی فقط-خواندنی — بدون توکن، رکوردها از Gist عمومی می‌آیند
 await evalJs(`
+  window.__sync.state.discoverCooldownUntil = 0;
   window.__gist.pub = { rev: 1, content: JSON.stringify({ reviews: { 'live-1': { v: 'good', n: 'رکورد زنده', t: Date.now() + 100000, by: 'رضا' } } }) };
   window.fetch = function (url, opts) {
     const u = String(url); const m = (opts && opts.method) || 'GET';
@@ -381,6 +382,66 @@ await evalJs('document.getElementById("btnGood").click();');
 await sleep(400);
 const cntA2 = await evalJs('Object.keys(window.__sync.reviews).length');
 cntA2 === cntB2 + 1 ? ok('قضاوت با توکن ثبت شد') : fail(`count ${cntB2} -> ${cntA2}`);
+
+// ۲۳) مهاجرت خودکار: Gist مخفی → Gist عمومی (فعال‌سازی نمایش زنده بدون اقدام کاربر)
+await evalJs(`
+  window.__gist.calls = [];
+  window.__gist.store = null;
+  window.__sync.ui.gistIsPublic = false;
+  window.__sync.ui.publicGistId = null;
+  window.__sync.state.discoverCooldownUntil = 0;
+  window.fetch = function (url, opts) {
+    const u = String(url); const m = (opts && opts.method) || 'GET';
+    const body = opts && opts.body ? JSON.parse(opts.body) : null;
+    window.__gist.calls.push({ u, m, pub: body ? body.public : null });
+    const H = () => ({ get: () => null });
+    if (u.indexOf('/users/') >= 0) return Promise.resolve({ ok: true, status: 200, headers: H(), json: () => Promise.resolve([]), text: () => Promise.resolve('') });
+    if (m === 'POST') { window.__gist.id = 'pub-mig-1'; window.__gist.store = body.files; return Promise.resolve({ ok: true, status: 201, headers: H(), json: () => Promise.resolve({ id: 'pub-mig-1', files: {} }), text: () => Promise.resolve('') }); }
+    if (m === 'PATCH') { window.__gist.store = body.files; return Promise.resolve({ ok: true, status: 200, headers: H(), json: () => Promise.resolve({ id: window.__gist.id }), text: () => Promise.resolve('') }); }
+    if (u.indexOf('/gists') >= 0) return Promise.resolve({ ok: true, status: 200, headers: H(), json: () => Promise.resolve({ id: 'old-secret', public: false, files: { 'scout-reviews.json': { content: JSON.stringify({ reviews: {} }) } } }), text: () => Promise.resolve('') });
+    return Promise.resolve({ ok: false, status: 404, headers: H(), json: () => Promise.resolve({ message: 'nf' }), text: () => Promise.resolve('') });
+  };
+`);
+await evalJs('document.getElementById("btnSyncUpload").click();');
+await sleep(800);
+const mig = await evalJs('({ pid: window.__sync.ui.publicGistId, made: window.__gist.calls.some(c => c.m === "POST" && c.pub === true) })');
+mig && mig.pid === 'pub-mig-1' && mig.made ? ok('مهاجرت خودکار: Gist عمومی ساخته شد و نمایش زنده فعال شد') : fail('migration = ' + JSON.stringify(mig));
+
+// ۲۴) محدودیت نرخ: جستجوی منبع عمومی با cooldown تکرار نمی‌شود
+await evalJs(`
+  window.__sync.ui.publicGistId = null;
+  window.__sync.ui.gistIsPublic = undefined;
+  window.__sync.state.discoverCooldownUntil = 0;
+  window.__gist.calls = [];
+  var t=document.getElementById("setGhToken"); t.value=""; t.dispatchEvent(new Event("change"));
+  window.__sync.tick();
+`);
+await sleep(500);
+await evalJs('window.__sync.tick();');
+await sleep(500);
+const disc = await evalJs('window.__gist.calls.filter(c => c.u.indexOf("/users/") >= 0).length');
+disc <= 1 ? ok('جستجوی منبع عمومی با cooldown مدیریت می‌شود (' + disc + ' درخواست)') : fail('discovery calls = ' + disc);
+
+// ۲۵) شناسه‌ی دستی Gist عمومی — بدون هیچ درخواست API
+await evalJs(`
+  window.__gist.calls = [];
+  window.__sync.state.discoverCooldownUntil = Date.now() + 600000;
+  window.__sync.ui.publicGistId = 'pub-9';
+  window.__sync.state.pubEtag = null;
+  window.fetch = function (url, opts) {
+    const u = String(url);
+    window.__gist.calls.push({ u, m: (opts && opts.method) || 'GET' });
+    const H = () => ({ get: () => null });
+    if (u.indexOf('gist.githubusercontent.com') >= 0 && u.indexOf('pub-9') >= 0) {
+      return Promise.resolve({ ok: true, status: 200, headers: H(), text: () => Promise.resolve(JSON.stringify({ reviews: { 'manual-1': { v: 'maybe', n: 'با شناسه دستی', t: Date.now() } } })), json: () => Promise.resolve({}) });
+    }
+    return Promise.resolve({ ok: false, status: 404, headers: H(), text: () => Promise.resolve(''), json: () => Promise.resolve({ message: 'nf' }) });
+  };
+  window.__sync.tick();
+`);
+await sleep(600);
+const manual = await evalJs('({ got: !!window.__sync.reviews["manual-1"], api: window.__gist.calls.some(c => c.u.indexOf("/users/") >= 0) })');
+manual && manual.got && manual.api === false ? ok('شناسه‌ی دستی Gist بدون جستجوی API کار می‌کند') : fail('manual = ' + JSON.stringify(manual));
 await evalJs('window.__sync.stop();');
 
 console.log('\nپایان تست');

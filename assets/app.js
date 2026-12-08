@@ -39,9 +39,13 @@
   };
 
   let saveTimer = null;
+  let saveFlash = false;
   function saveAll(flash) {
-    clearTimeout(saveTimer);
+    // throttle: نوشتن حداکثر ۳۵۰ میلی‌ثانیه بعد — بدون تعویق مداوم
+    if (flash) saveFlash = true;
+    if (saveTimer) return;
     saveTimer = setTimeout(() => {
+      saveTimer = null;
       try {
         localStorage.setItem(LS_REVIEWS, JSON.stringify(reviews));
         uiState.autoAdvance = settings.autoAdvance;
@@ -56,7 +60,8 @@
         uiState.lastCity = D.cities[state.cityIdx] ? D.cities[state.cityIdx].b : null;
         uiState.lastKey = currentPoint() ? currentPoint().k : null;
         localStorage.setItem(LS_UI, JSON.stringify(uiState));
-        if (flash) flashSaved();
+        if (saveFlash) flashSaved();
+        saveFlash = false;
       } catch (e) { /* حافظه پر است */ }
     }, 350);
   }
@@ -1025,6 +1030,11 @@
 
   async function ensureGist() {
     let id = gistId();
+    // اگر Gist فعلی مخفی است ولی Gist عمومی موجود است، به آن منتقل شو
+    if (id && settings.gistPublic !== false && !uiState.publicGistId && uiState.gistIsPublic === false) {
+      const pub = await discoverPublicGist(true);
+      if (pub) { id = pub; uiState.gistId = pub; }
+    }
     if (!id) {
       const found = await findGist();
       if (found) { id = found.id; uiState.gistId = id; }
@@ -1036,31 +1046,62 @@
   async function pushReviews() {
     const payload = { content: JSON.stringify(exportReviewsObject()) };
     const id = await ensureGist();
+    const wantPublic = settings.gistPublic !== false;
+
+    // مهاجرت خودکار: Gist مخفی → ساخت Gist عمومی و فعال‌سازی نمایش زنده
+    if (id && wantPublic && !uiState.publicGistId && uiState.gistIsPublic === false) {
+      const g = await gistApi('POST', 'https://api.github.com/gists', {
+        description: GIST_DESC,
+        public: true,
+        files: { [GIST_FILE]: payload },
+      });
+      uiState.gistId = g.id;
+      uiState.publicGistId = g.id;
+      uiState.gistIsPublic = true;
+      showToast('🌐 نمایش زنده فعال شد — Gist عمومی ساخته شد');
+      return;
+    }
+
     if (id) {
       await gistApi('PATCH', 'https://api.github.com/gists/' + id, { files: { [GIST_FILE]: payload } });
     } else {
       const g = await gistApi('POST', 'https://api.github.com/gists', {
         description: GIST_DESC,
-        public: settings.gistPublic !== false,
+        public: wantPublic,
         files: { [GIST_FILE]: payload },
       });
       uiState.gistId = g.id;
-      if (settings.gistPublic !== false) uiState.publicGistId = g.id;
+      if (wantPublic) { uiState.publicGistId = g.id; uiState.gistIsPublic = true; }
     }
   }
 
   /* ---- نمایش زنده‌ی فقط-خواندنی (بدون توکن، از Gist عمومی) ---- */
-  async function discoverPublicGist() {
+  async function discoverPublicGist(force) {
     if (uiState.publicGistId) return uiState.publicGistId;
-    const res = await fetch('https://api.github.com/users/' + gistUser() + '/gists?per_page=100');
-    if (!res.ok) return null;
-    const list = await res.json();
-    const hit = (list || []).find((g) => g.description === GIST_DESC && g.files && g.files[GIST_FILE] && g.public);
-    if (hit) {
-      uiState.publicGistId = hit.id;
-      saveAll(false);
+    if (!force && autoSync.discoverCooldownUntil && Date.now() < autoSync.discoverCooldownUntil) return null;
+    try {
+      const res = await fetch('https://api.github.com/users/' + gistUser() + '/gists?per_page=100');
+      if (res.status === 403 || res.status === 429) {
+        autoSync.discoverCooldownUntil = Date.now() + 10 * 60 * 1000; // محدودیت نرخ
+        return null;
+      }
+      if (!res.ok) {
+        autoSync.discoverCooldownUntil = Date.now() + 2 * 60 * 1000;
+        return null;
+      }
+      const list = await res.json();
+      const hit = (list || []).find((g) => g.description === GIST_DESC && g.files && g.files[GIST_FILE] && g.public);
+      if (hit) {
+        uiState.publicGistId = hit.id;
+        saveAll(false);
+        return hit.id;
+      }
+      autoSync.discoverCooldownUntil = Date.now() + 5 * 60 * 1000; // منبعی نیست — کمتر بپرس
+      return null;
+    } catch (e) {
+      autoSync.discoverCooldownUntil = Date.now() + 2 * 60 * 1000;
+      return null;
     }
-    return hit ? hit.id : null;
   }
 
   async function pullPublic() {
@@ -1096,6 +1137,7 @@
     if (!res.ok) throw new Error('خطای ' + res.status);
     if (res.headers && res.headers.get) autoSync.etag = res.headers.get('ETag') || autoSync.etag;
     const g = await res.json();
+    if (g && typeof g.public === 'boolean') uiState.gistIsPublic = g.public;
     const f = g.files && g.files[GIST_FILE];
     if (!f) return false;
     let content = f.content;
@@ -1133,6 +1175,7 @@
     dirty: false, syncing: false, etag: null, pubEtag: null,
     debounce: null, timer: null, retryTimer: null,
     failCount: 0, lastError: null,
+    discoverCooldownUntil: 0, hintShown: false,
   };
 
   function renderSyncStatus() {
@@ -1142,7 +1185,7 @@
         text = uiState.lastSync ? '👁 نمایش زنده (فقط-خواندنی) • ' + hhmm(uiState.lastSync) : '👁 نمایش زنده (فقط-خواندنی)';
         cls = 'ok';
       } else {
-        text = '☁️ بدون توکن (محلی)';
+        text = '👁 منبع زنده در دسترس نیست';
       }
     } else if (!settings.autoSync) text = '☁️ حالت دستی';
     else if (autoSync.syncing) text = '☁️ در حال همگام‌سازی…';
@@ -1205,6 +1248,10 @@
         autoSync.lastError = null;
         uiState.lastSync = Date.now();
         saveAll(false);
+        if (!liveViewOn() && !autoSync.hintShown) {
+          autoSync.hintShown = true;
+          showToast('👁 نمایش زنده هنوز فعال نیست — Gist همگام‌سازی باید عمومی (public) باشد؛ با وارد کردن توکن در ⚙، به‌صورت خودکار عمومی می‌شود', null, null, true);
+        }
       } catch (e) {
         autoSync.failCount++;
         autoSync.lastError = e.message;
@@ -1418,6 +1465,16 @@
     autoSync.pubEtag = null;
     saveAll(false);
     showToast('کاربر Gist تنظیم شد');
+  });
+  $('setPublicGistId').addEventListener('change', (e) => {
+    const v = e.target.value.trim();
+    uiState.publicGistId = v || null;
+    autoSync.pubEtag = null;
+    autoSync.discoverCooldownUntil = 0;
+    saveAll(false);
+    renderSyncStatus();
+    showToast(v ? 'شناسه‌ی Gist عمومی تنظیم شد' : 'شناسه پاک شد — جستجوی خودکار فعال شد');
+    if (v && !ghToken()) syncTick();
   });
   $('btnNewPublicGist').addEventListener('click', async () => {
     if (!requireToken()) return;
@@ -1639,6 +1696,7 @@
     if ($('setSyncInterval')) $('setSyncInterval').value = String(settings.syncInterval);
     if ($('setGistPublic')) $('setGistPublic').checked = settings.gistPublic;
     if ($('setGistUser')) $('setGistUser').value = gistUser();
+    if ($('setPublicGistId')) $('setPublicGistId').value = uiState.publicGistId || '';
     renderSyncStatus();
     startAutoSync();
     if (settings.autoSync) {
